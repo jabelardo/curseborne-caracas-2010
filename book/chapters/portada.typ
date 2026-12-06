@@ -2,7 +2,8 @@
 // credits page»), laid out as the kit's cover template and credits page (cover() and credits-page() in the template).
 // The cover photo is a bank entry (art/bank.yaml), credited here from the bank and in «Créditos de las imágenes». The
 // Spanish text was written by Claude (2026-12-06) for Jose's review. The legal text is the kit's, in English as Onyx
-// Path gives it, with the year and the author's name filled in. Book-only.
+// Path gives it, with the year and the author's name filled in. The last credit is the version and its date (Jose,
+// 2026-12-06): raise both by hand before each delivery. Book-only.
 #import "../template.typ": *
 
 #let photo = "cover-parque-central-noche"
@@ -17,6 +18,7 @@
       las imágenes»#context { let m = query(<image-credits>); if m.len() > 0 [ (pág. #m.first().location().page())] }]),
     ([Mapas], [con datos de © colaboradores de OpenStreetMap (ODbL) y el relieve SRTM (USGS)]),
     ([Plantilla, fondos y logotipos], [del kit de contenido comunitario de Storypath Nexus, de Onyx Path Publishing]),
+    ([Versión], [0.1 (6 de diciembre de 2026)]),
   ),
   requires: [Requiere el uso del Libro de Reglas de Curseborne],
   legal: [

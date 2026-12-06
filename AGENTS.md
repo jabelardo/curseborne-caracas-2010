@@ -107,7 +107,8 @@ keys, these docs, commit messages) is **English**.
   Curseborne», the legal text with the Onyx Path and Storypath Ultra logos). The legal text is the kit's, in English
   as Onyx Path gives it, with the year and Jose's name: don't translate or reword it unless Jose asks. The kit layers
   come from `tools/prepare_kit.py` (`page_layers()`, PyMuPDF). Two pages keep every later page on its side; the
-  cover has no folio.
+  cover has no folio. The last credit is «Versión: X.Y (date)» (Jose, 2026-12-06): raise the number and the date in
+  `portada.typ` before building a delivery for Jose; it is fixed text, not the build date.
 - **Contents:** `book/chapters/indice.typ` (`table-of-contents()`) is pages 3–5, after the credits page. It reads the
   `<toc-chapter>` and `<toc-zone>` markers the openers leave (and the credits' own) plus the level 2 to 4 headings,
   so it follows the book without edits. A new chapter needs only `chapter-opener`; an appendix without an opener

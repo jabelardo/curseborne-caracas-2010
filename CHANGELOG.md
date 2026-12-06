@@ -537,6 +537,7 @@
   - the bank's photos can keep more pixels (`long_side`, the cover's full 3504 px), with the brush scaled to match;
   - every other page moved two pages on and kept its side: the contents are now pages 3–5, and the photo is listed in
     «Créditos de las imágenes» as page 1. 202 pages.
+- The credits page ends with the version and its date (Jose, 2026-12-06): «Versión: 0.1 (6 de diciembre de 2026)».
 
 ### Written by Claude (drafts, not approved)
 
