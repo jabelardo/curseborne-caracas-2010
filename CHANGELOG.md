@@ -392,6 +392,29 @@
     169 pages, and no column was left short.
   - CRUMPLED (chapter titles) has the Spanish letters and stays.
 
+- Leyendas y espantos (2026-12-06, `book/chapters/12-personas.typ`): the plan's folklore antagonists (§5 item 7),
+  as the third part of chapter four, «Personas y amenazas», after «Los mayores de la ciudad» (Jose: not a chapter of
+  its own). Six pages (158–164); the full-page photo that closes the chapter moves to 165, and the book has 175
+  pages. Pages before it are unchanged except the Introducción's four (chapter four's contents line names the
+  espantos) and the chapter's first text page (its introduction names the new part); after it, only folios and the
+  image credits change.
+  - Seven espantos, each with the legend as it is told, «Dónde se cuenta», the Malditos' versions (none chosen),
+    «Cómo se espanta» (the legend's own rules), a block and two hooks. Old Caracas: El Carretón de la Trinidad
+    (Terror), El Enano de la Catedral (Espanto), La Mula Maniá (Espanto). From the llano: La Sayona (Terror), El
+    Silbón (Terror, read against the Core's Silbador Nocturno). Today: La Mancha Negra of the autopista (Espacio
+    Destrozado) and the Metro ghosts (the Core's Espectros, no block of their own).
+  - Sidebars: «Lo que no es un espanto» (living devotions and the Diablos Danzantes are not monsters;
+    `notes/style-guide.md` rule 7), «Las esquinas que cuentan» (Ánimas, El Muerto, El Cují, the stone showers; it
+    floats to the top of a column so it leaves no gap) and «Otros que se cuentan» (La Llorona, La Bola de fuego, El
+    Hachador, on Core blocks with one change each).
+  - The three groups (old Caracas, the llano, today) open with a paragraph led in bold, not a heading: the chapter's
+    parts are level 2 and the blocks level 3, as in the other two parts.
+  - «LR pág.» only for Cualidades, Poderes Temibles, Espacio Destrozado, Silbador Nocturno and Espectros.
+  - Photos: «cementerio-sur-angel-sin-brazos» (Edwin Toro, CC BY-SA 4.0, 2015), a cemetery angel with broken arms,
+    opens the part; «la-pastora-calle» (Idania Valero, CC BY-SA 4.0, 2017) goes with the Mula Maniá;
+    «autopista-valle-coche-noche» (Enzo861, CC BY-SA 3.0, 2008), light trails on a motorway at night, goes with the
+    Mancha Negra. The two in the bank for places keep their places on the site.
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
@@ -958,3 +981,23 @@
     (an empresa de maletín's dollars, something Madre Camila's court awaits from Hungary); the three Families of the
     wake's versions (Iscariotes, Gaki, Guardianes);
   - the Introducción's new contents line and its two small changes.
+- **Leyendas y espantos** (in `book/chapters/12-personas.typ`), all of its Spanish text, for Jose's review:
+  - the part's introduction, the three group paragraphs, the three sidebars and the seven entries, retold from the
+    research notes (`notes/research/folklore.md`, `dark-histories.md`); the chapter introduction's new sentence and
+    the Introducción's longer contents line for chapter four;
+  - the Malditos' versions of each espanto (which Families tell what), and every hook, with its invented people: the
+    family of the house where the Carretón stopped, the guard of the Panteón, the plaza Bolívar shoeshine man, the
+    Dos Pilitas woman and her bucket of Ávila water, the three dead cats of the Esfinges, the Altamira taxi driver, the three men of the western barrio, the Petare
+    woman who counted the bones, the La Pastora schoolboy with the phone, the tanker driver, the Catia La Mar woman
+    with the notebook of names, the last train's operator and the Gato Negro technician;
+  - **new rules, to check:** the six blocks (Carretón, Enano, Mula, Sayona, Silbón, Mancha Negra), their Mejoras,
+    choice of Core qualities and dread powers and every «Especial» line, among them the Mula's and the Mancha's
+    Vulnerabilidades (church bells; the names of its dead); the changes to the Core blocks for the Llorona, the Bola
+    de fuego and the Hachador;
+  - **placements that are ours, not the legend's:** the Sayona on the Cota Mil (the sources have only a generic ghost
+    hitchhiker there), the Silbón in Petare and the west, La Pastora calling it «el Silbador», the Llorona under the
+    Guaire's bridges, the Bola de fuego on the Tuy road, the Hachador on the Ávila during the 2010 closure;
+  - **sources' strength:** the Mula Maniá rests on one UCV thesis (2013); the Carretón's Caracas route is not
+    confirmed; the Metro ghosts rest on one newspaper piece (El Diario, 2025) that says night-shift workers told
+    them; the Mancha Negra's figures (from 1986, about 1,800 deaths in five years, back in 1996 and 2001) are from the
+    press of the time as the research note quotes it.

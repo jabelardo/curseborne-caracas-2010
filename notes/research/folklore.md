@@ -1,11 +1,11 @@
 # Venezuelan folklore, legend and folk religion (research note)
 
 Asked by Jose, 2026-12-06: Venezuelan folklore among the «Fuentes de inspiración» and in the book's style; it also
-prepares chapter 7, «Leyendas y espantos». It covers collections and scholars, legend figures, modern urban legends of
-Caracas, folk religion around 2010 and how the sources tell their stories. It completes `dark-histories.md` §B and
-the folk-religion list in `notes/caracas-2010-candidates.md`, and corrects them where marked. Gathered by a research
-pass on 2026-12-06 (with helper agents) and kept close to its report. Authors are named as the makers of their works;
-officials by office.
+prepares «Leyendas y espantos» (drafted as the third part of chapter four). It covers collections and scholars, legend
+figures, modern urban legends of Caracas, folk religion around 2010 and how the sources tell their stories. It
+completes `dark-histories.md` §B and the folk-religion list in `notes/caracas-2010-candidates.md`, and corrects them
+where marked. Gathered by a research pass on 2026-12-06 (with helper agents) and kept close to its report. Authors are
+named as the makers of their works; officials by office.
 
 
 **Limits on this research**

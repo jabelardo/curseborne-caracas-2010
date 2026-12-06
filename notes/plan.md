@@ -61,13 +61,15 @@ Built from the three sources (field names in Spanish in the book):
    four, after the Recorrido), for Jose's review: the Core's mundane blocks as they look in Caracas, three new ones,
    a minimal block for helpful mortals (with contact points and tags for when they are a character's contact) and
    eight elders as Terrors.
-7. **Leyendas y espantos** (Jose, 2026-12-06; later): new antagonists for the city drawn from Venezuelan folklore
+7. **Leyendas y espantos** (Jose, 2026-12-06): new antagonists for the city drawn from Venezuelan folklore
    and legend, both traditional (La Sayona, El Silbón, La Llorona, El Carretón de la Trinidad, the Enano de la Torre,
    the Ánima Sola…) and urban (Metro ghosts, highway and hospital stories, the 2010 rumours). Each gets Core adversary
    stats, where it is told, and hooks. Check first: the Core's own adversaries (El Silbador Nocturno is already a
    whistler), the canon inventory, and Venezuela Nocturno's warning (no indigenous gods turned into monsters).
    Candidates so far: `notes/research/dark-histories.md` §B and the folk-religion list in
-   `notes/caracas-2010-candidates.md`.
+   `notes/caracas-2010-candidates.md`. Drafted 2026-12-06 as the third part of chapter four (`12-personas.typ`,
+   after the elders; Jose: not a chapter of its own), for Jose's review: seven espantos (three of old Caracas, two
+   from the llano, two of today) with three sidebars, six new blocks and the Core's Espectros for the Metro ghosts.
 8. **Historias**: a 2d10 story-seed table and longer hooks. Drafted 2026-12-06 (`13-historias.typ`, chapter five,
    after Personas), for Jose's review: three d10 tables read together (what happens, what complicates it, where),
    five longer stories built from the Recorrido's hooks, three readings of the broken truces and a calendar of the
@@ -165,9 +167,9 @@ names research, and the website is live. **Jose: the zones are good to move on f
 stays a draft he may come back to. **La Caracas de los Malditos drafted** (chapter 3, `09-malditos.typ`, 8 pages
 before the Recorrido), for Jose's review, **Caracas, 2010** (chapter 2, `10-caracas-2010.typ`, 6 pages
 before it) the **Introducción** (chapter 1, `11-introduccion.typ`, 6 pages first in the book) and **Personas y amenazas**
-(chapter 4, `12-personas.typ`, 8 pages after the Recorrido, the last a full-page photo) and **Historias** (chapter 5,
-`13-historias.typ`, 8 pages). The outline's chapters are all drafted except the two marked «later» (Conspiraciones,
-Leyendas y espantos); the appendices' maps and index are still to do.
+(chapter 4, `12-personas.typ`, 14 pages after the Recorrido with its third part, «Leyendas y espantos», the last a
+full-page photo) and **Historias** (chapter 5, `13-historias.typ`, 8 pages). The outline's chapters are all drafted
+except Conspiraciones, marked «later»; the appendices' maps and index are still to do.
 
 ## 9. Decisions
 
