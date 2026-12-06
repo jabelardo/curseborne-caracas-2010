@@ -59,6 +59,8 @@
     template and only the real chapters will have one. The title band is now placed by its rotated size (the number
     line used to fall off the page).
   - The Litoral and Centro fiction got line breaks to fit the narrower box; no words changed.
+- El Oeste: the Muerta who leads the dead of the 23 de Enero is now «la señora Petra», not «la señora Chela»: the
+  Personajes book already has a Doña Chela, the Muerta of the Corte Malandra altars at the Cementerio General del Sur.
 
 ### Written by Claude (drafts, not approved)
 
@@ -144,7 +146,7 @@
     - el Cirineo (Zeds), a candle seller who walks the west's ghosts up the Calvario steps to their end;
     - the licenciada Nubia Sarmiento (Ascetas), a heritage officer at the Instituto del Patrimonio Cultural who drinks
       the memories of the old people she interviews (she recurs in El Paraíso and Antímano);
-    - la señora Chela (Guardianes), a Muerta of the Caracazo who leads the dead of the 23 de Enero bloques;
+    - la señora Petra (Guardianes), a Muerta of the Caracazo who leads the dead of the 23 de Enero bloques;
     - el Profesor (Iscariotes), a 1960s guerrilla who taught history in the parish for thirty years;
     - the officer Rafaela Ibarra (Ángeles del Campo de Batalla), in the PNB's first promotion in Catia;
     - la señora Carmen, a mortal bruja in the Catia market's herb aisle;
