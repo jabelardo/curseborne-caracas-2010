@@ -147,8 +147,8 @@ Later. Their notes are kept outside the repository.
 4. Then zone by zone, then the chapters, the NPCs, the folklore antagonists, the maps and the conspiracies.
 
 Status (2026-12-06): El Litoral drafted and fact-checked; **El Centro drafted** (12 places, `02-centro.typ`), **El
-Oeste drafted** (11 places, `03-oeste.typ`) and **El Sur drafted** (9 places, `04-sur.typ`), waiting for Jose's
-review. Next zones: El Este, Los Cerros, El Ávila.
+Oeste drafted** (11 places, `03-oeste.typ`), **El Sur drafted** (9 places, `04-sur.typ`) and **El Este drafted**
+(11 places, `05-este.typ`), waiting for Jose's review. Next zones: Los Cerros, El Ávila.
 
 ## 9. Decisions
 
@@ -173,7 +173,8 @@ Jose's answers (2026-12-06):
 7. **The Carácter pair** is **«Esperanza / Herida»** (example: Macuto, «la terquedad de quedarse» / «la espera»); the
    bar just says «Carácter» (Jose, 2026-12-06).
 8. **Place subtitles** give a few words of our own on what the place is in 2010, and the parish (Jose,
-   2026-12-06). The Core place types are dropped: forced onto Caracas they misled (El Paraíso as «Villas de Lujo»). Page references in running text stay.
+   2026-12-06). The Core place types are dropped: forced onto Caracas they misled (El Paraíso as «Villas de Lujo»).
+   Page references in running text stay.
 9. **Titles never split a word** across lines (Jose, 2026-12-06).
 10. **A chapter of folklore antagonists**, traditional and urban legends, comes later (Jose, 2026-12-06): §5,
     chapter 7.
@@ -181,3 +182,7 @@ Jose's answers (2026-12-06):
     comparing it with Londrina Solid Black and Creepster on real pages); the website keeps Londrina Solid Black.
 12. **Landmarks are never skipped** because a character's story uses them (Jose, 2026-12-06): they get full entries
     with plots; the story's facts stay true and its plot isn't copied. The player characters still stay out.
+13. **El Este and Los Cerros** (Jose, 2026-12-06): El Este is the valley floor from Plaza Venezuela to Petare
+    (Libertador's El Recreo, Chacao, Sucre); Los Cerros are the hills of Baruta and El Hatillo to the south-east (Las
+    Mercedes, the Tamanaco, Prados del Este, La Lagunita, El Hatillo, the Simón Bolívar). Each zone keeps its own
+    barrios.

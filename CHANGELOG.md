@@ -75,6 +75,19 @@
     Eleazar Guaita), and the Coche tipster is don Arsenio Sifontes (Pacheco and Ramiro are taken).
 - El Centro: the Nefilim keeper of the plaza Bolívar truce is now «doña Clementina Mijares», not «doña Eloína
   Mijares»: the Personajes book already has Misia Eloína, the Sombras elder of the La Florida wakes.
+- El Este (2026-12-06): `book/chapters/05-este.typ`, eleven places walked east along the valley floor from Plaza
+  Venezuela to Petare: Plaza Venezuela y Sabana Grande, Chacaíto y La Florida, El Rosal, Chacao, Altamira y La
+  Castellana, Los Palos Grandes, El Country Club, El Parque del Este y La Carlota, Los Ruices y Boleíta, El casco de
+  Petare, Los barrios de Petare. Teal theme. Facts checked in `notes/research/este-facts.md`. The hills of Baruta and
+  El Hatillo are a separate zone, Los Cerros (plan decision 13). The book now runs El Centro, El Oeste, El Sur, El
+  Este, El Litoral (76 pages).
+  - Names changed while drafting to avoid canon and the other zones: Pantaleón Sotillo (Oeste has Rosalba
+    Uzcátegui), Marisela Bracho (canon has an Ochoa), Fermín Mendible (canon has Ovidio «el Gocho» Contreras), Teófilo
+    Antequera (canon has Wilmer Colmenares), Cruz Figuera (canon has Kevin «Cero» Marcano), Saúl Ledezma (Saúl Pineda
+    read like the Ruiz Pineda barrio).
+- El Centro: «Las Rapaces» → «Los Rapaces» (twice), as the Core names the Serpientes Emplumadas.
+- Template: a title word that holds a drawn letter (Á, É, Í, Ó, Ú, Ü, Ñ, ¿, ¡) now sits in one box, so a line can't
+  break beside the drawn letter. Before, «Bárbaro» and «Mónica» split as «BÁ / RBARO» and «SANTA MÓ / NICA».
 
 ### Written by Claude (drafts, not approved)
 
@@ -272,6 +285,81 @@
     Bello Monte, siempre hay alguien con quien hablar»; the Ros of Santa Mónica, tía Ondina's death early in 2010 and
     the prima Aurora's library (not the loupe or the Wyrm plot); the Gilabert. The player characters' places (Olivia's
     lab, Rosa's and Sofía's rooms in Los Chaguaramos, the forensic doctor at the morgue) are not used.
+- **El Este** (`book/chapters/05-este.typ`), all of its Spanish text, for Jose's review:
+  - the chapter introduction, «Los Malditos del Este» with its three rules («se entra por invitación», «el escándalo
+    no sale de la casa», «al cerro se sube con permiso»), the sidebars «El centro comercial» and «El terremoto de
+    1967», and the opener fiction;
+  - the eleven entries: descriptions, history summaries, «Carácter», «Los Malditos aquí», Complicaciones, Mejoras,
+    Ganchos and «Ejemplo:» sites. Amenazas Comunes are taken from the Core's adversaries.
+  - New canon: the three rules of the east; the Mijagual party of Mavens that has gone on since the 1967 earthquake;
+    something that left with the earthquake rubble taken to La Carlota and is still in a hangar there.
+  - Invented characters:
+    - don Lisandro Peñaloza (Munificentes), who runs a hotel on the avenida Las Acacias;
+    - the señorita Ifigenia Lárez (Quimeras), who keeps the clocks at the top of the Torre La Previsora and a file of
+      strange insurance claims;
+    - Pantaleón Sotillo, «el Gato» (Esfinge), who plays chess and asks riddles in the plaza Brión;
+    - the licenciada Marisela Bracho (Ascetas), a bank-superintendency inspector who pays her tithe of secrets to don
+      Severo;
+    - Ezequiel Montenegro (Liga), a currency broker whose Forastero sets the permuta rate;
+    - don Ceferino Ortega (Guardianes de la Vid Rota), one of the palmeros of Chacao;
+    - la Flaca and her Corazones Negros, the Báthory's rejects who hunt in the Sambil;
+    - the señora Amparo Lindarte (Nefilim), who gives asylum in a La Castellana quinta;
+    - the señor Teófilo Antequera (Ocho Manos), a conserje since 1981 whose web is every conserje of Los Palos Grandes;
+    - padre Baltasar Itriago (Iscariotes), a priest of a nearby barrio who wants the golf course for the homeless;
+    - Coromoto Rangel (Progenie de Vodník), who lost the Parque del Este lagoon when the Santa María replica was
+      taken apart and the lagoon drained;
+    - the Mendible family and the old Fermín Mendible of Santa Cecilia, «los Rapaces» (Serpientes Emplumadas) of La
+      Carlota;
+    - el Muchacho de la Nieve (Poltergeists), who appears in the monitors' static at the state television channel;
+    - the señor Saúl Ledezma (La Red), a television fixer in Los Ruices;
+    - Nicanor Tirado (Guardianes), a bearer of the Nazareno since the yellow-fever years;
+    - the señora Yajaira Mota (Vorare), a street vendor at the redoma who dresses the vendors' Nazareno;
+    - doña Eufrasia Lugo (Liberados), from the 1961 La Urbina invasion, whose permission you ask to go up the hill;
+    - doña Cruz Figuera (Furias), who kills the killers of the boys of José Félix Ribas.
+  - Invented situations (the Ganchos):
+    - the December flood families in the Acacias hotel and the girl's shoebox; the Previsora claims archive leaving on
+      Monday; a nest in the Pepsi ball, with the Rapaces and venadores;
+    - an old Sombra's wake; el Gato losing to a boy; a dead man on the quebrada bridge and the Gaki;
+    - a Báthory safe-deposit box in an intervened bank; the Forastero asking for names and clients losing what they
+      own; fake dollars;
+    - an extra palm and the dengue; a Corazón Negro in a Polichacao cell; la Flaca moving into the empty Sambil La
+      Candelaria;
+    - a fiscal's son fleeing the archons; something on the obelisk (the Rapaces, a Gilabert wedding, a video); a slab
+      with Roche's company seal and the date 1948, and a stair under it (the 1948 tunnel study is real);
+    - newlyweds trapped in the Mijagual party; someone cutting Antequera's web; a crack in the basement where the San
+      José stood;
+    - the official with the expropriation list; the first coffee plant of the valley under the eleventh hole; a
+      Báthory hermano against padre Itriago;
+    - the contractor's expulsionistas against Coromoto, and the Custodios; 1967 concrete samples in a La Carlota
+      hangar; a false star in the Planetario Humboldt;
+    - a cut in the signal that shows a house in Petare; the woman of the reflection moving west along Line 1; dolls in
+      a closed Boleíta Sur factory and the Sin Rostro;
+    - the dengue and taking out the Cristo de la Salud, with the Hermanas de la Cruz; the man in the hat gone from
+      Bárbaro Rivas's paintings; the old cemetery by Campo Rico opened by the October rains, and the Gaki;
+    - a Báthory hermano who went up without permission (Madre Camila's deadline is Saturday); a war between two
+      sectors; the weeping stone of the Virgen at La Dolorita and the Liga.
+  - The supernatural side of every real place is invented: the back table of the Gran Café, the dark fountain, the
+    old corner behind the Cubo Virtual, the Monday floor in El Rosal (Los Lunes), the barefoot footprints at San José
+    de Chacao, the engine that starts in the Sambil's lowest level, the waterfall that falls upward at Altamira
+    station, the 1970s runner on the Cota Mil, the bar table at the Country Club, the engineless planes over La
+    Carlota, the Niño Jesús de Petare's changed clothes, the man in the hat in Bárbaro Rivas's paintings, the candles
+    on a José Félix Ribas stair, the kite over the cross of El Morro, the silent dogs before the 1967 quake.
+  - Legends from late or weak sources, used as 2010 folklore (Jose's rule): the woman in the window at Los Dos
+    Caminos station (El Diario, 2025); the Virgen de los Dolores behind La Dolorita's name (weak source); Papillon
+    writing his memoirs at the Gran Café (the café and one article). The «Casa del Muerto» nickname is real, but no
+    story is recorded: the man in the hat is invented.
+  - Used although not confirmed by the research, said as hearsay: the Nazarenos meeting on the road on Holy Wednesday
+    («cuentan»); the date of the Niño Jesús de Petare («dicen que es de 1650»); the Dimas and Gestas devotion as unique
+    («según sus cofrades»). El piso de los lunes has no map pin.
+  - Maldiciones Comunes: popular beliefs, adapted: no sweeping during a wake; the first sale of the day; not counting
+    money at night; playing the number you dream; the blessed palm behind the door, and burning it if it falls;
+    standing in a door frame (or opening the door) in an earthquake; asking the Ávila's permission; the candle where
+    someone died in the street, kept until the novenario. Every other line is invented.
+  - Canon used: Madre Camila Hadrid and her Country Club court; Misia Eloína and the La Florida wakes; Norberto, «hermano
+    Maven»; don Severo (ver «Bellas Artes»); the Gilabert (La Premiere); Teodoro Volsce's death in 2009; the line on the
+    two hungers of the east (Los Palos Grandes and Petare). Not used: the canon's places in Sabana Grande (the antique
+    shop, the bookstall, the pawnshop, El Purgatorio, the café Artes Oscuras), the Galería Volsce, Alex Volkov's
+    penthouse, El Artesano, Sofía's cybercafés and Gasquet's shooting at Los Ruices.
 - **Place subtitles**: the short descriptions in every entry's `kind`, such as «Urbanización de quintas venida a
   menos» or «Pueblo colonial tragado por la ciudad».
 - Field labels: «Carácter», with «Esperanza» and «Herida» (Claude proposed «Esperanza / Herida» as an option; Jose chose

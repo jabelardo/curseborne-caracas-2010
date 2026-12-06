@@ -5,4 +5,5 @@
 #include "chapters/02-centro.typ"
 #include "chapters/03-oeste.typ"
 #include "chapters/04-sur.typ"
+#include "chapters/05-este.typ"
 #include "chapters/01-coast.typ"

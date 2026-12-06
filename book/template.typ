@@ -55,15 +55,18 @@
 // Titles never split a word across lines (Jose, 2026-12-06).
 #let dfw(body) = {
   set text(font: heading-font, hyphenate: false)
-  // the text is upper-cased after these rules match, so match both cases
-  show regex("[ÁÉÍÓÚÜÑáéíóúüñ]"): it => context {
-    let c = upper(it.text)
-    if c == "Ñ" { _with-mark("N", _tilde(text.fill), -0.24em) }
-    else if c == "Ü" { _with-mark("U", _diaeresis(text.fill), -0.20em) }
-    else { _with-mark(_accented.at(c), _acute, -0.30em) }
-  }
-  show "¿": box(baseline: 0.18em, rotate(180deg, "?"))
-  show "¡": box(baseline: 0.18em, rotate(180deg, "!"))
+  // Each drawn letter is a box, and a line may break next to an inline box («BÁ / RBARO»), so the whole word that
+  // holds one goes in a single box. The text is upper-cased after this rule matches, so match both cases.
+  show regex("[^\s]*[ÁÉÍÓÚÜÑáéíóúüñ¿¡][^\s]*"): it => context box({
+    for c in upper(it.text).clusters() {
+      if c == "Ñ" { _with-mark("N", _tilde(text.fill), -0.24em) }
+      else if c == "Ü" { _with-mark("U", _diaeresis(text.fill), -0.20em) }
+      else if c in _accented { _with-mark(_accented.at(c), _acute, -0.30em) }
+      else if c == "¿" { box(baseline: 0.18em, rotate(180deg, "?")) }
+      else if c == "¡" { box(baseline: 0.18em, rotate(180deg, "!")) }
+      else { c }
+    }
+  })
   upper(body)
 }
 

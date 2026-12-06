@@ -521,7 +521,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   accursed: [
     Los Liberados tienen en San Agustín del Sur algunas de sus casas ocupadas, sin dueño y sin cerradura, donde cualquiera que llegue sin nada puede quedarse. Los vecinos los ven como hippies raros; los Malditos saben que más de un pacto con el Afuera se ha sellado en esos patios.
 
-    Los Mavens echan de menos los toros, el boxeo y los conciertos del Nuevo Circo, y no se resignan a que el ruedo se haya vuelto un centro cultural. Las Rapaces, las Serpientes Emplumadas, miran con desconfianza las cabinas del Metrocable que cruzan desde enero el aire sobre el barrio: hasta ahora el cielo de San Agustín era suyo.
+    Los Mavens echan de menos los toros, el boxeo y los conciertos del Nuevo Circo, y no se resignan a que el ruedo se haya vuelto un centro cultural. Los Rapaces, las Serpientes Emplumadas, miran con desconfianza las cabinas del Metrocable que cruzan desde enero el aire sobre el barrio: hasta ahora el cielo de San Agustín era suyo.
   ],
   threats: ([Delincuentes Callejeros], [Policías], [Barghests], [Diablillos], [El Silbador Nocturno]),
   curses: [Nunca te montes en la primera camioneta que te ofrecen: espera la segunda. Antes de subir a la cabina del Metrocable, toca dos veces la puerta, para que el aire sepa que vas y que vuelves. No pises la arena del ruedo con los zapatos de domingo: hay sangre vieja que se pega.],
@@ -534,7 +534,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
     [Desde las cabinas del Metrocable se ve todo San Agustín: quién entra, quién sale y qué techo tiene luz a deshoras.],
   ),
   hooks: (
-    [Desde que abrió el Metrocable, alguien deja plumas en las cabinas de madrugada y dos operadores han renunciado. Las Rapaces quieren que el cable se pare de noche, porque el cielo del barrio es su coto de caza; los Liberados dicen que el cielo no es de nadie y van a seguir subiendo, de día y de noche.],
+    [Desde que abrió el Metrocable, alguien deja plumas en las cabinas de madrugada y dos operadores han renunciado. Los Rapaces quieren que el cable se pare de noche, porque el cielo del barrio es su coto de caza; los Liberados dicen que el cielo no es de nadie y van a seguir subiendo, de día y de noche.],
     [Los Mavens organizan de noche, en el ruedo vacío del Nuevo Circo, peleas como las de antes: boxeadores del barrio, apuestas y sangre de verdad. Los talleristas del centro cultural encuentran la arena removida cada mañana; los Guardianes, que sacaron de ahí a un muchacho medio muerto, quieren acabar con las peleas.],
     [Los choferes de la ruta de Charallave anuncian paro para el lunes por el precio del pasaje. Si hay paro, medio Tuy no llega a trabajar y la cola del terminal se vuelve un polvorín, como en 1989; y alguien a quien el Círculo protege tiene que salir de Caracas antes de que eso pase.],
   ),
