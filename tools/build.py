@@ -2,13 +2,14 @@
 """Build the book PDF and the place data from the .typ sources.
 
 Steps: convert the kit art (prepare_kit.py, if needed), prepare the image bank (art_bank.py: downloads and filters
-new photos only), write the Core page table (core_pages.py, if missing or older than the Core PDF), compile
-book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts and the website's Londrina Solid (headings), write the
-alphabetical index (book_index.py) and compile again if it changed, then extract every #site's data to
-build/places.json and an osm-world-map pins file, build/osm-world-map-pins.json.
+new photos only), write the Core page table (core_pages.py, if missing or older than the Core PDF), draw the
+appendix maps' base layers (maps.py: downloads OpenStreetMap data and terrain tiles once), compile book/book.typ to
+dist/Caracas_2010_ES.pdf with the kit's fonts and the website's Londrina Solid (headings), write the alphabetical
+index (book_index.py) and compile again if it changed, then extract every #site's data to build/places.json and an
+osm-world-map pins file, build/osm-world-map-pins.json.
 
     python3 tools/build.py            # needs typst 0.15.1, ImageMagick, poppler, Pillow, PyYAML;
-                                      # the Core step and the index need PyMuPDF
+                                      # the Core step and the index need PyMuPDF, the maps numpy
 """
 import json
 import subprocess
@@ -46,6 +47,9 @@ def main():
     pages = BUILD / 'core-pages.json'
     if not pages.exists() or pages.stat().st_mtime < CORE_PDF.stat().st_mtime:
         run([str(CORE_PYTHON), str(ROOT / 'tools' / 'core_pages.py')])
+    report = run([str(CORE_PYTHON), '-I', str(ROOT / 'tools' / 'maps.py')])    # draws only what changed
+    if report.strip():
+        print(report.rstrip())
 
     DIST.mkdir(exist_ok=True)
     index = BUILD / 'index.json'

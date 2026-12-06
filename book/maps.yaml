@@ -1,0 +1,78 @@
+# The book's maps (appendix «Mapas», book/chapters/97-mapas.typ). tools/maps.py draws each map's base layers from
+# OpenStreetMap data and SRTM terrain into build/maps/; book/template.typ (map-canvas, map-key) sets the numbered pins,
+# the names, the frame of the larger map and the keys over them. Coordinates are degrees (lon, lat); sizes are pt.
+# The projection is Web Mercator.
+#
+#   caption: the map's name where another map frames it
+#   west, east, north: the edges; south, or height (pt) to work it out from the width
+#   width: the map's width in pt
+#   dem-zoom: the zoom of the terrain tiles for the shading; relief: its vertical exaggeration
+#   roads: the OSM highway classes to draw (their _link roads come with them)
+#   inset: another map drawn larger elsewhere: its frame is drawn here and the pins inside it are left to it
+#   key-inset: true when the key still lists the places inside the inset (their pins are on the other map)
+#   labels: names set on the map: [lon, lat, text, style, side], style sea, park, water or town (a dot and the name
+#     on its side: e, the default, or w); town coordinates are OpenStreetMap's
+#   nudge: pins moved off their point (a short line joins them to it), by slug: [dx, dy] in pt
+
+region:
+  caption: Caracas y sus alrededores
+  west: -67.35
+  east: -66.25
+  north: 10.70
+  south: 10.10
+  width: 499.5
+  dem-zoom: 11
+  relief: 1.5
+  roads: [motorway, trunk, primary]
+  inset: valle
+  labels:
+    - [-66.80, 10.672, Mar Caribe, sea]
+    - [-66.48, 10.565, Parque Nacional Waraira Repano, park]
+    - [-67.215, 10.478, Parque Nacional Macarao, park]
+    - [-66.47, 10.135, Parque Nacional Guatopo, park]
+    - [-67.3246, 10.2277, La Victoria, town]
+    - [-67.1734, 10.2534, Las Tejerías, town]
+    - [-67.1204, 10.5294, Carayaca, town, w]
+    - [-66.9665, 10.3751, San Antonio de Los Altos, town]
+    - [-66.8865, 10.1654, Cúa, town]
+    - [-66.7757, 10.1137, Ocumare del Tuy, town]
+    - [-66.6723, 10.2389, Santa Teresa del Tuy, town]
+    - [-66.6588, 10.306, Santa Lucía, town]
+    - [-66.5431, 10.4685, Guatire, town]
+    - [-66.3755, 10.2916, Caucagua, town]
+    - [-66.352, 10.6059, Caruao, town, w]
+    - [-66.3137, 10.6157, Chuspa, town]
+
+valle:
+  caption: El valle de Caracas
+  west: -67.1177
+  east: -66.6494
+  north: 10.628
+  height: 555
+  width: 1116
+  dem-zoom: 12
+  relief: 1.4
+  roads: [motorway, trunk, primary, secondary]
+  inset: centro
+  key-inset: true
+  labels:
+    - [-66.79, 10.6225, Mar Caribe, sea]
+    - [-66.715, 10.577, Parque Nacional Waraira Repano (El Ávila), park]
+    - [-67.085, 10.42, Parque Nacional Macarao, park]
+  nudge:
+    fuerte-tiuna: [6, 5]
+    morgue-bello-monte: [6, 0]
+    sabana-grande: [3, -2]
+    prados-del-este: [-7, 0]
+    usb: [-5, 0]
+
+centro:
+  caption: El Centro de Caracas
+  west: -66.935
+  east: -66.885
+  north: 10.5245
+  south: 10.4835
+  width: 499.5
+  dem-zoom: 13
+  relief: 0.7
+  roads: [motorway, trunk, primary, secondary, tertiary, unclassified, residential, living_street, pedestrian]

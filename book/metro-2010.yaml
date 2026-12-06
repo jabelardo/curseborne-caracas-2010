@@ -1,0 +1,113 @@
+# The Metro de Caracas and the lines joined to it as they were in 2010, for the schematic in the appendix «Mapas»
+# (book/template.typ, metro-map). Facts and dates: notes/research/metro-2010.md.
+#
+# stations: name: [x, y, side] in grid units (x east, y south; Line 1 runs along y = 0), with an optional fourth
+#   item, the name as printed. side: where the name goes: n, s, e, w, ne, nw, se, sw, or ne* to set it at 45°
+#   going up
+# lines: name, colour, kind (metro, cable or rail) and runs: the stations in order, with [x, y] for a bend
+# transfers: stations joined by a passage (drawn as one interchange)
+
+unit: [21.5, 24]
+
+stations:
+  Propatria: [0, 0, ne*]
+  Pérez Bonalde: [1, 0, ne*]
+  Plaza Sucre: [2, 0, ne*]
+  Gato Negro: [3, 0, ne*]
+  Agua Salud: [4, 0, ne*]
+  Caño Amarillo: [5, 0, ne*]
+  Capitolio: [6, 0, ne*]
+  La Hoyada: [7, 0, ne*]
+  Parque Carabobo: [8, 0, ne*]
+  Bellas Artes: [9, 0, ne*]
+  Colegio de Ingenieros: [10, 0, ne*]
+  Plaza Venezuela: [11, 0, ne*]
+  Sabana Grande: [12, 0, ne*]
+  Chacaíto: [13, 0, ne*]
+  Chacao: [14, 0, ne*]
+  Altamira: [15, 0, ne*]
+  Miranda: [16, 0, ne*]
+  Los Dos Caminos: [17, 0, ne*]
+  Los Cortijos: [18, 0, ne*]
+  La California: [19, 0, ne*]
+  Petare: [20, 0, ne*]
+  Palo Verde: [21, 0, ne*]
+  El Silencio: [6, 2, w]
+  Capuchinos: [5, 3, w]
+  Maternidad: [5, 4, w]
+  Artigas: [5, 5, w]
+  La Paz: [5, 6, w]
+  La Yaguara: [5, 7, w]
+  Carapita: [5, 8, w]
+  Antímano: [5, 9, w]
+  Mamera: [5, 10, w]
+  Caricuao: [6, 11, e]
+  Zoológico: [7, 12, e]
+  Ruiz Pineda: [4, 11, w]
+  Las Adjuntas: [3, 12, w]
+  Alí Primera: [3, 13.5, e, Alí Primera (El Tambor)]
+  Teatros: [6.5, 3, ne*]
+  Nuevo Circo: [8, 3, ne*]
+  Parque Central: [9.5, 3, sw]
+  Zona Rental: [11, 3, s]
+  Hornos de Cal: [9.5, 4.5, w]
+  La Ceiba: [9.5, 5.5, w]
+  El Manguito: [9.5, 6.5, w]
+  San Agustín: [9.5, 7.5, w]
+  Ciudad Universitaria: [12.5, 2.5, e]
+  Los Símbolos: [12.5, 3.5, e]
+  La Bandera: [12.5, 4.5, e]
+  El Valle: [12.5, 5.5, e]
+  Los Jardines: [12.5, 6.5, e]
+  Coche: [12.5, 7.5, e]
+  Mercado: [12.5, 8.5, e]
+  La Rinconada: [12.5, 9.5, e]
+  Charallave Norte: [12.5, 11, e]
+  Charallave Sur: [12.5, 12, e]
+  Cúa: [12.5, 13, e]
+
+lines:
+  - name: Línea 1
+    colour: "#d42a2f"
+    kind: metro
+    runs:
+      - [Propatria, Pérez Bonalde, Plaza Sucre, Gato Negro, Agua Salud, Caño Amarillo, Capitolio, La Hoyada,
+         Parque Carabobo, Bellas Artes, Colegio de Ingenieros, Plaza Venezuela, Sabana Grande, Chacaíto, Chacao,
+         Altamira, Miranda, Los Dos Caminos, Los Cortijos, La California, Petare, Palo Verde]
+  - name: Línea 2
+    colour: "#2f9e4f"
+    kind: metro
+    runs:
+      - [El Silencio, Capuchinos, Maternidad, Artigas, La Paz, La Yaguara, Carapita, Antímano, Mamera, Caricuao,
+         Zoológico]
+      - [Mamera, Ruiz Pineda, Las Adjuntas]
+  - name: Línea 3
+    colour: "#2667b8"
+    kind: metro
+    runs:
+      - [Plaza Venezuela, [12.5, 1.5], Ciudad Universitaria, Los Símbolos, La Bandera, El Valle, Los Jardines,
+         Coche, Mercado, La Rinconada]
+  - name: Línea 4
+    colour: "#f2b21b"
+    kind: metro
+    runs:
+      - [Capuchinos, Teatros, Nuevo Circo, Parque Central, Zona Rental]
+  - name: Metrocable San Agustín
+    colour: "#6d6466"
+    kind: cable
+    runs:
+      - [Parque Central, Hornos de Cal, La Ceiba, El Manguito, San Agustín]
+  - name: Metro de Los Teques
+    colour: "#33b3c4"
+    kind: metro
+    runs:
+      - [Las Adjuntas, Alí Primera]
+  - name: Ferrocarril de los Valles del Tuy
+    colour: "#2a2326"
+    kind: rail
+    runs:
+      - [La Rinconada, Charallave Norte, Charallave Sur, Cúa]
+
+transfers:
+  - [Capitolio, El Silencio]
+  - [Plaza Venezuela, Zona Rental]

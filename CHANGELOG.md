@@ -493,6 +493,36 @@
     Typst was tried first and dropped: the markers re-broke three paragraphs, each at a marked word starting with A
     after a space (most likely the kerning between the space and the A, lost where the marker splits the text).
   - Nothing before the index moved; the contents gained its line («Apéndice: Índice alfabético 190»).
+- Big titles (style «1»), Jose (2026-12-06, comparing with the Compact book): the rule sat 44.6 pt under the title,
+  because Typst's default heading spacing (1.4 em of 30 pt) reached the rule inside the heading. It now matches the
+  kit's style and sample PDF: a 0.5 pt rule (was 1.2 pt) 2.16 pt under the baseline, the title's baseline 21 pt under
+  the top margin and the text's first baseline 14.63 pt under the rule. The contents page's «Índice» follows the same
+  measures. The text after each title moved up about 40 pt: the book is still 195 pages, and some sections in
+  chapters four to six start a page earlier (the contents and the index follow them).
+- Appendix «Mapas» (2026-12-06, the plan's appendix maps; Jose chose the recommended ones): five pages after
+  «Historias» (190–194).
+  - «Caracas y sus alrededores»: the region from the Colonia Tovar to Chuspa and from the coast to Ocumare del Tuy,
+    with the valley map's frame, the places outside it, the zones' colours and the towns' names. «El valle de
+    Caracas» across a spread (192–193), from El Junquito to the hills east of Petare and from the sea to La Mariposa,
+    with its key under it. «El Centro de Caracas» (194) larger, with its streets. Each place with coordinates has a
+    numbered pin (book order, zone colour) that links to its entry, and each key gives the name and page.
+  - «El Metro en 2010» (191): a schematic of Lines 1 to 4, the Metrocable de San Agustín (January 2010), the Metro de
+    Los Teques to Alí Primera (El Tambor) and the railway to Cúa, with the three Line 3 stations opened in January
+    2010 and nothing that opened later. Facts and sources in `notes/research/metro-2010.md`; data in
+    `book/metro-2010.yaml`.
+  - `tools/maps.py` (run by `build.py`) draws the base layers from OpenStreetMap data (Overpass API) and SRTM terrain
+    (Terrain Tiles on AWS), downloaded once into `build/`: the land as one opaque JPEG (shaded relief, built-up
+    areas, national parks) under an SVG of the sea, water, roads, railway and park edges. Typst sets the pins, names,
+    keys and scale bars (`map-canvas`, `map-key`, `map-spread`, `metro-map` in the template; settings in
+    `book/maps.yaml`). Every map carries the OpenStreetMap credit (ODbL), repeated in the image credits with the SRTM
+    one. No soft masks or transparency; the PDF grew by 2.7 MB.
+  - The Metro page goes before the spread or after El Centro, whichever keeps the spread on a left page with no blank
+    page.
+- The alphabetical index moved after the appendices (Jose, 2026-12-06): «Índice alfabético» (no longer «Apéndice:»,
+  no «Apéndice» in its running foot) is now the book's last four pages (197–200), after the maps and the image
+  credits (195–196). The files swapped numbers: `98-creditos.typ`, `99-indice-alfabetico.typ`. The index still reads
+  the text only up to «Historias» (`<index-text-end>` on the first appendix page), so the maps and credits never count
+  as mentions. Pages 4–189 are unchanged; the contents gained the appendix and its four maps. 200 pages.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1108,3 +1138,10 @@
   CADIVI», «Inseguridad», «Emigración», «Transporte», «Habla caraqueña», «Cazadores de Malditos», «Malditos de
   Caracas», «Esquinas de Caracas», «Centros comerciales», «Deslave de 1999», «Calendario de historias», «Esperanza y
   Herida», «Gente de la ciudad», «Valle de Caracas», «Historia de Caracas» and the like.
+- **Appendix «Mapas»** (2026-12-06), for Jose's review: the introduction («Estos mapas sirven para ubicar…»), the Metro
+  page's two paragraphs («La línea 1 cruza el valle…», «En 2010 la red crece…»), the keys' notes («Los lugares 1 a 13,
+  de El Centro, están en el mapa…», «En el mapa de la región solo van los lugares…»), the titles «Caracas y sus
+  alrededores», «El valle de Caracas», «El Centro de Caracas», «El Metro en 2010» and «Las zonas», the map credit line
+  and the image credits' paragraph on the maps' sources. The names on the maps are the places' own (towns, parks, «Mar
+  Caribe»; the station names are the Metro's, «Alí Primera (El Tambor)» ours).
+- **Alphabetical index** title, now without «Apéndice:» (2026-12-06).

@@ -17,5 +17,6 @@
 #include "chapters/15-territorios.typ"
 #include "chapters/12-personas.typ"
 #include "chapters/13-historias.typ"
-#include "chapters/98-indice-alfabetico.typ"
-#include "chapters/99-creditos.typ"
+#include "chapters/97-mapas.typ"
+#include "chapters/98-creditos.typ"
+#include "chapters/99-indice-alfabetico.typ"

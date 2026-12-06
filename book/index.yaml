@@ -1,4 +1,4 @@
-# The alphabetical index (book/chapters/98-indice-alfabetico.typ). tools/book_index.py writes build/index.json from
+# The alphabetical index (book/chapters/99-indice-alfabetico.typ). tools/book_index.py writes build/index.json from
 # this file and the book PDF; the template's alphabetical-index() sets it.
 #
 # Places need nothing here: every place, «Ejemplo» site and zone gets an entry by itself, with its pages in bold and

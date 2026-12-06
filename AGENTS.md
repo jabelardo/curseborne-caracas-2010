@@ -105,13 +105,26 @@ keys, these docs, commit messages) is **English**.
   so it follows the book without edits. A new chapter needs only `chapter-opener`; an appendix without an opener
   needs a `<toc-chapter>` marker like the credits'. If it grows to a fourth page, keep it odd (five) or every page
   after it swaps sides.
-- **Alphabetical index:** `book/chapters/98-indice-alfabetico.typ`, after «Historias» and before the credits. Its
+- **Alphabetical index:** `book/chapters/99-indice-alfabetico.typ`, the book's last pages, after the appendices
+  (Jose, 2026-12-06); it is not an appendix, so its title is plain «Índice alfabético». Its
   entries are `build/index.json`, which `tools/book_index.py` writes from `book/index.yaml` and the PDF; `build.py`
   compiles twice when it changes. Places, «Ejemplo» sites and zones need nothing; a new character, Family, rosca,
   espanto or topic needs a line in `book/index.yaml` (`find` for the name in running text, `main` or `sidebar` for its
   own section). After a build, read the `AVISO (index)` lines: a heading or sidebar that was renamed. Never mark index
   entries inside the text with Typst markers: a marker between a space and a word re-broke three paragraphs (tested
-  2026-12-06; most likely the space's kerning with the word, lost where the marker splits the text). The index is before the credits so it can grow without moving any other page.
+  2026-12-06; most likely the space's kerning with the word, lost where the marker splits the text). The index is
+  last, so it can grow without moving any other page; it reads the text up to the first appendix (`<index-text-end>`,
+  on the maps' first page and the credits'), so the maps and credits never count as mentions.
+- **Maps:** the appendix «Mapas» (`book/chapters/97-mapas.typ`): the region, the valley across a spread, El Centro
+  larger and the 2010 Metro. `tools/maps.py` draws the base layers from OpenStreetMap (Overpass) and SRTM terrain
+  tiles into `build/maps/`; the downloads are kept in `build/osm/` and `build/dem/` (delete a map's
+  `build/osm/<map>-*.json` to fetch it again). Edges, labels and pin nudges are in `book/maps.yaml`; the Metro in
+  `book/metro-2010.yaml` (facts: `notes/research/metro-2010.md`). Pins number themselves: every place with
+  coordinates, in book order, coloured by zone. When a place gains or moves coordinates, check that no two pins
+  overlap and that none sits within 10 pt of the valley spread's fold (x = 558 on its map): add a `nudge`. The spread
+  must start on a left page, so the Metro page goes before it or after El Centro depending on the appendix's first
+  page (read from the `<maps-start>` marker, never `here()`, which would read the pages it makes). The OSM data is
+  today's: the intro says so. The OpenStreetMap credit stays on every map and in the credits (ODbL).
 - **Keep the zones' sides:** the zones' side art (`art-side`) is placed for the side its page has now. Anything that
   adds or removes an odd number of pages before the Recorrido swaps every zone page and drops that art in an inner
   column (a red box in the PDF). Keep the Recorrido's introduction, with «Cómo leer un lugar», on one page.
@@ -119,7 +132,7 @@ keys, these docs, commit messages) is **English**.
 ## 3. Build and check
 
 ```sh
-python3 tools/build.py      # kit art → build/kit, Core page table, dist/Caracas_2010_ES.pdf, build/places.json + pins
+python3 tools/build.py      # kit art → build/kit, Core page table, maps, dist/Caracas_2010_ES.pdf, places + pins
 ```
 
 Before saying "done": the build prints no Typst warnings and no «LR pág. ??»; render the changed pages to PNG and look
@@ -145,4 +158,5 @@ at them next to the kit's sample pages; list new Claude-written Spanish text in 
 | Real 2010 places and facts to verify | `notes/caracas-2010-candidates.md` |
 | Source notes (git-ignored) | `sources/notes/` (Damnation City ch. 6, Covenant ch. 6, Core index, friend's post, Venezuela Nocturno) |
 | Template | `book/template.typ` |
+| Map settings, Metro schematic | `book/maps.yaml`, `book/metro-2010.yaml`, `tools/maps.py` |
 | Chapters | `book/chapters/*.typ` |

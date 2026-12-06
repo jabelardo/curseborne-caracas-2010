@@ -26,8 +26,8 @@ Tools:
 - Typst 0.15.1 (the build warns on other versions);
 - ImageMagick (`magick`), to convert the kit's TIFF art and to give the photos their painterly filter;
 - PyYAML, for the image bank (`art/bank.yaml`); lxml, for the website;
-- Python 3; the Core page table and the alphabetical index need PyMuPDF (and PyYAML), taken from
-  `../curseborne-es/.venv`;
+- Python 3; the Core page table and the alphabetical index need PyMuPDF (and PyYAML), the maps numpy and Pillow,
+  all taken from `../curseborne-es/.venv`;
 - `../curseborne-es/dist/Curseborne_Libro_de_Reglas_ES.pdf`, the Spanish Core the book cites.
 
 ## Build
@@ -37,10 +37,12 @@ python3 tools/build.py
 ```
 
 It converts the kit art to `build/kit/`, prepares the image bank's art in `build/art/` (see Art), writes
-`build/core-pages.json` (printed page of every Core label), compiles
-the book to `dist/`, writes the alphabetical index's entries to `build/index.json` (`tools/book_index.py`, from
-`book/index.yaml` and the PDF) and compiles once more if they changed, and extracts every place's data to
-`build/places.json` and `build/osm-world-map-pins.json` (pins in the format osm-world-map imports).
+`build/core-pages.json` (printed page of every Core label), draws the appendix maps' base layers in `build/maps/`
+(`tools/maps.py`: OpenStreetMap data through the Overpass API and SRTM terrain tiles, downloaded once into
+`build/osm/` and `build/dem/`), compiles the book to `dist/`, writes the alphabetical index's entries to
+`build/index.json` (`tools/book_index.py`, from `book/index.yaml` and the PDF) and compiles once more if they changed,
+and extracts every place's data to `build/places.json` and `build/osm-world-map-pins.json` (pins in the format
+osm-world-map imports).
 
 ## Art
 
@@ -74,14 +76,21 @@ again; a name broken with `\` stacks its lines inwards. On a right page (zone op
 - `#table-of-contents()` (in `chapters/indice.typ`, book only) writes «Índice», the book's first three pages: three
   columns on the dark background, chapters from the openers' `<toc-chapter>` markers, zones from `<toc-zone>`, then
   the headings (places, «Ejemplo» sites, sections), each line linked to its page.
-- `#alphabetical-index()` (in `chapters/98-indice-alfabetico.typ`, book only) sets «Apéndice: Índice alfabético»,
-  after «Historias», in three columns from `build/index.json`. Every place, «Ejemplo» site and zone is an entry by
-  itself; `book/index.yaml` lists the rest (people, Families, roscas, espantos, topics) with the heading or sidebar of
-  its main section (pages in bold) and a pattern for the name, whose pages `tools/book_index.py` finds in the PDF's
-  text. Finding them in the PDF rather than marking them in Typst keeps the layout as it is: markers before the words
-  re-broke paragraphs (most likely by splitting the kerning between a space and the word).
-- `#art-credits()` writes the appendix «Apéndice: Créditos de las imágenes», the book's last pages, from the bank,
-  in page order, with what each licence asks for.
+- `#alphabetical-index()` (in `chapters/99-indice-alfabetico.typ`, book only) sets «Índice alfabético», the book's
+  last pages, after the appendices, in three columns from `build/index.json`. Every place, «Ejemplo» site and zone
+  is an entry by itself; `book/index.yaml` lists the rest (people, Families, roscas, espantos, topics) with the
+  heading or sidebar of its main section (pages in bold) and a pattern for the name, whose pages
+  `tools/book_index.py` finds in the PDF's text. Finding them in the PDF rather than marking them in Typst keeps the
+  layout as it is: markers before the words re-broke paragraphs (most likely by splitting the kerning between a space
+  and the word).
+- The appendix «Apéndice: Mapas» (`chapters/97-mapas.typ`, book only): the region, the valley across a spread, El
+  Centro larger, and a schematic of the Metro in 2010. `#map-canvas(name)` sets a map's base layers
+  (`build/maps/<name>.jpg` under `<name>.svg`) with its names from `book/maps.yaml`, the frame of the larger map
+  inside it and a numbered pin for every place with coordinates (book order, zone colour, linked to the place);
+  `#map-key` lists them with their pages, `#map-spread` splits a map across two pages, `#metro-map()` draws
+  `book/metro-2010.yaml`.
+- `#art-credits()` writes the appendix «Apéndice: Créditos de las imágenes», after the maps, from the bank, in page
+  order, with what each licence asks for; the maps' sources are credited above the list.
 
 ## Website
 
@@ -133,8 +142,9 @@ photos' downloads. Commit the sources first, so that the `gh-pages` commit names
 
 ```
 book/            template.typ (the kit look), book.typ (main file), chapters/*.typ (the text, in Spanish),
-                 index.yaml (the alphabetical index's entries)
-tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, book_index.py, website.py, publish_site.py
+                 index.yaml (the alphabetical index's entries), maps.yaml and metro-2010.yaml (the maps)
+tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, maps.py, book_index.py, website.py,
+                 publish_site.py
 site/            the website's static files (style, map script, Leaflet, font)
 art/             bank.yaml (the image bank)
 notes/           plan and decisions, kit notes, existing canon, Caracas facts to verify

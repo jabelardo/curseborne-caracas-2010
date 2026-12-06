@@ -2,7 +2,7 @@
 """Write build/index.json, the alphabetical index's entries, from the book PDF and book/index.yaml.
 
 tools/build.py runs it after compiling the book and compiles again when the index changed; the template's
-alphabetical-index() sets the entries. The index comes after «Historias», so nothing before it moves when it grows.
+alphabetical-index() sets the entries. The index is the book's last part, so nothing before it moves when it grows.
 
 Where the pages come from:
 - every place (`#site`), «Ejemplo» site and zone is an entry by itself. Its own section is its main place, printed in
@@ -13,8 +13,9 @@ Where the pages come from:
   its place in brackets;
 - book/index.yaml lists the other entries: the main sections by heading or sidebar title, and a pattern for the name;
 - the other pages of an entry are the pages whose text has that name (or, for a place, its name as written), from
-  the Introducción to the end of «Historias», read from the PDF with PyMuPDF. The markers (<site>, <toc-zone>,
-  <index-start>…) and the headings' positions come from one `typst eval`.
+  the Introducción to the end of «Historias» (the appendices start at <index-text-end>, the maps, or <index-start>),
+  read from the PDF with PyMuPDF. The markers (<site>, <toc-zone>, <index-start>…) and the headings' positions
+  come from one `typst eval`.
 
 Needs PyMuPDF and PyYAML; curseborne-es's environment has both:
 
@@ -60,7 +61,7 @@ QUERY = '''{
     examples: query(<site-example>).map(m => (name: m.value.name, site: m.value.site, ..pos(m.location()))),
     zones: query(<toc-zone>).map(m => (name: m.value, ..pos(m.location()))),
     chapters: query(<toc-chapter>).map(m => (name: m.value.name, ..pos(m.location()))),
-    start: query(<index-start>).map(m => m.location().page()),
+    start: query(selector(<index-text-end>).or(<index-start>)).map(m => m.location().page()),
   )
 }'''
 
@@ -152,14 +153,15 @@ class Book:
         if result.returncode:
             sys.exit(result.stderr)
         data = json.loads(result.stdout)
-        self.headings = [dict(h, text=plain(text_of(h['body']))) for h in data['headings']]
+        pdf = pymupdf.open(PDF)
+        self.last = (min(data['start']) if data['start'] else len(pdf) + 1) - 1
+        self.headings = [dict(h, text=plain(text_of(h['body']))) for h in data['headings']
+                         if h['page'] <= self.last]
         self.sites = data['sites']
         self.examples = data['examples']
         self.zones = data['zones']
         self.chapters = data['chapters']
         self.first = self.chapters[0]['page']                        # the Introducción's opener
-        pdf = pymupdf.open(PDF)
-        self.last = (data['start'][0] if data['start'] else len(pdf) + 1) - 1
         self.text, self.caps = {}, {}
         for n in range(self.first, self.last + 1):
             # upper-case lines are headings, field bars, sidebar titles, fichas and the running feet: left out of

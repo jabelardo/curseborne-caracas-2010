@@ -27,7 +27,9 @@ without opening InDesign.
 ## Paragraph styles (name: font, size/leading, notes)
 
 - `chapter`: CRUMPLED 72, centred, all caps, 110 % width, cream C1 M5 Y19 K0. `0` is the same in black.
-- `1` / `1 Left`: Dead Font Walking 30/24, all caps, 110 %, rule below, spans columns; right-aligned (`1`) or left.
+- `1` / `1 Left`: Dead Font Walking 30/24, all caps, 110 %, spans columns; right-aligned (`1`) or left. Rule below
+  0.5 pt, offset 2.16 pt from the baseline; space before 13.5, after 3.6. In the sample PDF the baseline is 21 pt
+  under the top margin and the text's first baseline 14.63 pt under the rule.
 - `2`: Dead Font Walking 18/20, all caps, 18 before, 4.5 after. `2 copy 2`: 20 pt white, indent 4.5 (on a dark bar).
 - `3`: Dead Font Walking 15, all caps. `3 copy` / `3 copy magic` / `3 copy adversaries` / `Table Title`: 16/14 white on
   coloured brush bars (spell and adversary headers), indent 13.5.

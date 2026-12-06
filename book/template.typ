@@ -101,14 +101,18 @@
     top-edge: 0.8em, bottom-edge: -0.2em)     // a 10 pt line box, so leading 2 pt gives the kit's 10/12
   set par(justify: true, leading: 2pt, spacing: 2pt + 1.44pt * 2, first-line-indent: 9pt)
 
-  // style «1»: 30/24, all caps, 110 % wide, rule below, spans both columns, right-aligned
+  // style «1»: 30/24, all caps, 110 % wide, rule below, spans both columns, right-aligned. As the kit's sample PDF:
+  // the baseline 21 pt under the top margin, a 0.5 pt rule 2.16 pt under the baseline (its centre 2.41 pt), the
+  // text's first baseline 14.63 pt under the rule (clearance + the body's 8 pt top edge). The heading's default block
+  // spacing (1.4 em of 30 pt) is reset inside: it pushed the rule 44 pt down (Jose, 2026-12-06).
   // (each style applies to the PDF only: the HTML export keeps plain headings for the website to style)
   show heading.where(level: 1): it => context if target() == "html" { it } else {
-    place(top, scope: "parent", float: true, clearance: 10pt, block(width: 100%, {
+    place(top, scope: "parent", float: true, clearance: 14.63pt - 8pt, block(width: 100%, {
+      set block(spacing: 0pt)
       set align(right)
-      set text(size: 30pt, top-edge: 0.8em, bottom-edge: -0.2em)
-      block(below: 3.6pt, scale(x: 110%, origin: right, reflow: true, heading-text(it.body)))
-      line(length: 100%, stroke: 1.2pt + ink)
+      set text(size: 30pt, top-edge: 0.7em, bottom-edge: "baseline")
+      block(below: 2.41pt, scale(x: 110%, origin: right, reflow: true, heading-text(it.body)))
+      line(length: 100%, stroke: 0.5pt + ink)
     }))
   }
   // style «2»: 18/20, all caps
@@ -171,11 +175,12 @@
     set columns(gutter: 14pt)
     set text(fill: white, size: size, hyphenate: false)
     set par(first-line-indent: 0pt, justify: false, leading: 0.3em, spacing: 0pt)
-    place(top, scope: "parent", float: true, clearance: 14pt, block(width: 100%, {
+    place(top, scope: "parent", float: true, clearance: 14pt, block(width: 100%, {   // the title as style «1»
+      set block(spacing: 0pt)
       set align(right)
-      set text(size: 30pt, top-edge: 0.8em, bottom-edge: -0.2em)
-      block(below: 3.6pt, scale(x: 110%, origin: right, reflow: true, heading-text[Índice]))
-      line(length: 100%, stroke: 1.2pt + white)
+      set text(size: 30pt, top-edge: 0.7em, bottom-edge: "baseline")
+      block(below: 2.41pt, scale(x: 110%, origin: right, reflow: true, heading-text[Índice]))
+      line(length: 100%, stroke: 0.5pt + white)
     }))
     context {
       // (a chapter or zone line, or a bold one, keeps with the line after it: none is left alone at a column's foot)
@@ -219,7 +224,7 @@
 ))
 
 // ---------------------------------------------------------------------------------------------------------------
-// The alphabetical index, an appendix after «Historias» (chapters/98-indice-alfabetico.typ): tools/book_index.py
+// The alphabetical index, the last pages, after the appendices (chapters/99-indice-alfabetico.typ): tools/book_index.py
 // writes its entries to build/index.json from book/index.yaml and the book PDF, and tools/build.py compiles the book
 // again when they change. Each entry: e (the line), l (its letter), r (pages: [first, last, main]), s (a «Véase»).
 // The main sections' pages are in bold; every number links to its page. Book-only.
@@ -245,6 +250,292 @@
       if e.s != none [. #emph[Véase] #e.s.]
     })
   }
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Maps: the appendix «Mapas» (chapters/97-mapas.typ). tools/maps.py draws each map's base layers from OpenStreetMap
+// and SRTM data with the settings in book/maps.yaml: build/maps/<map>.jpg (the land) under <map>.svg (sea, water,
+// roads, railway, park edges), and the projection in <map>.json. Typst adds the names, the scale, the frame of the
+// larger map drawn elsewhere and the pins: one per place with coordinates, numbered in book order, in its zone's
+// colour, each linked to its place. Book-only.
+
+#let map-settings = yaml("/book/maps.yaml")
+#let zone-colours = (
+  centro: rgb(126, 15, 32), oeste: rgb(37, 82, 140), sur: rgb(110, 40, 106), este: rgb(0, 110, 110),
+  cerros: rgb(168, 108, 18), avila: rgb(54, 102, 46), litoral: rgb(196, 84, 30), periferia: rgb(118, 78, 50),
+)
+#let map-water = rgb("#34424f")
+#let map-park = rgb("#4d6b3c")
+#let map-paper = rgb(250, 246, 238)
+#let map-credit = [Datos del mapa © colaboradores de OpenStreetMap (ODbL) · relieve: SRTM (USGS)]
+
+#let _merc(lat) = calc.ln(calc.tan(45deg + lat * 0.5deg)) * 180 / calc.pi
+#let _map(name) = json("/build/maps/" + name + ".json")
+#let _map-xy(m, lon, lat) = {
+  let k = m.width / (m.east - m.west)
+  ((lon - m.west) * k * 1pt, (_merc(m.north) - _merc(lat)) * k * 1pt)
+}
+#let _map-has(m, lon, lat) = m.west <= lon and lon <= m.east and m.south <= lat and lat <= m.north
+#let _map-has-place(m, p) = _map-has(m, p.coords.at(1), p.coords.at(0))
+
+// The places with coordinates in book order, numbered from 1, each with its zone's title (inside context).
+#let map-places() = query(<site>).filter(s => s.value.coords != none).enumerate().map(((i, s)) => (
+  n: i + 1, loc: s.location(), zone-title: query(selector(<toc-zone>).before(s.location())).last().value,
+  ..s.value,
+))
+
+// A numbered pin in its zone's colour
+#let map-pin(n, zone, size: 9.6pt) = box(width: size, height: size, baseline: 20%, {
+  place(circle(radius: size / 2, fill: zone-colours.at(zone, default: ink), stroke: 0.6pt + white))
+  place(center + horizon, text(font: heading-font, weight: "black", size: size * 0.58, fill: white,
+    top-edge: "cap-height", bottom-edge: "baseline", str(n)))
+})
+
+// Content placed by one of its points (its alignment) at (x, y)
+#let _at(x, y, body, anchor: center + horizon) = context {
+  let s = measure(body)
+  let dx = if anchor.x == left { x } else if anchor.x == right { x - s.width } else { x - s.width / 2 }
+  let dy = if anchor.y == top { y } else if anchor.y == bottom { y - s.height } else { y - s.height / 2 }
+  place(top + left, dx: dx, dy: dy, body)
+}
+
+// Text with a paper-coloured outline under it, to read over the map
+#let _halo(body, size: 6.8pt, fill: ink) = box({
+  place(text(size: size, fill: map-paper, stroke: (paint: map-paper, thickness: 1.6pt, join: "round"), body))
+  text(size: size, fill: fill, body)
+})
+
+// A name on the map, from maps.yaml: [lon, lat, text, style, side]
+#let _map-label(m, l) = {
+  let (lon, lat, name, style) = l.slice(0, 4)
+  let side = l.at(4, default: "e")
+  let (x, y) = _map-xy(m, lon, lat)
+  set text(font: body-font, hyphenate: false)
+  if style == "sea" {
+    _at(x, y, text(style: "italic", size: 10pt, fill: rgb(205, 213, 222), tracking: 2.5pt, name))
+  } else if style == "park" {
+    _at(x, y, _halo(emph(name), size: 7pt, fill: map-park))
+  } else if style == "water" {
+    _at(x, y, _halo(emph(name), size: 6.5pt, fill: map-water))
+  } else if style == "town" {
+    place(dx: x - 1.3pt, dy: y - 1.3pt, circle(radius: 1.3pt, fill: ink))
+    if side == "w" { _at(x - 3pt, y, _halo(name), anchor: right + horizon) }
+    else { _at(x + 3pt, y, _halo(name), anchor: left + horizon) }
+  }
+}
+
+// The scale bar: km kilometres in steps, with its label («5 km», «500 m»)
+#let map-scale(name, km, steps, label) = {
+  let len = km * _map(name).at("pt-per-km") * 1pt
+  box(fill: map-paper, inset: (x: 5pt, top: 4pt, bottom: 3pt), stroke: 0.3pt + ink, {
+    set text(font: body-font, size: 6pt, fill: ink)
+    grid(columns: 2, column-gutter: 7pt, align: horizon,
+      // north is up
+      stack(spacing: 1pt, align(center, polygon(fill: ink, (2.5pt, 0pt), (5pt, 6pt), (0pt, 6pt))),
+        align(center, text(weight: "bold")[N])),
+      stack(spacing: 2.5pt,
+        box(width: len, height: 3pt, for i in range(steps) {
+          place(dx: len / steps * i, rect(width: len / steps, height: 3pt, stroke: 0.4pt + ink,
+            fill: if calc.even(i) { ink } else { white }))
+        }),
+        box(width: len, [0 #h(1fr) #label])))
+  })
+}
+
+// The map: base layers, names, the frame of the larger map inside it, pins. from/to (pt): draw only the pins and
+// names in that strip, for a map split across two pages
+#let map-canvas(name, from: 0pt, to: none) = context {
+  let cfg = map-settings.at(name)
+  let m = _map(name)
+  let (w, h) = (m.width * 1pt, m.height * 1pt)
+  let to = if to == none { w } else { to }
+  let inset = cfg.at("inset", default: none)
+  let inner = if inset != none { _map(inset) } else { none }
+  let nudge = cfg.at("nudge", default: (:))
+  box(width: w, height: h, {
+    place(image("/build/maps/" + name + ".jpg", width: w, height: h))
+    place(image("/build/maps/" + name + ".svg", width: w, height: h))
+    for l in cfg.at("labels", default: ()) {
+      let (x, _) = _map-xy(m, l.at(0), l.at(1))
+      if x > from - 60pt and x < to + 60pt { _map-label(m, l) }
+    }
+    if inner != none {
+      let (x0, y0) = _map-xy(m, inner.west, inner.north)
+      let (x1, y1) = _map-xy(m, inner.east, inner.south)
+      // the larger map is marked <map-NAME> on each of its pages
+      let targets = query(label("map-" + inset))
+      let pages = targets.map(t => t.location().page())
+      let pg = if pages.len() == 0 { "" } else if pages.len() == 1 { ", pág. " + str(pages.first()) }
+        else { ", págs. " + str(pages.first()) + "–" + str(pages.last()) }
+      let caption = _halo(strong(map-settings.at(inset).caption + pg), size: 7pt)
+      place(dx: x0, dy: y0, rect(width: x1 - x0, height: y1 - y0, stroke: (paint: ink, thickness: 0.8pt,
+        dash: (3pt, 2pt))))
+      place(dx: x0, dy: y0 - 10.5pt, if targets.len() > 0 { link(targets.first().location(), caption) }
+        else { caption })
+    }
+    for p in map-places() {
+      if not _map-has-place(m, p) or (inner != none and _map-has-place(inner, p)) { continue }
+      let (x, y) = _map-xy(m, p.coords.at(1), p.coords.at(0))
+      let (dx, dy) = nudge.at(p.slug, default: (0, 0)).map(v => v * 1pt)
+      if x + dx < from - 6pt or x + dx > to + 6pt { continue }
+      if dx != 0pt or dy != 0pt {
+        place(line(start: (x, y), end: (x + dx, y + dy), stroke: 0.7pt + ink))
+        place(dx: x - 1.3pt, dy: y - 1.3pt, circle(radius: 1.3pt, fill: ink))
+      }
+      place(dx: x + dx - 4.8pt, dy: y + dy - 4.8pt, link(p.loc, map-pin(p.n, p.zone)))
+    }
+  })
+}
+
+// The zones' colours, each zone with the page of its opener (inside the text flow)
+#let zone-legend() = context {
+  let seen = ()
+  set par(first-line-indent: 0pt, justify: false, spacing: 3pt)
+  block(below: 4pt, text(size: 12pt, heading-text[Las zonas]))
+  for p in map-places() {
+    if p.zone in seen { continue }
+    seen.push(p.zone)
+    let opener = query(selector(<toc-zone>).before(p.loc)).last().location()
+    par(link(opener, [#box(baseline: 15%, circle(radius: 4.4pt, fill: zone-colours.at(p.zone), stroke: 0.6pt + white))
+      #h(3pt) #p.zone-title, pág. #counter(page).at(opener).first()]))
+  }
+}
+
+// The key of a map: its pinned places of the given zones, by zone, with their pages; note: a line before them
+#let map-key(name, zones, cols: 3, height: auto, size: 7pt, note: none) = context {
+  let cfg = map-settings.at(name)
+  let m = _map(name)
+  let inner = if "inset" in cfg { _map(cfg.inset) } else { none }
+  let places = map-places().filter(p => _map-has-place(m, p) and (inner == none or not _map-has-place(inner, p)
+    or cfg.at("key-inset", default: false)))
+  set text(font: body-font, size: size, fill: ink, hyphenate: false)
+  set par(justify: false, first-line-indent: 0pt, hanging-indent: 12pt, leading: 1.4pt, spacing: 1.6pt)
+  block(height: height, width: 100%, columns(cols, gutter: 10pt, {
+    if note != none { par(hanging-indent: 0pt, emph(note)) }
+    for z in zones {
+      let ps = places.filter(p => p.zone == z)
+      if ps.len() == 0 { continue }
+      block(above: 5pt, below: 2.5pt, sticky: true,
+        text(size: size + 1.5pt, fill: zone-colours.at(z), heading-text(ps.first().zone-title)))
+      for p in ps {
+        par(link(p.loc, [#map-pin(p.n, p.zone, size: 8.2pt)#h(2.5pt)#p.name, #counter(page).at(p.loc).first()]))
+      }
+    }
+  }))
+}
+
+// A map across a spread (start it on a left page): the left half from the left page's text margin to the fold, the
+// right half from the fold to the right page's text margin, each a float filling its page. over: content set on each
+// half's map (left, right); under: what goes under each half, the keys (left, right); mark: content put on both pages
+#let map-spread(name, over: (none, none), under: (none, none), mark: none) = {
+  let m = _map(name)
+  let (w, h) = (m.width * 1pt, m.height * 1pt)
+  let half = w / 2
+  for i in (0, 1) {
+    if i == 1 { pagebreak() }
+    let shift = if i == 0 { 0pt } else { -58.5pt }    // the right page's text area starts 58.5 pt from the fold
+    place(top + left, float: true, scope: "parent", clearance: 0pt, box(width: 100%, height: page-height - 94pt, {
+      place(top + left, dx: shift, box(width: half, height: h, clip: true,
+        if i == 0 { map-canvas(name, to: half) } else { place(dx: -half, map-canvas(name, from: half)) }))
+      if over.at(i) != none { place(top + left, dx: shift, box(width: half, height: h, over.at(i))) }
+      place(top + left, dy: h + 12pt, box(width: 100%, under.at(i)))
+      mark
+    }))
+  }
+}
+
+// The 2010 Metro (book/metro-2010.yaml): lines through their stations at right angles and 45°, interchanges as
+// white rings, the names beside them
+#let metro-map() = {
+  let data = yaml("/book/metro-2010.yaml")
+  let (ux, uy) = data.unit.map(u => u * 1pt)
+  let (left-pad, top-pad) = (8pt, 54pt)
+  let at(p) = (left-pad + p.at(0) * ux, top-pad + p.at(1) * uy)
+  let st = data.stations
+  let pos(s) = if type(s) == str { at(st.at(s)) } else { at(s) }
+  // a station is an interchange when two lines stop there or a passage joins it to another
+  let count = (:)
+  for l in data.lines { for r in l.runs { for s in r { if type(s) == str {
+    count.insert(s, count.at(s, default: ()) + (l.name,))
+  } } } }
+  let joined = data.transfers.flatten()
+  let interchange(s) = count.at(s, default: ()).dedup().len() > 1 or s in joined
+  let width = 21 * ux + left-pad + 32pt      // Palo Verde's name sticks out to the right
+  let height = top-pad + 14 * uy
+  box(width: width, height: height, {
+    set text(font: body-font, size: 7.2pt, fill: ink, hyphenate: false)
+    // passages between interchanges
+    for (a, b) in data.transfers {
+      place(line(start: pos(a), end: pos(b), stroke: 5.5pt + ink))
+      place(line(start: pos(a), end: pos(b), stroke: 3.5pt + white))
+    }
+    for l in data.lines {
+      let colour = rgb(l.colour)
+      for r in l.runs {
+        let pts = r.map(pos)
+        let run(stroke) = place(curve(stroke: stroke, curve.move(pts.first()), ..pts.slice(1).map(curve.line)))
+        if l.kind == "rail" {
+          run((paint: colour, thickness: 3pt, join: "round"))
+          run((paint: white, thickness: 1.4pt, dash: (4pt, 4pt)))
+        } else if l.kind == "cable" {
+          run((paint: colour, thickness: 1.6pt, join: "round", cap: "round"))
+        } else {
+          run((paint: colour, thickness: 3.4pt, join: "round", cap: "round"))
+        }
+        for s in r.filter(s => type(s) == str and not interchange(s)) {
+          let (x, y) = pos(s)
+          if l.kind == "cable" {
+            place(dx: x - 2.2pt, dy: y - 2.2pt, rect(width: 4.4pt, height: 4.4pt, fill: white,
+              stroke: 1.1pt + colour))
+          } else {
+            place(dx: x - 2.4pt, dy: y - 2.4pt, circle(radius: 2.4pt, fill: white, stroke: 1.3pt + colour))
+          }
+        }
+      }
+    }
+    for (name, s) in st {
+      let (x, y) = at(s)
+      if interchange(name) {
+        place(dx: x - 3.8pt, dy: y - 3.8pt, circle(radius: 3.8pt, fill: white, stroke: 1.3pt + ink))
+      }
+      let label = if interchange(name) { strong(s.at(3, default: name)) } else { s.at(3, default: name) }
+      let side = s.at(2)
+      let g = 5.5pt
+      if side == "ne*" {
+        context {
+          let t = measure(label)
+          place(dx: x + 3pt, dy: y - 4pt - t.height, rotate(-45deg, origin: bottom + left, label))
+        }
+      } else if side == "e" { _at(x + g, y, label, anchor: left + horizon) }
+      else if side == "w" { _at(x - g, y, label, anchor: right + horizon) }
+      else if side == "n" { _at(x, y - g, label, anchor: center + bottom) }
+      else if side == "s" { _at(x, y + g, label, anchor: center + top) }
+      else if side == "ne" { _at(x + g * 0.7, y - g * 0.7, label, anchor: left + bottom) }
+      else if side == "nw" { _at(x - g * 0.7, y - g * 0.7, label, anchor: right + bottom) }
+      else if side == "se" { _at(x + g * 0.7, y + g * 0.7, label, anchor: left + top) }
+      else if side == "sw" { _at(x - g * 0.7, y + g * 0.7, label, anchor: right + top) }
+    }
+  })
+}
+
+// The Metro's legend: each line's sample and name, then the station signs
+#let metro-legend() = {
+  let data = yaml("/book/metro-2010.yaml")
+  set text(font: body-font, size: 7.5pt, fill: ink)
+  let sample(l) = box(width: 22pt, height: 6pt, {
+    let colour = rgb(l.colour)
+    let ends = ((0pt, 3pt), (22pt, 3pt))
+    if l.kind == "rail" {
+      place(line(start: ends.at(0), end: ends.at(1), stroke: 3pt + colour))
+      place(line(start: ends.at(0), end: ends.at(1), stroke: (paint: white, thickness: 1.4pt, dash: (4pt, 4pt))))
+    } else {
+      place(line(start: ends.at(0), end: ends.at(1), stroke: (if l.kind == "cable" { 1.6pt } else { 3.4pt }) + colour))
+    }
+  })
+  grid(columns: 1, row-gutter: 5pt,
+    ..data.lines.map(l => [#sample(l) #h(3pt) #l.name]),
+    [#box(width: 22pt, align(center, circle(radius: 3.8pt, fill: white, stroke: 1.3pt + ink))) #h(3pt) Transbordo],
+  )
 }
 
 // ---------------------------------------------------------------------------------------------------------------
