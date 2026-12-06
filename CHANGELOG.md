@@ -40,6 +40,17 @@
 - The zone openers now read «Recorrido» instead of «Capítulo uno»; El Centro comes before El Litoral in the book.
 - Template: a chapter opener adds its own blank page (dark, no folio) when it needs one to land on a left page.
   Before, the blank page that Typst added printed a folio on the dark background.
+- El Oeste (2026-12-06): `book/chapters/03-oeste.typ`, eleven places walked from El Calvario west through Catia, up to
+  El Junquito, down to La Yaguara, east to El Paraíso and back west along the Guaire: El Calvario (with Caño
+  Amarillo), El 23 de Enero, Catia, El Manicomio (the Hospital Psiquiátrico de Lídice), El Junquito, La Yaguara, El
+  Pérez Carreño, El Paraíso, La UCAB y La Vega, Antímano, Caricuao. Facts checked in `notes/research/oeste-facts.md`.
+  The book now runs El Centro, El Oeste, El Litoral (48 pages).
+- The year-calendar sidebars of El Centro and El Oeste are replaced by short history sidebars, as on the coast (Jose:
+  the lists were too long and not useful for play): «El terremoto de 1812» and «El 27 de febrero» (the Caracazo).
+  The 2010 dates stay in the entries and in the research notes.
+  Not in the research notes, from general history: 19 April 1810 fell on a Holy Thursday too; the royalist clergy's
+  «castigo de Dios»; Bolívar's line in the ruins of San Jacinto (told as «cuentan»); the Caracazo starting in
+  Guarenas over bus fares after the fuel rise; the suspended guarantees and the curfew.
 
 ### Written by Claude (drafts, not approved)
 
@@ -75,8 +86,7 @@
   - Canon used: don Severo Iturriza (Ascetas), the Casa Báthory court, the Herederos, the Walter of Patanemo, Z.E.D. &
     Colleagues, the Gilabert (La Premiere), the Boquerón tunnel when the lights go out (a liminality, now with its own text).
 - **El Centro** (`book/chapters/02-centro.typ`), all of its Spanish text, for Jose's review:
-  - the chapter introduction, «Los Malditos del Centro» with its three rules, the sidebars «Las esquinas» and «El año
-    del centro», and the opener fiction;
+  - the chapter introduction, «Los Malditos del Centro» with its three rules, the sidebars «Las esquinas» and «El terremoto de 1812», and the opener fiction;
   - the twelve entries: descriptions, history summaries, «Carácter», «Los Malditos aquí», Complicaciones, Mejoras,
     Ganchos and «Ejemplo:» sites. Amenazas Comunes are taken from the Core's adversaries and place-type lists.
   - New canon: the truce of the plaza Bolívar («en la plaza no se caza»), which the Nefilim say was agreed in the
@@ -116,5 +126,65 @@
     Z.E.D. & Colleagues' empty floor in the Torre de David; the walled-up cells of the Cuartel San Carlos; the Camada
     de Lyka's blocks between El Silencio and the Baralt; the Gilabert (La Premiere) and their year-end gala; the
     Casa Báthory court; the Liberados' squats in San Agustín del Sur.
+- **El Oeste** (`book/chapters/03-oeste.typ`), all of its Spanish text, for Jose's review:
+  - the chapter introduction, «Los Malditos del Oeste» with its three rules («primero se pide permiso», «lo que el
+    centro bota, el oeste lo recoge», «el monte está arriba»), the sidebars «Subir al cerro» and «El 27 de febrero»,
+    and the opener fiction;
+  - the eleven entries: descriptions, history summaries, «Carácter», «Los Malditos aquí», Complicaciones, Mejoras,
+    Ganchos and «Ejemplo:» sites. Amenazas Comunes are taken from the Core's adversaries and place-type lists.
+  - Invented characters:
+    - el Cirineo (Zeds), a candle seller who walks the west's ghosts up the Calvario steps to their end;
+    - the licenciada Nubia Sarmiento (Ascetas), a heritage officer at the Instituto del Patrimonio Cultural who drinks
+      the memories of the old people she interviews (she recurs in El Paraíso and Antímano);
+    - la señora Chela (Guardianes), a Muerta of the Caracazo who leads the dead of the 23 de Enero bloques;
+    - el Profesor (Iscariotes), a 1960s guerrilla who taught history in the parish for thirty years;
+    - the officer Rafaela Ibarra (Ángeles del Campo de Batalla), in the PNB's first promotion in Catia;
+    - la señora Carmen, a mortal bruja in the Catia market's herb aisle;
+    - Anselmo (Quimeras), a patient of the psychiatric hospital since 1952;
+    - the doctor Ulises Montes de Oca (Corazones Negros), who feeds on the patients' crises;
+    - la señora Herminia (Guardianes de la Vid Rota), who keeps the El Junquito mountain and its fog;
+    - the doctor Irma Guevara (Custodios), head of the Pérez Carreño weekend emergency, who chooses who lives;
+    - la señora Amelia (Sombras), dead in 1961, in the invented quinta Mi Retiro of El Paraíso;
+    - el Señor (Sin Rostro), the pran of La Planta, never seen twice with the same face;
+    - la señora Rosalba Uzcátegui (Munificentes), who gives La Vega everything and collects in favours;
+    - the doctor Ivonne Lamas (Gaki), head of the Gaki in the closed floors of El Algodonal;
+    - a Poltergeist living in the Christ of Antímano's plaza;
+    - the architect Benigno Salas (Hydes), of the Banco Obrero's experimental design unit, still living in Caricuao's
+      1962 experimental block;
+    - Yamileth Briceño (Esfinge), the big-cat keeper of the Caricuao zoo.
+  - Invented groups and situations:
+    - the half-made door between the columns of the Arco de Santa Inés (a liminality);
+    - the Ángeles meeting in the Cuartel de la Montaña since the Academia Militar; the New Year salvos as a ward;
+      the lost half hour of December 2007;
+    - a sealed basement door of 1958 in a superbloque (the Seguridad Nacional);
+    - the Furias and specters of the Retén de Catia;
+    - Telmo Romero's *El Bien General* in the hospital museum; the 1892 asylum's dead waking in Agua Salud;
+    - the Rapaces' hunts in El Junquito (canon) and the Vid Rota's rule over them;
+    - the Progenie de Vodník in the Guaire at La Yaguara and spawning at Las Adjuntas; La Red's truck dispatchers;
+      the thing in the steel plant's oldest furnace;
+    - the Mavens in the Pérez Carreño emergency; a Heredero taking the hearts of unclaimed dead from its morgue;
+    - the Archivistas' neighbourhood in El Paraíso (from Sofía's and tío Isaac's canon);
+    - the Club de los Jueves, the Liga de la Encrucijada Oculta at the UCAB; a Jesuit taught by an «angel»;
+    - the Gaki's «garden» of tuberculosis ghosts at El Algodonal.
+  - The supernatural side of every real place is invented: the steam whistle at Caño Amarillo, the half-door of
+    Santa Inés, the hour of the Observatorio Cagigal, the screams by the Parque del Oeste, the 1940s film in the
+    Teatro Catia, the women in old gowns in the El Manicomio sector, the hitch-hikers at the km 12 cemetery, the
+    music in the burned galpón (canon), the nurse in the Hospital General del Oeste, the horses at the old hipódromo,
+    the smoke from the La Vega chimney, the cough at El Algodonal, the man in Guzmán Blanco's windows, the coffee mill
+    in the zoo's hacienda ruins, the pale figure in the river at Las Adjuntas.
+  - Used although not confirmed by the research: a Holy Week procession up the Calvario in 2010 (the old pilgrimage
+    was to the Valvanera shrine); Crespo's purchase of Caroata and the origin of Caño Amarillo (one 2017 source); the
+    1960s urban guerrilla in the 23 de Enero (one book review); murals everywhere (reported in 2012); shortages of
+    some foods in 2010 (not researched); the families waiting on the pavement at the Pérez Carreño (reported in 2013);
+    the hospital auditorium and museum in ruins (reported in 2003); the Virgen de Fátima festival in El Junquito
+    (local chroniclers); the km 12 cemetery as a lawn cemetery (from its name); María Lionza and José Gregorio prints
+    in the Catia herb aisle (common in Venezuelan markets, not checked for Catia). The Observatorio Cagigal as keeper
+    of the official time and the change of 9 December 2007 were checked by Claude (Wikipedia, timeanddate.com). La
+    Planta and the Arco de Santa Inés have no map pin: neither is in OSM.
+  - Maldiciones Comunes: adapted from the Core's lists (cross yourself before the altar; never turn left twice);
+    every other line is invented.
+  - Canon used: the La Yaguara galpón of December 2009 (only as hearsay; its plot is untouched); the Ros cousins and
+    Eusebio Tovar, «baquiano de El Junquito»; the Archivistas' document boxes in El Paraíso; the PNB in Catia from
+    December 2009. Mateo's La Vega boy, Thiago's Caricuao and the UCAB students of the stories are not used.
 - Field labels: «Carácter», with «Esperanza» and «Herida» (Claude proposed «Esperanza / Herida» as an option; Jose chose
   it, then shortened the bar to «Carácter»), «Ganchos», «Los Malditos aquí».

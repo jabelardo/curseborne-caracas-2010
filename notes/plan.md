@@ -145,8 +145,9 @@ Later. Their notes are kept outside the repository.
    de Uria, La Guaira's old town). It is untouched by canon and has Jose's port and airport.
 4. Then zone by zone, then the chapters, the NPCs, the folklore antagonists, the maps and the conspiracies.
 
-Status (2026-12-06): El Litoral drafted and fact-checked; **El Centro drafted** (12 places, `02-centro.typ`), waiting
-for Jose's review. Next zones: El Oeste, El Sur, El Este, Los Cerros, El Ávila.
+Status (2026-12-06): El Litoral drafted and fact-checked; **El Centro drafted** (12 places, `02-centro.typ`) and **El
+Oeste drafted** (11 places, `03-oeste.typ`), waiting for Jose's review. Next zones: El Sur, El Este, Los Cerros, El
+Ávila.
 
 ## 9. Decisions
 

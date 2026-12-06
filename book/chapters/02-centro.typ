@@ -45,21 +45,10 @@ La segunda es más moderna: *el que tiene el sello manda*. En el centro el poder
 
 La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Caracas enterró a sus muertos en las iglesias y los conventos del centro. Bajo las plazas y los teatros quedan los apestados de la colonia, los que se quemaron en piras entre los escombros de 1812, los ejecutados de 1814 y los presos de La Rotunda. Los Muertos son más numerosos aquí que en cualquier otro sitio, salvo el Cementerio General del Sur, y la noche de julio en que abrieron el ataúd del Libertador ante las cámaras, todos se despertaron a la vez.
 
-#sidebar(title: [El año del centro])[
-  - *Todo el año:* racionamiento de agua en Caracas desde noviembre de 2009, unos dos días por semana sin servicio en cada sector, y emergencia eléctrica hasta el 30 de noviembre.
-  - *8 de enero:* devaluación del bolívar fuerte, de 2,15 a dos tasas oficiales de 2,60 y 4,30 por dólar.
-  - *13 de enero:* Caracas estrena los cortes de luz programados; esa misma noche, con los semáforos apagados y la ciudad en caos, se suspenden. En el resto del país siguen hasta junio.
-  - *20 de enero:* abre el Metrocable de San Agustín.
-  - *7 de febrero:* «¡Exprópiese!»: el edificio La Francia y otros tres frente a la plaza Bolívar.
-  - *31 de marzo:* Miércoles Santo, procesión del Nazareno de San Pablo.
-  - *19 de abril:* Bicentenario. Ofrenda en el Panteón con presidentes de otros países, desfile militar en el paseo Los Próceres y sesión especial de la Asamblea Nacional.
-  - *2 de junio:* la DISIP pasa a llamarse SEBIN.
-  - *Junio y julio:* el Mundial de Sudáfrica en todos los televisores.
-  - *15 y 16 de julio:* exhumación de los restos del Libertador en el Panteón, en vivo por la televisión del Estado.
-  - *24 de julio:* cambio de bandera sobre el sarcófago, con misa y cadena nacional.
-  - *30 de agosto:* exhumación de los restos de las hermanas de Bolívar en la Catedral.
-  - *26 de septiembre:* elecciones parlamentarias.
-  - *Noviembre y diciembre:* lluvias e inundaciones; el 30 de noviembre los derrumbes cortan la autopista al aeropuerto.
+#sidebar(title: [El terremoto de 1812])[
+  El Jueves Santo 26 de marzo de 1812, a las cuatro y cinco de la tarde, con las iglesias llenas de fieles, la tierra tumbó Caracas en menos de un minuto. Cayeron la iglesia de la Trinidad, que después sería el Panteón, el cuartel San Carlos con sus soldados adentro, la torre de la Catedral y casi todas las casas del centro. Murieron entre seis mil y doce mil personas. No había manera de enterrar a tantos, y por miedo a las pestes los muertos se quemaron durante días en piras levantadas entre los escombros, mientras los sobrevivientes confesaban sus pecados a gritos en la calle.
+
+  Dos años antes, otro Jueves Santo, el 19 de abril de 1810, Caracas había desconocido al gobierno español, y los curas realistas predicaron desde las ruinas que aquello era castigo de Dios. Entre los escombros de San Jacinto, cuentan, un joven coronel llamado Simón Bolívar gritó: «Si se opone la naturaleza, lucharemos contra ella y haremos que nos obedezca». La república cayó pocos meses después. Para los Malditos, 1812 es el año en que la ciudad estuvo a punto de no levantarse, y el de la tregua de la plaza. Los más viejos dicen que el humo de las piras atrajo cosas del Afuera que todavía no se han ido, y que debajo del centro quedan muertos que nadie quemó.
 ]
 
 #site(
