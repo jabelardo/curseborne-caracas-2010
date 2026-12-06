@@ -73,6 +73,11 @@ keys, these docs, commit messages) is **English**.
 - **Page references:** the subtitles of places carry none. In running text, `#lr(<label>)` is fine.
 - **Page-only adjustments go inside `book-only()`**, such as breaks, sizes and placed art, so the HTML export (site,
   Foundry) skips them.
+- **HTML branches:** what the website needs from the template goes in `context if target() == "html" {…} else
+  {…}`. Name `html.elem` only inside that branch (the `html` module doesn't exist in the PDF build). After a
+  template change, render the PDF before and after (`pdftoppm -r 30`) and check that no page differs.
+- **The website is not published** (GitHub Pages or anywhere else) until Jose decides; build it locally with
+  `tools/website.py --serve`.
 - **Chapter themes:** a page's background reads the theme state at the start of the page, so a theme change must
   come before its page break (`chapter-opener` and `zone-opener` do this).
 - **Openers:** the Recorrido zones use `zone-opener` (one dark page with the title band and the fiction, on

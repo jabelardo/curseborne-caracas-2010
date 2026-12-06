@@ -147,7 +147,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   hope: ([Los que vuelven], [En la puerta de llegadas internacionales siempre hay alguien esperando con un cartel, un ramo de flores o un niño en brazos que no conoce al tío que viene de lejos. Cada abrazo en ese pasillo es una promesa cumplida: se fue, pero volvió.]),
   wound: ([Los que se van], [En 2010 cada vez más gente se despide en Maiquetía sin fecha de regreso. Las colas de salida están llenas de muchachos con una maleta y un título, de familias que lloran en el piso de colores, de chistes amargos sobre apagar la luz. El aeropuerto se está volviendo el lugar donde el país se desangra despacio.]),
   accursed: [
-    Los ojos de la puerta tienen su centro aquí. La Red controla a los maleteros, a los taxistas de la cola oficial y a buena parte de los de la cola que no es oficial. Su contacto principal es el Catire Arismendi, despachador de taxis desde hace treinta años, que sabe quién llegó en qué vuelo antes de que el avión toque tierra y vende ese dato al precio que el mercado aguante.
+    Los ojos de la puerta tienen su centro aquí. La Red controla a los maleteros, a los taxistas de la cola oficial y a buena parte de los de la cola que no es oficial. Su contacto principal es el Catire Zambrano, despachador de taxis desde hace treinta años, que sabe quién llegó en qué vuelo antes de que el avión toque tierra y vende ese dato al precio que el mercado aguante.
 
     Por la terminal pasan también Malditos que no vienen a quedarse: Hambrientos que llegan de Europa con pasaporte falso, Proscritos que cruzan desde las islas, Hechiceros que traen en la maleta cosas que no deberían salir de su país. La aduana no los ve. La Red sí. Y en el estacionamiento de larga estadía, entre carros abandonados hace años, hay un nivel que no aparece en los planos y al que se baja por una rampa que no siempre está.
   ],
@@ -162,7 +162,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
     [En el bullicio de llegadas, un Maldito puede encontrarse con quien sea sin llamar la atención.],
   ),
   hooks: (
-    [El Catire Arismendi vendió la llegada de un Hambriento europeo a dos compradores a la vez: los Herederos lo quieren recibir como a un invitado, y la corte de la Casa Báthory lo quiere esperar con otra cosa.],
+    [El Catire Zambrano vendió la llegada de un Hambriento europeo a dos compradores a la vez: los Herederos lo quieren recibir como a un invitado, y la corte de la Casa Báthory lo quiere esperar con otra cosa.],
     [Un avión que nadie recuerda haber despachado aterrizó de madrugada y sus pasajeros siguen en la terminal internacional, sin papeles, sin equipaje y sin hablar; la Red quiere venderlos y los Guardianes quieren salvarlos.],
     [Una auditoría del aeropuerto revisará en diez días los registros de equipaje perdido. En el depósito hay maletas que la Red no puede dejar que nadie abra.],
   ),
@@ -188,7 +188,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   hope: ([El oficio], [Hay familias que llevan cuatro generaciones trabajando en el puerto: estibadores, gruistas, lancheros, cocineras de los comedores del muelle. Se cuidan entre ellos, se pasan el oficio de padres a hijos y saben que, pase lo que pase en Caracas, el barco hay que descargarlo.]),
   wound: ([Lo que no se ve], [En el puerto la regla es no ver. Contenedores que pasan meses sin que nadie los reclame, mercancía que entra con un manifiesto y sale con otro, comida que se pudre en el patio mientras afuera faltan la leche y el azúcar. Todo el mundo sabe algo; nadie dice nada.]),
   accursed: [
-    La orilla es de la Progenie de Vodník, y en La Guaira la Progenie se llama Brito. Los Brito de Punta de Mulatos son lancheros, buzos y estibadores desde que el puerto existe, y a través del puerto mueven las curiosidades prohibidas de los Malditos de medio Caribe: reliquias, huesos, objetos malditos, cosas vivas en cajas que respiran. La familia la dirige doña Nieves Brito desde su casa frente al muelle de pescadores, y se dice que su padre, el viejo Teófilo, hace años que no sale del agua.
+    La orilla es de la Progenie de Vodník, y en La Guaira la Progenie se llama Brito. Los Brito de Punta de Mulatos son lancheros, buzos y estibadores desde que el puerto existe, y a través del puerto mueven las curiosidades prohibidas de los Malditos de medio Caribe: reliquias, huesos, objetos malditos, cosas vivas en cajas que respiran. La familia la dirige doña Nieves Brito desde su casa frente al muelle de pescadores, y se dice que su padre, el viejo Ramón, hace años que no sale del agua.
 
     Los Brito tienen parientes en otras costas, como los Walter de Patanemo, y negocios con cualquiera que pague. La Red cobra su parte por mirar hacia otro lado; los Zeds, de vez en cuando, vienen a recoger algún cuerpo que el mar devolvió y que nadie va a reclamar.
   ],
@@ -231,7 +231,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   hope: ([Las puertas abiertas], [En el casco viejo la gente todavía saca la silla a la acera al atardecer, se sabe el nombre de todos los niños de la cuadra y le guarda la llave al vecino. Después del 99 fueron ellos, no el gobierno, los que sacaron el barro de las casas con palas y baldes.]),
   wound: ([La cabeza en la jaula], [La Guaira recuerda los castigos. Aquí se exhibieron los restos de un conspirador para que nadie olvidara lo que le pasa al que habla de libertad, y algo de ese miedo se quedó entre las paredes: la costumbre de bajar la voz, de no meterse, de mirar a otro lado.]),
   accursed: [
-    Las Sombras de Caracas bajan a La Guaira a escuchar. Las historias de miseria del casco viejo son de las más antiguas del país, y en los bares del puerto siempre hay un viejo que cuenta una: el naufragio, el contrabando, el amor que se fue en un barco. Un Sombra de la costa, Eleuterio Ponte, toca el cuatro en el bar más viejo de la calle y escribe canciones sobre los que se ahogaron; se dice que cada canción que termina deja a alguien sin dormir para siempre.
+    Las Sombras de Caracas bajan a La Guaira a escuchar. Las historias de miseria del casco viejo son de las más antiguas del país, y en los bares del puerto siempre hay un viejo que cuenta una: el naufragio, el contrabando, el amor que se fue en un barco. Un Sombra de la costa, Eleuterio Cedeño, toca el cuatro en el bar más viejo de la calle y escribe canciones sobre los que se ahogaron; se dice que cada canción que termina deja a alguien sin dormir para siempre.
 
     Los Brito tienen aquí sus casas, y los Ascetas de don Severo vienen a buscar en los archivos de la Casa Guipuzcoana lo que la Compañía anotó y nadie ha leído.
   ],
@@ -246,7 +246,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
     [Los viejos del casco recuerdan lo que los libros no dicen: quién vivió en cada casa, quién murió en cada esquina.],
   ),
   hooks: (
-    [Eleuterio Ponte está escribiendo una canción sobre una familia de la calle que todavía vive; los Guardianes quieren que la deje inconclusa, y una Sombra del valle quiere oír el final.],
+    [Eleuterio Cedeño está escribiendo una canción sobre una familia de la calle que todavía vive; los Guardianes quieren que la deje inconclusa, y una Sombra del valle quiere oír el final.],
     [Los Ascetas de don Severo encontraron en los papeles de la Compañía Guipuzcoana una lista de nombres que no son de esclavos ni de marineros; los Brito quieren esos papeles antes de que nadie los descifre.],
     [La alcaldía anuncia que en tres semanas desalojará las casas coloniales «en riesgo» para restaurarlas. Muchas familias del casco no tienen adónde ir, y algunas casas no quieren quedarse vacías.],
   ),

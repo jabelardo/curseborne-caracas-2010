@@ -206,7 +206,9 @@ brothers are often Carlos Manuel, Carlos Alberto, Carlos Luis. No counts of comb
 
 Against the El Ávila drafts: Celestino is a pre-1950 name, so the primo of the Camino reads as an older man;
 Rigoberto is a less common man's name of every period; Jhonatan peaks in the 1980s–90s, right for Fermín Mendible's
-grandson. Ceferino, Ermelindo, Candelaria, Abdón and Nubia are rarer than these lists reach.
+grandson, but canon already has a Jhonatan, so he became Darwin (1965–80). Ceferino, Ermelindo, Candelaria, Abdón and
+Nubia are rarer than these lists reach; Ermelindo and Nubia were renamed in the names check of 2026-12-06 (see
+`CHANGELOG.md`).
 
 ## 9. How common: surnames
 

@@ -9,7 +9,7 @@ One source, three outputs:
 | Output | From | Status |
 |---|---|---|
 | Book PDF (`dist/Caracas_2010_ES.pdf`) | `book/*.typ`, laid out to match the community kit's look | template and a sample chapter |
-| Website | the same `.typ` through Typst's HTML export, with a map of the places | planned |
+| Website (`build/site/`) | the same `.typ` through Typst's HTML export, with a map of the places | built locally, not published |
 | Foundry VTT module | the same `.typ`: journals per place, and pins for the osm-world-map module | planned |
 
 ## Setup
@@ -25,7 +25,7 @@ Tools:
 
 - Typst 0.15.1 (the build warns on other versions);
 - ImageMagick (`magick`), to convert the kit's TIFF art and to give the photos their painterly filter;
-- PyYAML, for the image bank (`art/bank.yaml`);
+- PyYAML, for the image bank (`art/bank.yaml`); lxml, for the website;
 - Python 3; the Core page table needs PyMuPDF, taken from `../curseborne-es/.venv`;
 - `../curseborne-es/dist/Curseborne_Libro_de_Reglas_ES.pdf`, the Spanish Core the book cites.
 
@@ -63,11 +63,44 @@ keeps vetted alternates; only the entries the chapters use are prepared.
 - `#art-credits()` writes the «Créditos de las imágenes» page from the bank, in page order, with what each licence
   asks for.
 
+## Website
+
+```sh
+python3 tools/website.py           # after tools/build.py
+python3 tools/website.py --serve   # and serve it on http://localhost:8000
+```
+
+`tools/website.py` exports `book/book.typ` to HTML with Typst (`build/book.html`) and cuts the export into a
+static site in `build/site/`:
+
+- a home page with the zones;
+- a page per zone: its opener photo and fiction, its introduction and sidebars, a map of its places, and a card
+  for each place;
+- a page per place: its text, field bars and «Ejemplo:» sites, with its photos, a small map and links to the
+  previous and next place of the zone;
+- a city map with every place, filters by zone and type, and the «Ejemplo:» sites from zoom 14;
+- a credits page: the photos the site shows (only those the book uses, never the kit's art), the maps, Leaflet and
+  the font.
+
+«ver «X»» in the text becomes a link when X is a place, an «Ejemplo:» site, a sidebar or a zone section; the
+script warns (AVISO) about names it can't find, and about broken links or anchors.
+
+In the HTML export the template marks what the site needs: `<blockquote class="fiction">` (zone openers),
+`<section class="site">` (places, with `data-slug` and `data-zone`), `<section class="example">`, `<aside
+class="sidebar">` and `<h4 class="bar">`. Those branches sit in `context if target() == "html" {…}`; the PDF
+doesn't change.
+
+Static files are in `site/`: `style.css`, `mapa.js` (the maps), Leaflet 1.9.4 and Londrina Solid Black, each
+with its licence. The maps use tiles that need no key: OpenStreetMap's (also as «Oscuro», under a CSS filter) and
+OpenTopoMap («Relieve»). OpenStreetMap's tiles refuse pages opened as files, so look at the site through
+`--serve`. `mapa.html?base=Claro` opens the city map in a given style.
+
 ## Layout
 
 ```
 book/            template.typ (the kit look), book.typ (main file), chapters/*.typ (the text, in Spanish)
-tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py
+tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, website.py
+site/            the website's static files (style, map script, Leaflet, font)
 art/             bank.yaml (the image bank)
 notes/           plan and decisions, kit notes, existing canon, Caracas facts to verify
 kit/, sources/   git-ignored (see Setup); build/, dist/ generated

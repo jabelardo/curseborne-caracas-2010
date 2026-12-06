@@ -125,7 +125,8 @@
   set par(justify: true, leading: 2pt, spacing: 2pt + 1.44pt * 2, first-line-indent: 9pt)
 
   // style «1»: 30/24, all caps, 110 % wide, rule below, spans both columns, right-aligned
-  show heading.where(level: 1): it => {
+  // (each style applies to the PDF only: the HTML export keeps plain headings for the website to style)
+  show heading.where(level: 1): it => context if target() == "html" { it } else {
     place(top, scope: "parent", float: true, clearance: 10pt, block(width: 100%, {
       set align(right)
       set text(size: 30pt, top-edge: 0.8em, bottom-edge: -0.2em)
@@ -134,11 +135,13 @@
     }))
   }
   // style «2»: 18/20, all caps
-  show heading.where(level: 2): it => block(above: 18pt, below: 4.5pt, sticky: true,
-    text(size: 18pt, dfw(it.body)))
+  show heading.where(level: 2): it => context if target() == "html" { it } else {
+    block(above: 18pt, below: 4.5pt, sticky: true, text(size: 18pt, dfw(it.body)))
+  }
   // style «3»: 15, all caps
-  show heading.where(level: 3): it => block(above: 9pt, below: 4.5pt, sticky: true,
-    text(size: 15pt, dfw(it.body)))
+  show heading.where(level: 3): it => context if target() == "html" { it } else {
+    block(above: 9pt, below: 4.5pt, sticky: true, text(size: 15pt, dfw(it.body)))
+  }
 
   body
 }
@@ -153,8 +156,10 @@
 // Boxes and pieces
 
 // Sidebar: dark box, title in Times Bold caps white («sb1»), text in Times white («sb2»).
-#let sidebar(title: none, body) = block(width: 100%, fill: box-dark, inset: (x: 10pt, top: 9pt, bottom: 10pt),
-  radius: 1pt, breakable: false, {
+#let sidebar(title: none, body) = context if target() == "html" {
+  html.elem("aside", attrs: (class: "sidebar"), { if title != none { html.elem("h4", title) }; body })
+} else {
+  block(width: 100%, fill: box-dark, inset: (x: 10pt, top: 9pt, bottom: 10pt), radius: 1pt, breakable: false, {
     set text(fill: white)
     set par(first-line-indent: 0pt)
     if title != none {
@@ -163,10 +168,13 @@
     }
     body
   })
+}
 
 // Bold all-caps label on a dark bar (style «b»), as the kit's coloured field bars.
-#let bar(label) = block(width: 100%, fill: box-dark, inset: (x: 4.5pt, y: 3pt), above: 9pt, below: 4.68pt,
-  sticky: true, text(font: body-font, weight: "bold", size: 11pt, fill: white, hyphenate: false, upper(label)))
+#let bar(label) = context if target() == "html" { html.elem("h4", attrs: (class: "bar"), label) } else {
+  block(width: 100%, fill: box-dark, inset: (x: 4.5pt, y: 3pt), above: 9pt, below: 4.68pt, sticky: true,
+    text(font: body-font, weight: "bold", size: 11pt, fill: white, hyphenate: false, upper(label)))
+}
 
 // Bulleted lines (style «bullets»: 9.5/14, hanging indent 18 / −13.5).
 #let bullets(..items) = {
@@ -200,19 +208,22 @@
   hope: none, wound: none, accursed: none, threats: (), curses: none, complications: (), boons: (), hooks: (),
   examples: (),
   body,
-) = {
+) = context {
+  let web = target() == "html"
+  let wrap(tag, attrs, content) = if web { html.elem(tag, attrs: attrs, content) } else { content }
+  wrap("section", (class: "site", "data-slug": slug, "data-zone": zone), {
   [#metadata((name: name, slug: slug, zone: zone, parish: parish, kind: kind, coords: coords,
     pin: pin)) <site>]
   heading(level: 2, name)
   // subtitle: what the place is and its parish (Jose, 2026-12-06: no Core place type, no Core page)
   if kind != none or parish != none {
-    par(first-line-indent: 0pt, emph({
+    wrap("div", (class: "subtitle"), par(first-line-indent: 0pt, emph({
       if kind != none [#kind]
       if kind != none and parish != none [. ]
       if parish != none [#parish]
-    }))
+    })))
   }
-  body
+  wrap("div", (class: "site-body"), body)
   if hope != none or wound != none {
     bar[Carácter]
     if hope != none { par(first-line-indent: 0pt)[#strong[Esperanza: #hope.at(0).] #hope.at(1)] }
@@ -225,11 +236,14 @@
   if boons.len() > 0 { bar[Mejoras]; bullets(..boons) }
   if hooks.len() > 0 { bar[Ganchos]; bullets(..hooks) }
   for (i, ex) in examples.enumerate() {
-    [#metadata((site: slug, index: i, name: ex.name, coords: ex.at("coords", default: none),
-      pin: ex.at("pin", default: pin))) <site-example>]
-    heading(level: 3)[Ejemplo: #ex.name]
-    ex.body
+    wrap("section", (class: "example", "data-index": str(i)), {
+      [#metadata((site: slug, index: i, name: ex.name, coords: ex.at("coords", default: none),
+        pin: ex.at("pin", default: pin))) <site-example>]
+      heading(level: 3)[Ejemplo: #ex.name]
+      ex.body
+    })
   }
+  })
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -460,7 +474,14 @@
 // With `art`, a bank image fills the page behind the band and the fiction (the kit's opener puts a full-colour
 // illustration behind the chapter name), in its darkened version so the white text stays readable.
 #let zone-opener(number: none, title: none, theme: "purple", section: none, fiction: none, art: none,
-  focus: none) = book-only({
+  focus: none) = {
+  // (the html module exists only in the HTML export, so it is named only inside this branch)
+  context if target() == "html" {
+    html.elem("blockquote", attrs: (class: "fiction", "data-theme": theme,
+      "data-art": if art != none { art } else { "" },
+      "data-focus": if focus != none { focus.map(str).join(" ") } else { "" }), fiction)
+  }
+  book-only({
   theme-state.update("dark")
   pagebreak(weak: true)
   page(columns: 1, footer: none, margin: 0pt, {
@@ -482,4 +503,5 @@
     theme-state.update(theme)
     section-state.update(if section != none { section } else { title })
   })
-})
+  })
+}

@@ -1,0 +1,219 @@
+/* Caracas 2010 website. Colours from the book: paper, the dark bars and sidebars, the «Blood» swatch and the
+   chapter themes (purple, teal, blue); headings in Londrina Solid Black (the book's Dead Font Walking is the kit's,
+   for the PDF only). */
+
+@font-face {
+  font-family: "Londrina Solid";
+  src: url("fonts/LondrinaSolid-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-display: swap;
+}
+
+:root {
+  --paper: #fbf9f6;
+  --ink: #1d1a1f;
+  --muted: #5e5660;
+  --dark: #18141a;
+  --cream: #f7eed0;
+  --blood: #7e0f20;
+  --accent: #6e2c63;
+  --rule: #ddd5d9;
+  --heading: "Londrina Solid", "Impact", "Arial Black", sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+}
+body.theme-purple { --accent: #6e2c63; }
+body.theme-teal { --accent: #1f6875; }
+body.theme-blue { --accent: #3c5a86; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.06rem/1.6 var(--serif);
+}
+a { color: var(--accent); }
+a:hover { color: var(--blood); }
+img { max-width: 100%; display: block; }
+
+/* top bar */
+.top {
+  background: var(--dark);
+  color: var(--cream);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .3rem 1.4rem;
+  padding: .55rem 1.2rem;
+}
+.top .brand {
+  font: 900 1.6rem/1 var(--heading);
+  letter-spacing: .02em;
+  color: var(--cream);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.top nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.top nav a {
+  color: #d9cfd6;
+  text-decoration: none;
+  font-size: .95rem;
+}
+.top nav a:hover, .top nav a[aria-current] { color: #fff; text-decoration: underline; }
+.top nav .map-link { color: var(--cream); font-weight: bold; }
+
+/* headings */
+h1, h2, h3, .card-title {
+  font-family: var(--heading);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: .01em;
+}
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 0 0 .3rem; text-transform: uppercase; }
+h2 { font-size: 1.7rem; margin: 2rem 0 .6rem; text-transform: uppercase; }
+h3 { font-size: 1.35rem; margin: 1.6rem 0 .5rem; text-transform: uppercase; }
+h2.bar, aside.sidebar h3 {
+  font-family: var(--serif);
+  font-weight: bold;
+  font-size: .95rem;
+  letter-spacing: .06em;
+  background: var(--dark);
+  color: #fff;
+  padding: .25rem .55rem;
+  margin: 1.6rem 0 .6rem;
+}
+h2.example-title { font-size: 1.35rem; border-bottom: 2px solid var(--accent); padding-bottom: .15rem; }
+
+/* page body */
+main { max-width: 72rem; margin: 0 auto; padding: 0 1.2rem 3rem; }
+.prose { max-width: 44rem; }
+.prose p { margin: 0 0 .8rem; }
+.prose ul { padding-left: 1.2rem; list-style: none; }
+.prose ul li { position: relative; margin: 0 0 .5rem; }
+.prose ul li::before { content: "✦"; color: var(--blood); position: absolute; left: -1.15rem; font-size: .8em; top: .2em; }
+.subtitle { font-style: italic; color: var(--muted); font-size: 1.1rem; margin: 0 0 1rem; }
+.subtitle p { margin: 0; }
+aside.sidebar {
+  background: var(--dark);
+  color: #f1ecef;
+  padding: .2rem 1.2rem 1rem;
+  margin: 1.6rem 0;
+  border-radius: 2px;
+}
+aside.sidebar h3 { background: none; text-align: center; font-size: 1.05rem; padding: .6rem 0 .2rem; margin: 0; }
+aside.sidebar a { color: #f0b9c9; }
+.breadcrumb { font-size: .9rem; color: var(--muted); margin: 1rem 0 .4rem; }
+.breadcrumb a { color: var(--muted); }
+
+/* zone and home headers: a photo under a dark gradient */
+.hero {
+  position: relative;
+  min-height: min(46vh, 30rem);
+  display: flex;
+  align-items: flex-end;
+  background: var(--dark) center / cover no-repeat;
+  color: var(--cream);
+  margin: 0 -1.2rem 0;
+}
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, rgba(24,20,26,.15) 0%, rgba(24,20,26,.35) 45%, rgba(24,20,26,.92) 100%);
+}
+.hero .hero-text { position: relative; padding: 2rem 1.2rem 1.4rem; max-width: 72rem; width: 100%; margin: 0 auto; }
+.hero h1 { font-size: clamp(2.8rem, 8vw, 5.4rem); color: var(--cream); text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+.hero .tagline { font-size: 1.2rem; max-width: 40rem; text-shadow: 0 1px 6px rgba(0,0,0,.7); margin: 0; }
+.hero-credit {
+  position: absolute; right: .6rem; bottom: .35rem;
+  font-size: .72rem; color: rgba(255,255,255,.75);
+}
+.hero-credit a { color: rgba(255,255,255,.85); }
+blockquote.fiction {
+  margin: 0 -1.2rem 2rem;
+  padding: 1.6rem 1.2rem 1.8rem;
+  background: var(--dark);
+  color: #f3eef1;
+  text-align: center;
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.55;
+  border-bottom: 4px solid var(--accent);
+}
+
+/* cards: zones on the home page, places on a zone page */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1.1rem; margin: 1rem 0 2rem; }
+.card {
+  display: flex; flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--zone, var(--accent));
+  text-decoration: none;
+  color: var(--ink);
+  min-height: 100%;
+}
+.card:hover { border-color: var(--zone, var(--accent)); color: var(--ink); box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.card img { width: 100%; height: 10rem; object-fit: cover; }
+.card .card-body { padding: .7rem .85rem .9rem; }
+.card-title { font-size: 1.35rem; text-transform: uppercase; display: block; margin-bottom: .25rem; }
+.card .card-sub { font-size: .92rem; color: var(--muted); font-style: italic; }
+.card .card-count { font-size: .85rem; color: var(--muted); margin-top: .35rem; }
+
+/* place pages: text and a side column with the photo and the map */
+.place { display: grid; grid-template-columns: minmax(0, 44rem) minmax(16rem, 24rem); gap: 2.2rem; align-items: start; }
+.place-side { position: sticky; top: 1rem; }
+@media (max-width: 62rem) {
+  .place { grid-template-columns: minmax(0, 1fr); }
+  .place-side { position: static; order: -1; }
+}
+figure.photo { margin: 0 0 1rem; }
+figure.photo figcaption { font-size: .78rem; color: var(--muted); margin-top: .3rem; line-height: 1.35; }
+.mini-map { height: 18rem; border: 1px solid var(--rule); }
+.zone-map { height: 26rem; border: 1px solid var(--rule); margin: 1rem 0; }
+.map-note { font-size: .8rem; color: var(--muted); margin: .3rem 0 0; }
+.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.4rem; border-top: 1px solid var(--rule); padding-top: .8rem; font-size: .95rem; }
+.examples-list { font-size: .95rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+
+/* the city map page */
+body.map-page main { max-width: none; padding: 0; }
+#city-map { height: calc(100vh - 3rem); min-height: 28rem; }
+.map-panel {
+  background: rgba(255,255,255,.95);
+  padding: .5rem .7rem;
+  border-radius: 4px;
+  box-shadow: 0 1px 6px rgba(0,0,0,.35);
+  font: .85rem/1.35 system-ui, sans-serif;
+  max-height: calc(100vh - 8rem);
+  overflow-y: auto;
+  min-width: 12rem;
+}
+.map-panel h4 { margin: .4rem 0 .25rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: #555; }
+.map-panel label { display: flex; align-items: center; gap: .4rem; cursor: pointer; white-space: nowrap; }
+.map-panel .swatch { width: .85rem; height: .85rem; border-radius: 50%; border: 1.5px solid #fff; box-shadow: 0 0 0 1px #888; }
+.map-panel .type-icon svg { width: 14px; height: 18px; vertical-align: middle; }
+.map-panel details summary { cursor: pointer; font-weight: bold; }
+.map-panel .note { color: #666; font-size: .75rem; margin: .5rem 0 0; max-width: 14rem; white-space: normal; }
+
+/* Leaflet popups and pins */
+.leaflet-popup-content { font: .92rem/1.4 var(--serif); margin: .7rem .9rem; }
+.leaflet-popup-content .pop-title { font: 900 1.05rem/1.1 var(--heading); text-transform: uppercase; }
+.leaflet-popup-content .pop-sub { color: #555; font-style: italic; }
+.leaflet-popup-content .pop-zone { font-size: .8rem; color: #666; }
+/* the dark style: OpenStreetMap's tiles inverted, hues turned back, colours toned down */
+.tiles-dark { filter: invert(1) hue-rotate(180deg) brightness(.92) contrast(.88) saturate(.45); }
+.pin { background: none; border: none; }
+.pin svg { display: block; filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.55)); }
+
+footer.bottom {
+  background: var(--dark);
+  color: #bdb3ba;
+  font-size: .85rem;
+  padding: 1.2rem;
+  text-align: center;
+}
+footer.bottom a { color: #e5dbe2; }
+body.map-page footer.bottom { display: none; }
+
+/* credits */
+.credits li { margin-bottom: .55rem; }
+figure.photo.wide { max-width: 44rem; margin: 1.6rem 0; }

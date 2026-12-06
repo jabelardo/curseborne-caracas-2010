@@ -206,6 +206,34 @@
   - «Créditos de las imágenes» (`book/chapters/99-creditos.typ`), at the end, listing every photo used, in page
     order, with title, author, licence and links, «modificada (filtro pictórico)» and, for CC BY-SA, «publicada bajo
     la misma licencia»; plus a line for the kit. The book now has 132 pages.
+- Website, built locally and not published (2026-12-06, `tools/website.py`, `site/`):
+  - the template marks fiction, places, «Ejemplo:» sites, sidebars and field bars in Typst's HTML export (the PDF is
+    unchanged, checked page by page);
+  - the export is cut into a home page, 8 zone pages, 81 place pages, a city map and a credits page (92 pages,
+    193 pins, the 34 photos the book uses);
+  - maps with Leaflet 1.9.4 and keyless tiles (OpenStreetMap, the same under a dark filter, OpenTopoMap); CARTO's
+    tiles were dropped because they now ask for an API key; pins in each zone's colour with a glyph per type;
+  - «ver «X»» becomes a link; broken links and unknown names are reported.
+- Character names checked against `notes/research/names.md` (Jose, 2026-12-06): 21 of the 84 invented
+  characters with a name that no other project uses were renamed, so that the cast is a fair sample of the names
+  research (more muy comunes and comunes, rare names kept where the character's age, region or origin calls for
+  them) and no name repeats canon, a player character, another character of the book or a real person in it:
+  - El Litoral: el Catire Arismendi → Zambrano; el viejo Teófilo Brito → Ramón; Eleuterio Ponte → Cedeño;
+  - El Centro: the watchmaker's alias «Ramiro» → «Julio» (canon has a Ramiro);
+  - El Oeste: licenciada Nubia Sarmiento → Milagros Díaz; oficial Rafaela Ibarra → Johana Ramírez; la señora Carmen
+    of the Catia market → la señora Ramona (canon has a Doña Carmen); doctora Ivonne Lamas → Luisa Torres; Yamileth
+    Briceño → Yamileth González;
+  - El Sur: profesora Ruth Albornoz → Nancy Albornoz; licenciado Abdón Peraza → César Peraza; coronel Heriberto
+    Lander → Héctor Lander; ingeniero Teodardo Rivas → Édgar Álvarez;
+  - El Este: Ezequiel Montenegro → Daniel Molina; señora Amparo Lindarte → Amparo Núñez (Amparo stays: she gives
+    asylum);
+  - Los Cerros: profesora Celeste Monasterios → Xiomara Silva; Ciro Paredes → Franklin Paredes;
+  - El Ávila: Ermelindo Salas → Víctor Moreno; sargento Nubia Carreño → Yelitza Salazar; Jhonatan Mendible → Darwin
+    Mendible (canon has a Jhonatan);
+  - La periferia: Isaías Carrasquel → Orlando Carrasquel.
+  - Kept: canon characters and Jose's names, the names Jose chose while drafting, and the rare names a background
+    explains (old Malditos, rural elders, immigrant families, a priest). El Oeste's 23 de Enero band is 248 pt
+    instead of 272 so that the chapter still ends on a full page.
 
 ### Written by Claude (drafts, not approved)
 
@@ -217,9 +245,9 @@
   - Invented characters:
     - Argenis «el Gocho» Sanabria (Liga de la Encrucijada Oculta), a por puesto driver who made a pact in 2006;
     - the engineer Dilia Carreño (Custodios), at Tacoa;
-    - el Catire Arismendi (La Red), the airport taxi dispatcher;
-    - the Brito family of Punta de Mulatos (Progenie de Vodník), doña Nieves and el viejo Teófilo;
-    - Eleuterio Ponte (Sombras), who plays the cuatro in La Guaira;
+    - el Catire Zambrano (La Red), the airport taxi dispatcher;
+    - the Brito family of Punta de Mulatos (Progenie de Vodník), doña Nieves and el viejo Ramón;
+    - Eleuterio Cedeño (Sombras), who plays the cuatro in La Guaira;
     - doña Altagracia Mendoza (Guardianes), a Muerta of the 1999 floods who runs a Macuto soup kitchen through her
       host, her neighbour Yolanda.
   - Invented groups and situations:
@@ -248,7 +276,7 @@
     rubble of 1812; «el que tiene el sello manda» (the Herederos' paper power, shaken by the 2010 decrees).
   - Invented characters:
     - doña Clementina Mijares (Nefilim), keeper of the truce, who runs a photocopy and stamp stall near Gradillas;
-    - «Ramiro», the Sin Rostro's watchmaker at La Francia, never the same man twice;
+    - «Julio», the Sin Rostro's watchmaker at La Francia, never the same man twice;
     - a Vorare selling protection in El Silencio's Bloque 1;
     - an Iscariote elder who claims he was at San Francisco in 1813;
     - Pacheco, the poncho-wearing flower seller of La Pastora's saying, made an ageless being.
@@ -289,12 +317,12 @@
     Ganchos and «Ejemplo:» sites. Amenazas Comunes are taken from the Core's adversaries and place-type lists.
   - Invented characters:
     - el Cirineo (Zeds), a candle seller who walks the west's ghosts up the Calvario steps to their end;
-    - the licenciada Nubia Sarmiento (Ascetas), a heritage officer at the Instituto del Patrimonio Cultural who drinks
+    - the licenciada Milagros Díaz (Ascetas), a heritage officer at the Instituto del Patrimonio Cultural who drinks
       the memories of the old people she interviews (she recurs in El Paraíso and Antímano);
     - la señora Petra (Guardianes), a Muerta of the Caracazo who leads the dead of the 23 de Enero bloques;
     - el Profesor (Iscariotes), a 1960s guerrilla who taught history in the parish for thirty years;
-    - the officer Rafaela Ibarra (Ángeles del Campo de Batalla), in the PNB's first promotion in Catia;
-    - la señora Carmen, a mortal bruja in the Catia market's herb aisle;
+    - the officer Johana Ramírez (Ángeles del Campo de Batalla), in the PNB's first promotion in Catia;
+    - la señora Ramona, a mortal bruja in the Catia market's herb aisle;
     - Anselmo (Quimeras), a patient of the psychiatric hospital since 1952;
     - the doctor Ulises Montes de Oca (Corazones Negros), who feeds on the patients' crises;
     - la señora Herminia (Guardianes de la Vid Rota), who keeps the El Junquito mountain and its fog;
@@ -302,11 +330,11 @@
     - la señora Amelia (Sombras), dead in 1961, in the invented quinta Mi Retiro of El Paraíso;
     - el Señor (Sin Rostro), the pran of La Planta, never seen twice with the same face;
     - la señora Rosalba Uzcátegui (Munificentes), who gives La Vega everything and collects in favours;
-    - the doctor Ivonne Lamas (Gaki), head of the Gaki in the closed floors of El Algodonal;
+    - the doctor Luisa Torres (Gaki), head of the Gaki in the closed floors of El Algodonal;
     - a Poltergeist living in the Christ of Antímano's plaza;
     - the architect Benigno Salas (Hydes), of the Banco Obrero's experimental design unit, still living in Caricuao's
       1962 experimental block;
-    - Yamileth Briceño (Esfinge), the big-cat keeper of the Caricuao zoo.
+    - Yamileth González (Esfinge), the big-cat keeper of the Caricuao zoo.
   - Invented groups and situations:
     - the half-made door between the columns of the Arco de Santa Inés (a liminality);
     - the Ángeles meeting in the Cuartel de la Montaña since the Academia Militar; the New Year salvos as a ward;
@@ -350,23 +378,23 @@
   - New canon: «la autonomía», the Malditos' pact that makes the UCV campus neutral ground; the Castillo Monte Líbano's
     round table as a place for truces.
   - Invented characters:
-    - the profesora Ruth Albornoz, «Palma» (Custodios), keeper of the Jardín Botánico's palmetum;
+    - the profesora Nancy Albornoz, «Palma» (Custodios), keeper of the Jardín Botánico's palmetum;
     - the doctora Mireya Salcedo (Hydes), who studies the curse as a tropical disease at the Instituto de Medicina
       Tropical;
     - «la Monja», a Poltergeist who feeds the students' ghost story in Comunicación Social's darkroom;
     - the Sin Rostro car thieves of «el triángulo» and their «tío», who runs a body shop by the Valle–Coche highway;
     - a Furia of Colinas de Bello Monte who broke the Castillo's eagle of Peace (in a hook);
-    - the licenciado Abdón Peraza (Zeds), who waits for the newly risen dead in the morgue's corridor;
+    - the licenciado César Peraza (Zeds), who waits for the newly risen dead in the morgue's corridor;
     - the señora Gloria Benavides (Esfinge), who sits with the families outside the morgue and guards the souls;
     - Rufino Quintero (Nefilim), who sells tickets for the 11:40 bus at La Bandera;
     - la Negra Yolimar (Camada de Lyka), who runs a boxing gym in Cerro Grande;
     - la Comadrona (Quimeras), who heals and delivers babies in El Valle's unfinished maternity hospital;
-    - the coronel Heriberto Lander (Ángeles del Campo de Batalla, son of Miguel), who recruits at the Academia
+    - the coronel Héctor Lander (Ángeles del Campo de Batalla, son of Miguel), who recruits at the Academia
       Militar;
     - don Arsenio Sifontes (Munificentes), the tipster of La Rinconada who «cobra en suerte»;
     - the señora Aracelis Mora (Ocho Manos) and the coffee women of the Coche market;
     - doña Eloísa Requena (Guardianes de la Vid Rota), who keeps the water hyacinth of La Mariposa;
-    - the ingeniero Teodardo Rivas (Vorare), who decides the water-rationing turns at Las Mayas.
+    - the ingeniero Édgar Álvarez (Vorare), who decides the water-rationing turns at Las Mayas.
   - Invented groups and situations:
     - the hunt in Tierra de Nadie on the night of the 22 October concert; Villanueva's unbuilt building that is there
       some nights (a liminality) and its plans stolen in the Rectorado fire; the Comadrona on the hospital's cameras;
@@ -418,10 +446,10 @@
     - Pantaleón Sotillo, «el Gato» (Esfinge), who plays chess and asks riddles in the plaza Brión;
     - the licenciada Marisela Bracho (Ascetas), a bank-superintendency inspector who pays her tithe of secrets to don
       Severo;
-    - Ezequiel Montenegro (Liga), a currency broker whose Forastero sets the permuta rate;
+    - Daniel Molina (Liga), a currency broker whose Forastero sets the permuta rate;
     - don Ceferino Ortega (Guardianes de la Vid Rota), one of the palmeros of Chacao;
     - la Flaca and her Corazones Negros, the Báthory's rejects who hunt in the Sambil;
-    - the señora Amparo Lindarte (Nefilim), who gives asylum in a La Castellana quinta;
+    - the señora Amparo Núñez (Nefilim), who gives asylum in a La Castellana quinta;
     - the señor Teófilo Antequera (Ocho Manos), a conserje since 1981 whose web is every conserje of Los Palos Grandes;
     - padre Baltasar Itriago (Iscariotes), a priest of a nearby barrio who wants the golf course for the homeless;
     - Coromoto Rangel (Progenie de Vodník), who lost the Parque del Este lagoon when the Santa María replica was
@@ -487,7 +515,7 @@
   - New canon: the three rules of the hills; the dog Amigo that killed Tamanaco still barking on the hotel's hill;
     the cacique Baruta's red feather headdress, buried with no one and held by someone unknown.
   - Invented characters:
-    - the profesora Celeste Monasterios (Hydes), whose modelling academy gives its girls a second face;
+    - the profesora Xiomara Silva (Hydes), whose modelling academy gives its girls a second face;
     - Néstor Guanipa, «el Llavero» (La Red), boss of the Las Mercedes parking attendants and their key board;
     - doña Leonor Brandt (Herederos), who owns the Tamanaco's hill;
     - Faustino Loyo (Sombras), at the Valle Arriba golf club;
@@ -497,7 +525,7 @@
       stole the Virgin's rosaries;
     - Dayana Ropero (Progenie de Vodník), who keeps the Laguna Negra and sells information;
     - the cabo Ferney Ospina (Ángeles del Campo de Batalla, son of Miguel), a Colombian who served at the border;
-    - Ciro Paredes (Iscariotes), a gate guard in Prados del Este;
+    - Franklin Paredes (Iscariotes), a gate guard in Prados del Este;
     - don Evaristo Sanoja (Munificentes), who wants La Trinidad's new tobacco;
     - Andreína Escobar and her Camada de Lyka at the Simón Bolívar, and the profesor Augusto Berti (Quimeras);
     - doña Felipa Sosa (Liga de la Encrucijada Oculta), who sells sweets and keeps El Hatillo's plague pact with a
@@ -509,7 +537,7 @@
       (Mavens), who makes mourners confess at wakes;
     - Venancio Camejo (Custodios), at the El Encantado ruins.
   - Invented situations (the Ganchos):
-    - a casino behind a bingo's false wall; a Monasterios girl whose second face stays by day, and the Hermanas de la
+    - a casino behind a bingo's false wall; a girl of the profesora Silva's whose second face stays by day, and the Hermanas de la
       Cruz; someone buying the Llavero's routes for kidnappers;
     - Amigo barking in the Tamanaco's new wing; a club member digging at the fourteenth hole for the Marque aquí
       treasure; night meetings at the US embassy's lookout after the ambassador left;
@@ -519,7 +547,7 @@
       pays with old coins;
     - water rising from the ground at Santa Cruz del Este; picks heard inside the hill and a lost boy (the mine is
       invented); a man who followed the cabo Ospina across the border;
-    - a death behind a locked door the night Ciro opened the gate; new tobacco in the La Trinidad sheds; a car that
+    - a death behind a locked door the night Franklin opened the gate; new tobacco in the La Trinidad sheds; a car that
       enters the La Trinidad tunnel and doesn't come out;
     - the Lyka feeding students after the dining halls closed; a signal from nowhere in Berti's lab; the students'
       December march against the university law;
@@ -570,12 +598,12 @@
     - the engineer Abdón Rondón (Custodios), at the Los Venados superintendency since 1975, who thinks the mountain
       needs fire;
     - Rigoberto Yánez (Ocho Manos), in the teleférico's machine room at Maripérez;
-    - Ermelindo Salas (Guardianes), the Muerto night watchman of the Hotel Humboldt since 1979, keeper of the summit
+    - Víctor Moreno (Guardianes), the Muerto night watchman of the Hotel Humboldt since 1979, keeper of the summit
       truce;
     - doña Candelaria Abreu (Quimeras), a flower grower of San José de Galipán who hides the city's Quimeras («sus
       sobrinos»);
-    - the sargento Nubia Carreño (Ángeles del Campo de Batalla, devoted to Uriel), who keeps watch on the Silla;
-    - Jhonatan Mendible (Rapaces), grandson of El Este's Fermín Mendible, a mechanic on the firefighting
+    - the sargento Yelitza Salazar (Ángeles del Campo de Batalla, devoted to Uriel), who keeps watch on the Silla;
+    - Darwin Mendible (Rapaces), grandson of El Este's Fermín Mendible, a mechanic on the firefighting
       helicopters;
     - a child Poltergeist of the 1930s children's home at Los Venados; a Munificente of the eastern casinos; the
       count Mesteatti's jilted bride.
@@ -627,7 +655,7 @@
   - Invented characters:
     - Visitación Graterol (Poltergeists), a tisis patient of 1947 who lives in the never-opened floors of the
       Hospital Victorino Santaella, and the night watchman she has kept for eleven years;
-    - Isaías Carrasquel (Iscariotes), a camioneta owner who was at the Guarenas terminal on 27 February 1989;
+    - Orlando Carrasquel (Iscariotes), a camioneta owner who was at the Guarenas terminal on 27 February 1989;
     - the señora Zulay (Liberados), who left a bank job in 2001 to live by La Bonanza and reads Caracas's garbage;
     - a Lyka pack of colonists' descendants in the forest above the Colonia Tovar, led by die Alte (told as what the
       Malditos of Caracas say); a Vorare of Caracas; an unnamed Furia of 1989.
@@ -700,3 +728,12 @@
   Wikimedia Commons…») and the wording of each credit line («Pág. N: «título», de autor, licencia, vía Wikimedia
   Commons; modificada (filtro pictórico) y publicada bajo la misma licencia.») and of the kit art line («Las
   ilustraciones de _Curseborne_ son de Onyx Path Publishing… y se usan bajo la licencia de ese programa.»).
+- **Website strings**: the tagline «Caracas y el Litoral en 2010: un escenario para Curseborne.», the home
+  introduction («Ocho zonas, de la plaza Bolívar a los pueblos de la costa…»), «Ver todos los lugares en el mapa»,
+  «Las zonas», «Lugares», «N lugares», «Inicio», «Ejemplos:», «Mapa de toda la ciudad», the note «El mapa es de
+  hoy: algunas calles y nombres cambiaron después de 2010.», the footer («Caracas 2010 es una obra de aficionado, no
+  oficial, para Curseborne, de Onyx Path Publishing.»), the map controls («Oscuro», «Claro», «Relieve», «Filtros»,
+  «Zonas», «Tipos de lugar», «Ejemplos», «Sitios de «Ejemplo:» (de cerca)», «Ejemplo en») and the pin types
+  («Pueblo o barrio», «Iglesia o santuario», «Edificio», «Peligro», «Archivo o institución», «Lo oculto»,
+  «Anomalía», «Puerto», «Aeropuerto», «Otro lugar»), the short photo credit («Foto: título, de autor, licencia,
+  vía Wikimedia Commons; modificada…») and the credits page's map and font paragraphs.
