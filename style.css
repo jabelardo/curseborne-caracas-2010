@@ -1,6 +1,6 @@
 /* Caracas 2010 website. Colours from the book: paper, the dark bars and sidebars, the «Blood» swatch and the
-   chapter themes (purple, teal, blue); headings in Londrina Solid Black (the book's Dead Font Walking is the kit's,
-   for the PDF only). */
+   chapter themes (purple, teal, blue); headings in Londrina Solid Black, as in the book (the kit's Dead Font Walking
+   has no Spanish letters). */
 
 @font-face {
   font-family: "Londrina Solid";
@@ -63,7 +63,7 @@ img { max-width: 100%; display: block; }
 .top nav a:hover, .top nav a[aria-current] { color: #fff; text-decoration: underline; }
 
 /* headings */
-h1, h2, h3, .card-title {
+h1, h2, h3, .prose h4, .card-title {
   font-family: var(--heading);
   font-weight: 900;
   line-height: 1.05;
@@ -72,6 +72,7 @@ h1, h2, h3, .card-title {
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 0 0 .3rem; text-transform: uppercase; }
 h2 { font-size: 1.7rem; margin: 2rem 0 .6rem; text-transform: uppercase; }
 h3 { font-size: 1.35rem; margin: 1.6rem 0 .5rem; text-transform: uppercase; }
+.prose h4 { font-size: 1.1rem; margin: 1.3rem 0 .4rem; text-transform: uppercase; }
 h2.bar, aside.sidebar h3 {
   font-family: var(--serif);
   font-weight: bold;
@@ -102,6 +103,22 @@ aside.sidebar {
 }
 aside.sidebar h3 { background: none; text-align: center; font-size: 1.05rem; padding: .6rem 0 .2rem; margin: 0; }
 aside.sidebar a { color: #f0b9c9; }
+.ficha {
+  background: #eee9e4;
+  border-left: 4px solid var(--accent);
+  padding: .55rem .9rem .6rem;
+  margin: .8rem 0 1.4rem;
+  font-size: .95rem;
+  line-height: 1.45;
+}
+.ficha p { margin: 0 0 .25rem; padding-left: 1rem; text-indent: -1rem; }
+.roll { width: 100%; border-collapse: collapse; margin: 1rem 0 1.2rem; font-size: .95rem; }
+.roll caption { caption-side: top; text-align: left; background: #18141a; color: #fff; font-weight: bold;
+  text-transform: uppercase; letter-spacing: .03em; padding: .3rem .6rem; }
+.roll th { width: 2.2rem; text-align: right; vertical-align: top; color: #7e0f20; padding: .35rem .6rem .35rem .3rem; }
+.roll td { padding: .35rem .6rem .35rem 0; vertical-align: top; }
+.roll tr:nth-child(even) { background: #eee9e4; }
+.calendar th { width: 7.5rem; text-align: left; }
 .breadcrumb { font-size: .9rem; color: var(--muted); margin: 1rem 0 .4rem; }
 .breadcrumb a { color: var(--muted); }
 
