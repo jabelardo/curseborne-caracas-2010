@@ -47,7 +47,8 @@ Built from the three sources (field names in Spanish in the book):
 ## 5. Book outline (first idea)
 
 1. **Introducción**: what the book is, how to use it as a toolbox, the tone (nuevo gótico latinoamericano with hope),
-   the timeline rules.
+   the timeline rules. Drafted 2026-12-06 (`11-introduccion.typ`), for Jose's review, with how to read a place, what
+   is real and what is invented, «Con cuidado» and the «Fuentes de inspiración».
 2. **Caracas, 2010**: the valley and the coast, a short history, the year 2010 (blackouts and water rationing,
    CADIVI and the parallel dollar, the Bicentenario, insecurity and emigration), getting around (Metro, por puesto,
    camionetas, motorizados), how caraqueños talk. Drafted 2026-12-06 (`10-caracas-2010.typ`), for Jose's review,
@@ -156,8 +157,9 @@ Centro drafted** (14 places, `02-centro.typ`), **El Oeste drafted** (12 places, 
 placed only in the kit guide's layouts; the credits are an appendix at the end), the character names were checked against the
 names research, and the website is live. **Jose: the zones are good to move on for now** (2026-12-06); their text
 stays a draft he may come back to. **La Caracas de los Malditos drafted** (chapter 3, `09-malditos.typ`, 8 pages
-before the Recorrido), for Jose's review, and **Caracas, 2010** (chapter 2, `10-caracas-2010.typ`, 6 pages
-before it). Next: the other chapters of §5.
+before the Recorrido), for Jose's review, **Caracas, 2010** (chapter 2, `10-caracas-2010.typ`, 6 pages
+before it) and the **Introducción** (chapter 1, `11-introduccion.typ`, 6 pages first in the book). Next: the other
+chapters of §5 (Personas y amenazas, Historias).
 
 ## 9. Decisions
 

@@ -66,7 +66,7 @@ gótico profundamente realista, un reverso del realismo mágico».
   Tunda; the chupacabras is weak for Venezuela; «13» is not unlucky in Venezuela.
 - Vargas 1999 has no documented ghost lore: whatever we write there is our invention about real victims (care).
 
-## 4. Draft «Fuentes de inspiración» (Spanish, by Claude; not placed yet)
+## 4. Draft «Fuentes de inspiración» (Spanish, by Claude; placed in the Introducción, 2026-12-06)
 
 For the Introducción. Authors and filmmakers are named as the makers of their works (a bibliography, not a portrayal):
 Jose confirmed (2026-12-06, plan decision 15) that the list names them, living or dead, as the Core's list of media

@@ -163,7 +163,9 @@
     set text(fill: white)
     set par(first-line-indent: 0pt)
     if title != none {
-      align(center, text(font: body-font, weight: "bold", size: 14pt, hyphenate: false, upper(title)))
+      // a title that wraps stays centred, not justified
+      align(center, par(justify: false, text(font: body-font, weight: "bold", size: 14pt, hyphenate: false,
+        upper(title))))
       v(2pt)
     }
     body
@@ -414,7 +416,7 @@
     let pages = uses.filter(x => x.value == id).map(x => str(x.location().page())).dedup()
     rows.push((pages, e))
   }
-  set par(first-line-indent: 0pt, justify: false, hanging-indent: 9pt)
+  set par(first-line-indent: 0pt, justify: false, hanging-indent: 9pt, spacing: 3pt)
   set text(size: 8.5pt)
   for (pages, e) in rows {
     let title = e.file.replace(regex("^File:"), "").replace(regex("\.[A-Za-z]+$"), "")

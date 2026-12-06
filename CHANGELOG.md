@@ -311,6 +311,22 @@
   Families' paragraphs and in their zone entries (El Cementerio General del Sur, El Volcán y los caseríos). Canon names
   neither Family: Apolonia's follows her werewolf stat block in «El lobo al que alimentas»; doña Chela's is a choice
   (see «Written by Claude»). Only the four pages with those sentences changed.
+- Introducción (2026-12-06, `book/chapters/11-introduccion.typ`): chapter one, first in the book, as in the plan's
+  outline: what the book is and what is in it, «Una caja de herramientas» (with the sidebar «Cuatro maneras de
+  empezar»), how to read a place, the tone (the style guide's rules, told to the reader), the year 2010, what is real
+  and what is invented, «Con cuidado» (real tragedies, the barrios, the X card) and the «Fuentes de inspiración»
+  drafted in the style guide. Six pages: the opener, the fiction page and four pages of text. Everything after it
+  moves by six pages, so the `#art-side` panels keep their sides; the regression check found only the credits page
+  changed. Three «LR pág.», each for something to look up: the adversaries' rules, «Preparar el Escenario» for
+  Complicaciones and Mejoras, and the X card in «Contenido».
+  - Image bank: «avila-incendio-ojos-2010» (Cabruta08, CC BY 2.0, taken on 21 March 2010, during the Ávila fires) is
+    the opener, with a darkened copy, cropped so the church cross below the fire stays clear of the title band;
+    «centro-luna» (Luis Jaimes, CC BY-SA 3.0, 2013) is half-page art over «El tono».
+  - Template: a sidebar title that wraps stays centred (it was justified, with wide gaps); the image credits are
+    3 pt apart instead of 4.9 pt, so the list still fits on one page with the two new photos. The book has 152 pages.
+  - **To check before print:** the inspiration list's open dates (Franco's first edition 2001 or 2002, Nazoa 1966 or
+    1967, *Cometierra* and *Pelea de gallos*, the precursors' years in `notes/research/gothic-latam.md`); «ninguna
+    víctima real tiene nombre en estas páginas» must stay true as the book grows.
 
 ### Written by Claude (drafts, not approved)
 
@@ -843,3 +859,11 @@
   Core's werewolves, as her stat block in «El lobo al que alimentas» is a werewolf's.
 - **Appendix and chapter labels**: «Apéndice: Créditos de las imágenes», the running foot «Apéndice», and the website's
   «Capítulos».
+- **Introducción** (`book/chapters/11-introduccion.typ`), all of its Spanish text, for Jose's review:
+  - the opener's «Capítulo uno» and fiction, a message from someone in Caracas to their daughter abroad on a night
+    when the Ávila burns («Le prendí una vela a José Gregorio y otra por si acaso»);
+  - the text and the sidebar «Cuatro maneras de empezar»;
+  - «El tono» puts the style guide's rules (`notes/style-guide.md` §2) in the reader's words; the «Fuentes de
+    inspiración» are the style guide's draft (§4), with a new opening paragraph;
+  - small inventions: «Caracas recibe a cualquiera; lo difícil es quedarse»; «Si alguno se parece a alguien, es porque
+    Caracas está llena de gente así».

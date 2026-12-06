@@ -809,7 +809,8 @@
   licence_url: https://creativecommons.org/licenses/by-sa/3.0
   date: '2013-10-19'
   subject: A full moon rising behind dark tower blocks and a radio mast, mist drifting over the night city
-  note: 2013; exact place not given (a Caracas skyline); very dark, good filler
+  note: '2013; exact place not given (a Caracas skyline); very dark, good filler. Half-page art in the «Introducción»
+    (2026-12-06), over «El tono».'
 
 - id: centro-guaire-autopista
   for: mood:centro
@@ -3422,8 +3423,8 @@
 
 # Photos: El Ávila (search group C, renamed id)
 - id: avila-incendio-ojos-2010
-  for: mood:avila
-  role: mood
+  for: chapter:introduccion
+  role: opener
   source: commons
   file: File:Ojos de Fuego en El Avila (4515882737).jpg
   page: https://commons.wikimedia.org/wiki/File:Ojos_de_Fuego_en_El_Avila_(4515882737).jpg
@@ -3435,4 +3436,6 @@
   licence_url: https://creativecommons.org/licenses/by/2.0
   date: '2010-03-21'
   subject: Lines of fire crawling down the Ávila at night during the March 2010 fires, a cross in silhouette
-  note: Taken 2010-03-21 (the drought fires). Also usable as a chapter opener.
+  note: 'Taken 2010-03-21 (the drought fires). The opener of the «Introducción» (2026-12-06): crop kept left of centre
+    (focus 0.26) so the church cross stays clear of the title band.'
+  opener: true
