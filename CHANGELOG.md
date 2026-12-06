@@ -266,6 +266,10 @@
   and the text; its sections and sidebars are «ver» targets. The chapters come first in the top bar, and the home
   page shows them as cards («Capítulos») before the zones. 93 pages, 35 photos. Not republished yet.
 
+- El Oeste and El Sur: «las Furias», «una Furia», as in the Core (Jose); they read «los Furias», «un Furia» in six
+  places (Catia, El Pérez Carreño, El Paraíso, El Cementerio General del Sur), and one pronoun followed
+  («detenerlas»).
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
