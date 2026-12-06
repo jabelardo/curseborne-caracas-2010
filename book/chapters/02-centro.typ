@@ -63,7 +63,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   hope: ([La plaza de todos], [Todo caraqueño ha pasado por aquí: a hacer una diligencia, a esperar a alguien bajo la estatua, a pasear a los niños un domingo. Gente que no se habla en ningún otro sitio se sienta en el mismo banco. Mientras la plaza siga abierta, la ciudad tiene un lugar donde encontrarse.]),
   wound: ([El cadalso], [La plaza nació como mercado y como patíbulo: aquí se descuartizó, se ahorcó y se exhibieron cabezas. Hoy se juntan en ella las marchas y las contramarchas, y cada bando grita que la plaza es suya. La ciudad no ha dejado de usarla para decirle a alguien que no es bienvenido.]),
   accursed: [
-    La plaza es el corazón de la tregua (ver «Los Malditos del Centro»), y la tregua tiene guardiana: doña Eloína Mijares, una Nefilim de edad imposible de calcular que atiende un puesto de fotocopias y timbres fiscales a media cuadra de Gradillas. Ella anota en un libro de actas cada encuentro que se celebra en la plaza, cada trato que se cierra a la sombra de la estatua y cada vez que alguien estuvo a punto de romper la paz. Se sabe de memoria las genealogías de medio centro, y su libro es la única prueba de lo que se acordó aquí: más de un Maldito ha intentado robárselo.
+    La plaza es el corazón de la tregua (ver «Los Malditos del Centro»), y la tregua tiene guardiana: doña Clementina Mijares, una Nefilim de edad imposible de calcular que atiende un puesto de fotocopias y timbres fiscales a media cuadra de Gradillas. Ella anota en un libro de actas cada encuentro que se celebra en la plaza, cada trato que se cierra a la sombra de la estatua y cada vez que alguien estuvo a punto de romper la paz. Se sabe de memoria las genealogías de medio centro, y su libro es la única prueba de lo que se acordó aquí: más de un Maldito ha intentado robárselo.
 
     Los Herederos tienen despacho frente a la plaza desde que hubo cabildo, y es aquí donde negocian con las demás Familias. En 2010 están nerviosos: la Gobernación ya no es de quien era, los edificios de las esquinas cambian de dueño por decreto y la plaza se llena de cámaras y de escoltas que ellos no controlan.
 
@@ -80,7 +80,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
     [Los gestores y fotocopiadoras de las esquinas consiguen cualquier sello, cualquier copia certificada y cualquier cita en un ministerio, por un precio.],
   ),
   hooks: (
-    [Una madrugada de febrero amanece un Hambriento destruido en un banco frente a la Catedral, con las manos llenas de oro. Doña Eloína quiere al culpable antes de que las Familias se cobren por su cuenta; los Herederos prefieren que el culpable sea alguien que les estorba, y ya tienen un candidato.],
+    [Una madrugada de febrero amanece un Hambriento destruido en un banco frente a la Catedral, con las manos llenas de oro. Doña Clementina quiere al culpable antes de que las Familias se cobren por su cuenta; los Herederos prefieren que el culpable sea alguien que les estorba, y ya tienen un candidato.],
     [Los Poltergeists quieren que la leyenda del enano vuelva a correr por toda Caracas y han empezado a provocar apariciones alrededor de la Catedral. Los Herederos, que cierran sus negocios en la plaza de noche, quieren el miedo lejos de su puerta, y los Poltergeists empiezan a sospechar que lo que vive en la torre está respondiendo.],
     [Para el 19 de abril, la seguridad presidencial va a tomar el casco histórico: perros, revisiones, francotiradores en las azoteas. Todo lo que alguien guarde en los sótanos y trastiendas alrededor de la plaza tiene que salir antes, o quedarse muy quieto.],
   ),
@@ -156,7 +156,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   accursed: [
     Los Archivistas consideran el palacio su casa. Saben que conocer es sacrificar, y aquí deciden qué se recuerda y qué se pierde: hay cajas que no aparecen en ningún catálogo, legajos que solo ellos han leído y páginas que arrancaron para que nadie más las lea. A los académicos no les hacen daño; los necesitan, porque cada uno de ellos es una biblioteca que todavía camina.
 
-    Los Nefilim también vienen, por los libros parroquiales y las genealogías: doña Eloína Mijares, la guardiana de la tregua de la plaza, se pasa aquí las mañanas de los martes. Y desde febrero, cuando empezaron las expropiaciones, los Herederos mandan a sus abogados a buscar títulos de propiedad coloniales. En el año del «¡Exprópiese!», un papel de 1750 que diga de quién era una manzana del centro puede valer más que el oro.
+    Los Nefilim también vienen, por los libros parroquiales y las genealogías: doña Clementina Mijares, la guardiana de la tregua de la plaza, se pasa aquí las mañanas de los martes. Y desde febrero, cuando empezaron las expropiaciones, los Herederos mandan a sus abogados a buscar títulos de propiedad coloniales. En el año del «¡Exprópiese!», un papel de 1750 que diga de quién era una manzana del centro puede valer más que el oro.
   ],
   threats: ([Expulsionistas], [Hechicero Tirano], [Espectros], [Delincuentes de Cuello Blanco], [Drones]),
   curses: [Nunca devuelvas un libro con una página doblada: el que lo leyó antes que tú viene a desdoblarla. Dale los buenos días a la ceiba de San Francisco al pasar; es más vieja que la república y se acuerda de quién la saluda. No leas en voz alta un nombre del libro de entierros de San Francisco después de las seis de la tarde.],
@@ -170,7 +170,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   ),
   hooks: (
     [Un título de tierras de 1750 demuestra que media manzana frente a la plaza nunca fue de quien dice serlo. Los Herederos lo quieren para negociar con el gobierno; los Archivistas lo quieren quemar, porque saben qué más dice ese papel, y de quién.],
-    [Doña Eloína busca en los libros parroquiales el acta de bautizo de un Maldito que dice pertenecer a una familia mantuana que ella no tiene registrada. Los Archivistas ya arrancaron la página y piden por ella un recuerdo que nadie quiere dar.],
+    [Doña Clementina busca en los libros parroquiales el acta de bautizo de un Maldito que dice pertenecer a una familia mantuana que ella no tiene registrada. Los Archivistas ya arrancaron la página y piden por ella un recuerdo que nadie quiere dar.],
     [Dos semanas después de la exhumación del Libertador, la Academia Nacional de la Historia dice públicamente que no hacía falta. Durante unos días el palacio se llena de periodistas, de visitas incómodas y de gente que anota quién entra y quién sale. Lo que tenga que salir del archivo sin que nadie lo vea tiene que esperar a que pase la tormenta, o arriesgarse ya.],
   ),
   examples: (

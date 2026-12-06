@@ -73,6 +73,8 @@
   Litoral (58 pages).
   - Names changed while drafting to avoid canon: the Nefilim ticket seller is Rufino Quintero (the Personajes book has
     Eleazar Guaita), and the Coche tipster is don Arsenio Sifontes (Pacheco and Ramiro are taken).
+- El Centro: the Nefilim keeper of the plaza Bolívar truce is now «doña Clementina Mijares», not «doña Eloína
+  Mijares»: the Personajes book already has Misia Eloína, the Sombras elder of the La Florida wakes.
 
 ### Written by Claude (drafts, not approved)
 
@@ -114,7 +116,7 @@
   - New canon: the truce of the plaza Bolívar («en la plaza no se caza»), which the Nefilim say was agreed in the
     rubble of 1812; «el que tiene el sello manda» (the Herederos' paper power, shaken by the 2010 decrees).
   - Invented characters:
-    - doña Eloína Mijares (Nefilim), keeper of the truce, who runs a photocopy and stamp stall near Gradillas;
+    - doña Clementina Mijares (Nefilim), keeper of the truce, who runs a photocopy and stamp stall near Gradillas;
     - «Ramiro», the Sin Rostro's watchmaker at La Francia, never the same man twice;
     - a Vorare selling protection in El Silencio's Bloque 1;
     - an Iscariote elder who claims he was at San Francisco in 1813;
