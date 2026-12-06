@@ -306,6 +306,11 @@
     Teques metro from Las Adjuntas; taxis without meters; the BlackBerry pin, CANTV's ABA, cybercafés, Messenger and
     a growing Twitter; notes from 2 to 100 Bs.F and people still counting in old bolívares; the guacamayas at dusk;
     the Leones del Caracas at the Estadio Universitario; the words of the glossary.
+- Families, not Lineages (Jose, 2026-12-06): chapter three's list of elders gave doña Chela as «Muerta» and the abuela
+  Apolonia as «Primordial». Doña Chela is now a Sombra and Apolonia belongs to the Camada de Lyka, in the list, in the
+  Families' paragraphs and in their zone entries (El Cementerio General del Sur, El Volcán y los caseríos). Canon names
+  neither Family: Apolonia's follows her werewolf stat block in «El lobo al que alimentas»; doña Chela's is a choice
+  (see «Written by Claude»). Only the four pages with those sentences changed.
 
 ### Written by Claude (drafts, not approved)
 
@@ -832,5 +837,9 @@
   - small inventions: «en Caracas, un Maldito no es un monstruo, sino alguien muy pavoso»; the Malditos' view of the
     city's history, from the canon of chapter three (don Severo remembers Gómez, the Archivistas, the Furias of the
     Caracazo).
+- **Two Families**, new canon: doña Chela is a Sombra (the Core's Sombras seek «la caída de quienes lo merecen» and
+  don't kill, which fits her favours, her price and the black-candle hook where she swears the deaths aren't hers;
+  Sam left her for the Mavens, and the Zeds are the morgue's); the abuela Apolonia is of the Camada de Lyka, the
+  Core's werewolves, as her stat block in «El lobo al que alimentas» is a werewolf's.
 - **Appendix and chapter labels**: «Apéndice: Créditos de las imágenes», the running foot «Apéndice», and the website's
   «Capítulos».

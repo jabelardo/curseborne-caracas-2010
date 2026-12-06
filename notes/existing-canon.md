@@ -301,7 +301,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 | Eusebio Tovar | «baquiano de El Junquito» (seguridad, sigiloso). | El Junquito | Sacha | `PJ/hojas/sacha.typ:128` |
 | Salomón Toledano | «anticuario de San Bernardino» (archivo). | San Bernardino | Sacha | `PJ/sacha.typ:41`; `PJ/hojas/sacha.typ:132-133` |
 | «un señor mayor muy educado» (the Wyrm, presumably) | Asked about the bronze loupe; Sacha suspects a Wyrm feeding on its own kin. | Caracas | Sacha | `PJ/sacha.typ:33-43` |
-| Doña Chela | The Muerta who cursed Sam; works among the Corte Malandra altars; Sam left her. | Cementerio General del Sur | Sam | `PJ/sam.typ:15-17` |
+| Doña Chela | The Muerta who cursed Sam; works among the Corte Malandra altars; Sam left her. No Family in canon; the setting makes her a Sombra (2026-12-06). | Cementerio General del Sur | Sam | `PJ/sam.typ:15-17` |
 | Brayan «el Gato» Timaure | «jíbaro» (peligroso, perista, escurridizo). See §7 (two Brayans). | Sabana Grande, presumably | Sam | `PJ/hojas/sam.typ:124` |
 | Florencia Chacón | «la odiosa» (genio de la informática). | — | Sam | `PJ/hojas/sam.typ:129` |
 | Norberto | «hermano Maven» (leal). | — | Sam | `PJ/hojas/sam.typ:132` |
@@ -322,7 +322,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 | Rosa Ríos | 18, Medicine at the Razetti; awoke as a **Caperucita Roja** (Terror) on 18 Nov after killing Alex. | Los Chaguaramos room; now at the finca | `LOBO/actors/rosa-rios.yml:5-12`; `LOBO/journal/00-introduccion.md:23-24` |
 | Katerin Ríos Chang | Rosa's older half-sister (Chinese and Irish descent); a contact who knows the Malditos' codes; under a blood geas. | Café Artes Oscuras | `LOBO/actors/katerin-rios-chang.yml:5-8`; `LOBO/journal/01-prologo.md:37` |
 | Bambi | Rosa's mother, Apolonia's daughter; hates Katerin; keeps her mother's family secret. | Colinas de Bello Monte | `LOBO/actors/bambi.yml:4-6` |
-| Abuela Apolonia | 80-year-old ancestral Primordial, «inquisidora de los Malditos» (Terror); prolongs her life with blood rituals sacrificing supernatural predators. | Finca in El Hatillo (El Volcán) | `LOBO/actors/apolonia.yml:4-11`; `LOBO/journal/03-climax.md:79-82` |
+| Abuela Apolonia | 80-year-old ancestral Primordial, «inquisidora de los Malditos» (Terror); prolongs her life with blood rituals sacrificing supernatural predators. No Family named; her stat block is a werewolf's (Cambiaformas, teeth, frenzy, silver), so the setting puts her in the Camada de Lyka (2026-12-06). | Finca in El Hatillo (El Volcán) | `LOBO/actors/apolonia.yml:4-11`; `LOBO/journal/03-climax.md:79-82` |
 | Alejandro «Alex» Volkov | Elite heir, Primordial predator (Espanto in the alternative version); dead in the basement in the main version. | Altamira penthouse; Aurora VIP | `LOBO/actors/alex-volkov.yml:4-12`; `LOBO/journal/00-introduccion.md:18` |
 | Laura | Rosa's best friend. | Café in Chacao | `LOBO/actors/laura.yml:4-6` |
 | Ash | Friend; survived Alex on 5 Nov; hidden in Panamá. | Panamá | `LOBO/actors/ash.yml:4-6` |
