@@ -28,7 +28,10 @@ keys, these docs, commit messages) is **English**.
    - *Damnation City* (Vampire: The Requiem) ch. 6: its district structure, themes and hooks only. No Vampire
      terms, no Newcastle names, no copied text.
    - *Curseborne Covenant* is an unpublished draft: nothing from it may appear in anything public before it is
-     released.
+     released: no names, terms, text, formats or tables, and no mention of it as a source in the book, the site, the
+     CHANGELOG or the notes. Chapter four («Territorios de los Malditos») takes only general ideas, in our own
+     words, and its territory blocks may follow the draft's rules so they play correctly, never copying or citing
+     them (Jose, 2026-12-06). Keep any comparison in `sources/notes/`.
    - Jose's friend's blog post (`sources/notes/friend-ciudad-de-los-condenados.md`): inspiration only.
    - *Venezuela Nocturno*, a fan supplement for Vampire: The Masquerade set in 1999
      (`sources/notes/venezuela-nocturno.md`): loose inspiration about Venezuela and its themes. Don't copy its
@@ -88,6 +91,18 @@ keys, these docs, commit messages) is **English**.
 - **Openers:** the Recorrido zones use `zone-opener` (one dark page with the title band and the fiction, on
   whichever side comes next; Jose: no more separation pages than that). `chapter-opener` (left page plus a
   fiction page) is for the real chapters.
+- **Chapters and their order** (Jose, 2026-12-06): one «Introducción» (`11-introduccion.typ`); two «Bienvenidos a
+  Caracas» (`10-caracas-2010.typ`, parts «Caracas, 2010» and «La Caracas de los Malditos»); three «El Recorrido»
+  (`00-recorrido.typ`, then the eight zone files); four «Territorios de los Malditos» (`15-territorios.typ`); five
+  «Personas y amenazas» (`12-personas.typ`); six «Historias» (`13-historias.typ`); the credits. The file numbers are
+  historical: `book/book.typ` sets the order. One level-1 heading per chapter (the site makes one page of each);
+  chapter two's parts are level 2, so its subsections use the template's level 4.
+- **Blank pages:** a chapter opener needs a left page. When the chapter before it ends on a left page, fill the
+  right one with `#book-only(pagebreak(weak: true))` and `#art-page(id)[]` (a full-page photo; its bank entry needs
+  `opener: true` for the darkened copy). Without the break the float lands on the chapter's last page.
+- **Keep the zones' sides:** the zones' side art (`art-side`) is placed for the side its page has now. Anything that
+  adds or removes an odd number of pages before the Recorrido swaps every zone page and drops that art in an inner
+  column (a red box in the PDF). Keep the Recorrido's introduction, with «Cómo leer un lugar», on one page.
 
 ## 3. Build and check
 

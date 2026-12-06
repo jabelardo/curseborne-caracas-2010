@@ -1,4 +1,4 @@
-// Capítulo cuatro: Personas y amenazas. Written by Claude for Jose's review (2026-12-06); not approved yet.
+// Capítulo cinco: Personas y amenazas. Written by Claude for Jose's review (2026-12-06); not approved yet.
 // The people and the things a Guía Narrativo needs to play, after the Recorrido, in three parts.
 // - «La gente de la ciudad»: the city's mundane people (the Core's own stat blocks as they look in Caracas, and three
 //   new ones the Core lacks: kidnappers, bodyguards, grave robbers), a sidebar with a minimal block for helpful
@@ -19,11 +19,11 @@
 //   notes/style-guide.md rule 7). Sources and their strength: notes/research/folklore.md and dark-histories.md; the
 //   Metro ghosts rest on one weak source.
 // Only Core qualities and dread powers are used; the «Especial» lines are new. «LR pág.» only for blocks and rules to
-// look up. If «Conspiraciones» is written later it goes before this chapter, which then becomes chapter five.
+// look up. Chapter five since «Territorios» went in before it (Jose, 2026-12-06).
 #import "../template.typ": *
 
 #chapter-opener(
-  number: [Capítulo cuatro],
+  number: [Capítulo cinco],
   title: [Personas y amenazas],
   theme: "teal",
   art: "centro-metro-fantasma",

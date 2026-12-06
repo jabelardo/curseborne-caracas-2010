@@ -1,15 +1,15 @@
-// Capítulo cinco: Historias. Written by Claude for Jose's review (2026-12-06); not approved yet.
+// Capítulo seis: Historias. Written by Claude for Jose's review (2026-12-06); not approved yet.
 // The plan's last chapter (§5 item 8), in the sizes the Core's «Diseñar Historias» names (semillas, ganchos, pistas
 // de historia, historias): the Recorrido already gives every place its ganchos; this chapter adds three d10 tables
 // read together for a quick story seed (what happens, what complicates it, where), five longer stories (the Core's
 // «pistas de historia»), each tying hooks the Recorrido already has into scenes, with who may be behind it and
 // several endings, a sidebar with three readings of chapter three's broken truces (that chapter leaves the culprit
-// open, and so does this one), and a calendar of the Recorrido's dated hooks. No new rules, no «LR pág.». If
-// «Conspiraciones» is written later it goes before «Personas y amenazas», and this becomes chapter six.
+// open, and so does this one), and a calendar of the Recorrido's dated hooks. No new rules, no «LR pág.». Chapter
+// six since «Territorios» went in before «Personas y amenazas» (Jose, 2026-12-06).
 #import "../template.typ": *
 
 #chapter-opener(
-  number: [Capítulo cinco],
+  number: [Capítulo seis],
   title: [Historias],
   theme: "blue",
   art: "silla-cruz-de-los-palmeros-noche",

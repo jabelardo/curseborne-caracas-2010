@@ -415,6 +415,55 @@
     «autopista-valle-coche-noche» (Enzo861, CC BY-SA 3.0, 2008), light trails on a motorway at night, goes with the
     Mancha Negra. The two in the bank for places keep their places on the site.
 
+- New chapter order (2026-12-06, Jose): one, «Introducción»; two, «Bienvenidos a Caracas» (Jose's title), with
+  «Caracas, 2010» and «La Caracas de los Malditos» as its two parts; three, «El Recorrido»; four, «Territorios de los
+  Malditos» (new); five, «Personas y amenazas»; six, «Historias»; then the appendix. The book has 189 pages.
+  - Chapter two: `10-caracas-2010.typ` now holds both parts, with a short chapter introduction; the old
+    `09-malditos.typ` is gone. Its headings went down one level, so the template has a fourth heading level (12 pt)
+    and the site styles `h4` in the prose. «La Caracas de los Malditos» lost its own opener: its photo and fiction
+    (the city's rules) now open «El Recorrido». The chapter ends with a full-page photo, «avila-anochecer-este», on
+    the page that would otherwise be blank before the Recorrido's opener.
+  - Chapter three: `00-recorrido.typ` (new) gives the Recorrido a chapter opener and one page of introduction with
+    the eight zones. «Cómo leer un lugar» moved there from the Introducción (Jose). The introduction must fit on one
+    page: with one page more every zone page swapped sides and two side photos fell in an inner column, so the
+    photo first planned above its title is out.
+  - Openers: Introducción 2, Bienvenidos 8, El Recorrido 20, Territorios 154, Personas 166, Historias 180. Pages 23
+    to 153 (the zones) are unchanged from before; the later chapters moved by twelve pages and keep their sides.
+  - Introducción: the contents list follows the new order, with a line for chapter four, and chapter one's line no
+    longer names «cómo se lee un lugar».
+  - Site: one page for each chapter, `bienvenidos-a-caracas.html` (both parts), `el-recorrido.html` (with «Cómo leer
+    un lugar») and `territorios-de-los-malditos.html`; `tools/website.py` takes «ver» targets from `h3` to `h5`.
+- Chapter four, «Territorios de los Malditos» (2026-12-06, `book/chapters/15-territorios.typ`, pages 154–165): the
+  hidden layer above the Recorrido (Jose: the most powerful elders and Families organised in secret groups, with no
+  group, name or text from any other book). The groups are called «roscas», the Venezuelan
+  word for a clique that shares out what belongs to everyone, and are all invented for this book from the elders
+  and Families the Recorrido already has.
+  - Three strong roscas: El Sello (paper and records: Herederos and Ascetas), Los de Abajo (the dead: Zeds and
+    Sombras), La Aduana (the gates and the dollar: the Progenie de Vodník, the Red, Munificentes, the Liga). El Monte,
+    the oldest pact (the Camada de Lyka, the Guardianes de la Vid Rota and the Vorare of La Mariposa), says it is not
+    a rosca. Four weak ones: La Corte (Madre Camila), Los hijos de la Madame (Gaki), El Oído (Ocho Manos), Los de la
+    Central (Hydes and Archivistas). Each has what it believes, its members, «Quién da la cara», «Cómo se la
+    descubre», «Con quién pelea», territories and hooks.
+  - Fourteen territory blocks («Territorio: real/liminal», reserves, Defensa, Heridas, Bazas), all on one
+    consistent set of rules, so they can be played as written: Reserva Principal 6, Reserva de
+    Desesperación 3, Defensa 2 and 4 Heridas as the base; at most one Baza for attacking and one for defending;
+    liminal-only and real-only Bazas kept to their kind; the extra Herida only on a territory that has won fights.
+    The Bazas' names (Muralla, Arraigo, Nunca cierra, A la ofensiva, Brazo largo, Llave de paso, Puerta, Ojos y
+    oídos, Gente de confianza, Escoltas propias, Laberinto, Escondite, Grieta, Umbral, Archivo, Respaldo, Señuelo,
+    Aguante) and their wording are ours.
+  - «Lugares de poder»: the 1863 chest of Coche, the Tacoa hours of light, la gaveta sesenta y uno (with a block for
+    whoever takes it), the vault of the Torre de David, Knoche's notebook and the Puerta de Caracas; Carmen de Uria
+    is the place no rosca claims. Sidebars «Cómo se descubre una rosca» and «Las roscas y las treguas rotas» (each
+    rosca's possible part in the three broken truces, left open, as in «Las treguas rotas»).
+  - Canon kept: no one rules Caracas; the Camada and the Guardianes have the last word; the player characters stay
+    out (Teodoro Volsce's heir is one, so the Herederos' inheritance is not named). Only places, people and hooks
+    that the Recorrido and «Historias» already have are tied together; the roscas cross the 2010 political divide.
+  - Photos: «parque-central-atardecer» (Giovannic93, CC BY-SA 3.0, 2013) is the opener, with a darkened copy (it was
+    a Centro photo on the site); «plaza-bolivar-1870» (public domain) heads the chapter; «cementerio-sur-calle-solitaria»
+    (Los de Abajo), «litoral-lanchas-al-anochecer» (La Aduana) and «avila-incendio-2010» (El Monte) go inside. The last
+    three keep their places on the site.
+  - Template: the comment on `art-page` says how it is used now (a page before an opener, after a page break).
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
@@ -1001,3 +1050,23 @@
     confirmed; the Metro ghosts rest on one newspaper piece (El Diario, 2025) that says night-shift workers told
     them; the Mancha Negra's figures (from 1986, about 1,800 deaths in five years, back in 1996 and 2001) are from the
     press of the time as the research note quotes it.
+- **Chapter order** (2026-12-06), for Jose's review: chapter two's introduction («Este capítulo presenta la ciudad
+  dos veces…») and «Esta parte cuenta…» for the old chapter's «Este capítulo cuenta…»; the Recorrido's two
+  introduction paragraphs and its list of the eight zones; the Introducción's contents lines for chapters two, three
+  and four.
+- **Territorios de los Malditos** (`book/chapters/15-territorios.typ`), all of its Spanish text, for Jose's review:
+  - the opener's fiction («Aquí nadie manda, mijo…»), the chapter introduction, «Los territorios», the two sidebars,
+    every rosca, territory, hook and «Lugares de poder»;
+  - **invented, to check:** the roscas themselves and their names (El Sello, Los de Abajo, La Aduana, El Monte, La
+    Corte, Los hijos de la Madame, El Oído, Los de la Central) and who belongs to which; the Madame's six children
+    and the Nefilim who tells them where the powerful are buried; the Herederos' despacho as a second floor facing
+    the plaza; the territories' names and descriptions (the burned floors as don Severo's, the morgue as the Zeds',
+    the Brito pier, the airport taxi rank, the corridor in the forgotten containers' yard, the valve room of Las Mayas,
+    the clearing of the palmeros on the Ávila, the Country Club quinta, the Cementerio del Este's terraces, local 301,
+    the laboratory at Buena Vista); every hook, with its people (the gestor at the SAIME, the Catia boy's death
+    certificate, the punter of La Rinconada and his brother-in-law at the SENIAT, the escaped mosquitoes of the
+    Instituto de Medicina Tropical, the Helicoide technician, the ghost with the briefcase);
+  - **new rules, to check:** the fourteen territory blocks and the Bazas' effects as written;
+  - **links between hooks that are ours:** the dead Hyde of the Humboldt as one of Los de la Central; the gold in the
+    dead Hambriento's hands and the Red's «compro oro»; La Aduana wanting the Camino de los Españoles for when the
+    viaduct closes; La Corte as the Tacoa client who wants the engineer for itself.

@@ -42,12 +42,12 @@ Este libro no es una guía de turismo ni un libro de historia, aunque tiene un p
 == Qué hay en este libro
 
 #bullets(
-  [*Capítulo uno, «Introducción».* Este capítulo: cómo está hecho el libro, cómo se lee un lugar, el tono, el año y las reglas que sigue.],
-  [*Capítulo dos, «Caracas, 2010».* La ciudad que ven los mundanos: el valle y la costa, cuatro siglos de historia, el año 2010, cómo se mueve la gente y cómo habla.],
-  [*Capítulo tres, «La Caracas de los Malditos».* La ciudad que ven los Malditos: cuántos son, las reglas que se han dado, el terreno neutral, las Familias, los mayores, los que los cazan y la maldición de la ciudad.],
-  [*El Recorrido.* El corazón del libro: más de ochenta lugares repartidos en ocho zonas, que son El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral y La periferia. Cada zona empieza con sus Malditos y sus reglas, y sigue con sus lugares.],
-  [*Capítulo cuatro, «Personas y amenazas».* La gente de la ciudad que se cruza con los Malditos, ocho de los mayores y los espantos que cuenta la ciudad, de la vieja Caracas, del llano y de ahora, con sus fichas.],
-  [*Capítulo cinco, «Historias».* Tablas para sacar una semilla de historia en un minuto, cinco historias largas que enlazan lugares del Recorrido y un calendario del año con los ganchos que tienen fecha.],
+  [*Capítulo uno, «Introducción».* Este capítulo: cómo está hecho el libro, el tono, el año y las reglas que sigue.],
+  [*Capítulo dos, «Bienvenidos a Caracas».* La ciudad dos veces. «Caracas, 2010» cuenta la que ven los mundanos: el valle y la costa, cuatro siglos de historia, el año 2010, cómo se mueve la gente y cómo habla. «La Caracas de los Malditos» cuenta la que ven los Malditos: cuántos son, las reglas que se han dado, el terreno neutral, las Familias, los mayores, los que los cazan y la maldición de la ciudad.],
+  [*Capítulo tres, «El Recorrido».* El corazón del libro: más de ochenta lugares repartidos en ocho zonas, que son El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral y La periferia. Empieza explicando cómo se lee un lugar; después, cada zona abre con sus Malditos y sus reglas, y sigue con sus lugares.],
+  [*Capítulo cuatro, «Territorios de los Malditos».* Lo que el Recorrido no cuenta: las roscas, los grupos secretos que juntan a los mayores de distintas Familias para repartirse lo que hace funcionar la ciudad, con sus territorios y sus fichas, y los lugares que todas quieren.],
+  [*Capítulo cinco, «Personas y amenazas».* La gente de la ciudad que se cruza con los Malditos, ocho de los mayores y los espantos que cuenta la ciudad, de la vieja Caracas, del llano y de ahora, con sus fichas.],
+  [*Capítulo seis, «Historias».* Tablas para sacar una semilla de historia en un minuto, cinco historias largas que enlazan lugares del Recorrido y un calendario del año con los ganchos que tienen fecha.],
   [*Apéndice.* Los créditos de las imágenes.],
 )
 
@@ -72,20 +72,6 @@ No hace falta preparar la ciudad entera. Basta con la zona más cercana a la vid
 
 Los personajes de los jugadores no están en este libro. La ciudad está llena de gente: mayores, rivales, aliados posibles, amenazas y vecinos. Pero ningún lugar ni ningún gancho necesita a un protagonista en particular, y ninguna historia de este libro está resuelta de antemano: la ciudad espera a los Malditos que traigan los jugadores. Caracas recibe a cualquiera; lo difícil es quedarse.
 
-== Cómo leer un lugar
-
-Todos los lugares del Recorrido siguen el mismo orden (ver «La plaza Bolívar», el primero). Debajo del nombre, en cursiva, va lo que el lugar es en 2010 y su parroquia. Después viene lo que se ve, se oye y se huele al llegar, su historia en pocas líneas y lo que la maldición hizo con ella. Siguen, bajo barras oscuras:
-
-#bullets(
-  [*Carácter.* Dos fuerzas que tiran del lugar. La _Esperanza_ es lo que todavía lo sostiene; la _Herida_, lo que lo está pudriendo. Sirven para darle una dirección a cada escena: hacia dónde empuja la maldición y qué se puede salvar.],
-  [*Los Malditos aquí.* Quién tiene intereses en el lugar, quién lo controla y qué se cuenta de ellos.],
-  [*Amenazas Comunes.* Los adversarios que se encuentran aquí, con los nombres que les da el Libro de Reglas, donde están sus reglas (#lr(<c8-ES-06800>)).],
-  [*Maldiciones Comunes.* Lo que cree la gente del lugar: las supersticiones, los agüeros y las advertencias que pasan de boca en boca. Algunas son ciertas.],
-  [*Complicaciones* y *Mejoras.* Lo que el lugar pone en contra y a favor de quien actúa en él, y se usan como en «Preparar el Escenario» del Libro de Reglas (#lr(<c7-ES-06019>)).],
-  [*Ganchos.* Tres comienzos de historia: dos enfrentan a grupos de Malditos que quieren cosas opuestas, y el tercero es un problema de todos los días con fecha límite.],
-  [*Ejemplo.* Uno o dos sitios concretos dentro del lugar, como una torre, un patio o un bar, con su propia historia y listos para una escena.],
-)
-
 #art-top("centro-luna", focus: (0.5, 0.5))
 
 == El tono
@@ -105,7 +91,7 @@ Este libro cuenta el miedo a la manera de lo que los críticos han llamado nuevo
 
 == El año 2010
 
-El presente de este libro es el año 2010 entero, de enero a diciembre. Una crónica puede empezar en cualquier mes y durar lo que haga falta, y lo que le pasa a la ciudad durante el año (el agua por turnos y los apagones, el Ávila en llamas, el Bicentenario, las elecciones de septiembre, las lluvias del final) puede caerles encima a los personajes en el orden en que ocurrió o quedarse de fondo. Las fechas están en el capítulo tres (ver «2010, mes a mes»).
+El presente de este libro es el año 2010 entero, de enero a diciembre. Una crónica puede empezar en cualquier mes y durar lo que haga falta, y lo que le pasa a la ciudad durante el año (el agua por turnos y los apagones, el Ávila en llamas, el Bicentenario, las elecciones de septiembre, las lluvias del final) puede caerles encima a los personajes en el orden en que ocurrió o quedarse de fondo. Las fechas están en el capítulo dos (ver «2010, mes a mes»).
 
 Lo que vino después no ha pasado todavía. En 2010 nadie en Caracas sabe cómo van a terminar las cosas, y los personajes tampoco: el libro no habla del futuro, y una buena crónica no lo necesita. Lo que sí tiene el año es su propio aire: el del Bicentenario y el de los apagones, el de los que celebran y el de los que hacen las maletas.
 

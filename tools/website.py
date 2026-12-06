@@ -86,7 +86,7 @@ def export_html():
 
 def split_zones(doc):
     """The export's body, cut into chapters and zones: each starts at a fiction blockquote (a chapter's has the class
-    «chapter»), then its title (h2) and its introduction (paragraphs, sidebars, h3 and h4 sections); a zone also has
+    «chapter»), then its title (h2) and its introduction (paragraphs, sidebars, h3 to h5 sections); a zone also has
     its places. Returns (zones, chapters, credits paragraphs)."""
     zones, chapters, credits, current, in_credits = [], [], [], None, False
     for el in doc.body:
@@ -156,16 +156,16 @@ def fragment(el):
 
 
 def intro_html(zone):
-    """A zone's introduction or a chapter's text: sidebars get an <h3> title, its own sections (h3, and h4 under
-    them) a heading one level up and an id for «ver …» links."""
+    """A zone's introduction or a chapter's text: sidebars get an <h3> title, its own sections (h3, h4 under them
+    and h5 under those) a heading one level up and an id for «ver …» links."""
     parts = []
     for el in zone['intro']:
         if el.tag == 'aside':
             for h in el.findall('h4'):
                 retag(h, 'h3')
                 el.set('id', slugify(h.text_content()))
-        elif el.tag in ('h3', 'h4'):
-            retag(el, 'h2' if el.tag == 'h3' else 'h3')
+        elif el.tag in ('h3', 'h4', 'h5'):
+            retag(el, {'h3': 'h2', 'h4': 'h3', 'h5': 'h4'}[el.tag])
             el.set('id', slugify(el.text_content()))
         parts.append(fragment(el))
     return '\n'.join(parts)
@@ -352,7 +352,7 @@ def main():
             if el.tag == 'aside' and el.find('h4') is not None:
                 title = el.find('h4').text_content()
                 targets[norm(title)] = f'{c["url"]}#{slugify(title)}'
-            elif el.tag in ('h3', 'h4'):
+            elif el.tag in ('h3', 'h4', 'h5'):
                 targets[norm(el.text_content())] = f'{c["url"]}#{slugify(el.text_content())}'
     for z in zones:
         for p in z['places']:

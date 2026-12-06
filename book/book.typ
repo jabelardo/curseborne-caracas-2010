@@ -4,7 +4,7 @@
 
 #include "chapters/11-introduccion.typ"
 #include "chapters/10-caracas-2010.typ"
-#include "chapters/09-malditos.typ"
+#include "chapters/00-recorrido.typ"
 #include "chapters/02-centro.typ"
 #include "chapters/03-oeste.typ"
 #include "chapters/04-sur.typ"
@@ -13,6 +13,7 @@
 #include "chapters/07-avila.typ"
 #include "chapters/01-coast.typ"
 #include "chapters/08-periferia.typ"
+#include "chapters/15-territorios.typ"
 #include "chapters/12-personas.typ"
 #include "chapters/13-historias.typ"
 #include "chapters/99-creditos.typ"

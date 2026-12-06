@@ -44,36 +44,34 @@ Built from the three sources (field names in Spanish in the book):
    deadline.
 8. **Ejemplo:** one or two specific sites inside the place, as the Core does.
 
-## 5. Book outline (first idea)
+## 5. Book outline
 
-1. **Introducción**: what the book is, how to use it as a toolbox, the tone (nuevo gótico latinoamericano with hope),
-   the timeline rules. Drafted 2026-12-06 (`11-introduccion.typ`), for Jose's review, with how to read a place, what
-   is real and what is invented, «Con cuidado» and the «Fuentes de inspiración».
-2. **Caracas, 2010**: the valley and the coast, a short history, the year 2010 (blackouts and water rationing,
-   CADIVI and the parallel dollar, the Bicentenario, insecurity and emigration), getting around (Metro, por puesto,
-   camionetas, motorizados), how caraqueños talk. Drafted 2026-12-06 (`10-caracas-2010.typ`), for Jose's review,
-   with a section «Santos y fiestas» added.
-3. **La Caracas de los Malditos**: Families present, territorial accords (canon already has them), neutral ground,
-   elders, how the city's curse feels. Drafted 2026-12-06 (`09-malditos.typ`), for Jose's review.
-4. **Recorrido** (the gazetteer), by zone: El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral.
-5. **Conspiraciones**: later.
-6. **Personas y amenazas**: NPCs and adversaries on Core templates. Drafted 2026-12-06 (`12-personas.typ`, chapter
-   four, after the Recorrido), for Jose's review: the Core's mundane blocks as they look in Caracas, three new ones,
-   a minimal block for helpful mortals (with contact points and tags for when they are a character's contact) and
-   eight elders as Terrors.
-7. **Leyendas y espantos** (Jose, 2026-12-06): new antagonists for the city drawn from Venezuelan folklore
-   and legend, both traditional (La Sayona, El Silbón, La Llorona, El Carretón de la Trinidad, the Enano de la Torre,
-   the Ánima Sola…) and urban (Metro ghosts, highway and hospital stories, the 2010 rumours). Each gets Core adversary
-   stats, where it is told, and hooks. Check first: the Core's own adversaries (El Silbador Nocturno is already a
-   whistler), the canon inventory, and Venezuela Nocturno's warning (no indigenous gods turned into monsters).
-   Candidates so far: `notes/research/dark-histories.md` §B and the folk-religion list in
-   `notes/caracas-2010-candidates.md`. Drafted 2026-12-06 as the third part of chapter four (`12-personas.typ`,
-   after the elders; Jose: not a chapter of its own), for Jose's review: seven espantos (three of old Caracas, two
-   from the llano, two of today) with three sidebars, six new blocks and the Core's Espectros for the Metro ghosts.
-8. **Historias**: a 2d10 story-seed table and longer hooks. Drafted 2026-12-06 (`13-historias.typ`, chapter five,
-   after Personas), for Jose's review: three d10 tables read together (what happens, what complicates it, where),
+The chapters as Jose ordered them (2026-12-06); `book/book.typ` sets the order, the file numbers are historical.
+
+1. **Introducción** (`11-introduccion.typ`): what the book is, how to use it as a toolbox, the tone (nuevo gótico
+   latinoamericano with hope), the timeline rules, what is real and what is invented, «Con cuidado» and the «Fuentes
+   de inspiración». Drafted 2026-12-06, for Jose's review. «Cómo leer un lugar» moved to chapter three (Jose).
+2. **Bienvenidos a Caracas** (`10-caracas-2010.typ`, Jose's title), in two parts:
+   - **Caracas, 2010**: the valley and the coast, a short history, the year 2010 (blackouts and water rationing,
+     CADIVI and the parallel dollar, the Bicentenario, insecurity and emigration), getting around (Metro, por puesto,
+     camionetas, motorizados), how caraqueños talk, «Santos y fiestas»;
+   - **La Caracas de los Malditos**: how many they are, the city's rules, neutral ground, the Families, the elders,
+     the hunters and the city's curse (it was chapter three, `09-malditos.typ`, until 2026-12-06).
+   Drafted 2026-12-06, for Jose's review.
+3. **El Recorrido** (`00-recorrido.typ`, then one file per zone): a one-page introduction with «Cómo leer un lugar»,
+   then the zones: El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral and La periferia.
+4. **Territorios de los Malditos** (`15-territorios.typ`; it replaces the planned «Conspiraciones»): the elders and
+   Families gathered in «roscas», with their territories (§7). Drafted 2026-12-06, for Jose's review. The title is
+   provisional: Jose offered «Territorios Malditos» or «Territorios de los Malditos».
+5. **Personas y amenazas** (`12-personas.typ`): NPCs and adversaries on Core templates: the Core's mundane blocks
+   as they look in Caracas, three new ones, a minimal block for helpful mortals (with contact points and tags for
+   when they are a character's contact), eight elders as Terrors, and a third part, **Leyendas y espantos** (Jose:
+   not a chapter of its own): seven espantos from Venezuelan folklore and legend (three of old Caracas, two from the
+   llano, two of today) with three sidebars, six new blocks and the Core's Espectros for the Metro ghosts. Drafted
+   2026-12-06, for Jose's review.
+6. **Historias** (`13-historias.typ`): three d10 tables read together (what happens, what complicates it, where),
    five longer stories built from the Recorrido's hooks, three readings of the broken truces and a calendar of the
-   dated hooks.
+   dated hooks. Drafted 2026-12-06, for Jose's review.
 Appendices: maps (valley, coast, Metro), index, and the image credits last («Apéndice: Créditos de las imágenes»;
 Jose, 2026-12-06).
 
@@ -143,9 +141,15 @@ Valles del Tuy, El Junquito; Lugares de Culto → Santa Teresa, the cemetery's a
 Prados del Este; Lugares Turísticos → Teleférico, Macuto, Colonia Tovar; Centro de Transporte → the bus terminals, the
 Metro; La Universidad → UCV.
 
-## 7. Conspiracies
+## 7. Territorios de los Malditos
 
-Later. Their notes are kept outside the repository.
+Chapter four (Jose, 2026-12-06): the most powerful elders and Families of chapters two and three gathered in secret
+groups that the book calls «roscas» (the Venezuelan word for a clique sharing out what belongs to everyone), all
+invented from people and places the book already has. Three strong roscas (El Sello, Los de Abajo, La Aduana), the
+oldest pact (El Monte, which says it is not one) and four weak ones (La Corte, Los hijos de la Madame, El Oído, Los
+de la Central), each with territories and their blocks, then «Lugares de poder». The territory blocks follow one
+consistent set of rules so they play as written (AGENTS.md rule 6 says what may and may not be taken from the
+unpublished source); notes on the sources stay in `sources/notes/`.
 
 ## 8. Work order (proposal)
 
@@ -164,12 +168,10 @@ Centro drafted** (14 places, `02-centro.typ`), **El Oeste drafted** (12 places, 
 `08-periferia.typ`), with the metro-area gaps of decision 16 now in. The image bank is in (`art/bank.yaml`, photos
 placed only in the kit guide's layouts; the credits are an appendix at the end), the character names were checked against the
 names research, and the website is live. **Jose: the zones are good to move on for now** (2026-12-06); their text
-stays a draft he may come back to. **La Caracas de los Malditos drafted** (chapter 3, `09-malditos.typ`, 8 pages
-before the Recorrido), for Jose's review, **Caracas, 2010** (chapter 2, `10-caracas-2010.typ`, 6 pages
-before it) the **Introducción** (chapter 1, `11-introduccion.typ`, 6 pages first in the book) and **Personas y amenazas**
-(chapter 4, `12-personas.typ`, 14 pages after the Recorrido with its third part, «Leyendas y espantos», the last a
-full-page photo) and **Historias** (chapter 5, `13-historias.typ`, 8 pages). The outline's chapters are all drafted
-except Conspiraciones, marked «later»; the appendices' maps and index are still to do.
+stays a draft he may come back to. All six chapters are drafted, for Jose's review, in the order of §5 (2026-12-06): the Introducción (6 pages), Bienvenidos
+a Caracas (12, ending on a full-page photo), the Recorrido (its opener and one page, then the zones), Territorios de
+los Malditos (12), Personas y amenazas (14, the last a full-page photo) and Historias (8); 189 pages in all. The
+appendices' maps and index are still to do.
 
 ## 9. Decisions
 
@@ -230,3 +232,8 @@ Jose's answers (2026-12-06):
     - **El Ávila:** San Bernardino and the old Hotel Ávila, at the foot of the mountain.
     - **A short «La periferia» section**, not a full zone: Los Teques and San Antonio de los Altos,
       Guarenas–Guatire, the Tuy towns with the La Bonanza landfill, and the Colonia Tovar.
+17. **Chapter order** (Jose, 2026-12-06): Introducción; Bienvenidos a Caracas (Caracas, 2010 and La Caracas de los
+    Malditos as its two parts); El Recorrido; Territorios de los Malditos; Personas y amenazas; Historias; the
+    appendix. Chapter four organises the elders and Families in invented secret groups, taking from the unpublished
+    source only general ideas in our own words; its territory blocks may follow that source's rules, never copying
+    or citing them.

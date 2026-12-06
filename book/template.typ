@@ -119,6 +119,10 @@
   show heading.where(level: 3): it => context if target() == "html" { it } else {
     block(above: 9pt, below: 4.5pt, sticky: true, text(size: 15pt, heading-text(it.body)))
   }
+  // level 4 (not in the kit): 12 pt, for the subsections of a chapter that has parts («Bienvenidos a Caracas»)
+  show heading.where(level: 4): it => context if target() == "html" { it } else {
+    block(above: 8pt, below: 4pt, sticky: true, text(size: 12pt, heading-text(it.body)))
+  }
 
   body
 }
@@ -417,7 +421,9 @@
 // picture, in its darkened copy, bleeds off every edge; the text is set as the openers' fiction (white heading
 // font, slanted 10°), centred on the page. A float of the whole text area: it takes the next whole page and the
 // columns flow on around it. No folio. Never inside a section (Jose, 2026-12-06): the float lands on the next page,
-// so a whole page cuts into the entry's text. Not used at present.
+// so a whole page cuts into the entry's text. Used, with an empty text, to fill a page that would be left blank
+// before a chapter opener; put #book-only(pagebreak(weak: true)) before it, or it lands on the page before and pushes
+// that page's text over.
 #let art-page(id, focus: none, body) = book-only(place(top, float: true, scope: "parent", clearance: 0pt, context {
   let on-left = _is-left(here().page())
   let m-left = if on-left { 45pt } else { 58.5pt }
