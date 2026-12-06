@@ -450,13 +450,30 @@
     text(font: title-font, size: 96pt, fill: cream, hyphenate: false, upper(title))
   })))
 
-#let chapter-opener(number: none, title: none, theme: "purple", section: none, fiction: none) = book-only({
+// With `art`, a bank image (its darkened copy, so the cream title stays readable) fills the band page, as the kit's
+// opener puts an illustration behind the chapter name. `title` may break into lines with \ (a long chapter name
+// doesn't fit the band in one line); then give `section`, the running foot's text. In the HTML export the fiction
+// becomes a <blockquote class="fiction chapter">, which tools/website.py turns into a chapter page (the zone
+// openers' blockquotes have no «chapter» class).
+#let chapter-opener(number: none, title: none, theme: "purple", section: none, fiction: none, art: none,
+  focus: none) = {
+  // (the html module exists only in the HTML export, so it is named only inside this branch)
+  context if target() == "html" {
+    html.elem("blockquote", attrs: (class: "fiction chapter", "data-theme": theme,
+      "data-art": if art != none { art } else { "" },
+      "data-focus": if focus != none { focus.map(str).join(" ") } else { "" }), fiction)
+  }
+  book-only({
   // a page's background reads the state at the page's start, so each theme change goes before its page break
   theme-state.update("dark")
   pagebreak(weak: true)
   // the opener goes on a left page: if this one is a right page, leave it blank (dark, no folio)
   context if not _is-left(here().page()) { page(columns: 1, footer: none, margin: 0pt)[] }
   page(columns: 1, footer: none, margin: 0pt, {
+    if art != none {
+      place(top + left, _cover(art, page-width, page-height, focus: focus, dark: true))
+      _art-use(art)
+    }
     _opener-band(number, title)
   })
   page(columns: 1, footer: none, margin: (x: 90pt), {
@@ -467,7 +484,8 @@
     theme-state.update(theme)
     section-state.update(if section != none { section } else { title })
   })
-})
+  })
+}
 
 // Zone opener for the Recorrido's sections (Jose, 2026-12-06: too many separation pages between zones): one dark
 // page with the chapter opener's vertical title band and the fiction beside it, on whichever side comes next.

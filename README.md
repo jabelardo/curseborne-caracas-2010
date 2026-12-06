@@ -53,15 +53,19 @@ keeps vetted alternates; only the entries the chapters use are prepared.
   `opener: true` also get a darkened copy for white text. Its requests give Wikimedia the project's site as contact,
   which lets the downloads go faster (`WIKIMEDIA_CONTACT` overrides it).
 - The template places art only in the layouts the kit's guide shows (`Curseborne_CommunityContent_Interior.pdf`):
-  `zone-opener(art: …)` (page 4, art behind the vertical title), `#art-page(id)[text]` (page 5, full-page art with
+  `zone-opener(art: …)` and `chapter-opener(art: …)` (page 4, art behind the vertical title), `#art-page(id)[text]` (page 5, full-page art with
   a short centred text; never inside a section, where it would cut the text with a whole page, so not used at
   present), `#art-top` (page 7, top half, torn bottom edge), `#art-bottom` (page 8, bottom half, torn
   top edge, over the folio) and `#art-side` (page 12, a full-height panel on the outer side, torn inner edge). The
   torn edges are the kit's own, measured into `build/kit/tear.json`. `#art-side` takes the next column when the
   current one has text: call it in the column before an outer one (a red box shows if it lands on an inner one).
-  A frame may be shorter than the kit's to end a chapter on a full page.
-- `#art-credits()` writes the «Créditos de las imágenes» page from the bank, in page order, with what each licence
-  asks for.
+  A frame may be shorter than the kit's to end a chapter on a full page. A chapter that adds pages before
+  those panels must add an even number, or they change sides.
+
+The chapter openers (`chapter-opener`) take two pages, the kit's spread: the vertical title on a left page (with a
+blank page before it when needed) and the fiction on the right. The zones open on one page (`zone-opener`).
+- `#art-credits()` writes the appendix «Apéndice: Créditos de las imágenes», the book's last pages, from the bank,
+  in page order, with what each licence asks for.
 
 ## Website
 
@@ -73,7 +77,8 @@ python3 tools/website.py --serve   # and serve it on http://localhost:8000
 `tools/website.py` exports `book/book.typ` to HTML with Typst (`build/book.html`) and cuts the export into a
 static site in `build/site/`:
 
-- a home page with the zones;
+- a home page with the chapters and the zones;
+- a page per chapter: its opener photo and fiction, and its text with its sidebars;
 - a page per zone: its opener photo and fiction, its introduction and sidebars, a map of its places, and a card
   for each place;
 - a page per place: its text, field bars and «Ejemplo:» sites, with its photos, a small map and links to the
@@ -82,10 +87,11 @@ static site in `build/site/`:
 - a credits page: the photos the site shows (only those the book uses, never the kit's art), the maps, Leaflet and
   the font.
 
-«ver «X»» in the text becomes a link when X is a place, an «Ejemplo:» site, a sidebar or a zone section; the
-script warns (AVISO) about names it can't find, and about broken links or anchors.
+«ver «X»» in the text becomes a link when X is a place, an «Ejemplo:» site, a sidebar, a zone section or a chapter
+section; the script warns (AVISO) about names it can't find, and about broken links or anchors.
 
-In the HTML export the template marks what the site needs: `<blockquote class="fiction">` (zone openers),
+In the HTML export the template marks what the site needs: `<blockquote class="fiction chapter">` (chapter
+openers), `<blockquote class="fiction">` (zone openers),
 `<section class="site">` (places, with `data-slug` and `data-zone`), `<section class="example">`, `<aside
 class="sidebar">` and `<h4 class="bar">`. Those branches sit in `context if target() == "html" {…}`; the PDF
 doesn't change.

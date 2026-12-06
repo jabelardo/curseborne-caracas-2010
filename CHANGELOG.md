@@ -239,6 +239,33 @@
     explains (old Malditos, rural elders, immigrant families, a priest). El Oeste's 23 de Enero band is 248 pt
     instead of 272 so that the chapter still ends on a full page.
 
+- La Caracas de los Malditos (2026-12-06, `book/chapters/09-malditos.typ`): chapter three, before the Recorrido.
+  It gathers what the zones say about the Malditos and adds no place: how many (no number, Jose's decision 14), the
+  city's three rules with a list of each zone's three, the neutral grounds and the three truces broken in 2010 (from
+  the zones' hooks), the Families by Lineage with their Core pages, the elders, the hunters, and the city's curse in
+  2010 with a month-by-month sidebar. Eight pages: a blank page so that the opener lands on a left page, the opener,
+  the fiction page and five pages of text. An even count keeps every later page on its side, so the `#art-side`
+  panels stay on outer columns; the rest of the book is unchanged but for the folios (checked page by page). The book
+  has 140 pages.
+  - Template: `chapter-opener` takes `art` and `focus` (the darkened photo behind the vertical title, as the kit's
+    opener puts an illustration behind the chapter name), a title in two lines (`\`, with `section` for the running
+    foot), and marks its fiction for the website.
+  - Image bank: «avila-caracas-bajo-nubes» (Víctor Vivas, CC BY-SA 3.0) moved from the Ávila's mood photos to this
+    chapter's opener, with a darkened copy.
+  - 2010 facts used, all from the research notes: the January devaluation; the Caracas power-cut plan that lasted two
+    days; the Metrocable (20 January); the electricity emergency and the plaza Bolívar expropriation order
+    (February); the Ávila closed from 25 March to 12 April; the Bicentenario wreath at the Panteón and the parade on
+    Los Próceres; DISIP renamed SEBIN (2 June); the exhumation of 15–16 July; the September elections; the floods of
+    November and December, with families housed in hotels, ministries and the presidential palace; the PNB in Catia
+    from December 2009.
+- El Este: don Severo's «ver» pointed to «Bellas Artes»; it now points to «Parque Central», where he lives.
+- The image credits are an appendix (Jose, 2026-12-06): «Apéndice: Créditos de las imágenes», on its own page, with
+  «Apéndice» in the running foot and the purple theme (it had La periferia's blue and read as part of it). The
+  website finds the credits by that heading.
+- Website: a page per chapter (`capitulos/<slug>.html`) from each `chapter-opener`: the opener photo, the fiction
+  and the text; its sections and sidebars are «ver» targets. The chapters come first in the top bar, and the home
+  page shows them as cards («Capítulos») before the zones. 93 pages, 35 photos. Not republished yet.
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
@@ -741,3 +768,20 @@
   («Pueblo o barrio», «Iglesia o santuario», «Edificio», «Peligro», «Archivo o institución», «Lo oculto»,
   «Anomalía», «Puerto», «Aeropuerto», «Otro lugar»), the short photo credit («Foto: título, de autor, licencia,
   vía Wikimedia Commons; modificada…») and the credits page's map and font paragraphs.
+- **La Caracas de los Malditos** (`book/chapters/09-malditos.typ`), all of its Spanish text, for Jose's review:
+  - the opener's «Capítulo tres» and fiction («Pregúntale a un Maldito quién manda en Caracas…», made of the zones'
+    rules);
+  - the text and the sidebars «Las reglas de cada zona», «Al recién llegado» (doña Clementina's advice) and «2010,
+    mes a mes». «¿Cuántos son?» is the draft in `notes/research/accursed-density.md`, as Jose decided.
+  - New canon, invented here: three rules for the whole city («todo tiene dueño», «no se calienta la zona», «lo que
+    se debe se paga»); «palanca» as the Malditos' word for their web of favours; Amparo Núñez's quinta as an asylum,
+    and Misia Eloína's wakes as a place where nobody fights (a custom, not a truce); one convent of five Hermanas de
+    la Cruz for the whole valley, as far as Los Teques; the venadores meeting on El Muro (canon's anonymous forum);
+    the pressure in the ears that newcomers feel; the elders who can't agree whose wake they last met at; Apolonia
+    speaking of «los monstruos que gobiernan el valle» (LOBO's words) and the rumour that predatory Malditos don't
+    come back from her finca (in canon she hunts them; here it is only hearsay, so as not to spoil the adventure).
+  - It ties three hooks of the zones together as the three broken truces of 2010 (the plaza Bolívar in February, the
+    Hotel Humboldt, the Ciudad Universitaria on 22 October) and leaves who is behind them, if anyone, to the Guía
+    Narrativo.
+- **Appendix and chapter labels**: «Apéndice: Créditos de las imágenes», the running foot «Apéndice», and the website's
+  «Capítulos».

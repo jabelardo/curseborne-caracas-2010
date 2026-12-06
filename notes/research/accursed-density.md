@@ -88,7 +88,8 @@ The book states **no number**. It says that Caracas has a slightly larger share 
 country: like the mundanos, they came to the capital from the interior («Caracas es Caracas y lo demás es monte y
 culebra»). The figures above stay here, for the GM's sense of scale.
 
-Draft for chapter 3, «La Caracas de los Malditos» (Spanish, by Claude; not placed yet):
+Draft for chapter 3, «La Caracas de los Malditos» (Spanish, by Claude; placed as is in its «¿Cuántos son?»,
+`book/chapters/09-malditos.typ`, 2026-12-06):
 
 > **¿Cuántos son?**
 >

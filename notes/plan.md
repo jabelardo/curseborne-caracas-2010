@@ -52,7 +52,7 @@ Built from the three sources (field names in Spanish in the book):
    CADIVI and the parallel dollar, the Bicentenario, insecurity and emigration), getting around (Metro, por puesto,
    camionetas, motorizados), how caraqueños talk.
 3. **La Caracas de los Malditos**: Families present, territorial accords (canon already has them), neutral ground,
-   elders, how the city's curse feels.
+   elders, how the city's curse feels. Drafted 2026-12-06 (`09-malditos.typ`), for Jose's review.
 4. **Recorrido** (the gazetteer), by zone: El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral.
 5. **Conspiraciones**: later.
 6. **Personas y amenazas**: NPCs and adversaries on Core templates.
@@ -64,7 +64,8 @@ Built from the three sources (field names in Spanish in the book):
    Candidates so far: `notes/research/dark-histories.md` §B and the folk-religion list in
    `notes/caracas-2010-candidates.md`.
 8. **Historias**: a 2d10 story-seed table and longer hooks.
-Appendices: maps (valley, coast, Metro), index.
+Appendices: maps (valley, coast, Metro), index, and the image credits last («Apéndice: Créditos de las imágenes»;
+Jose, 2026-12-06).
 
 ## 6. Newcastle → Caracas (draft)
 
@@ -150,8 +151,11 @@ Status (2026-12-06): El Litoral drafted and fact-checked (10 places with Naiguat
 Centro drafted** (14 places, `02-centro.typ`), **El Oeste drafted** (12 places, `03-oeste.typ`), **El Sur drafted**
 (9 places, `04-sur.typ`), **El Este drafted** (12 places, `05-este.typ`), **Los Cerros drafted** (11 places,
 `06-cerros.typ`), **El Ávila drafted** (9 places, `07-avila.typ`) and **La periferia drafted** (4 short entries,
-`08-periferia.typ`), with the metro-area gaps of decision 16 now in; all waiting for Jose's review. The image bank
-is in (`art/bank.yaml`, photos placed only in the kit guide's layouts; credits page at the end), waiting for review.
+`08-periferia.typ`), with the metro-area gaps of decision 16 now in. The image bank is in (`art/bank.yaml`, photos
+placed only in the kit guide's layouts; the credits are an appendix at the end), the character names were checked against the
+names research, and the website is live. **Jose: the zones are good to move on for now** (2026-12-06); their text
+stays a draft he may come back to. **La Caracas de los Malditos drafted** (chapter 3, `09-malditos.typ`, 8 pages
+before the Recorrido), for Jose's review. Next: the other chapters of §5.
 
 ## 9. Decisions
 

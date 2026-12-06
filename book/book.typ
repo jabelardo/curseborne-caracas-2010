@@ -2,6 +2,7 @@
 #import "template.typ": *
 #show: book.with()
 
+#include "chapters/09-malditos.typ"
 #include "chapters/02-centro.typ"
 #include "chapters/03-oeste.typ"
 #include "chapters/04-sur.typ"

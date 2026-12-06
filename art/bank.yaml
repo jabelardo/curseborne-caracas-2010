@@ -2756,8 +2756,8 @@
   note: '2014.'
 
 - id: avila-caracas-bajo-nubes
-  for: mood:avila
-  role: mood
+  for: chapter:malditos
+  role: opener
   source: commons
   file: File:"Avila 5".JPG
   page: https://commons.wikimedia.org/wiki/File:%22Avila_5%22.JPG
@@ -2769,7 +2769,8 @@
   licence_url: https://creativecommons.org/licenses/by-sa/3.0
   date: '2013-06-23'
   subject: Caracas glowing orange under a lid of cloud at dusk, the Humboldt silhouette on the ridge
-  note: 2896 px.
+  note: '2896 px. The opener of «La Caracas de los Malditos» (2026-12-06): the whole valley under one lid.'
+  opener: true
 
 - id: avila-tormenta-rayos-2010
   for: mood:avila

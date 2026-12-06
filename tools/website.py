@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Build the website in build/site/ from the book's .typ sources.
 
-Typst exports book/book.typ to HTML; in that export the template marks each zone opener (<blockquote
-class="fiction">), place (<section class="site">), «Ejemplo:» site, sidebar (<aside>) and field bar (<h4
-class="bar">). This script splits the export into a home page, one page per zone and per place, a city map and a
-credits page. Coordinates and pin types come from build/places.json (written by tools/build.py), the photos from the
+Typst exports book/book.typ to HTML; in that export the template marks each chapter opener (<blockquote
+class="fiction chapter">), zone opener (<blockquote class="fiction">), place (<section class="site">), «Ejemplo:»
+site, sidebar (<aside>) and field bar (<h4 class="bar">). This script splits the export into a home page, one page
+per chapter, per zone and per place, a city map and a credits page. Coordinates and pin types come from build/places.json (written by tools/build.py), the photos from the
 image bank (art/bank.yaml, prepared in build/art/ by tools/art_bank.py): only the photos the book uses, never the
 kit's art. Static files come from site/: the style, the map script, Leaflet and the Londrina Solid font (both under
 their own licences, kept beside them).
@@ -85,9 +85,10 @@ def export_html():
 
 
 def split_zones(doc):
-    """The export's body, cut into zones: each starts at a fiction blockquote, then its title (h2), its introduction
-    (paragraphs, sidebars, h3 sections) and its places. Returns (zones, credits paragraphs)."""
-    zones, credits, current, in_credits = [], [], None, False
+    """The export's body, cut into chapters and zones: each starts at a fiction blockquote (a chapter's has the class
+    «chapter»), then its title (h2) and its introduction (paragraphs, sidebars, h3 and h4 sections); a zone also has
+    its places. Returns (zones, chapters, credits paragraphs)."""
+    zones, chapters, credits, current, in_credits = [], [], [], None, False
     for el in doc.body:
         classes = el.get('class', '').split()
         if in_credits:
@@ -96,10 +97,12 @@ def split_zones(doc):
             continue
         if el.tag == 'blockquote' and 'fiction' in classes:
             current = {'fiction': el, 'art': el.get('data-art') or None, 'theme': el.get('data-theme') or 'purple',
-                       'focus': el.get('data-focus') or '', 'title': None, 'intro': [], 'sites': []}
-            zones.append(current)
+                       'focus': el.get('data-focus') or '', 'title': None, 'intro': [], 'sites': [],
+                       'chapter': 'chapter' in classes}
+            (chapters if current['chapter'] else zones).append(current)
         elif el.tag == 'h2' and (current is None or current['title'] is not None):
-            in_credits = norm(el.text_content()) == norm('Créditos de las imágenes')
+            # the book's appendix «Apéndice: Créditos de las imágenes» (any appendix label before the name)
+            in_credits = norm(el.text_content()).endswith(norm('Créditos de las imágenes'))
             if not in_credits:
                 problems.append(f'heading outside a zone: {el.text_content()!r}')
         elif current is None:
@@ -115,7 +118,13 @@ def split_zones(doc):
         if len(keys) != 1:
             problems.append(f'zone {z["title"]!r}: places from zones {sorted(keys)}')
         z['key'] = z['sites'][0].get('data-zone') if z['sites'] else slugify(z['title'] or 'zona')
-    return zones, credits
+        z['url'] = f'zonas/{z["key"]}.html'
+    for c in chapters:
+        if c['sites']:
+            problems.append(f'chapter {c["title"]!r} has places: they belong in a zone')
+        c['key'] = slugify(c['title'] or 'capitulo')
+        c['url'] = f'capitulos/{c["key"]}.html'
+    return zones, chapters, credits
 
 
 def load_places():
@@ -147,15 +156,16 @@ def fragment(el):
 
 
 def intro_html(zone):
-    """The zone's introduction: sidebars get an <h3> title, its own sections an id for «ver …» links."""
+    """A zone's introduction or a chapter's text: sidebars get an <h3> title, its own sections (h3, and h4 under
+    them) a heading one level up and an id for «ver …» links."""
     parts = []
     for el in zone['intro']:
         if el.tag == 'aside':
             for h in el.findall('h4'):
                 retag(h, 'h3')
                 el.set('id', slugify(h.text_content()))
-        elif el.tag == 'h3':
-            retag(el, 'h2')
+        elif el.tag in ('h3', 'h4'):
+            retag(el, 'h2' if el.tag == 'h3' else 'h3')
             el.set('id', slugify(el.text_content()))
         parts.append(fragment(el))
     return '\n'.join(parts)
@@ -236,10 +246,11 @@ def credit(e, short=False):
 # ---------------------------------------------------------------------------------------------------------------
 # Page frame
 
-def page(title, body, root, zones, current=None, theme='purple', extra_head='', body_class='', scripts=''):
+def page(title, body, root, nav_items, current=None, theme='purple', extra_head='', body_class='', scripts=''):
+    """A page of the site; nav_items are the chapters and the zones, in book order."""
     here = ' aria-current="page"'
-    nav = ' '.join(f'<a href="{root}zonas/{z["key"]}.html"{here if z["key"] == current else ""}>{esc(z["title"])}</a>'
-                   for z in zones)
+    nav = ' '.join(f'<a href="{root}{z["url"]}"{here if z["key"] == current else ""}>{esc(z["title"])}</a>'
+                   for z in nav_items)
     full_title = SITE_TITLE if title == SITE_TITLE else f'{title} · {SITE_TITLE}'
     return f'''<!DOCTYPE html>
 <html lang="es-VE">
@@ -260,6 +271,17 @@ def page(title, body, root, zones, current=None, theme='purple', extra_head='', 
 {scripts}</body>
 </html>
 '''
+
+
+def hero_html(item, photos, root):
+    """A zone's or chapter's header: its opener photo under a dark gradient, its title and the photo's credit."""
+    photo = photos.get(item['art'])
+    focus = item['focus'].split() if item['focus'] else (photo or {}).get('focus') or (0.5, 0.5)
+    return (f'<section class="hero" style="background-image:url({root}img/{item["art"]}.jpg);'
+            f'background-position:{float(focus[0]) * 100:.0f}% {float(focus[1]) * 100:.0f}%">'
+            f'<div class="hero-text"><h1>{esc(item["title"])}</h1></div>'
+            + (f'<div class="hero-credit">{credit(photo, short=True)}</div>' if photo else '')
+            + '</section>')
 
 
 def map_assets(root):
@@ -288,7 +310,8 @@ def main():
     if not (BUILD / 'places.json').exists():
         sys.exit('build/places.json is missing: run tools/build.py first')
     doc = export_html()
-    zones, credits_paras = split_zones(doc)
+    zones, chapters, credits_paras = split_zones(doc)
+    nav = chapters + zones
     places = load_places()
     photos = load_photos()
 
@@ -320,6 +343,13 @@ def main():
                 targets[norm(title)] = f'zonas/{z["key"]}.html#{slugify(title)}'
             elif el.tag == 'h3':
                 targets[norm(el.text_content())] = f'zonas/{z["key"]}.html#{slugify(el.text_content())}'
+    for c in chapters:
+        for el in c['intro']:
+            if el.tag == 'aside' and el.find('h4') is not None:
+                title = el.find('h4').text_content()
+                targets[norm(title)] = f'{c["url"]}#{slugify(title)}'
+            elif el.tag in ('h3', 'h4'):
+                targets[norm(el.text_content())] = f'{c["url"]}#{slugify(el.text_content())}'
     for z in zones:
         for p in z['places']:
             d = p['data']
@@ -342,20 +372,25 @@ def main():
             place_photos.setdefault(e['for'], []).append(i)
     zone_photos = {z['key']: [i for i, e in photos.items() if e.get('for') in (f'zone:{z["key"]}', f'mood:{z["key"]}')
                               and i != z['art']] for z in zones}
-    shown = {z['art'] for z in zones if z['art'] in photos} | {HOME_ART} & set(photos) | {
+    shown = {z['art'] for z in nav if z['art'] in photos} | {HOME_ART} & set(photos) | {
         i for ids in [*place_photos.values(), *zone_photos.values()] for i in ids}
     web_images(sorted(shown))
+
+    # chapter pages: the opener's photo, the fiction and the text
+    (OUT / 'capitulos').mkdir(exist_ok=True)
+    for c in chapters:
+        root = '../'
+        for attr in ('data-theme', 'data-art', 'data-focus'):
+            c['fiction'].attrib.pop(attr, None)
+        body = (hero_html(c, photos, root) + fragment(c['fiction'])
+                + f'<div class="prose">{link_refs(intro_html(c), targets, root)}</div>')
+        (OUT / c['url']).write_text(page(c['title'], body, root, nav, current=c['key'], theme=c['theme']),
+                                    encoding='utf-8')
 
     # zone pages
     for z in zones:
         root = '../'
-        hero_photo = photos.get(z['art'])
-        focus = z['focus'].split() if z['focus'] else (hero_photo or {}).get('focus') or (0.5, 0.5)
-        hero = (f'<section class="hero" style="background-image:url({root}img/{z["art"]}.jpg);'
-                f'background-position:{float(focus[0]) * 100:.0f}% {float(focus[1]) * 100:.0f}%">'
-                f'<div class="hero-text"><h1>{esc(z["title"])}</h1></div>'
-                + (f'<div class="hero-credit">{credit(hero_photo, short=True)}</div>' if hero_photo else '')
-                + '</section>')
+        hero = hero_html(z, photos, root)
         cards = []
         for p in z['places']:
             thumb = place_photos.get(p['slug'], [None])[0]
@@ -377,7 +412,7 @@ def main():
                 + f'<div class="cards">{"".join(cards)}</div>')
         (OUT / 'zonas').mkdir(exist_ok=True)
         (OUT / 'zonas' / f'{z["key"]}.html').write_text(page(
-            z['title'], body, root, zones, current=z['key'], theme=z['theme'], extra_head=map_assets(root),
+            z['title'], body, root, nav, current=z['key'], theme=z['theme'], extra_head=map_assets(root),
             scripts=map_scripts(root, map_config('zone', 'zone-map', rel(zone_pins, root), zones))), encoding='utf-8')
 
     # place pages
@@ -410,7 +445,7 @@ def main():
                     f'<aside class="place-side">{side}</aside></div>')
             scripts = (map_scripts(root, map_config('place', 'place-map', rel(place_pins, root), zones))
                        if place_pins else '')
-            (OUT / p['url']).write_text(page(p['name'], body, root, zones, current=z['key'], theme=z['theme'],
+            (OUT / p['url']).write_text(page(p['name'], body, root, nav, current=z['key'], theme=z['theme'],
                                              extra_head=map_assets(root) if place_pins else '', scripts=scripts),
                                         encoding='utf-8')
 
@@ -426,25 +461,36 @@ def main():
                      f'{img}<span class="card-body"><span class="card-title">{esc(z["title"])}</span>'
                      f'<span class="card-sub">{esc(teaser)}</span>'
                      f'<span class="card-count">{len(z["places"])} lugares</span></span></a>')
+    chapter_cards = []
+    for c in chapters:
+        first = next((el for el in c['intro'] if el.tag == 'p'), None)
+        words = first.text_content().split() if first is not None else []
+        teaser = ' '.join(words[:30]) + ('…' if len(words) > 30 else '')
+        img = f'<img src="img/{c["art"]}-s.jpg" alt="" loading="lazy">' if c['art'] in photos else ''
+        chapter_cards.append(f'<a class="card" href="{c["url"]}">{img}<span class="card-body">'
+                             f'<span class="card-title">{esc(c["title"])}</span>'
+                             f'<span class="card-sub">{esc(teaser)}</span></span></a>')
     home_photo = photos.get(HOME_ART)
     body = (f'<section class="hero" style="background-image:url(img/{HOME_ART}.jpg)"><div class="hero-text">'
             f'<h1>{SITE_TITLE}</h1><p class="tagline">{esc(TAGLINE)}</p></div>'
             + (f'<div class="hero-credit">{credit(home_photo, short=True)}</div>' if home_photo else '')
             + f'</section><div class="prose"><p style="margin-top:1.6rem">{esc(HOME_INTRO)}</p>'
             f'<p><a href="mapa.html"><strong>Ver todos los lugares en el mapa →</strong></a></p></div>'
-            f'<h2>Las zonas</h2><div class="cards">{"".join(cards)}</div>')
-    (OUT / 'index.html').write_text(page(SITE_TITLE, body, '', zones), encoding='utf-8')
+            + (f'<h2>Capítulos</h2><div class="cards">{"".join(chapter_cards)}</div>' if chapter_cards else '')
+            + f'<h2>Las zonas</h2><div class="cards">{"".join(cards)}</div>')
+    (OUT / 'index.html').write_text(page(SITE_TITLE, body, '', nav), encoding='utf-8')
 
     # city map
     body = '<div id="city-map"></div>'
-    (OUT / 'mapa.html').write_text(page('Mapa', body, '', zones, current='mapa', body_class='map-page',
+    (OUT / 'mapa.html').write_text(page('Mapa', body, '', nav, current='mapa', body_class='map-page',
                                         extra_head=map_assets(''),
                                         scripts=map_scripts('', map_config('city', 'city-map', pins, zones))),
                                    encoding='utf-8')
 
     # credits: the book's introduction to its credits page, every photo shown, then the map, Leaflet and the font
     items = ''.join(f'<li>{credit(photos[i])} <span class="map-note">({esc(where)})</span></li>'
-                    for i, where in credit_places(sorted(shown), zones, place_photos, zone_photos, by_slug))
+                    for i, where in credit_places(sorted(shown), zones, chapters, place_photos, zone_photos,
+                                                  by_slug))
     intro = ''.join(fragment(p) for p in credits_paras).replace('de este libro', 'de este sitio')
     body = (f'<h1 style="margin-top:1.4rem">Créditos</h1><div class="prose credits"><h2>Imágenes</h2>{intro}'
             f'<ul>{items}</ul><h2>Mapa</h2><p>Datos del mapa: © colaboradores de '
@@ -455,7 +501,7 @@ def main():
             f'<a href="https://leafletjs.com">Leaflet</a> (licencia BSD de 2 cláusulas).</p>'
             f'<h2>Tipografía</h2><p>Títulos en Londrina Solid, de Marcelo Magalhães, bajo la '
             f'<a href="fonts/OFL.txt">SIL Open Font License 1.1</a>.</p></div>')
-    (OUT / 'creditos.html').write_text(page('Créditos', body, '', zones), encoding='utf-8')
+    (OUT / 'creditos.html').write_text(page('Créditos', body, '', nav), encoding='utf-8')
 
     check_links()
     n_pages = len(list(OUT.rglob('*.html')))
@@ -469,9 +515,12 @@ def main():
         http.server.ThreadingHTTPServer(('127.0.0.1', args.port), handler).serve_forever()
 
 
-def credit_places(ids, zones, place_photos, zone_photos, by_slug):
+def credit_places(ids, zones, chapters, place_photos, zone_photos, by_slug):
     """(photo id, where the site shows it) for the credits list."""
     where = {}
+    for c in chapters:
+        if c['art']:
+            where.setdefault(c['art'], []).append(f'capítulo «{c["title"]}»')
     for z in zones:
         if z['art']:
             where.setdefault(z['art'], []).append(f'zona {z["title"]}')
