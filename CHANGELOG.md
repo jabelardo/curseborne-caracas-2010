@@ -327,6 +327,23 @@
   - **To check before print:** the inspiration list's open dates (Franco's first edition 2001 or 2002, Nazoa 1966 or
     1967, *Cometierra* and *Pelea de gallos*, the precursors' years in `notes/research/gothic-latam.md`); «ninguna
     víctima real tiene nombre en estas páginas» must stay true as the book grows.
+- Personas y amenazas (2026-12-06, `book/chapters/12-personas.typ`): chapter four, after the Recorrido, as in the
+  plan's outline (NPCs and adversaries on Core templates). Seven pages: the opener, the fiction page and five pages
+  of text; the image credits now take two pages and the book has 160. Pages before it are unchanged except the
+  Introducción's four, whose contents list gained the chapter.
+  - «La gente de la ciudad»: the Core's Policías, Delincuentes Callejeros, Delincuentes de Cuello Blanco and Brujas,
+    each with a paragraph on what they are in Caracas in 2010 and a small change (the police's «Cobrar matraca»
+    Mejora, the malandros' and the vivos' Motivación); new blocks for Secuestradores, Escoltas and Profanadores (the
+    last one names Yorman «Calavera» Piñango of the Cementerio General del Sur).
+  - A sidebar, «La gente que ayuda»: the minimal 3/2/1 block of the Caracas adventures' mortals, with eight examples.
+  - «Los mayores de la ciudad»: eight of chapter three's elders as Terrors (don Severo, Madre Camila, doña
+    Clementina, Misia Eloína, doña Leonor, doña Chela, doña Nieves, don Ceferino), each from the closest Core Accursed
+    block and the Recorrido's facts. The abuela Apolonia has no block: her canon one would give away «El lobo al que
+    alimentas».
+  - Core references only to stat blocks and the adversary templates (five «LR pág.»).
+  - Template: `#ficha[…]`, a stat block in a light box (on the site, `<div class="ficha">` with the zone's accent).
+  - Image bank: «centro-metro-fantasma» (Edwin Toro, CC BY-SA 4.0, 2015), a blurred walker in a Metro concourse, is
+    the opener, with a darkened copy.
 
 ### Written by Claude (drafts, not approved)
 
@@ -867,3 +884,13 @@
     inspiración» are the style guide's draft (§4), with a new opening paragraph;
   - small inventions: «Caracas recibe a cualquiera; lo difícil es quedarse»; «Si alguno se parece a alguien, es porque
     Caracas está llena de gente así».
+- **Personas y amenazas** (`book/chapters/12-personas.typ`), all of its Spanish text, for Jose's review:
+  - the opener's «Capítulo cuatro» and fiction, «En Caracas todo se resuelve con un contacto… y nunca pregunte dos
+    veces por el mismo muerto»;
+  - the Caracas notes on the Core's blocks, the sidebar «La gente que ayuda» and the elders' descriptions (from the
+    Recorrido; one new line for doña Clementina: «Nadie la ha visto nunca levantar la mano. Nadie quiere ser el
+    primero.»);
+  - **new rules, to check:** the three new blocks and the eight elders' blocks. Their actions, Mejoras, choice of Core
+    qualities and dread powers and every «Especial» line are Claude's, among them don Severo's forgetting, Madre
+    Camila's blood bath, doña Clementina's truce, doña Chela not killing (from the Sombras), doña Nieves's flood and
+    don Ceferino's poison (from the Vid Rota's inheritance); the Introducción's contents line for the chapter.

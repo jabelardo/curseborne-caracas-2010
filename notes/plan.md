@@ -57,7 +57,9 @@ Built from the three sources (field names in Spanish in the book):
    elders, how the city's curse feels. Drafted 2026-12-06 (`09-malditos.typ`), for Jose's review.
 4. **Recorrido** (the gazetteer), by zone: El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral.
 5. **Conspiraciones**: later.
-6. **Personas y amenazas**: NPCs and adversaries on Core templates.
+6. **Personas y amenazas**: NPCs and adversaries on Core templates. Drafted 2026-12-06 (`12-personas.typ`, chapter
+   four, after the Recorrido), for Jose's review: the Core's mundane blocks as they look in Caracas, three new ones,
+   a minimal block for helpful mortals and eight elders as Terrors.
 7. **Leyendas y espantos** (Jose, 2026-12-06; later): new antagonists for the city drawn from Venezuelan folklore
    and legend, both traditional (La Sayona, El Silbón, La Llorona, El Carretón de la Trinidad, the Enano de la Torre,
    the Ánima Sola…) and urban (Metro ghosts, highway and hospital stories, the 2010 rumours). Each gets Core adversary
@@ -158,8 +160,8 @@ placed only in the kit guide's layouts; the credits are an appendix at the end),
 names research, and the website is live. **Jose: the zones are good to move on for now** (2026-12-06); their text
 stays a draft he may come back to. **La Caracas de los Malditos drafted** (chapter 3, `09-malditos.typ`, 8 pages
 before the Recorrido), for Jose's review, **Caracas, 2010** (chapter 2, `10-caracas-2010.typ`, 6 pages
-before it) and the **Introducción** (chapter 1, `11-introduccion.typ`, 6 pages first in the book). Next: the other
-chapters of §5 (Personas y amenazas, Historias).
+before it) the **Introducción** (chapter 1, `11-introduccion.typ`, 6 pages first in the book) and **Personas y amenazas**
+(chapter 4, `12-personas.typ`, 7 pages after the Recorrido). Next: Historias (§5 item 8).
 
 ## 9. Decisions
 

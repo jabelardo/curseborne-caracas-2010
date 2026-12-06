@@ -46,6 +46,7 @@ Este libro no es una guía de turismo ni un libro de historia, aunque tiene un p
   [*Capítulo dos, «Caracas, 2010».* La ciudad que ven los mundanos: el valle y la costa, cuatro siglos de historia, el año 2010, cómo se mueve la gente y cómo habla.],
   [*Capítulo tres, «La Caracas de los Malditos».* La ciudad que ven los Malditos: cuántos son, las reglas que se han dado, el terreno neutral, las Familias, los mayores, los que los cazan y la maldición de la ciudad.],
   [*El Recorrido.* El corazón del libro: más de ochenta lugares repartidos en ocho zonas, que son El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral y La periferia. Cada zona empieza con sus Malditos y sus reglas, y sigue con sus lugares.],
+  [*Capítulo cuatro, «Personas y amenazas».* La gente de la ciudad que se cruza con los Malditos y ocho de los mayores, con sus fichas.],
   [*Apéndice.* Los créditos de las imágenes.],
 )
 

@@ -13,4 +13,5 @@
 #include "chapters/07-avila.typ"
 #include "chapters/01-coast.typ"
 #include "chapters/08-periferia.typ"
+#include "chapters/12-personas.typ"
 #include "chapters/99-creditos.typ"

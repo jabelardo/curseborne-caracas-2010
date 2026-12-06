@@ -96,8 +96,8 @@ section; the script warns (AVISO) about names it can't find, and about broken li
 In the HTML export the template marks what the site needs: `<blockquote class="fiction chapter">` (chapter
 openers), `<blockquote class="fiction">` (zone openers),
 `<section class="site">` (places, with `data-slug` and `data-zone`), `<section class="example">`, `<aside
-class="sidebar">` and `<h4 class="bar">`. Those branches sit in `context if target() == "html" {…}`; the PDF
-doesn't change.
+class="sidebar">`, `<h4 class="bar">` and `<div class="ficha">` (an adversary's stat block, `#ficha[…]`). Those
+branches sit in `context if target() == "html" {…}`; the PDF doesn't change.
 
 Static files are in `site/`: `style.css`, `mapa.js` (the maps), Leaflet 1.9.4 and Londrina Solid Black, each with
 its licence. The maps use tiles that need no key: OpenStreetMap's («Claro», the default; also as «Oscuro», under a

@@ -188,6 +188,20 @@
 // A run-in field: «Amenazas Comunes:» then text (as the Core does).
 #let field(name, body) = par(first-line-indent: 0pt)[#strong[#name:] #body]
 
+// An adversary's stat block («ficha»), as in the Core's chapter 8: one run-in line per trait (bold label, then the
+// value), each its own paragraph, in a light box. The box may continue in the next column: kept whole, the blocks
+// left half-empty columns behind them.
+#let ficha(body) = context if target() == "html" {
+  html.elem("div", attrs: (class: "ficha"), body)
+} else {
+  block(width: 100%, fill: rgb(238, 233, 228), inset: (x: 7pt, top: 6pt, bottom: 7pt), radius: 1pt,
+    breakable: true, above: 7pt, below: 10pt, {
+    set text(size: 9pt)
+    set par(first-line-indent: 0pt, hanging-indent: 9pt, justify: false, leading: 2.5pt, spacing: 3.2pt)
+    body
+  })
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // A site of the gazetteer (called site, because place is Typst's own). Its data are arguments, so tools can read them with typst eval (see tools/build.py);
 // the text is the body. Field names follow the Core's «Preparar el Escenario».
