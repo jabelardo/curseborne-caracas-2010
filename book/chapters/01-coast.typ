@@ -3,15 +3,17 @@
 // Order of the places: the walk from Caracas, west to east.
 #import "../template.typ": *
 
-#chapter-opener(
-  number: [Recorrido],
+#zone-opener(
   title: [El Litoral],
   theme: "teal",
   fiction: [
-    La montaña bajó una noche de diciembre y nadie la vio venir. \
-    Diez años después, el mar sigue devolviendo cosas: \
+    La montaña bajó una noche de diciembre \
+    y nadie la vio venir. \
+    Diez años después, \
+    el mar sigue devolviendo cosas: \
     una puerta, una muñeca, un zapato de niño. \
-    Y a veces, si uno se queda quieto en la orilla, \
+    Y a veces, \
+    si uno se queda quieto en la orilla, \
     algo que todavía pregunta por su casa.
   ],
 )

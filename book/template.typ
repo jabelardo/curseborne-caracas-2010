@@ -231,6 +231,19 @@
 // Chapter opener (kit page 4): dark page, chapter number and the chapter name set vertically in CRUMPLED, cream.
 // Then the fiction page (kit page 5): Dead Font Walking 16/15, white, centred, slanted 10°.
 
+// The opener's title band: the chapter number (optional) and name set vertically, reading upwards. Placed by its rotated
+// footprint (reflow), so the number line stays on the page; on the outer edge of the page.
+#let _opener-band(number, title, outer-left: true) = place(
+  if outer-left { left + bottom } else { right + bottom }, dx: if outer-left { 40pt } else { -40pt }, dy: -60pt,
+  rotate(-90deg, reflow: true, box(width: 680pt, {
+    set align(left)   // place()'s alignment would otherwise push the name to the top on right pages
+    if number != none {   // the zones have no number line (Jose, 2026-12-06: no «Recorrido» over the zone name)
+      text(size: 13pt, fill: cream, dfw(number))
+      linebreak()
+    }
+    text(font: title-font, size: 96pt, fill: cream, hyphenate: false, upper(title))
+  })))
+
 #let chapter-opener(number: none, title: none, theme: "purple", section: none, fiction: none) = book-only({
   // a page's background reads the state at the page's start, so each theme change goes before its page break
   theme-state.update("dark")
@@ -238,18 +251,35 @@
   // the opener goes on a left page: if this one is a right page, leave it blank (dark, no folio)
   context if not _is-left(here().page()) { page(columns: 1, footer: none, margin: 0pt)[] }
   page(columns: 1, footer: none, margin: 0pt, {
-    place(left + bottom, dx: 70pt, dy: -60pt, rotate(-90deg, origin: bottom + left, reflow: false,
-      box(width: 680pt, {
-        text(size: 13pt, fill: cream, dfw(number))
-        linebreak()
-        text(font: title-font, size: 96pt, fill: cream, hyphenate: false, upper(title))
-      })))
+    _opener-band(number, title)
   })
   page(columns: 1, footer: none, margin: (x: 90pt), {
     set align(center + horizon)
     set text(fill: white, size: 16pt)
     set par(first-line-indent: 0pt, justify: false, leading: 5pt)
     skew(ax: -10deg, dfw(fiction))
+    theme-state.update(theme)
+    section-state.update(if section != none { section } else { title })
+  })
+})
+
+// Zone opener for the Recorrido's sections (Jose, 2026-12-06: too many separation pages between zones): one dark
+// page with the chapter opener's vertical title band and the fiction beside it, on whichever side comes next.
+#let zone-opener(number: none, title: none, theme: "purple", section: none, fiction: none) = book-only({
+  theme-state.update("dark")
+  pagebreak(weak: true)
+  page(columns: 1, footer: none, margin: 0pt, {
+    context {
+      let on-left = _is-left(here().page())
+      _opener-band(number, title, outer-left: on-left)
+      place(if on-left { left + horizon } else { right + horizon }, dx: if on-left { 190pt } else { -190pt },
+        box(width: page-width - 190pt - 40pt, {
+          set align(center)
+          set text(fill: white, size: 16pt)
+          set par(first-line-indent: 0pt, justify: false, leading: 5pt)
+          skew(ax: -10deg, dfw(fiction))
+        }))
+    }
     theme-state.update(theme)
     section-state.update(if section != none { section } else { title })
   })

@@ -3,15 +3,16 @@
 // Order of the places: a walk from the plaza Bolívar, west, north, east and south.
 #import "../template.typ": *
 
-#chapter-opener(
-  number: [Recorrido],
+#zone-opener(
   title: [El Centro],
   theme: "purple",
   fiction: [
     En el centro, las calles no tienen nombre: \
     lo tienen las esquinas. \
-    De Gradillas a Sociedad, de Ánimas a Platanal, \
-    de Peligro a Pele el Ojo, de El Muerto a quién sabe dónde. \
+    De Gradillas a Sociedad, \
+    de Ánimas a Platanal, \
+    de Peligro a Pele el Ojo, \
+    de El Muerto a quién sabe dónde. \
     Pregunta por una dirección \
     y cualquiera te dice cómo llegar. \
     Pregunta por qué la esquina se llama así, \

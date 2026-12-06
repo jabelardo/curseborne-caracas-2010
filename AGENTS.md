@@ -74,7 +74,10 @@ keys, these docs, commit messages) is **English**.
 - **Page-only adjustments go inside `book-only()`**, such as breaks, sizes and placed art, so the HTML export (site,
   Foundry) skips them.
 - **Chapter themes:** a page's background reads the theme state at the start of the page, so a theme change must
-  come before its page break (`chapter-opener` does this).
+  come before its page break (`chapter-opener` and `zone-opener` do this).
+- **Openers:** the Recorrido zones use `zone-opener` (one dark page with the title band and the fiction, on
+  whichever side comes next; Jose: no more separation pages than that). `chapter-opener` (left page plus a
+  fiction page) is for the real chapters.
 
 ## 3. Build and check
 

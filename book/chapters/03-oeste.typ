@@ -4,8 +4,7 @@
 // El Paraíso, then back west along the Guaire to Caricuao.
 #import "../template.typ": *
 
-#chapter-opener(
-  number: [Recorrido],
+#zone-opener(
   title: [El Oeste],
   theme: "blue",
   fiction: [

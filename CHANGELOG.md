@@ -51,6 +51,14 @@
   Not in the research notes, from general history: 19 April 1810 fell on a Holy Thursday too; the royalist clergy's
   «castigo de Dios»; Bolívar's line in the ruins of San Jacinto (told as «cuentan»); the Caracazo starting in
   Guarenas over bus fares after the fuel rise; the suspended guarantees and the curfew.
+- Fewer separation pages between zones (Jose): each Recorrido zone now opens on one dark page, on whichever side
+  comes next, with the vertical title band on the outer edge and the fiction beside it (`zone-opener` in the
+  template). Before, each zone took two or three pages: a blank page to reach a left page, the title page and a
+  fiction page. The two-page `chapter-opener` stays for the real chapters. The book went from 48 to 43 pages.
+  - The zone openers no longer print «Recorrido» above the zone name (Jose); the number line is optional in the
+    template and only the real chapters will have one. The title band is now placed by its rotated size (the number
+    line used to fall off the page).
+  - The Litoral and Centro fiction got line breaks to fit the narrower box; no words changed.
 
 ### Written by Claude (drafts, not approved)
 
