@@ -1,0 +1,549 @@
+# The alphabetical index (book/chapters/98-indice-alfabetico.typ). tools/book_index.py writes build/index.json from
+# this file and the book PDF; the template's alphabetical-index() sets it.
+#
+# Places need nothing here: every place, «Ejemplo» site and zone gets an entry by itself, with its pages in bold and
+# the pages that name it elsewhere (see tools/book_index.py for how a name becomes an entry). This file lists
+# everything else, and the places that need a hand:
+#
+#   entry:    the line as printed (Spanish; people by surname: «Iturriza, don Severo»)
+#   find:     a Python regular expression for the name in running text, case-sensitive, matched as whole words; every
+#             page where it appears is listed (headings, sidebar titles and fichas are upper case in the PDF and are
+#             not searched: use main and sidebar for them)
+#   main:     heading text(s) whose section is the entry's main place: its pages are printed in bold
+#   sidebar:  sidebar title(s): the page where the box is, in bold
+#   see:      a cross-reference instead of pages («Véase …»)
+#
+# Mentions are searched from the Introducción to the end of «Historias»; the contents, this index and the credits
+# are left out.
+
+# Places: extra patterns for a place (key: the place's name as in the book, or one part of a «X y Y» name), or
+# none to list no mentions
+place-find:
+  Altagracia: '(?<!doña )Altagracia(?! Mendoza)'
+  José Félix Ribas: none           # the barrio of Petare; the name is also the hero's
+  El Valle: '(?:[Ee]l|del|al) Valle(?! Arriba)'
+  La iglesia de San Francisco: '[Ii]glesia de San Francisco(?! de)'
+
+terms:
+  # --- places named often but without an entry of their own ---
+  - entry: Baruta
+    find: 'Baruta'
+  - entry: Guaira, La
+    find: 'La Guaira'
+  - entry: Guaire, río
+    find: 'Guaire'
+  - entry: Hatillo, El
+    find: '(?:[Ee]l|del) Hatillo'
+  - entry: Maiquetía
+    find: 'Maiquetía'
+  - entry: Metro de Caracas
+    find: 'Metro'
+  - entry: Petare
+    find: 'Petare'
+  - entry: Central, la
+    see: Ciudad Universitaria
+  - entry: UCV
+    see: Ciudad Universitaria
+
+  # --- the city and its year ---
+  - entry: Valle de Caracas
+    main: El valle
+  - entry: Costa
+    main: La costa
+  - entry: Historia de Caracas
+    main: Cuatro siglos
+  - entry: Año 2010
+    main: El año 2010
+    sidebar: [Lo que hay en 2010, '2010, mes a mes']
+  - entry: Apagones y racionamiento de agua
+    find: '[Aa]pagones?|[Rr]acionamientos?'
+    main: La luz y el agua
+  - entry: Dólar paralelo y CADIVI
+    find: 'CADIVI|[Dd]ólar paralelo'
+    main: El dólar
+  - entry: Bicentenario
+    find: 'Bicentenario'
+    main: El Bicentenario
+  - entry: Inseguridad
+    main: El miedo
+  - entry: Secuestro exprés
+    find: '[Ss]ecuestros? exprés'
+    sidebar: El secuestro exprés
+  - entry: Emigración
+    main: Los que se van
+  - entry: Transporte
+    main: Moverse por Caracas
+  - entry: Habla caraqueña
+    main: Cómo hablan los caraqueños
+    sidebar: Hablar caraqueño
+  - entry: Santos y fiestas
+    main: Santos y fiestas
+  - entry: Semana Santa
+    find: 'Semana Santa'
+  - entry: Palmeros de Chacao
+    find: '[Pp]almeros'
+  - entry: Nazareno
+    find: 'Nazareno'
+  - entry: Cruz de Mayo
+    find: 'Cruz de Mayo'
+  - entry: María Lionza
+    find: 'María Lionza'
+  - entry: Corte Malandra
+    find: 'Corte Malandra'
+  - entry: Esquinas de Caracas
+    sidebar: [Las esquinas, Las esquinas que cuentan]
+  - entry: Cerros
+    sidebar: [El cerro y los cerros, Subir al cerro]
+  - entry: Centros comerciales
+    sidebar: El centro comercial
+  - entry: Caciques
+    sidebar: Los caciques
+  - entry: Waraira Repano
+    find: 'Waraira Repano'
+    sidebar: Waraira Repano
+  - entry: Vargas, estado
+    find: '[Ee]stado Vargas'
+    sidebar: El estado Vargas en 2010
+  - entry: Terremoto de 1812
+    sidebar: El terremoto de 1812
+  - entry: Terremoto de 1967
+    sidebar: El terremoto de 1967
+  - entry: Peste de 1918
+    sidebar: La peste de 1918
+  - entry: Caracazo
+    find: 'Caracazo'
+    sidebar: El 27 de febrero
+  - entry: Deslave de 1999
+    find: '[Dd]eslaves?'
+    sidebar: Diciembre de 1999
+
+  # --- the Accursed of the city ---
+  - entry: Malditos de Caracas
+    main: La Caracas de los Malditos
+  - entry: Reglas de la ciudad
+    main: Las reglas de la ciudad
+  - entry: Reglas de cada zona
+    sidebar: Las reglas de cada zona
+  - entry: Terreno neutral
+    find: '[Tt]erreno neutral'
+    main: Terreno neutral
+  - entry: Tregua de la plaza
+    find: '[Tt]regua de la plaza'
+  - entry: Treguas rotas
+    find: '[Tt]reguas rotas'
+    sidebar: [Las treguas rotas, Las roscas y las treguas rotas]
+  - entry: Familias
+    main: Las Familias en Caracas
+  - entry: Mayores
+    main: [Los mayores, Los mayores de la ciudad]
+  - entry: Cazadores de Malditos
+    main: Los que cazan a los Malditos
+  - entry: Maldición de la ciudad
+    main: La maldición de la ciudad
+  - entry: Cómo leer un lugar
+    main: Cómo leer un lugar
+  - entry: Esperanza y Herida
+    main: Cómo leer un lugar
+
+  # --- Lineages and Families ---
+  - entry: Muertos
+    find: 'Muertos(?!, fantasmas y héroes)|Muertas?|(?<=un )Muerto'
+    main: Los Muertos
+  - entry: Hambrientos
+    find: 'Hambrientos|Hambrientas?|Hambriento(?! Parásito)'
+    main: Los Hambrientos
+  - entry: Proscritos
+    find: 'Proscritos|Proscritas?|Proscrito(?! Apóstata)'
+    main: Los Proscritos
+  - entry: Primordiales
+    find: 'Primordiales|Primordial(?! Depredador)'
+    main: Los Primordiales
+  - entry: Hechiceros
+    find: 'Hechiceros|Hechiceras?|Hechicero(?! Tirano)'
+    main: Los Hechiceros
+  - entry: Ángeles del Campo de Batalla
+    find: 'Ángel(?:es)? del Campo de Batalla'
+  - entry: Archivistas
+    find: 'Archivistas?'
+  - entry: Ascetas
+    find: 'Ascetas?'
+  - entry: Camada de Lyka
+    find: 'Camada de Lyka|[Ll]a Camada'
+  - entry: Casa Báthory
+    find: 'Báthory'
+  - entry: Báthory, Casa
+    see: Casa Báthory
+  - entry: Corazones Negros
+    find: 'Corazones Negros|Corazón Negro'
+  - entry: Custodios
+    find: 'Custodi(?:os|as?|o)'
+  - entry: Esfinges
+    find: 'Esfinges?'
+  - entry: Furias
+    find: 'Furias?'
+  - entry: Gaki
+    find: 'Gaki'
+  - entry: Guardianes
+    find: 'Guardi(?:anes|anas?|án)(?! de la Vid Rota| del Cruce)'
+  - entry: Guardianes de la Vid Rota
+    find: 'Vid Rota'
+  - entry: Herederos
+    find: 'Hereder(?:os|as?|o)'
+  - entry: Hydes
+    find: 'Hydes?'
+  - entry: Iscariotes
+    find: 'Iscariotes?'
+  - entry: Liberados
+    find: 'Liberad(?:os|as?|o)'
+  - entry: Liga de la Encrucijada Oculta
+    find: 'Liga de la Encrucijada Oculta|[Ll]a Liga'
+  - entry: Mavens
+    find: 'Mavens?'
+  - entry: Munificentes
+    find: 'Munificentes?'
+  - entry: Nefilim
+    find: 'Nefilim'
+  - entry: Ocho Manos, Las
+    find: 'Ocho Manos'
+  - entry: Poltergeists
+    find: 'Poltergeists?'
+  - entry: Premiere, La
+    find: 'Premiere'
+  - entry: Progenie de Vodník
+    find: '[Ll]a Progenie|Vodník'
+  - entry: Quimeras
+    find: 'Quimeras?'
+  - entry: Rapaces
+    find: 'Rapaces|Rapaz'
+  - entry: Red, La
+    find: '[Ll]a Red'
+  - entry: Sin Rostro, Los
+    find: 'Sin Rostro'
+  - entry: Sombras
+    find: 'Sombras?'
+  - entry: Vorare
+    find: 'Vorare'
+  - entry: Zeds
+    find: 'Zeds?|Z\.E\.D\.'
+  - entry: Z.E.D. & Colleagues
+    see: Zeds
+
+  # --- the roscas and their territories (chapter four) ---
+  - entry: Roscas
+    find: '[Rr]oscas?'
+    main: Territorios de los Malditos
+    sidebar: Cómo se descubre una rosca
+  - entry: Territorios
+    main: Los territorios
+  - entry: Lugares de poder
+    main: Lugares de poder
+  - entry: Aduana, La
+    find: '[Ll]a Aduana'
+    main: La Aduana
+  - entry: Corte, La
+    find: 'La Corte(?! Malandra| Interamericana| India)'
+    main: La Corte
+  - entry: Hijos de la Madame, Los
+    find: '[Hh]ijos de la Madame'
+    main: Los hijos de la Madame
+  - entry: Los de Abajo
+    find: '[Ll]os de Abajo'
+    main: Los de Abajo
+  - entry: Los de la Central
+    find: '[Ll]os de la Central'
+    main: Los de la Central
+  - entry: Monte, El
+    find: '[Ee]l Monte'
+    main: El Monte
+  - entry: Oído, El
+    find: '[Ee]l Oído'
+    main: El Oído
+  - entry: Sello, El
+    find: '[Ee]l Sello'
+    main: El Sello
+  - entry: Claro de las palmas (territorio)
+    main: El claro de las palmas
+  - entry: Despacho de la plaza (territorio)
+    main: El despacho de la plaza
+  - entry: Laboratorio de Buena Vista (territorio)
+    main: El laboratorio de Buena Vista
+  - entry: Local trescientos uno (territorio)
+    main: El local trescientos uno
+  - entry: Mesas de acero (territorio)
+    main: Las mesas de acero
+  - entry: Muelle de los Brito (territorio)
+    main: El muelle de los Brito
+  - entry: Pasillo de los contenedores (territorio)
+    main: El pasillo de los contenedores
+  - entry: Pisos quemados (territorio)
+    main: Los pisos quemados
+  - entry: Quinta de Madre Camila (territorio)
+    main: La quinta de Madre Camila
+  - entry: Sala de válvulas (territorio)
+    main: La sala de válvulas
+  - entry: Sectores de doña Chela (territorio)
+    main: Los sectores de doña Chela
+  - entry: Taquillas de Maiquetía (territorio)
+    main: Las taquillas de Maiquetía
+  - entry: Terrazas del Este (territorio)
+    main: Las terrazas del Este
+
+  # --- people (chapter five's blocks, and the city's people) ---
+  - entry: Gente de la ciudad
+    main: La gente de la ciudad
+  - entry: Brujos
+    main: Brujos
+  - entry: Escoltas
+    main: Escoltas
+  - entry: Malandros
+    main: Malandros
+  - entry: Policías
+    main: Policías
+  - entry: Profanadores
+    main: Profanadores
+  - entry: Secuestradores
+    main: Secuestradores
+  - entry: Vivos, Los
+    main: Los vivos
+    sidebar: La gente que ayuda
+
+  # --- legends and espantos ---
+  - entry: Leyendas y espantos
+    main: Leyendas y espantos
+    sidebar: [Lo que no es un espanto, Otros que se cuentan]
+  - entry: Bola de fuego, La
+    find: 'Bola de fuego'
+  - entry: Carretón de la Trinidad, El
+    find: 'Carretón'
+    main: El Carretón de la Trinidad
+  - entry: Enano de la Catedral, El
+    find: 'Enano de la Catedral|[Ee]l Enano'
+    main: El Enano de la Catedral
+  - entry: Fantasma de Parque Central, El
+    find: 'Fantasma de Parque Central'
+  - entry: Fantasmas del Metro, Los
+    find: '[Ff]antasmas del Metro'
+    main: Los fantasmas del Metro
+  - entry: Hachador, El
+    find: 'Hachador'
+  - entry: Mancha Negra, La
+    find: 'Mancha Negra'
+    main: La Mancha Negra
+  - entry: Mula Maniá, La
+    find: 'Mula Maniá|[Ll]a Mula'
+    main: La Mula Maniá
+  - entry: Sayona, La
+    find: 'Sayona'
+    main: La Sayona
+  - entry: Silbón, El
+    find: 'Silbón|[Ee]l Silbador(?! Nocturno)'
+    main: El Silbón
+
+  # --- stories (chapter six) ---
+  - entry: Semillas de historia
+    main: Semillas de historia
+  - entry: Historias largas
+    main: Historias largas
+  - entry: Calendario de historias
+    main: Un año de historias
+  - entry: Año sin palmas, El
+    main: El año sin palmas
+  - entry: Contenedor, El
+    main: El contenedor
+  - entry: Cuaderno del alemán, El
+    main: El cuaderno del alemán
+  - entry: Velas negras, Las
+    main: Las velas negras
+  - entry: Velorio, El
+    main: El velorio
+    sidebar: El velorio
+
+  # --- the elders ---
+  - entry: Apolonia, abuela
+    find: 'Apolonia'
+  - entry: Brandt, doña Leonor
+    find: '[Dd]oña Leonor|Leonor Brandt'
+    main: Doña Leonor Brandt
+  - entry: Brito, doña Nieves
+    find: '[Dd]oña Nieves|Nieves Brito'
+    main: Doña Nieves Brito
+  - entry: Chela, doña
+    find: '[Dd]oña Chela'
+    main: Doña Chela
+  - entry: Eloína, misia
+    find: '[Mm]isia Eloína'
+    main: Misia Eloína
+  - entry: Hadrid, Madre Camila
+    find: 'Madre Camila|Camila Hadrid'
+    main: Madre Camila Hadrid
+  - entry: Iturriza, don Severo
+    find: '[Dd]on Severo|Severo Iturriza'
+    main: Don Severo Iturriza
+  - entry: Mijares, doña Clementina
+    find: '[Dd]oña Clementina|Clementina Mijares'
+    main: Doña Clementina Mijares
+  - entry: Ortega, don Ceferino
+    find: '[Dd]on Ceferino|Ceferino Ortega'
+    main: Don Ceferino Ortega
+  - entry: Volsce, Teodoro
+    find: 'Volsce'
+
+  # --- the city's people, by surname (or by the name everyone uses) ---
+  - entry: Abreu, doña Candelaria
+    find: '[Dd]oña Candelaria|Candelaria Abreu'
+  - entry: Albornoz, Nancy
+    find: 'Nancy Albornoz'
+  - entry: Álvarez, Édgar
+    find: 'Édgar Álvarez'
+  - entry: Amelia, señora
+    find: '[Ss]eñora Amelia'
+  - entry: Anselmo
+    find: 'Anselmo'
+  - entry: Antequera, Teófilo
+    find: 'Teófilo Antequera|[Ss]eñor Antequera'
+  - entry: Aponte, Florencio
+    find: 'Florencio Aponte'
+  - entry: Arvelo, Zoraida
+    find: 'Zoraida Arvelo|[Ss]eñora Arvelo'
+  - entry: Báez, Gonzalo
+    find: 'Gonzalo Báez|[Dd]octor Báez'
+  - entry: Benavides, Gloria
+    find: 'Gloria Benavides|[Ss]eñora Benavides'
+  - entry: Berti, Augusto
+    find: 'Augusto Berti'
+  - entry: Bracho, Marisela
+    find: 'Marisela Bracho'
+  - entry: Brito, los
+    find: '[Ll]os Brito'
+  - entry: Camejo, Venancio
+    find: 'Venancio Camejo'
+  - entry: Carrasquel, Orlando
+    find: 'Orlando Carrasquel'
+  - entry: Carreño, Dilia
+    find: 'Dilia Carreño'
+  - entry: Carvallo, Nelly
+    find: 'Nelly Carvallo|[Ss]eñora Nelly'
+  - entry: Castiñeira, don Manolo
+    find: '[Dd]on Manolo|Manolo Castiñeira'
+  - entry: Cedeño, Eleuterio
+    find: 'Eleuterio'
+  - entry: Celestino, el primo
+    find: 'Celestino'
+  - entry: Comadrona, la
+    find: 'Comadrona'
+  - entry: Coriano, El
+    find: '[Ee]l Coriano'
+  - entry: Díaz, Milagros
+    find: 'Milagros Díaz'
+  - entry: Figuera, doña Cruz
+    find: '[Dd]oña Cruz|Cruz Figuera'
+  - entry: Gato, el
+    see: Sotillo, Pantaleón
+  - entry: Gilabert, los
+    find: 'Gilabert'
+  - entry: Gómez, Juan Crisóstomo (Juancho)
+    find: 'Juancho|Juan Crisóstomo Gómez'
+  - entry: González, Yamileth
+    find: 'Yamileth González'
+  - entry: Guanipa, Néstor (el Llavero)
+    find: 'Néstor Guanipa|[Ee]l Llavero'
+  - entry: Guevara, Irma
+    find: 'Irma Guevara|[Dd]octora Guevara'
+  - entry: Herminia, señora
+    find: '[Ss]eñora Herminia'
+  - entry: Hernández, José Gregorio
+    find: 'José Gregorio'
+  - entry: Itriago, padre Baltasar
+    find: '[Pp]adre Itriago|Baltasar Itriago'
+  - entry: Knoche, Gottfried
+    find: 'Knoche'
+  - entry: Lander, Héctor
+    find: 'Héctor Lander|[Cc]oronel Lander'
+  - entry: Lárez, Ifigenia
+    find: 'Ifigenia'
+  - entry: Ledezma, Saúl
+    find: 'Saúl Ledezma|[Ss]eñor Ledezma'
+  - entry: Llavero, el
+    see: Guanipa, Néstor
+  - entry: Lovera, doña Aura
+    find: '[Dd]oña Aura|Aura Lovera'
+  - entry: Lugo, doña Eufrasia
+    find: '[Dd]oña Eufrasia|Eufrasia Lugo'
+  - entry: Madame, la
+    find: '[Ll]a Madame'
+  - entry: Malavé, Nerio
+    find: 'Nerio'
+  - entry: Mendible, Fermín
+    find: 'Fermín Mendible|[Vv]iejo Mendible'
+  - entry: Mendoza, doña Altagracia
+    find: '[Dd]oña Altagracia|Altagracia Mendoza'
+  - entry: Montes de Oca, Ulises
+    find: 'Ulises Montes de Oca|[Dd]octor Montes de Oca'
+  - entry: Mora, Aracelis
+    find: 'Aracelis'
+  - entry: Moreno, Víctor
+    find: 'Víctor Moreno'
+  - entry: Mota, Yajaira
+    find: 'Yajaira'
+  - entry: Norberto
+    find: 'Norberto'
+  - entry: Núñez, Amparo
+    find: 'Amparo Núñez|[Ss]eñora Núñez'
+  - entry: Olavarría, Beatriz
+    find: 'Beatriz Olavarría|[Ss]eñora Olavarría'
+  - entry: Ondina, tía
+    find: '[Tt]ía Ondina'
+  - entry: Paz, Humberto
+    find: 'Humberto Paz'
+  - entry: Peñaloza, don Lisandro
+    find: '[Dd]on Lisandro|Lisandro Peñaloza'
+  - entry: Petra, señora
+    find: '[Ss]eñora Petra'
+  - entry: Profesor, el
+    find: '[Ee]l Profesor'
+  - entry: Quintero, Rufino
+    find: 'Rufino Quintero'
+  - entry: Ramón, el viejo
+    find: '[Vv]iejo Ramón'
+  - entry: Ramona, señora
+    find: '[Ss]eñora Ramona'
+  - entry: Rangel, Coromoto
+    find: 'Coromoto Rangel'
+  - entry: Requena, doña Eloísa
+    find: '[Dd]oña Eloísa|Eloísa Requena'
+  - entry: Reverón, Armando
+    find: 'Reverón'
+  - entry: Rondón, Abdón
+    find: 'Abdón'
+  - entry: Ros, los
+    find: '[Ll]os Ros'
+  - entry: Salazar, Yelitza
+    find: 'Yelitza Salazar'
+  - entry: Salcedo, Mireya
+    find: 'Mireya Salcedo|[Dd]octora Salcedo'
+  - entry: Sanoja, don Evaristo
+    find: '[Dd]on Evaristo|Evaristo Sanoja'
+  - entry: Sifontes, don Arsenio
+    find: '[Dd]on Arsenio|Arsenio Sifontes'
+  - entry: Silva, Xiomara
+    find: 'Xiomara Silva'
+  - entry: Sosa, doña Felipa
+    find: '[Dd]oña Felipa|Felipa Sosa'
+  - entry: Sotillo, Pantaleón (el Gato)
+    find: 'Pantaleón Sotillo|[Ee]l Gato(?! Negro)'
+  - entry: Tirado, Nicanor
+    find: 'Nicanor'
+  - entry: Torres, Luisa
+    find: 'Luisa Torres|[Dd]octora Torres'
+  - entry: Tovar, don Eleazar
+    find: '[Dd]on Eleazar|Eleazar Tovar'
+  - entry: Tovar, Eusebio
+    find: 'Eusebio Tovar'
+  - entry: Uzcátegui, Rosalba
+    find: 'Rosalba'
+  - entry: Yolimar, la Negra
+    find: 'Negra Yolimar|Yolimar'
+  - entry: Zambrano, el Catire
+    find: 'Catire Zambrano'
+  - entry: Zulay, señora
+    find: '[Ss]eñora Zulay'

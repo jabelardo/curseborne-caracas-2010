@@ -219,6 +219,35 @@
 ))
 
 // ---------------------------------------------------------------------------------------------------------------
+// The alphabetical index, an appendix after «Historias» (chapters/98-indice-alfabetico.typ): tools/book_index.py
+// writes its entries to build/index.json from book/index.yaml and the book PDF, and tools/build.py compiles the book
+// again when they change. Each entry: e (the line), l (its letter), r (pages: [first, last, main]), s (a «Véase»).
+// The main sections' pages are in bold; every number links to its page. Book-only.
+
+#let alphabetical-index(size: 8.5pt) = {
+  let entries = json("/build/index.json")
+  set text(size: size, hyphenate: false)
+  set par(justify: false, first-line-indent: 0pt, hanging-indent: 8pt, leading: 1.6pt, spacing: 1.8pt)
+  let letter = none
+  for e in entries {
+    if e.l != letter {
+      block(above: if letter == none { 0pt } else { 9pt }, below: 4pt, sticky: true,
+        text(size: 14pt, heading-text(e.l)))
+      letter = e.l
+    }
+    let refs = e.r.map(((a, b, main)) => {
+      let t = if a == b { str(a) } else { str(a) + "–" + str(b) }
+      link((page: a, x: 0pt, y: 0pt), if main { strong(t) } else { t })
+    })
+    par({
+      e.e
+      if refs.len() > 0 { [, ]; refs.join[, ] }
+      if e.s != none [. #emph[Véase] #e.s.]
+    })
+  }
+}
+
+// ---------------------------------------------------------------------------------------------------------------
 // Boxes and pieces
 
 // Sidebar: dark box, title in Times Bold caps white («sb1»), text in Times white («sb2»).

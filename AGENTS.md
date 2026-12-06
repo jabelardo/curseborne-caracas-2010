@@ -105,6 +105,13 @@ keys, these docs, commit messages) is **English**.
   so it follows the book without edits. A new chapter needs only `chapter-opener`; an appendix without an opener
   needs a `<toc-chapter>` marker like the credits'. If it grows to a fourth page, keep it odd (five) or every page
   after it swaps sides.
+- **Alphabetical index:** `book/chapters/98-indice-alfabetico.typ`, after «Historias» and before the credits. Its
+  entries are `build/index.json`, which `tools/book_index.py` writes from `book/index.yaml` and the PDF; `build.py`
+  compiles twice when it changes. Places, «Ejemplo» sites and zones need nothing; a new character, Family, rosca,
+  espanto or topic needs a line in `book/index.yaml` (`find` for the name in running text, `main` or `sidebar` for its
+  own section). After a build, read the `AVISO (index)` lines: a heading or sidebar that was renamed. Never mark index
+  entries inside the text with Typst markers: a marker between a space and a word re-broke three paragraphs (tested
+  2026-12-06; most likely the space's kerning with the word, lost where the marker splits the text). The index is before the credits so it can grow without moving any other page.
 - **Keep the zones' sides:** the zones' side art (`art-side`) is placed for the side its page has now. Anything that
   adds or removes an odd number of pages before the Recorrido swaps every zone page and drops that art in an inner
   column (a red box in the PDF). Keep the Recorrido's introduction, with «Cómo leer un lugar», on one page.

@@ -171,8 +171,8 @@ names research, and the website is live. **Jose: the zones are good to move on f
 stays a draft he may come back to. All six chapters are drafted, for Jose's review, in the order of §5 (2026-12-06): the Introducción (6 pages), Bienvenidos
 a Caracas (12, ending on a full-page photo), the Recorrido (its opener and one page, then the zones), Territorios de
 los Malditos (12), Personas y amenazas (14, the last a full-page photo) and Historias (8). The contents
-(«Índice», three pages before the Introducción) are in; 191 pages in all. The appendices' maps and alphabetical
-index are still to do.
+(«Índice», three pages before the Introducción) and the alphabetical index (four pages after «Historias», before the
+credits) are in; 195 pages in all. The appendices' maps are still to do.
 
 ## 9. Decisions
 

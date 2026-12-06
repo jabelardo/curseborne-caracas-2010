@@ -475,6 +475,24 @@
     El Recorrido 22, Territorios 156, Personas 168, Historias 182, credits 190; 191 pages. Every page but the credits
     is unchanged apart from its folio; the credits list the photos' new pages.
   - Book only: the site has its own contents.
+- Alphabetical index (2026-12-06, the plan's appendix index): «Apéndice: Índice alfabético», pages 190 to 193, after
+  «Historias» and before the credits (now 194–195), in three columns on the paper background, with a letter heading
+  for each group, the main sections' pages in bold and every number linked to its page. 468 entries.
+  - Every place, «Ejemplo» site and zone is an entry by itself, with the pages that name it elsewhere: «La plaza
+    Bolívar» is «Plaza Bolívar», «La Pastora» is «Pastora, La», «Coche y La Rinconada» gives «Coche» and «Rinconada,
+    La», an «Ejemplo» with no proper name carries its place in brackets («Sexto piso (El edificio La Francia)»), a
+    zone reads «Centro (zona)».
+  - `book/index.yaml` lists the rest: the ten elders and 77 other named characters (by surname), the Lineages and
+    Families, the roscas and their territories, the espantos, chapter five's blocks, chapter six's stories and some
+    forty topics (from headings and sidebars), with a few «Véase» cross-references. Real people only where the book
+    makes them part of the story: José Gregorio Hernández, Gottfried Knoche, Armando Reverón and Juan Crisóstomo
+    Gómez («Juancho», the ghost of Miraflores); the presidents, founders and artists the places name are left out.
+  - `tools/book_index.py` finds the pages: the sections from Typst (`typst eval`: headings, places, markers and their
+    positions), the mentions in the PDF's text with PyMuPDF, from the Introducción to the end of «Historias».
+    `tools/build.py` runs it after compiling and compiles again when the entries changed. Marking the mentions inside
+    Typst was tried first and dropped: the markers re-broke three paragraphs, each at a marked word starting with A
+    after a space (most likely the kerning between the space and the A, lost where the marker splits the text).
+  - Nothing before the index moved; the contents gained its line («Apéndice: Índice alfabético 190»).
 
 ### Written by Claude (drafts, not approved)
 
@@ -1084,3 +1102,9 @@
     viaduct closes; La Corte as the Tacoa client who wants the engineer for itself.
 - **Contents** (2026-12-06): the title «Índice» (the Core's word) and «ÍNDICE» in its running foot; the lines
   themselves are the book's own headings.
+- **Alphabetical index** (2026-12-06): the title «Apéndice: Índice alfabético» and «Véase»; the entries' forms (people
+  by surname with their title after it, «Pastora, La», «(zona)», «(territorio)», the bracketed places); the topic
+  entries' wording, which is ours where no heading has it: «Apagones y racionamiento de agua», «Dólar paralelo y
+  CADIVI», «Inseguridad», «Emigración», «Transporte», «Habla caraqueña», «Cazadores de Malditos», «Malditos de
+  Caracas», «Esquinas de Caracas», «Centros comerciales», «Deslave de 1999», «Calendario de historias», «Esperanza y
+  Herida», «Gente de la ciudad», «Valle de Caracas», «Historia de Caracas» and the like.

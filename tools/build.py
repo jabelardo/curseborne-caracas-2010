@@ -3,11 +3,12 @@
 
 Steps: convert the kit art (prepare_kit.py, if needed), prepare the image bank (art_bank.py: downloads and filters
 new photos only), write the Core page table (core_pages.py, if missing or older than the Core PDF), compile
-book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts and the website's Londrina Solid (headings), then
-extract every #site's data to build/places.json and an osm-world-map pins file, build/osm-world-map-pins.json.
+book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts and the website's Londrina Solid (headings), write the
+alphabetical index (book_index.py) and compile again if it changed, then extract every #site's data to
+build/places.json and an osm-world-map pins file, build/osm-world-map-pins.json.
 
     python3 tools/build.py            # needs typst 0.15.1, ImageMagick, poppler, Pillow, PyYAML;
-                                      # the Core step needs PyMuPDF
+                                      # the Core step and the index need PyMuPDF
 """
 import json
 import subprocess
@@ -47,7 +48,15 @@ def main():
         run([str(CORE_PYTHON), str(ROOT / 'tools' / 'core_pages.py')])
 
     DIST.mkdir(exist_ok=True)
+    index = BUILD / 'index.json'
+    if not index.exists():
+        index.write_text('[]', encoding='utf-8')     # the first pass sets an empty index
     run(['typst', 'compile', *TYPST_ARGS, str(BOOK), str(PDF)])
+    # the index reads the pages before it, which it can't move: one more pass when its entries changed
+    report = run([str(CORE_PYTHON), str(ROOT / 'tools' / 'book_index.py')])
+    print(report.strip())
+    if '(unchanged)' not in report:
+        run(['typst', 'compile', *TYPST_ARGS, str(BOOK), str(PDF)])
     print(f'{PDF.relative_to(ROOT)}')
 
     places = query('site')
