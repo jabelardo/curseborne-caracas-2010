@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Build the book PDF and the place data from the .typ sources.
 
-Steps: convert the kit art (prepare_kit.py, if needed), prepare the image bank (art_bank.py: downloads and filters
-new photos only), write the Core page table (core_pages.py, if missing or older than the Core PDF), draw the
-appendix maps' base layers (maps.py: downloads OpenStreetMap data and terrain tiles once), compile book/book.typ to
-dist/Caracas_2010_ES.pdf with the kit's fonts and the website's Londrina Solid (headings), write the alphabetical
-index (book_index.py) and compile again if it changed, then extract every #site's data to build/places.json and an
-osm-world-map pins file, build/osm-world-map-pins.json.
+Steps: convert the kit art and render the kit layers of the cover and the credits page (prepare_kit.py, if needed),
+prepare the image bank (art_bank.py: downloads and filters new photos only), write the Core page table
+(core_pages.py, if missing or older than the Core PDF), draw the appendix maps' base layers (maps.py: downloads
+OpenStreetMap data and terrain tiles once), compile book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts
+and the website's Londrina Solid (headings), write the alphabetical index (book_index.py) and compile again if it
+changed, then extract every #site's data to build/places.json and an osm-world-map pins file,
+build/osm-world-map-pins.json.
 
     python3 tools/build.py            # needs typst 0.15.1, ImageMagick, poppler, Pillow, PyYAML;
-                                      # the Core step and the index need PyMuPDF, the maps numpy
+                                      # the kit layers, the Core step and the index need PyMuPDF, the maps numpy
 """
 import json
 import subprocess
@@ -42,7 +43,7 @@ def main():
     version = run(['typst', '--version']).split()[1]
     if version != TYPST_VERSION:
         print(f'AVISO: typst {version}; the book is pinned to {TYPST_VERSION}', file=sys.stderr)
-    run([sys.executable, str(ROOT / 'tools' / 'prepare_kit.py')])
+    run([str(CORE_PYTHON), str(ROOT / 'tools' / 'prepare_kit.py')])   # PyMuPDF for the kit's page layers
     run([sys.executable, str(ROOT / 'tools' / 'art_bank.py')])
     pages = BUILD / 'core-pages.json'
     if not pages.exists() or pages.stat().st_mtime < CORE_PDF.stat().st_mtime:

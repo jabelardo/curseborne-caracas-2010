@@ -26,8 +26,9 @@ Tools:
 - Typst 0.15.1 (the build warns on other versions);
 - ImageMagick (`magick`), to convert the kit's TIFF art and to give the photos their painterly filter;
 - PyYAML, for the image bank (`art/bank.yaml`); lxml, for the website;
-- Python 3; the Core page table and the alphabetical index need PyMuPDF (and PyYAML), the maps numpy and Pillow,
-  all taken from `../curseborne-es/.venv`;
+- Python 3; the Core page table, the alphabetical index and the kit's page layers (`prepare_kit.py`: the cover's
+  torn corners, the credits page's background) need PyMuPDF (and PyYAML), the maps numpy and Pillow, all taken from
+  `../curseborne-es/.venv`;
 - `../curseborne-es/dist/Curseborne_Libro_de_Reglas_ES.pdf`, the Spanish Core the book cites.
 
 ## Build
@@ -36,7 +37,8 @@ Tools:
 python3 tools/build.py
 ```
 
-It converts the kit art to `build/kit/`, prepares the image bank's art in `build/art/` (see Art), writes
+It converts the kit art to `build/kit/` (with two layers rendered from the kit's PDFs for the first two pages: the
+cover template's dark torn corners and the credits page's background), prepares the image bank's art in `build/art/` (see Art), writes
 `build/core-pages.json` (printed page of every Core label), draws the appendix maps' base layers in `build/maps/`
 (`tools/maps.py`: OpenStreetMap data through the Overpass API and SRTM terrain tiles, downloaded once into
 `build/osm/` and `build/dem/`), compiles the book to `dist/`, writes the alphabetical index's entries to
@@ -52,7 +54,8 @@ keeps vetted alternates; only the entries the chapters use are prepared.
 
 - `tools/art_bank.py` downloads each new photo once into `build/art-src/` (the original file from Wikimedia's CDN,
   after checking its licence again), gives it a light painterly filter and saves it in `build/art/`. The filter is
-  a Kuwahara smoothing (radius 5 at 2200 px; `paint:` per photo), one light oil-paint pass, the photo's own
+  a Kuwahara smoothing (radius 5 at 2200 px; `paint:` per photo; `long_side:` keeps more pixels for a photo that
+  needs them, the cover, with the radius scaled to match), one light oil-paint pass, the photo's own
   brightness, contrast and saturation given back, a faint canvas grain and a barely visible vignette. Photos marked
   `opener: true` also get a darkened copy for white text. Its requests give Wikimedia the project's site as contact,
   which lets the downloads go faster (`WIKIMEDIA_CONTACT` overrides it).
@@ -73,7 +76,13 @@ right. A chapter that ends on a left page can fill that blank right page with a 
 vertical title (`_opener-band`) is laid out as on the kit's page 4 and the Compact Edition's openers: it reads
 downwards from the top of the outer edge, the number above the name, over a faint copy of the name half as large
 again; a name broken with `\` stacks its lines inwards. On a right page (zone openers) it is mirrored.
-- `#table-of-contents()` (in `chapters/indice.typ`, book only) writes «Índice», the book's first three pages: three
+- `#cover(id)[title]` and `#credits-page(…)` (in `chapters/portada.typ`, book only) are the book's first two pages.
+  The cover follows the front of the kit's cover template: a bank photo over the whole page under the template's dark
+  torn corners, the Curseborne logo, the title in CRUMPLED and the Storypath Nexus logo the kit asks for. The credits
+  page follows the kit's (interior page 2): its background, the credits, the Core's cover with «Requiere el uso del
+  Libro de Reglas de Curseborne», and the legal text beside the Onyx Path and Storypath Ultra logos, at the kit's
+  measures.
+- `#table-of-contents()` (in `chapters/indice.typ`, book only) writes «Índice», pages 3–5, after the credits: three
   columns on the dark background, chapters from the openers' `<toc-chapter>` markers, zones from `<toc-zone>`, then
   the headings (places, «Ejemplo» sites, sections), each line linked to its page.
 - `#alphabetical-index()` (in `chapters/99-indice-alfabetico.typ`, book only) sets «Índice alfabético», the book's
@@ -141,7 +150,8 @@ photos' downloads. Commit the sources first, so that the `gh-pages` commit names
 ## Layout
 
 ```
-book/            template.typ (the kit look), book.typ (main file), chapters/*.typ (the text, in Spanish),
+book/            template.typ (the kit look), book.typ (main file), chapters/*.typ (the text, in Spanish; portada.typ
+                 the cover and the credits page),
                  index.yaml (the alphabetical index's entries), maps.yaml and metro-2010.yaml (the maps)
 tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, maps.py, book_index.py, website.py,
                  publish_site.py

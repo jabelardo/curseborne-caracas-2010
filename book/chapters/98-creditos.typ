@@ -10,6 +10,7 @@
   chapter(theme: "purple", section: "Apéndice")
   [#metadata((number: [Apéndice], name: "Créditos de las imágenes")) <toc-chapter>]   // its line in the contents
   [#metadata(none) <index-text-end>]   // tools/book_index.py reads the book for mentions up to the appendices
+  [#metadata(none) <image-credits>]    // its page, for the credits page (chapters/portada.typ)
 })
 
 = Apéndice: Créditos de las imágenes

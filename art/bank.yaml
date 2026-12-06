@@ -1,6 +1,7 @@
 # Image bank of the book (tools/art_bank.py prepares it into build/art/; the template places it only in the kit
 # guide's layouts: zone-opener(art: …) (page 4), art-page (page 5, not used), art-top (page 7), art-bottom (page 8) and art-side
-# (page 12); the credits page reads this file). The bank also keeps vetted alternates that the book doesn't use.
+# (page 12), and the cover (the kit's cover template); the credits page reads this file). The bank also keeps vetted
+# alternates that the book doesn't use.
 #
 # Photos: only licences that allow commercial use and changes (CC0, public domain, CC BY, CC BY-SA). Every photo
 # gets the painterly filter, so each is credited as modified. No identifiable person as the subject, no famous
@@ -8,11 +9,12 @@
 # Kit art (source: kit) comes from Onyx Path's community kit, used under the Community Content Agreement; it is
 # never copied into the repository.
 #
-# Fields: id (unique), for (place slug, zone:<zone> or mood:<zone>), source (commons | openverse:<provider> | kit),
-# file (Commons title or kit path), page, url, width, height, author, licence, licence_url, date, subject (English),
-# paint (Kuwahara radius, default 5; 0 = no filter), focus ([x, y], 0–1, the point the crops keep in view),
-# opener (true: also make the darkened copy for white text, for zone openers and art pages), role (where it was
-# meant to go), note (caveats: anachronisms, weak stand-ins).
+# Fields: id (unique), for (place slug, zone:<zone>, mood:<zone>, chapter:<chapter> or cover), source (commons |
+# openverse:<provider> | kit), file (Commons title or kit path), page, url, width, height, author, licence,
+# licence_url, date, subject (English), paint (Kuwahara radius at 2200 px, default 5; 0 = no filter), long_side (the
+# prepared image's long side in px, default 2200; the radius grows with it), focus ([x, y], 0–1, the point the crops
+# keep in view), opener (true: also make the darkened copy for white text, for zone openers and art pages), role
+# (where it was meant to go), note (caveats: anachronisms, weak stand-ins).
 
 # Kit art. Not placed at present: the kit guide has no layout for cut-out figures, and the art pack is too small
 # for the full-width and full-page frames. Kept for a possible art-side panel.
@@ -136,6 +138,25 @@
   file: art-pack-1/Curseborn_Chapel.jpg
   subject: "Scene: a red-lit chapel"
 
+
+# Photos: the cover (book/chapters/portada.typ)
+- id: cover-parque-central-noche
+  for: cover
+  role: cover
+  source: commons
+  file: File:ParqueCentralCaracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:ParqueCentralCaracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/7/79/ParqueCentralCaracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3504
+  height: 2337
+  author: Cristóbal Alvarado Minic
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-10-06'
+  subject: Parque Central at night under a deep blue sky, the lit slab blocks and the tall tower (the other under a crane), a barrio's lights climbing the hill between them
+  long_side: 3504
+  focus: [0.5, 0.5]
+  note: 'Taken 2010-10-06: the period. Full size (long_side), as it fills the whole cover; the crop puts the tall tower on the right edge, the title over the sky and the barrio hill in the middle'
 
 # Photos: El Centro and El Oeste (search group A)
 - id: edificio-la-francia-fachada

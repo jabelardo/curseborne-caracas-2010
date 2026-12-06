@@ -100,7 +100,15 @@ keys, these docs, commit messages) is **English**.
 - **Blank pages:** a chapter opener needs a left page. When the chapter before it ends on a left page, fill the
   right one with `#book-only(pagebreak(weak: true))` and `#art-page(id)[]` (a full-page photo; its bank entry needs
   `opener: true` for the darkened copy). Without the break the float lands on the chapter's last page.
-- **Contents:** `book/chapters/indice.typ` (`table-of-contents()`) is the book's first three pages. It reads the
+- **Cover and credits page:** `book/chapters/portada.typ` is the book's first two pages (Jose, 2026-12-06):
+  `cover()` as the front of the kit's cover template (a bank photo, `for: cover` in `art/bank.yaml`, under the
+  template's torn corners; the Curseborne logo, the title and the Storypath Nexus logo the kit requires) and
+  `credits-page()` as the kit's credits page (credits, the Core's cover with «Requiere el uso del Libro de Reglas de
+  Curseborne», the legal text with the Onyx Path and Storypath Ultra logos). The legal text is the kit's, in English
+  as Onyx Path gives it, with the year and Jose's name: don't translate or reword it unless Jose asks. The kit layers
+  come from `tools/prepare_kit.py` (`page_layers()`, PyMuPDF). Two pages keep every later page on its side; the
+  cover has no folio.
+- **Contents:** `book/chapters/indice.typ` (`table-of-contents()`) is pages 3–5, after the credits page. It reads the
   `<toc-chapter>` and `<toc-zone>` markers the openers leave (and the credits' own) plus the level 2 to 4 headings,
   so it follows the book without edits. A new chapter needs only `chapter-opener`; an appendix without an opener
   needs a `<toc-chapter>` marker like the credits'. If it grows to a fourth page, keep it odd (five) or every page

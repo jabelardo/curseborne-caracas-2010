@@ -523,6 +523,20 @@
   credits (195–196). The files swapped numbers: `98-creditos.typ`, `99-indice-alfabetico.typ`. The index still reads
   the text only up to «Historias» (`<index-text-end>` on the first appendix page), so the maps and credits never count
   as mentions. Pages 4–189 are unchanged; the contents gained the appendix and its four maps. 200 pages.
+- A cover and a credits page as the book's first two pages (Jose, 2026-12-06), in `book/chapters/portada.typ`:
+  - the cover follows the front of the kit's cover template: a night photo of Parque Central from October 2010 by
+    Cristóbal Alvarado Minic (CC BY 2.0, Wikimedia Commons; new in the bank, `cover-parque-central-noche`) fills the
+    page under the template's dark torn corners, with the Curseborne logo, «Caracas 2010» in CRUMPLED and the
+    Storypath Nexus logo the kit requires;
+  - the credits page follows the kit's: its background, the credits, the Core's cover with «Requiere el uso del Libro
+    de Reglas de Curseborne», and the kit's legal text in English, with the year and Jose's name, beside the Onyx Path
+    and Storypath Ultra logos;
+  - `tools/prepare_kit.py` renders the two kit layers with PyMuPDF (the cover's torn corners, the credits page's
+    background with its blends baked into a JPEG) and converts the Storypath Ultra logo and the Core's cover;
+    `tools/build.py` now runs it with the curseborne-es venv's Python;
+  - the bank's photos can keep more pixels (`long_side`, the cover's full 3504 px), with the brush scaled to match;
+  - every other page moved two pages on and kept its side: the contents are now pages 3–5, and the photo is listed in
+    «Créditos de las imágenes» as page 1. 202 pages.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1145,3 +1159,10 @@
   and the image credits' paragraph on the maps' sources. The names on the maps are the places' own (towns, parks, «Mar
   Caribe»; the station names are the Metro's, «Alí Primera (El Tambor)» ours).
 - **Alphabetical index** title, now without «Apéndice:» (2026-12-06).
+- **Credits page** (2026-12-06), for Jose's review: «Créditos» and its lines («Autor», «Portada: fotografía de …,
+  modificada», «Fotografías: de Wikimedia Commons y de otros archivos abiertos; sus autores y licencias están en
+  «Créditos de las imágenes»», «Mapas: con datos de © colaboradores de OpenStreetMap (ODbL) y el relieve SRTM
+  (USGS)», «Plantilla, fondos y logotipos: del kit de contenido comunitario de Storypath Nexus, de Onyx Path
+  Publishing») and «Requiere el uso del Libro de Reglas de Curseborne», our wording of the kit's «Requires the use of
+  the Curseborne Core Rulebook». The legal text is the kit's English, not translated. The cover's title is the
+  book's, «Caracas 2010».

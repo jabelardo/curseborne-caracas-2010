@@ -6,7 +6,9 @@ CC BY-SA, licences that allow commercial use and changes) or an illustration fro
 
 - Photos are downloaded once into build/art-src/ (a cache), then get a light painterly filter: Kuwahara (radius
   `paint`, default 5, at 2200 px on the long side) and one light oil-paint pass, with saturation and contrast
-  given back to the photo's own, a faint canvas grain and a barely visible vignette. Saved as JPEG.
+  given back to the photo's own, a faint canvas grain and a barely visible vignette. Saved as JPEG, 2200 px on the
+  long side, or `long_side` px for a picture that needs more (the cover); the radius grows with the size, so the
+  brush looks the same.
 - Kit art (`source: kit`, `file` relative to kit/) is only resized: it is already painted. It stays in build/,
   like everything derived from the kit.
 - Entries marked `opener: true` also get a darkened version, <id>-dark.jpg, for the pages that set white text over
@@ -138,13 +140,15 @@ def magick(*args):
     subprocess.run(['magick', *map(str, args)], check=True)
 
 
-def paint(src, dst, radius):
-    """The painterly filter. The explicit format prefix keeps ImageMagick to the expected decoder."""
+def paint(src, dst, radius, long_side=LONG_SIDE):
+    """The painterly filter. `radius` is for LONG_SIDE px; a larger long_side scales it, so the brush keeps its look.
+    The explicit format prefix keeps ImageMagick to the expected decoder."""
     kind = kind_of(src.read_bytes()[:8])
     tmp = dst.with_suffix('.canvas.png')
-    size = subprocess.run(['magick', f'{kind}:{src}[0]', '-resize', f'{LONG_SIDE}x{LONG_SIDE}>',
+    size = subprocess.run(['magick', f'{kind}:{src}[0]', '-resize', f'{long_side}x{long_side}>',
                            '-format', '%wx%h', 'info:'], capture_output=True, text=True, check=True).stdout
     w, h = map(int, size.split('x'))
+    radius = round(radius * long_side / LONG_SIDE)
     # canvas grain: embossed noise squeezed close to mid-grey, so the overlay only adds a faint texture
     magick('-size', f'{w}x{h}', 'xc:gray50', '-seed', '7', '+noise', 'Random', '-colorspace', 'gray',
            '-blur', '0x0.8', '-emboss', '1', '-auto-level', '+level', '47%,53%', tmp)
@@ -200,7 +204,7 @@ def main():
                    '-resize', f'{LONG_SIDE}x{LONG_SIDE}>', '-strip', '-quality', '86', f'jpg:{dst}')
         else:
             try:
-                paint(fetch(e, urls), dst, e.get('paint', 5))
+                paint(fetch(e, urls), dst, e.get('paint', 5), e.get('long_side', LONG_SIDE))
             except Exception as err:   # one bad download must not stop the book
                 print(f"AVISO: {e['id']}: {err}", file=sys.stderr)
                 continue

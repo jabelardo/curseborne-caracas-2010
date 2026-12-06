@@ -75,9 +75,22 @@ then read «ALEMA/N» or «ANO», and Jose chose the website's font over fixing 
 
 - Credits page legal text: "This product was created under license. STORYPATH SYSTEM, STORYPATH NEXUS COMMUNITY CONTENT
   PROGRAM, and all related game line terms and logos are trademarks of Onyx Path Publishing…", with our year and legal
-  name. In the Spanish book it stays as given or gets an approved translation (to decide).
-- "Requires the use of the Curseborne Core Rulebook" on the credits page.
-- The Storypath Nexus logo on the cover ("Don't forget the Storypath Nexus logo on your cover!").
+  name. In the Spanish book it stays as given or gets an approved translation (to decide). Since 2026-12-06 the
+  book's credits page (page 2) carries it in English as given, with «2026» and «Jose Abelardo Gutierrez».
+- "Requires the use of the Curseborne Core Rulebook" on the credits page: in the book, «Requiere el uso del Libro de
+  Reglas de Curseborne» under the Core's cover (the kit's `Curseborne_Core_Cover.png`).
+- The Storypath Nexus logo on the cover ("Don't forget the Storypath Nexus logo on your cover!"): on the book's cover
+  (page 1), where the cover template has it.
+- The cover template (`kit/layout-templates/cover/`, 612 × 792 pt): front with the Curseborne logo (447 pt wide, top
+  41.7 pt), the title in CRUMPLED 72 (cream #FFFCF8, baseline 183.8 pt), the picture inside a torn frame whose dark
+  corners (top left, bottom right) show the background, and the Storypath Nexus logo at the bottom left (225 pt wide,
+  at 36, 626.6); back with the blurb, «Requires the use…», the Curseborne logo and the Onyx Path and Storypath Ultra
+  logos. The book scales the front's measures to its 603 × 783 pt page.
+- The credits page (interior page 2, a left page): «CREDITS» in the heading font 15 pt (baseline 46.5 pt, x 45.4),
+  the lines in Times 11 at 97 % (bold label, first baseline 67.4 pt, x 54.4, every 17.9 pt), the Core's cover 157 pt
+  wide at (369.4, 36) with «Requires the use…» in two lines of 15 pt under it (baselines 260.7 and 276.8 pt), the
+  legal text in Times 10/12 at 97 %, justified, from x 126 to 547.4 (first baseline 650.4 pt), the Onyx Path logo at
+  (45, 676.4) and the Storypath Ultra logo at (81.5, 674).
 - Page types shown: cover, credits with cover thumbnail and logos, contents, chapter opener (vertical chapter name on
   a coloured band), fiction page, body spreads on torn paper over dark background, Lineage title page, tarot-card art
   page, Permutations / Antagonists pages, character sheet (2 pages), Storypath Nexus logo page.

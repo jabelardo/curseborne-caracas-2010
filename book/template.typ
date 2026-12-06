@@ -74,8 +74,8 @@
 #let _footer = context {
   let n = here().page()
   if query(<no-folio>).any(m => m.location().page() == n) { return }   // art over the folio (kit pp. 8, 12)
-  // the blank page before a chapter opener: the opener is on the next page and no text ends on this one (and the
-  // book's first page, blank before the first opener)
+  // the blank page before a chapter opener: the opener is on the next page and no text ends on this one (and page 1,
+  // the cover, which makes its own page without a folio)
   if n == 1 or (query(<opener-page>).any(m => m.location().page() == n + 1)
     and not query(<text-end>).any(m => m.location().page() == n)) { return }
   set text(font: folio-font, size: 8pt, fill: ink, tracking: 0.3pt)
@@ -879,6 +879,85 @@
       contenido comunitario Storypath Nexus, y se usan bajo la licencia de ese programa.]
   }
 })
+
+// ---------------------------------------------------------------------------------------------------------------
+// The cover and the credits page (Jose, 2026-12-06: «a cover followed by the main credits page»): the book's first two
+// pages (book/chapters/portada.typ), so the contents start on page 3 and every later page keeps its side. Book-only:
+// the site has its own home and credits pages.
+
+// The cover, as the front of the kit's cover template (kit/layout-templates/cover): a bank photo fills the page («full
+// color recommended»), under the template's dark torn corners (build/kit/cover-frame.png, tools/prepare_kit.py); the
+// Curseborne logo, the title in CRUMPLED 72 and the Storypath Nexus logo the kit asks for («Don't forget the Storypath
+// Nexus logo on your cover!») where the template has them. The template's page is 612 × 792 pt: its measures are
+// scaled to ours, and the logo and the title are centred on the page. No folio.
+#let cover(id, title, focus: none) = book-only(page(margin: 0pt, columns: 1, background: none, footer: none, {
+  let sx = page-width / 612pt
+  let sy = page-height / 792pt
+  place(top + left, _cover(id, page-width, page-height, focus: focus))
+  place(top + left, image("/build/kit/cover-frame.png", width: page-width, height: page-height, fit: "stretch"))
+  let logo-w = 446.8pt * sx
+  place(top + left, dx: (page-width - logo-w) / 2, dy: 41.7pt * sy,
+    image("/build/kit/logo-curseborne.png", width: logo-w))
+  // the title's baseline where the template's is (183.8 pt): a line box from baseline to baseline sits on it
+  place(top + left, dy: 183.8pt * sy, box(width: page-width, align(center, text(font: title-font, size: 72pt,
+    fill: rgb(255, 252, 248), hyphenate: false, top-edge: "baseline", bottom-edge: "baseline", title))))
+  place(top + left, dx: 36pt * sx, dy: 626.6pt * sy,
+    image("/build/kit/logo-storypath-nexus.png", width: 224.8pt * sx))
+  _art-use(id)
+}))
+
+// The cover photo's credit for the credits page, from the bank: «fotografía de X (licence), modificada».
+#let cover-credit(id) = {
+  let e = art-bank.at(id)
+  [fotografía de #e.author (#e.licence), modificada]
+}
+
+// The credits page, as the kit's (interior template, page 2), on its background (build/kit/credits-bg.jpg): at the
+// top left a «Créditos» title and the credits, (label, text) pairs; at the top right the Core's cover and the line
+// «requires the Core» (`requires`), which the kit asks for; at the bottom the legal text (`legal`), beside the Onyx
+// Path and Storypath Ultra logos. Every measure is the kit's page's (lines placed by their baselines). A left page,
+// with a white folio.
+#let credits-page(credits, requires: [], legal: []) = book-only(page(
+  columns: 1,
+  margin: (top: 36pt, bottom: 54pt, inside: 58.5pt, outside: 45pt),
+  background: image("/build/kit/credits-bg.jpg", width: page-width, height: page-height),
+  footer: context {
+    set text(font: folio-font, size: 8pt, fill: white, tracking: 0.3pt)
+    let n = here().page()
+    if _is-left(n) [#str(n) #h(8pt) CARACAS 2010] else [#h(1fr) CRÉDITOS #h(8pt) #str(n)]
+  },
+  {
+    // a point of the kit's page, from the text area's corner (45, 36) of a left page
+    let at(x, y, body) = place(top + left, dx: x - 45pt, dy: y - 36pt, body)
+    set text(fill: white, top-edge: "baseline", bottom-edge: "baseline")
+    set par(first-line-indent: 0pt, justify: false)
+    // the credits: title baseline 46.5 pt, the first line 20.9 pt under it, one line every 17.9 pt
+    at(45.4pt, 46.5pt, block(width: 300pt, {
+      set block(spacing: 0pt)
+      text(size: 15pt, heading-text[Créditos])
+      v(20.9pt)
+      set text(size: 11pt, hyphenate: false)
+      set par(leading: 13pt, spacing: 17.9pt, hanging-indent: 9pt)
+      pad(left: 9pt, for (label, body) in credits { par[*#label:* #body] })
+    }))
+    // the Core's cover, and the line under it centred on it: baselines 260.7 and 276.8 pt
+    at(369.4pt, 36pt, image("/build/kit/core-cover.jpg", width: 157.1pt))
+    at(448pt - 110pt, 260.7pt, block(width: 220pt, {
+      set align(center)
+      set par(leading: 16.1pt)
+      text(size: 15pt, heading-text(requires))
+    }))
+    // the legal text: Times 10/12 at 97 % width (here 9.7 pt, which breaks the lines as the kit's), justified,
+    // both paragraphs indented, the first baseline 650.4 pt
+    at(126pt, 650.4pt, block(width: 421.4pt, {
+      set text(size: 9.7pt, lang: "en", region: none, hyphenate: true)
+      set par(justify: true, first-line-indent: (amount: 9pt, all: true), leading: 12pt, spacing: 14.9pt)
+      legal
+    }))
+    at(45pt, 676.4pt, image("/build/kit/logo-onyx-path.png", width: 35.4pt))
+    at(81.5pt, 674pt, image("/build/kit/logo-storypath-ultra.png", width: 40.2pt))
+  },
+))
 
 // ---------------------------------------------------------------------------------------------------------------
 // Chapter opener (kit page 4): dark page, chapter number and the chapter name set vertically in CRUMPLED, cream.

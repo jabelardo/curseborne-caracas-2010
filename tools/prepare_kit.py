@@ -4,9 +4,11 @@
 Typst can't read TIFF, and the kit's links are TIFFs (some CMYK). This converts the ones listed in ASSETS to PNG or
 JPEG with ImageMagick (`magick` on the PATH). It also measures the torn edge of the template's art frames (kit
 pages 7 and 12) into build/kit/tear.json, which the template draws over the edges of the book's art (`art-top`,
-`art-bottom`, `art-fill`…); that step needs `pdftoppm` (poppler) and Pillow. The output is derived from Onyx Path's
-kit, so it lives in build/ (git-ignored) like the kit itself. Run again after adding an asset; existing files newer
-than their source are kept.
+`art-bottom`, `art-fill`…); that step needs `pdftoppm` (poppler) and Pillow. And it renders two layers of the kit's
+PDFs for the book's first pages (page_layers(): the cover's torn corners and the credits page's background); that
+step needs PyMuPDF (tools/build.py runs this script with the curseborne-es venv's Python, which has it). The output
+is derived from Onyx Path's kit, so it lives in build/ (git-ignored) like the kit itself. Run again after adding an
+asset; existing files newer than their source are kept.
 
     python3 tools/prepare_kit.py [--force]
 """
@@ -20,8 +22,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LINKS = ROOT / 'kit' / 'layout-templates' / 'interior' / 'Links'
 TEMPLATE_PDF = ROOT / 'kit' / 'Curseborne_CommunityContent_Interior.pdf'
+COVER_PDF = ROOT / 'kit' / 'layout-templates' / 'cover' / 'Curseborne_CommunityContent_Cover.pdf'
 OUT = ROOT / 'build' / 'kit'
 TEAR_DPI = 150
+FRAME_DPI = 300      # the cover's torn corners
+CREDITS_DPI = 150    # the credits page's background (its pictures are coarser than that)
 
 # output name → (source file in LINKS, extra ImageMagick options)
 ASSETS = {
@@ -39,6 +44,8 @@ ASSETS = {
     'logo-curseborne.png': ('Curseborne Logo no Stroke.tif', []),
     'logo-storypath-nexus.png': ('SnexusLogo.png', []),
     'logo-onyx-path.png': ('OPPLogoMetal2 Unreduced.png', []),
+    'logo-storypath-ultra.png': ('SPU  Logo Maybe.tif', []),               # credits page, beside the Onyx Path logo
+    'core-cover.jpg': ('Curseborne_Core_Cover.png', ['-quality', '90']),   # credits page: «requires the Core»
 }
 
 
@@ -72,6 +79,61 @@ def tear_profiles(dst):
     return data
 
 
+def page_layers():
+    """Two layers of the kit's PDFs for the book's first two pages. Each is the first thing the kit draws on its page,
+    so the page's content stream is cut after it and the rest (placeholder text, logos) is left out:
+
+    - cover-frame.png: the dark torn corners (top left, bottom right) of the cover template's front, where its picture
+      frame, a grey placeholder shape, lets the background show. Transparent inside the frame (the shape itself,
+      drawn alone, is the mask), at FRAME_DPI over the template's 612 × 792 pt; the book scales it to its page and
+      lays it over the cover photo.
+    - credits-bg.jpg: the background of the interior template's credits page (page 2: the alley, and the webbing at
+      the top and the bottom), with the kit's blends and soft masks baked into a plain JPEG.
+
+    Returns the names of the files made."""
+    import re
+    import pymupdf
+    from PIL import Image
+
+    def render(pdf, number, stream, dpi, gray=False):
+        doc = pymupdf.open(pdf)
+        page = doc[number]
+        first, *rest = page.get_contents()
+        doc.update_stream(first, stream)
+        for x in rest:
+            doc.update_stream(x, b'')
+        pix = page.get_pixmap(dpi=dpi, alpha=False, colorspace=pymupdf.csGRAY if gray else pymupdf.csRGB)
+        return Image.frombytes('L' if gray else 'RGB', (pix.width, pix.height), pix.samples)
+
+    made = []
+    frame = OUT / 'cover-frame.png'
+    if not frame.exists() or frame.stat().st_mtime < COVER_PDF.stat().st_mtime:
+        doc = pymupdf.open(COVER_PDF)
+        content = doc[0].read_contents()
+        # the placeholder: «0.644 0.564 0.536 scn» (its grey-brown) and the shape, «q … cm <path> f Q»
+        shape = re.search(rb'0\.644\s+0\.564\s+0\.536\s+scn\s*(q\s.*?\sf\s*Q)', content, re.S)
+        if not shape:
+            sys.exit(f'{COVER_PDF.name}: the picture frame was not found; has the kit changed?')
+        back = render(COVER_PDF, 0, content[:shape.start()], FRAME_DPI)
+        inside = render(COVER_PDF, 0, b'0 g -50 -50 712 892 re f 1 g ' + shape.group(1), FRAME_DPI, gray=True)
+        alpha = inside.point(lambda v: 255 - v)
+        black = Image.new('RGB', back.size)
+        corners = Image.composite(back, black, alpha)   # black under the transparent part: a smaller file
+        corners.putalpha(alpha)
+        corners.save(frame, optimize=True)
+        made.append(frame.name)
+    credits = OUT / 'credits-bg.jpg'
+    if not credits.exists() or credits.stat().st_mtime < TEMPLATE_PDF.stat().st_mtime:
+        doc = pymupdf.open(TEMPLATE_PDF)
+        content = doc[1].read_contents()
+        end = content.find(b'/Fm0 Do Q')
+        if end < 0:
+            sys.exit(f'{TEMPLATE_PDF.name}: the credits page background was not found; has the kit changed?')
+        render(TEMPLATE_PDF, 1, content[:end + len(b'/Fm0 Do Q')], CREDITS_DPI).save(credits, quality=88)
+        made.append(credits.name)
+    return made
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument('--force', action='store_true', help='convert even when the output is up to date')
@@ -95,7 +157,12 @@ def main():
         data = tear_profiles(tear)
         made += 1
         print(f"build/kit/tear.json: edge depth {max(data['h'])} pt across, {max(data['v'])} pt down")
-    print(f'build/kit: {made} converted, {len(ASSETS) + 1 - made} up to date')
+    if args.force:
+        for name in ('cover-frame.png', 'credits-bg.jpg'):
+            (OUT / name).unlink(missing_ok=True)
+    layers = page_layers()
+    made += len(layers)
+    print(f'build/kit: {made} converted, {len(ASSETS) + 3 - made} up to date')
 
 
 if __name__ == '__main__':
