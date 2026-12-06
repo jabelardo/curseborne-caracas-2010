@@ -173,6 +173,8 @@ Jose's answers (2026-12-06):
 4. **Page references**: to the **Spanish Core** (our Libro de Reglas ES), because this Spanish Caracas book is also
    unofficial. Later the book is **translated into English** and the references replaced by the English Core's, to
    publish it on DriveThruRPG (Storypath Nexus). So the Community Content Agreement bears on the English edition.
+   Few of them (Jose, 2026-12-06): only where a reader has to look something specific up, such as an adversary's
+   stats; none for widespread concepts such as the Lineages, the Families or liminalities.
 5. **Pilot zone**: **El Litoral**.
 6. **Real world**: use real place and institution names (El Helicoide, SEBIN, colectivos, the government…), but
    **never the names of real, known individuals** (say «el presidente», «el alcalde»). **Historical figures are

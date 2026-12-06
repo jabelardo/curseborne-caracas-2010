@@ -70,7 +70,9 @@ keys, these docs, commit messages) is **English**.
 
   The text is its body. Tools read the data with `typst eval`, so keep it valid. The subtitle shows `kind` and the parish.
   No Core place type and no Core page there (Jose: the Core types fit Caracas badly).
-- **Page references:** the subtitles of places carry none. In running text, `#lr(<label>)` is fine.
+- **Page references:** few (Jose, 2026-12-06). Cite the Core with `#lr(<label>)` only where a reader has to look
+  something specific up, such as an adversary's stat block; never for the game's widespread concepts (Lineages,
+  Families, liminalities, curses, the Afuera). The subtitles of places carry none.
 - **Page-only adjustments go inside `book-only()`**, such as breaks, sizes and placed art, so the HTML export (site,
   Foundry) skips them.
 - **HTML branches:** what the website needs from the template goes in `context if target() == "html" {…} else

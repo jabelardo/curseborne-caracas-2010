@@ -238,7 +238,6 @@
   - Kept: canon characters and Jose's names, the names Jose chose while drafting, and the rare names a background
     explains (old Malditos, rural elders, immigrant families, a priest). El Oeste's 23 de Enero band is 248 pt
     instead of 272 so that the chapter still ends on a full page.
-
 - La Caracas de los Malditos (2026-12-06, `book/chapters/09-malditos.typ`): chapter three, before the Recorrido.
   It gathers what the zones say about the Malditos and adds no place: how many (no number, Jose's decision 14), the
   city's three rules with a list of each zone's three, the neutral grounds and the three truces broken in 2010 (from
@@ -265,10 +264,14 @@
 - Website: a page per chapter (`capitulos/<slug>.html`) from each `chapter-opener`: the opener photo, the fiction
   and the text; its sections and sidebars are «ver» targets. The chapters come first in the top bar, and the home
   page shows them as cards («Capítulos») before the zones. 93 pages, 35 photos. Not republished yet.
-
 - El Oeste and El Sur: «las Furias», «una Furia», as in the Core (Jose); they read «los Furias», «un Furia» in six
   places (Catia, El Pérez Carreño, El Paraíso, El Cementerio General del Sur), and one pronoun followed
   («detenerlas»).
+- Fewer Core page references (Jose, 2026-12-06): none for the game's widespread concepts. 43 «LR pág.» went: the
+  Lineages and Families of «La Caracas de los Malditos», its «Tejido y Entramado» and liminality references, and the
+  four liminality references of the zones (the Boquerón tunnel, Carmen de Uria, the Puerta de Caracas, Crespo's
+  unfinished arch at Caño Amarillo). Five stay, in «Los que cazan a los Malditos»: the adversaries' stat blocks
+  (Hermanas de la Cruz, venadores, Caperucitas Rojas, expulsionistas, streamers de horror). The rule is in AGENTS.md.
 
 ### Written by Claude (drafts, not approved)
 
