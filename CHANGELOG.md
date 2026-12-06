@@ -206,7 +206,7 @@
   - «Créditos de las imágenes» (`book/chapters/99-creditos.typ`), at the end, listing every photo used, in page
     order, with title, author, licence and links, «modificada (filtro pictórico)» and, for CC BY-SA, «publicada bajo
     la misma licencia»; plus a line for the kit. The book now has 132 pages.
-- Website, built locally and not published (2026-12-06, `tools/website.py`, `site/`):
+- Website (2026-12-06, `tools/website.py`, `site/`):
   - the template marks fiction, places, «Ejemplo:» sites, sidebars and field bars in Typst's HTML export (the PDF is
     unchanged, checked page by page);
   - the export is cut into a home page, 8 zone pages, 81 place pages, a city map and a credits page (92 pages,
@@ -214,6 +214,8 @@
   - maps with Leaflet 1.9.4 and keyless tiles (OpenStreetMap, the same under a dark filter, OpenTopoMap); CARTO's
     tiles were dropped because they now ask for an API key; pins in each zone's colour with a glyph per type;
   - «ver «X»» becomes a link; broken links and unknown names are reported.
+  - published on GitHub Pages (Jose, 2026-12-06), https://jabelardo.github.io/curseborne-caracas-2010/, from the `gh-pages`
+    branch (`tools/publish_site.py`); the credits page reads «Las fotografías de este sitio».
 - Character names checked against `notes/research/names.md` (Jose, 2026-12-06): 21 of the 84 invented
   characters with a name that no other project uses were renamed, so that the cast is a fair sample of the names
   research (more muy comunes and comunes, rare names kept where the character's age, region or origin calls for

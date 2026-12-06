@@ -9,7 +9,7 @@ One source, three outputs:
 | Output | From | Status |
 |---|---|---|
 | Book PDF (`dist/Caracas_2010_ES.pdf`) | `book/*.typ`, laid out to match the community kit's look | template and a sample chapter |
-| Website (`build/site/`) | the same `.typ` through Typst's HTML export, with a map of the places | built locally, not published |
+| Website (https://jabelardo.github.io/curseborne-caracas-2010/) | the same `.typ` through Typst's HTML export, with a map of the places | published on GitHub Pages |
 | Foundry VTT module | the same `.typ`: journals per place, and pins for the osm-world-map module | planned |
 
 ## Setup
@@ -95,11 +95,21 @@ with its licence. The maps use tiles that need no key: OpenStreetMap's (also as 
 OpenTopoMap («Relieve»). OpenStreetMap's tiles refuse pages opened as files, so look at the site through
 `--serve`. `mapa.html?base=Claro` opens the city map in a given style.
 
+To publish it on GitHub Pages (https://jabelardo.github.io/curseborne-caracas-2010/):
+
+```sh
+python3 tools/publish_site.py      # after tools/website.py
+```
+
+It commits `build/site/` to the `gh-pages` branch, which GitHub Pages serves, and pushes that branch; the main
+checkout isn't touched. The site can't be built on GitHub, because it needs `kit/`, the Spanish Core PDF and the
+photos' downloads. Commit the sources first, so that the `gh-pages` commit names the commit it was built from.
+
 ## Layout
 
 ```
 book/            template.typ (the kit look), book.typ (main file), chapters/*.typ (the text, in Spanish)
-tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, website.py
+tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, website.py, publish_site.py
 site/            the website's static files (style, map script, Leaflet, font)
 art/             bank.yaml (the image bank)
 notes/           plan and decisions, kit notes, existing canon, Caracas facts to verify

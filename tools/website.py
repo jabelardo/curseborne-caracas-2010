@@ -445,7 +445,7 @@ def main():
     # credits: the book's introduction to its credits page, every photo shown, then the map, Leaflet and the font
     items = ''.join(f'<li>{credit(photos[i])} <span class="map-note">({esc(where)})</span></li>'
                     for i, where in credit_places(sorted(shown), zones, place_photos, zone_photos, by_slug))
-    intro = ''.join(fragment(p) for p in credits_paras)
+    intro = ''.join(fragment(p) for p in credits_paras).replace('de este libro', 'de este sitio')
     body = (f'<h1 style="margin-top:1.4rem">Créditos</h1><div class="prose credits"><h2>Imágenes</h2>{intro}'
             f'<ul>{items}</ul><h2>Mapa</h2><p>Datos del mapa: © colaboradores de '
             f'<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>; los estilos «Oscuro» y «Claro» '

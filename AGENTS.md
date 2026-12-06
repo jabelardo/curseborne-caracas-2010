@@ -76,8 +76,9 @@ keys, these docs, commit messages) is **English**.
 - **HTML branches:** what the website needs from the template goes in `context if target() == "html" {…} else
   {…}`. Name `html.elem` only inside that branch (the `html` module doesn't exist in the PDF build). After a
   template change, render the PDF before and after (`pdftoppm -r 30`) and check that no page differs.
-- **The website is not published** (GitHub Pages or anywhere else) until Jose decides; build it locally with
-  `tools/website.py --serve`.
+- **The website is public** on GitHub Pages (https://jabelardo.github.io/curseborne-caracas-2010/), served from the `gh-pages`
+  branch (Jose, 2026-12-06). Republish only when Jose asks: `tools/website.py`, then `tools/publish_site.py`. The
+  public-repo rules apply to it: no kit art, no local paths, no private details.
 - **Chapter themes:** a page's background reads the theme state at the start of the page, so a theme change must
   come before its page break (`chapter-opener` and `zone-opener` do this).
 - **Openers:** the Recorrido zones use `zone-opener` (one dark page with the title band and the fiction, on
