@@ -93,9 +93,12 @@ present-day descriptions for 2010. Knoche has his own note (`knoche.md`); older 
 - 1812 earthquake (26 March, Holy Thursday): nothing left standing but the customs house and the walls; 2,500–4,000
   dead in La Guaira.
 - Castillo San Carlos (about 1770), El Vigía fort.
-- Gual y España: uncovered July 1797. España hanged and quartered in Caracas on 8 May 1799. Where his head was shown:
-  the earlier source (Boletín de la Academia Nacional de la Historia, 2008) says La Guaira, at the foot of the road to
-  Caracas; this check says «the Puerta de Caracas». The book keeps La Guaira; **recheck** if it matters.
+- Gual y España: uncovered July 1797. España hanged and quartered in Caracas on 8 May 1799. **Settled:** the
+  Real Audiencia's sentence (6 May 1799) sent his head «en una jaula de fierro al puerto de La Guaira», on a 30-foot
+  beam «a la entrada de aquel pueblo por la puerta de Caracas»: La Guaira's own gate toward the capital (the
+  Baluarte de San Joseph o Puerta de Caracas, now gone). The quarters went to Macuto, Chacón's lookout,
+  «Quita calzón» and La Cumbre. The cage at La Pastora's Puerta de Caracas is José Félix Ribas's (1815). Source:
+  Boletín de la Academia Nacional de la Historia 82/319 (1997), archival extracts, item 30 (via biblat.unam.mx).
 - Calle Bolívar exists and the Guipuzcoana faces it. **Unclear:** that it was the colonial Calle Real.
 - 1999: the Osorio buried parts of the centre in mud. On UNESCO's tentative list since 3 June 1999.
 - Sources: es.wikipedia.org/wiki/Terremoto_de_Venezuela_de_1812; es.wikipedia.org/wiki/Conspiración_de_Gual_y_España;

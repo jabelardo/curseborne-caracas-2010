@@ -4,7 +4,7 @@
 #import "../template.typ": *
 
 #chapter-opener(
-  number: [Capítulo uno],
+  number: [Recorrido],
   title: [El Litoral],
   theme: "teal",
   fiction: [
@@ -58,7 +58,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   accursed: [
     Nadie puede reclamar una autopista, pero la Liga de la Encrucijada Oculta lo intentó. Durante el cierre del viaducto, en 2006, un chofer de por puesto de la línea de La Guaira, Argenis «el Gocho» Sanabria, hizo un trato con un Forastero en una curva de la trocha: su carrito nunca se quedaría atascado. Desde entonces el Gocho baja y sube la montaña más rápido que nadie, y les ofrece el mismo trato a otros. La Liga lo deja hacer mientras le traiga nuevos socios.
 
-    En la carretera vieja, de noche, algo cuida las curvas. Los Malditos que la usan para no pasar por la alcabala hablan de animales demasiado grandes cruzando la vía y de ojos que acompañan al carro desde el monte. Y en el túnel de Boquerón, cuando se va la luz, el túnel mide más de lo que mide: un Maldito joven del valle lo explora a menudo, y los demás prefieren no preguntarle qué ha visto.
+    En la carretera vieja, de noche, algo cuida las curvas. Los Malditos que la usan para no pasar por la alcabala hablan de animales demasiado grandes cruzando la vía y de ojos que acompañan al carro desde el monte. Y el túnel de Boquerón, cuando se va la luz, es una liminalidad (#lr(<c1-ES-00895>)): mide más de lo que mide. Quien se baja del carro en la oscuridad y camina puede andar mucho más de dos kilómetros sin ver la boca del otro lado, y salir a una montaña que no es esta.
   ],
   threats: ([Guardianes del Cruce], [El Haint], [Bestia Cazadora], [Espectros], [Delincuentes Callejeros], [Policías]),
   curses: [Persígnate al entrar en el Boquerón y no hables hasta ver la luz del otro lado. Toca la corneta tres veces al pasar el viaducto nuevo, para que el viejo sepa que nadie lo ha olvidado. Si un carro sin luces te sigue en la carretera vieja, déjalo pasar; si no te pasa, no te detengas hasta la alcabala.],
@@ -101,7 +101,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   hope: ([Los que mantienen la luz], [En 2010, con el Guri secándose y los apagones de vuelta, los operadores de Tacoa hacen turnos dobles para que Caracas no se quede a oscuras. Son gente del Litoral, hijos y nietos de trabajadores de la planta, y saben que cuando falla una turbina se apaga un hospital.]),
   wound: ([El fuego del 82], [El 19 de diciembre de 1982 un tanque de combustible de la planta explotó de madrugada. Al mediodía, el fueloil hirviendo se desbordó en una ola de fuego que bajó por la ladera sobre los bomberos, los periodistas y los curiosos que se habían acercado a mirar. Murieron entre ciento cincuenta y ciento ochenta personas, unos cuarenta de ellos bomberos. Hay familias de Arrecifes que no han vuelto a pasar por esa curva.]),
   accursed: [
-    Los Custodios, Hechiceros que veneran el poder que hace arder las cosas, consideran Tacoa un altar. Una de ellas, la ingeniera Dilia Carreño, lleva veinte años en la sala de control y sabe hacer que una turbina dé más de lo que puede, o menos. En el año de los apagones, eso la convierte en una de las personas más buscadas del Litoral: cada mayor del valle quiere que su barrio sea el último en quedarse sin luz.
+    Los Custodios, Hechiceros que imitan al sol y reparten la vida y la muerte con la misma indiferencia, consideran Tacoa un altar: la planta da luz a medio valle y en 1982 mató sin mirar a quién. Una de ellas, la ingeniera Dilia Carreño, lleva veinte años en la sala de control y sabe hacer que una turbina dé más de lo que puede, o menos. En el año de los apagones, eso la convierte en una de las personas más buscadas del Litoral: cada mayor del valle quiere que su barrio sea el último en quedarse sin luz.
 
     Los Muertos del 82 no se fueron. Algunos siguen subiendo la ladera para ver el incendio, cada noche, sin entender por qué hace tanto calor. Los Gaki, que reclaman como suyos a los fantasmas menores, quieren llevárselos; la gente de Arrecifes les sigue dejando agua y velas en la curva, y no quiere que nadie se los lleve.
   ],

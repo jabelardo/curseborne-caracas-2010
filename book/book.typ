@@ -2,4 +2,5 @@
 #import "template.typ": *
 #show: book.with()
 
+#include "chapters/02-centro.typ"
 #include "chapters/01-coast.typ"

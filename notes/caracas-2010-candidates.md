@@ -136,13 +136,13 @@ Real events to verify before use; several were brought back to mind by the Venez
 
 ## 2010 calendar (the whole year: Jose, 2026-12-06)
 
-- January: devaluation (two official rates; not checked), CADIVI currency controls (each trip registered from 1 Jan; checked);
+- January: devaluation on 8 January, from 2.15 to 2.60 / 4.30 Bs.F. per dollar (checked, `research/centro-facts.md`), CADIVI currency controls (each trip registered from 1 Jan; checked);
   electricity rationing: the Caracas plan started on 13 Jan and was suspended that night, the rest of the country
   rationed until 10 June (checked).
 - 3 June: Corpus Christi, the Diablos Danzantes of Naiguatá (our calculation).
 - 19 April: **Bicentenario** of 19 April 1810, parades in Caracas.
 - May–June: **Pudreval** scandal (rotten PDVAL food in containers, mostly Puerto Cabello; checked).
 - June–July: World Cup in South Africa on every TV.
-- September: legislative elections (26 September *(verify)*).
+- September: legislative elections on 26 September (checked: Real Instituto Elcano, Wikipedia).
 - November–December: heavy rains and floods; on 30 Nov mudslides cut the highway to the airport; in Vargas 8,171
   people in 80 shelters by 3 Dec (checked; hotels as shelters not checked).

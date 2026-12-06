@@ -234,7 +234,9 @@
 #let chapter-opener(number: none, title: none, theme: "purple", section: none, fiction: none) = book-only({
   // a page's background reads the state at the page's start, so each theme change goes before its page break
   theme-state.update("dark")
-  pagebreak(to: "even", weak: true)
+  pagebreak(weak: true)
+  // the opener goes on a left page: if this one is a right page, leave it blank (dark, no folio)
+  context if not _is-left(here().page()) { page(columns: 1, footer: none, margin: 0pt)[] }
   page(columns: 1, footer: none, margin: 0pt, {
     place(left + bottom, dx: 70pt, dy: -60pt, rotate(-90deg, origin: bottom + left, reflow: false,
       box(width: 680pt, {

@@ -37,7 +37,10 @@ keys, these docs, commit messages) is **English**.
    adventures (`../curseborne-fvtt-adventures/`); inventory in `notes/existing-canon.md`.
    - Their Families, elders and NPCs may appear in the book.
    - The player characters never appear.
-   - Places a story owns (§6.1 of the inventory) get no new plots.
+   - **Landmarks always get their full entry, plots included,** even when a character's story uses them (Jose,
+     2026-12-06): this book is the generic reference and matters more than the character book. Keep the canon
+     facts true (don Severo on floor 40 of the Torre Este, the 2004 fire…) and don't copy a story's plot. The
+     list of places stories use (§6.1 of the inventory) says what must stay true, not what to skip.
    - Don't repeat a used plot shape: the missing young socialite after a Las Mercedes party has already been used twice.
 8. **Rules terms** come from the Spanish Libro de Reglas (`../curseborne-es/books/core/`) and its glossary
    (`../curseborne-es/translation/glossary/curseborne_glossary.tsv`). Page references go to the Spanish Core with

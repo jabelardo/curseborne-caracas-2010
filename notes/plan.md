@@ -18,7 +18,7 @@ One Spanish setting, three outputs built from the same source:
 |---|---|---|
 | *Damnation City* ch. 6, Newcastle (printed 348–389) | `sources/notes/damnation-city-ch6.md` | the district list, the design method (map first, "why is this here?", the imaginary walk), each district's function, mood and hooks. Themes and structure only: no Vampire lore, terms, names or text. |
 | Core ES «Preparar el Escenario» (printed 331–358) | `sources/notes/core-setting-index.md`, `curseborne-es/books/core/capitulos/cap7.typ` | the entry fields Amenazas Comunes, Maldiciones Comunes, Complicaciones, Mejoras, «Ejemplo:» sites; the 20 place types; adversaries from cap. 8 |
-| Existing canon (Personajes book, two Caracas adventures) | `notes/existing-canon.md` | places, Families, elders and events the setting must agree with; places owned by a story; plot shapes not to repeat |
+| Existing canon (Personajes book, two Caracas adventures) | `notes/existing-canon.md` | places, Families, elders and events the setting must agree with; places stories use (keep their facts true); plot shapes not to repeat |
 | Caracas 2010 facts | `notes/caracas-2010-candidates.md` | real places and dates (every *(verify)* checked before use) |
 
 ## 3. Repository layout (as built, 2026-12-06)
@@ -68,8 +68,9 @@ Appendices: maps (valley, coast, Metro), index.
 
 ## 6. Newcastle → Caracas (draft)
 
-One row per Newcastle district (numbers as on its map). "Canon" flags places a story already owns: the setting may
-describe them, but not hang new plots on them. Alternatives in brackets.
+One row per Newcastle district (numbers as on its map). "Canon" flags places a story already uses: the entry keeps
+the story's facts true but is a full entry, plots included (Jose, 2026-12-06: landmarks are never skipped).
+Alternatives in brackets.
 
 | # | Newcastle (function) | Caracas candidate | Notes |
 |---|---|---|---|
@@ -80,11 +81,11 @@ describe them, but not hang new plots on them. Alternatives in brackets.
 | 5 | Red Beach (power plant on a working-class beach, blackouts) | Planta Tacoa, Arrecife (Vargas) | 2009–2010 blackouts |
 | 6 | Graves Island (failing waste plant, contamination, embezzlement) | Relleno sanitario La Bonanza [the Guaire's lower course] | outside the valley |
 | 7 | The Yards (too-perfect middle class beside leaking plants) | Los Ruices and Los Cortijos de Lourdes | |
-| 8 | Nor Lock (heavy industry, dives, poisoned water) | La Yaguara and the west industrial strip | Ren's warehouse is canon: keep away from it |
+| 8 | Nor Lock (heavy industry, dives, poisoned water) | La Yaguara and the west industrial strip | Ren's warehouse is canon: keep its facts |
 | 9 | Lockham (workers' slum, small churches, boogeyman) | Antímano, Carapita, Ruiz Pineda | the boogeyman from a Venezuelan legend |
 | 10 | Morgan County Reservoir (absorbed old town, stagnant, disease) | El Valle and the road to La Mariposa [Petare's casco colonial] | dengue in 2010 *(verify)* |
-| 11 | Hoyt & Cross (old banking towers over the street poor) | Avenida Urdaneta, the esquinas and the Banco Central | Torre de David is canon (mention only) |
-| 12 | Three Corners (historic fashionable strip) | Sabana Grande and its boulevard | heavily used in canon: backdrop only |
+| 11 | Hoyt & Cross (old banking towers over the street poor) | Avenida Urdaneta, the esquinas and the Banco Central | Torre de David is canon (Z.E.D.'s empty floor): keep its facts |
+| 12 | Three Corners (historic fashionable strip) | Sabana Grande and its boulevard | heavily used in canon: keep its facts |
 | 13 | Teletex Circus (warehouse media quarter, excavations) | the silenced RCTV studios (Quinta Crespo) and the media [Boleíta] | Thiago's flat in Quinta Crespo is canon |
 | 14 | Printer's Corner (faded trade quarter, betting, occult books) | La Candelaria: workshops, taskas, lottery terminals | no new antique dealer (four in canon) |
 | 15 | Wicker Village (minority-faith quarter) | the Sheikh Ibrahim mosque and the Arab-Venezuelan community | handle with care; drop the source's slant |
@@ -100,7 +101,7 @@ describe them, but not hang new plots on them. Alternatives in brackets.
 | 25 | St. Jude's (old parish, faith that protects) | Santa Teresa and the Nazareno de San Pablo | |
 | 26 | Fincher Park (asylum) | Hospital Psiquiátrico de Caracas, Lídice | |
 | 27 | Morgan County Medical (overwhelmed public hospital) | Hospital Pérez Carreño [Hospital Universitario] | |
-| 28 | Marlowe Cemetery (old cemetery, morgue) | Cementerio General del Sur and El Cementerio; the Bello Monte morgue | both canon: describe, no new plot |
+| 28 | Marlowe Cemetery (old cemetery, morgue) | Cementerio General del Sur and El Cementerio; the Bello Monte morgue | both canon: keep their facts |
 | 29 | Marshall Campus (museum campus) | Los Caobos and the Plaza de los Museos | |
 | 30 | Ferryman (theatre district by the water) | Bellas Artes: Teresa Carreño, Ateneo, Parque Central, by the Guaire | Torre Este 38–40 is canon |
 | 31 | Ashton Park (elite galleries, galas, designer drug) | Los Palos Grandes and La Castellana galleries | Ester's gallery is canon |
@@ -144,6 +145,9 @@ Later. Their notes are kept outside the repository.
    de Uria, La Guaira's old town). It is untouched by canon and has Jose's port and airport.
 4. Then zone by zone, then the chapters, the NPCs, the folklore antagonists, the maps and the conspiracies.
 
+Status (2026-12-06): El Litoral drafted and fact-checked; **El Centro drafted** (12 places, `02-centro.typ`), waiting
+for Jose's review. Next zones: El Oeste, El Sur, El Este, Los Cerros, El Ávila.
+
 ## 9. Decisions
 
 Jose's answers (2026-12-06):
@@ -173,3 +177,5 @@ Jose's answers (2026-12-06):
     chapter 7.
 11. **Heading font**: the book keeps **Dead Font Walking** with the drawn Spanish letters (Jose, 2026-12-06, after
     comparing it with Londrina Solid Black and Creepster on real pages); the website keeps Londrina Solid Black.
+12. **Landmarks are never skipped** because a character's story uses them (Jose, 2026-12-06): they get full entries
+    with plots; the story's facts stay true and its plot isn't copied. The player characters still stay out.

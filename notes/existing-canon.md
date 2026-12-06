@@ -490,11 +490,13 @@ and police; CADIVI and the parallel dollar; emigration (`PJ/inicio.typ:83-86`; `
 
 ---
 
-## 6. Places owned by a story vs. shared ground
+## 6. Places stories use vs. shared ground
 
-Jose dislikes repeated places and plot shapes between stories.
+Jose dislikes repeated plot shapes between stories. Places are different (Jose, 2026-12-06): **a landmark always
+gets its full entry in the setting, plots included**, because the setting book is the generic reference. The table
+below says which facts must stay true and which plots not to copy, not which places to skip.
 
-### 6.1 Owned: don't reuse for new plots
+### 6.1 Used by a story: keep these facts true
 
 | Place | Owner |
 |---|---|
