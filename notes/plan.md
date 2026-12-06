@@ -62,7 +62,7 @@ The chapters as Jose ordered them (2026-12-06); `book/book.typ` sets the order, 
    then the zones: El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral and La periferia.
 4. **Territorios de los Malditos** (`15-territorios.typ`; it replaces the planned «Conspiraciones»): the elders and
    Families gathered in «roscas», with their territories (§7). Drafted 2026-12-06, for Jose's review. The title is
-   provisional: Jose offered «Territorios Malditos» or «Territorios de los Malditos».
+   final: Jose kept «Territorios de los Malditos» over «Territorios Malditos» (2026-12-06).
 5. **Personas y amenazas** (`12-personas.typ`): NPCs and adversaries on Core templates: the Core's mundane blocks
    as they look in Caracas, three new ones, a minimal block for helpful mortals (with contact points and tags for
    when they are a character's contact), eight elders as Terrors, and a third part, **Leyendas y espantos** (Jose:
