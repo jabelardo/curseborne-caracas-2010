@@ -538,6 +538,14 @@
   - every other page moved two pages on and kept its side: the contents are now pages 3–5, and the photo is listed in
     «Créditos de las imágenes» as page 1. 202 pages.
 - The credits page ends with the version and its date (Jose, 2026-12-06): «Versión: 0.1 (6 de diciembre de 2026)».
+- Website: the top bar stays at the top of the window while the page scrolls (Jose, 2026-12-06). Links to anchors
+  land just under it, the place pages' photo-and-map column stops under it, and the city map fills the window under
+  it. On phones the menu is one line that scrolls sideways (wrapped, it took a fifth of the screen), with the current
+  page's link brought into view (`site/top.js`).
+- Website: the chapter and zone headers are shorter, as Jose's mock (2026-12-06): the title at the top left and the
+  opener's fiction beside it, each on a translucent dark panel over the photo, with the right of the photo left clear
+  and the credit at the bottom right. The fiction no longer has a dark band of its own under the photo. On phones the
+  fiction goes under the title. The home page keeps its header.
 
 ### Written by Claude (drafts, not approved)
 

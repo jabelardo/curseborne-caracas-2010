@@ -6,8 +6,8 @@ class="fiction chapter">), zone opener (<blockquote class="fiction">), place (<s
 site, sidebar (<aside>) and field bar (<h4 class="bar">). This script splits the export into a home page, one page
 per chapter, per zone and per place, a city map and a credits page. Coordinates and pin types come from build/places.json (written by tools/build.py), the photos from the
 image bank (art/bank.yaml, prepared in build/art/ by tools/art_bank.py): only the photos the book uses, never the
-kit's art. Static files come from site/: the style, the map script, Leaflet and the Londrina Solid font (both under
-their own licences, kept beside them).
+kit's art. Static files come from site/: the style, the top bar's script (top.js), the map script, Leaflet and the
+Londrina Solid font (both under their own licences, kept beside them).
 
     python3 tools/website.py            # after tools/build.py; writes build/site/ from scratch
     python3 tools/website.py --serve    # and serves it on http://localhost:8000
@@ -268,6 +268,7 @@ def page(title, body, root, nav_items, current=None, theme='purple', extra_head=
 <header class="top"><a class="brand" href="{root}index.html">{SITE_TITLE}</a>
 <nav>{nav} <a class="map-link" href="{root}mapa.html"{here if current == "mapa" else ""}>Mapa</a></nav>
 </header>
+<script src="{root}top.js"></script>
 <main>
 {body}
 </main>
@@ -277,13 +278,16 @@ def page(title, body, root, nav_items, current=None, theme='purple', extra_head=
 '''
 
 
-def hero_html(item, photos, root):
-    """A zone's or chapter's header: its opener photo under a dark gradient, its title and the photo's credit."""
+def hero_html(item, photos, root, fiction=''):
+    """A zone's or chapter's header: its opener photo, its title and the photo's credit. With the opener's fiction
+    (Jose, 2026-12-06: a shorter header) the title goes to the top left and the fiction beside it, both over the photo
+    (class «opener», style.css), instead of the title at the foot of a tall photo and the fiction in a band below."""
     photo = photos.get(item['art'])
     focus = item['focus'].split() if item['focus'] else (photo or {}).get('focus') or (0.5, 0.5)
-    return (f'<section class="hero" style="background-image:url({root}img/{item["art"]}.jpg);'
+    kind = 'hero opener' if fiction else 'hero'
+    return (f'<section class="{kind}" style="background-image:url({root}img/{item["art"]}.jpg);'
             f'background-position:{float(focus[0]) * 100:.0f}% {float(focus[1]) * 100:.0f}%">'
-            f'<div class="hero-text"><h1>{esc(item["title"])}</h1></div>'
+            f'<div class="hero-text"><h1>{esc(item["title"])}</h1>{fiction}</div>'
             + (f'<div class="hero-credit">{credit(photo, short=True)}</div>' if photo else '')
             + '</section>')
 
@@ -386,7 +390,7 @@ def main():
         root = '../'
         for attr in ('data-theme', 'data-art', 'data-focus'):
             c['fiction'].attrib.pop(attr, None)
-        body = (hero_html(c, photos, root) + fragment(c['fiction'])
+        body = (hero_html(c, photos, root, fragment(c['fiction']))
                 + f'<div class="prose">{link_refs(intro_html(c), targets, root)}</div>')
         (OUT / c['url']).write_text(page(c['title'], body, root, nav, current=c['key'], theme=c['theme']),
                                     encoding='utf-8')
@@ -394,7 +398,9 @@ def main():
     # zone pages
     for z in zones:
         root = '../'
-        hero = hero_html(z, photos, root)
+        for attr in ('data-theme', 'data-art', 'data-focus'):
+            z['fiction'].attrib.pop(attr, None)
+        hero = hero_html(z, photos, root, fragment(z['fiction']))
         cards = []
         for p in z['places']:
             thumb = place_photos.get(p['slug'], [None])[0]
@@ -403,9 +409,7 @@ def main():
                          f'{img}<span class="card-body"><span class="card-title">{esc(p["name"])}</span>'
                          f'<span class="card-sub">{esc(p["subtitle"])}</span></span></a>')
         zone_pins = [p for p in pins if p['zone'] == z['key']]
-        for attr in ('data-theme', 'data-art', 'data-focus'):
-            z['fiction'].attrib.pop(attr, None)
-        body = (hero + fragment(z['fiction'])
+        body = (hero
                 + f'<div class="prose">{link_refs(intro_html(z), targets, root)}</div>'
                 + ''.join(f'<figure class="photo wide"><img src="{root}img/{i}.jpg" alt="" loading="lazy">'
                           f'<figcaption>{credit(photos[i], short=True)}</figcaption></figure>'

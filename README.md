@@ -112,8 +112,9 @@ python3 tools/website.py --serve   # and serve it on http://localhost:8000
 static site in `build/site/`:
 
 - a home page with the chapters and the zones;
-- a page per chapter: its opener photo and fiction, and its text with its sidebars;
-- a page per zone: its opener photo and fiction, its introduction and sidebars, a map of its places, and a card
+- a page per chapter: its opener photo and fiction (one short header: the title at the top left and the fiction
+  beside it, over the photo), and its text with its sidebars;
+- a page per zone: the same header, its introduction and sidebars, a map of its places, and a card
   for each place;
 - a page per place: its text, field bars and «Ejemplo:» sites, with its photos, a small map and links to the
   previous and next place of the zone;
@@ -132,10 +133,12 @@ class="roll">` (a table to roll on, `#roll-table(…)`; with `calendar` for a mo
 `#calendar-month(…)`) and `<em class="see">` (a name `#see[…]` marks, linked like «ver «…»»). Those
 branches sit in `context if target() == "html" {…}`; the PDF doesn't change.
 
-Static files are in `site/`: `style.css`, `mapa.js` (the maps), Leaflet 1.9.4 and Londrina Solid Black, each with
-its licence. The maps use tiles that need no key: OpenStreetMap's («Claro», the default; also as «Oscuro», under a
-CSS filter) and OpenTopoMap («Relieve»). OpenStreetMap's tiles refuse pages opened as files, so look at the site
-through `--serve`. `mapa.html?base=Claro` opens the city map in a given style.
+Static files are in `site/`: `style.css`, `top.js` (the top bar, which stays at the top while the page scrolls: it
+gives the CSS the bar's height for anchors and the place pages' side column, and on phones, where the menu is one
+line that scrolls sideways, brings the current page's link into view), `mapa.js` (the maps), Leaflet 1.9.4 and
+Londrina Solid Black, each with its licence. The maps use tiles that need no key: OpenStreetMap's («Claro», the
+default; also as «Oscuro», under a CSS filter) and OpenTopoMap («Relieve»). OpenStreetMap's tiles refuse pages
+opened as files, so look at the site through `--serve`. `mapa.html?base=Claro` opens the city map in a given style.
 
 To publish it on GitHub Pages (https://jabelardo.github.io/curseborne-caracas-2010/):
 

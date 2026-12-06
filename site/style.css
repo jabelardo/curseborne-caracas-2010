@@ -37,8 +37,14 @@ a { color: var(--accent); }
 a:hover { color: var(--blood); }
 img { max-width: 100%; display: block; }
 
-/* top bar */
+/* top bar: it stays at the top of the window while the page scrolls (Jose, 2026-12-06). Its height, --top-h (set
+   by top.js, which follows it as it wraps), keeps anchors and the place pages' side column clear of it */
+html { scroll-padding-top: calc(var(--top-h, 4.8rem) + .6rem); }
 .top {
+  position: sticky;
+  top: 0;
+  z-index: 1100;               /* over the maps' controls (Leaflet's are 1000) */
+  box-shadow: 0 2px 8px rgba(0,0,0,.35);
   background: var(--dark);
   color: var(--cream);
   display: flex;
@@ -61,6 +67,23 @@ img { max-width: 100%; display: block; }
   font-size: .95rem;
 }
 .top nav a:hover, .top nav a[aria-current] { color: #fff; text-decoration: underline; }
+/* phones: the menu is one line that scrolls sideways (wrapped, it took a fifth of the screen), fading at the right
+   edge to show there is more, until it reaches its end (top.js sets .at-end); top.js also brings the current page's
+   link into view */
+@media (max-width: 40rem) {
+  .top nav {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    width: 100%;
+    padding-bottom: .1rem;
+    -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+    mask-image: linear-gradient(to right, #000 85%, transparent);
+  }
+  .top nav::-webkit-scrollbar { display: none; }
+  .top nav.at-end { -webkit-mask-image: none; mask-image: none; }
+}
 
 /* headings */
 h1, h2, h3, .prose h4, .card-title {
@@ -141,10 +164,50 @@ aside.sidebar a { color: #f0b9c9; }
 .hero h1 { font-size: clamp(2.8rem, 8vw, 5.4rem); color: var(--cream); text-shadow: 0 2px 12px rgba(0,0,0,.6); }
 .hero .tagline { font-size: 1.2rem; max-width: 40rem; text-shadow: 0 1px 6px rgba(0,0,0,.7); margin: 0; }
 .hero-credit {
-  position: absolute; right: .6rem; bottom: .35rem;
+  position: absolute; right: .6rem; bottom: .35rem; max-width: calc(100% - 1.2rem); text-align: right;
   font-size: .72rem; color: rgba(255,255,255,.75);
 }
 .hero-credit a { color: rgba(255,255,255,.85); }
+
+/* chapter and zone headers (Jose, 2026-12-06: shorter, as his mock): the title at the top left and the opener's
+   fiction beside it, both over the photo on translucent dark panels, the rest of the photo left clear on the right;
+   the credit at the bottom right and the chapter's colour under it. Two columns on tablets, one on phones */
+.hero.opener {
+  min-height: 0;
+  align-items: stretch;
+  border-bottom: 4px solid var(--accent);
+  margin-bottom: 2rem;
+}
+.hero.opener::before { background: rgba(24,20,26,.22); }
+.hero.opener .hero-text {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(17rem, 23rem) minmax(0, .55fr);
+  gap: 1.2rem;
+  align-items: start;
+  padding: 1rem 1.2rem 2.1rem;
+}
+.hero.opener h1 {
+  justify-self: start;
+  margin: 0;
+  padding: .35rem .9rem .3rem;
+  background: rgba(24,20,26,.55);
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+}
+.hero.opener blockquote.fiction {
+  margin: 3.2rem 0 0;
+  padding: .9rem 1.2rem 1rem;
+  background: rgba(24,20,26,.62);
+  border: 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+@media (max-width: 64rem) {
+  .hero.opener .hero-text { grid-template-columns: minmax(0, 1fr) minmax(16rem, 23rem); }
+}
+@media (max-width: 40rem) {
+  .hero.opener .hero-text { grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+  .hero.opener blockquote.fiction { margin: 0; font-size: 1.02rem; }
+}
 blockquote.fiction {
   margin: 0 -1.2rem 2rem;
   padding: 1.6rem 1.2rem 1.8rem;
@@ -177,7 +240,7 @@ blockquote.fiction {
 
 /* place pages: text and a side column with the photo and the map */
 .place { display: grid; grid-template-columns: minmax(0, 44rem) minmax(16rem, 24rem); gap: 2.2rem; align-items: start; }
-.place-side { position: sticky; top: 1rem; }
+.place-side { position: sticky; top: calc(var(--top-h, 4.8rem) + 1rem); }
 @media (max-width: 62rem) {
   .place { grid-template-columns: minmax(0, 1fr); }
   .place-side { position: static; order: -1; }
@@ -192,7 +255,7 @@ figure.photo figcaption { font-size: .78rem; color: var(--muted); margin-top: .3
 
 /* the city map page */
 body.map-page main { max-width: none; padding: 0; }
-#city-map { height: calc(100vh - 3rem); min-height: 28rem; }
+#city-map { height: calc(100vh - var(--top-h, 3rem)); min-height: 28rem; }
 .map-panel {
   background: rgba(255,255,255,.95);
   padding: .5rem .7rem;
