@@ -50,7 +50,8 @@ Built from the three sources (field names in Spanish in the book):
    the timeline rules.
 2. **Caracas, 2010**: the valley and the coast, a short history, the year 2010 (blackouts and water rationing,
    CADIVI and the parallel dollar, the Bicentenario, insecurity and emigration), getting around (Metro, por puesto,
-   camionetas, motorizados), how caraqueños talk.
+   camionetas, motorizados), how caraqueños talk. Drafted 2026-12-06 (`10-caracas-2010.typ`), for Jose's review,
+   with a section «Santos y fiestas» added.
 3. **La Caracas de los Malditos**: Families present, territorial accords (canon already has them), neutral ground,
    elders, how the city's curse feels. Drafted 2026-12-06 (`09-malditos.typ`), for Jose's review.
 4. **Recorrido** (the gazetteer), by zone: El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral.
@@ -155,7 +156,8 @@ Centro drafted** (14 places, `02-centro.typ`), **El Oeste drafted** (12 places, 
 placed only in the kit guide's layouts; the credits are an appendix at the end), the character names were checked against the
 names research, and the website is live. **Jose: the zones are good to move on for now** (2026-12-06); their text
 stays a draft he may come back to. **La Caracas de los Malditos drafted** (chapter 3, `09-malditos.typ`, 8 pages
-before the Recorrido), for Jose's review. Next: the other chapters of §5.
+before the Recorrido), for Jose's review, and **Caracas, 2010** (chapter 2, `10-caracas-2010.typ`, 6 pages
+before it). Next: the other chapters of §5.
 
 ## 9. Decisions
 

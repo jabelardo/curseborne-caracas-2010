@@ -278,6 +278,34 @@
   four liminality references of the zones (the Boquerón tunnel, Carmen de Uria, the Puerta de Caracas, Crespo's
   unfinished arch at Caño Amarillo). Five stay, in «Los que cazan a los Malditos»: the adversaries' stat blocks
   (Hermanas de la Cruz, venadores, Caperucitas Rojas, expulsionistas, streamers de horror). The rule is in AGENTS.md.
+- Caracas, 2010 (2026-12-06, `book/chapters/10-caracas-2010.typ`): chapter two, before «La Caracas de los Malditos»,
+  as in the plan's outline: the valley, the coast, four centuries of history, the year 2010 (light and water, the
+  dollar, the Bicentenario, fear, the ones who leave), getting around and how caraqueños talk, plus a section the
+  outline didn't have, «Santos y fiestas» (popular faith, the year's feasts, baseball). Six pages: a blank page, the
+  opener, the fiction page and four pages of text. Everything after it moves by six pages, so the `#art-side` panels
+  keep their sides (no warning boxes); the book has 146 pages. No «LR pág.», under the new rule.
+  - Image bank: «centro-noche-2010» (Erik Cleves Kristensen, CC BY 2.0, taken on 23 September 2010), an unused
+    alternate for El Centro's opener, is this chapter's opener, with a darkened copy.
+  - 2010 facts from the research notes: the January devaluation (2.15 to 2.60 and 4.30); the parallel dollar at about
+    6 in January and over 8 in May; the permuta market closed in mid-May, the brokerages raided and SITME from 7 June
+    (through the banks, from US$1,000); water rationing from November 2009 to mid-2010 and the reduced supply from
+    late October; the Caracas power-cut plan of 13 January, suspended that night, and the minister's exit; the
+    February emergency and the cuts in the rest of the country until 10 June; the three-minute shower; the Banco
+    Bicentenario (December 2009); the Bicentenario wreath and parade; the Line 3 stations of 9 January and the
+    Metrocable of 20 January; the Propatria protest of 12 November; the morgue photo of 13 August and the court's
+    ban; the highway cut by mudslides on 30 November; Vargas split from the Distrito Federal in 1998; the old
+    viaduct's fall in 2006 and the new one in 2007; the 1641 earthquake and the cathedral; Bolívar's remains in 1842;
+    José Gregorio Hernández killed by a car in La Pastora in 1919 (the zone's entry).
+  - **From general knowledge, to check before print:** about three million people in the five municipalities (the
+    2011 census); Guri giving more than two thirds of the power (the notes say over 70 %); the history (1567 and
+    Guaicaipuro, the 1812 earthquake and the priests who called it a punishment, 1810 and 1811, the remains in the
+    Panteón from 1876, Guzmán Blanco's two statues pulled down, Gómez's 27 years from Maracay, Pérez Jiménez's works
+    and 23 January 1958, «’ta barato, dame dos», the Viernes Negro of 18 February 1983, the Caracazo, the two coup
+    attempts of 1992, the 1999 referendum on the day of the Vargas deslave, April 2002, the two-month strike,
+    exchange control from 2003); the Metro from 1983 for the whole system, Line 4 as the newest line and the Los
+    Teques metro from Las Adjuntas; taxis without meters; the BlackBerry pin, CANTV's ABA, cybercafés, Messenger and
+    a growing Twitter; notes from 2 to 100 Bs.F and people still counting in old bolívares; the guacamayas at dusk;
+    the Leones del Caracas at the Estadio Universitario; the words of the glossary.
 
 ### Written by Claude (drafts, not approved)
 
@@ -796,5 +824,13 @@
   - It ties three hooks of the zones together as the three broken truces of 2010 (the plaza Bolívar in February, the
     Hotel Humboldt, the Ciudad Universitaria on 22 October) and leaves who is behind them, if anyone, to the Guía
     Narrativo.
+- **Caracas, 2010** (`book/chapters/10-caracas-2010.typ`), all of its Spanish text, for Jose's review:
+  - the opener's «Capítulo dos» and fiction, a morning traffic report on the radio that ends «si ve a alguien
+    caminando por el túnel de Boquerón, no le dé la cola» (El Litoral's liminality);
+  - the text, the sidebars «Lo que hay en 2010» (phones, internet, money, papers) and «Hablar caraqueño» (22 words),
+    and the section «Santos y fiestas», which the plan's outline didn't have;
+  - small inventions: «en Caracas, un Maldito no es un monstruo, sino alguien muy pavoso»; the Malditos' view of the
+    city's history, from the canon of chapter three (don Severo remembers Gómez, the Archivistas, the Furias of the
+    Caracazo).
 - **Appendix and chapter labels**: «Apéndice: Créditos de las imágenes», the running foot «Apéndice», and the website's
   «Capítulos».

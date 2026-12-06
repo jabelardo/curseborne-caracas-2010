@@ -862,7 +862,7 @@
   note: 2007-10, CC BY 2.0, 1920 x 2560 portrait; window railing at the bottom can be cropped
 
 - id: centro-noche-2010
-  for: zone:centro
+  for: chapter:caracas-2010
   role: opener
   source: commons
   file: File:Caracas night year 2010.jpg
@@ -877,7 +877,8 @@
   subject: 'Caracas at night from a hillside: a highway curving in streaks of light between dark tower blocks, a lit building
     site'
   note: 'Taken 2010-09-23, CC BY 2.0; 3264 x 2448: for a portrait page crop around the highway curve; black sky at the top
-    for the poem'
+    for the poem. The opener of «Caracas, 2010» (2026-12-06): the valley at night in the year itself.'
+  opener: true
 
 - id: plaza-bolivar-catedral
   for: plaza-bolivar
