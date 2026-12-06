@@ -61,10 +61,10 @@
   // keyless tiles: OpenStreetMap's own (also under a CSS filter for the dark style) and OpenTopoMap
   const OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
   const bases = {};
-  bases[C.labels.dark] = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19, className: "tiles-dark", attribution: OSM });
   bases[C.labels.light] = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19, attribution: OSM });
+  bases[C.labels.dark] = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19, className: "tiles-dark", attribution: OSM });
   bases[C.labels.relief] = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
     subdomains: "abc", maxZoom: 17,
     attribution: OSM + ', SRTM &middot; <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA)' });
@@ -73,7 +73,7 @@
   // ?base=Claro in the address picks a style; otherwise the last one chosen on this browser
   const saved = new URLSearchParams(location.search).get("base") ||
     (function () { try { return localStorage.getItem("caracas-base"); } catch (e) { return null; } })();
-  (bases[saved] || bases[C.labels.dark]).addTo(map);
+  (bases[saved] || bases[C.labels.light]).addTo(map);   // «Claro» unless another style was chosen (Jose)
   // the city map's filters take the top right corner; on the small maps the style switcher goes there
   L.control.layers(bases, null, { position: C.mode === "city" ? "topleft" : "topright" }).addTo(map);
   map.on("baselayerchange", e => {
