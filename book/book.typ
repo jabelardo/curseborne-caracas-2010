@@ -1,0 +1,5 @@
+// Caracas 2010: the book. Build with tools/build.py (fonts from kit/, art from build/kit/).
+#import "template.typ": *
+#show: book.with()
+
+#include "chapters/01-coast.typ"

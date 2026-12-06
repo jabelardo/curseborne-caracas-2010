@@ -1,0 +1,104 @@
+# AGENTS.md: guide for AI agents working in this repository
+
+You are helping **Jose** (owner; Spanish translator of *Curseborne*) build **Caracas 2010**, a Spanish city setting for
+the Curseborne RPG: Caracas plus the coast (La Guaira, Maiquetía: estado Vargas in 2010). Read `README.md` for setup
+and build, and `notes/plan.md` for the plan and every decision taken so far. This file holds the rules.
+
+Jose writes to you in English. The setting's text is **Spanish**; everything else (code, comments, file names, data
+keys, these docs, commit messages) is **English**.
+
+## 1. Ground rules (from Jose; don't break them)
+
+1. **Never commit or publish `sources/` or `kit/`** (both git-ignored). `sources/` holds copyrighted books, their
+   extracted text and our notes on them; `kit/` is Onyx Path's Storypath Nexus community content kit. `build/` holds
+   art converted from the kit: never commit it either.
+2. **The `.typ` files are the source** of all three outputs (Jose, 2026-12-06): the book PDF, the website and the
+   Foundry module are generated from `book/`. Jose edits them by hand: check `git status` / `git diff` before touching
+   one, and never regenerate over his edits.
+3. **Don't change Jose's wording on your own.** Text Claude writes is a draft until Jose approves it; list it in
+   `CHANGELOG.md` under «Written by Claude».
+4. **Commit or push only when Jose asks.** Never add «Co-Authored-By: Claude» or any Claude attribution line.
+   Don't create a remote repository: Jose creates repositories himself.
+5. **Real world, 2010:** the setting covers the **whole year 2010**. Use real places and institutions (El Helicoide,
+   SEBIN, the Metro, colectivos, the government), but **never the name of a real, known living or recent person**
+   («el presidente», «el alcalde metropolitano»). Historical figures are fine (Bolívar, Reverón, José Gregorio
+   Hernández). Check every fact marked *(verify)* in `notes/caracas-2010-candidates.md` before it goes into the book,
+   and tell Jose what is invented.
+6. **Sources are inspiration, not text:**
+   - *Damnation City* (Vampire: The Requiem) ch. 6: its district structure, themes and hooks only. No Vampire
+     terms, no Newcastle names, no copied text.
+   - *Curseborne Covenant* is an unpublished draft: nothing from it may appear in anything public before it is
+     released.
+   - Jose's friend's blog post (`sources/notes/friend-ciudad-de-los-condenados.md`): inspiration only.
+   - *Venezuela Nocturno*, a fan supplement for Vampire: The Masquerade set in 1999
+     (`sources/notes/venezuela-nocturno.md`): loose inspiration about Venezuela and its themes. Don't copy its
+     NPCs, slang mappings or Vampire history, its real politicians, or its indigenous gods turned into monsters.
+7. **Canon:** the setting agrees with the Personajes book (`../curseborne-es/books/personajes/`) and the Caracas
+   adventures (`../curseborne-fvtt-adventures/`); inventory in `notes/existing-canon.md`.
+   - Their Families, elders and NPCs may appear in the book.
+   - The player characters never appear.
+   - Places a story owns (§6.1 of the inventory) get no new plots.
+   - Don't repeat a used plot shape: the missing young socialite after a Las Mercedes party has already been used twice.
+8. **Rules terms** come from the Spanish Libro de Reglas (`../curseborne-es/books/core/`) and its glossary
+   (`../curseborne-es/translation/glossary/curseborne_glossary.tsv`). Page references go to the Spanish Core with
+   `#lr(<label>)`. A later English edition, with English Core references, is the one to be published on DriveThruRPG.
+9. **Spanish style:** Caracas Spanish (ustedes, never vosotros; Venezuelan words where natural), the Core's
+   capitalisation of game terms (Malditos, Linaje, Familia, Círculo, Afuera…).
+   Write it as a native speaker would: negatives agree («sin que nadie lo sepa», never «sin que alguien lo sepa»;
+   Jose, 2026-12-06).
+
+## 2. Layout rules
+
+- **The look:** the community kit's look (`notes/community-kit.md`, reference `kit/Curseborne_CommunityContent_Interior.pdf`).
+  - Pages are 603 × 783 pt, with two columns of 243.75 pt.
+  - Body text is Times New Roman 10/12.
+  - Headings use Dead Font Walking.
+  - Chapter titles use CRUMPLED.
+  - Folios use Veteran Typewriter.
+- **Dead Font Walking has no Spanish letters.** Always set it through `dfw()`, which draws Á É Í Ó Ú Ü Ñ ¿ ¡. Never
+  patch the font. The website uses Londrina Solid Black instead.
+- **Titles never split a word across lines** (Jose): `dfw()`, the field bars, sidebar titles and the chapter name
+  set `hyphenate: false`; the body text is hyphenated.
+- **Every place of the gazetteer is a `#site(...)` call.** Its data are arguments:
+  - name, slug, zone, parish, Core place type and its label, coordinates, pin type;
+  - «Carácter» (Esperanza and Herida), «Los Malditos aquí»;
+  - Amenazas Comunes, Maldiciones Comunes, Complicaciones, Mejoras, Ganchos;
+  - «Ejemplo:» sites, each with an optional map pin.
+
+  The text is its body. Tools read the data with `typst eval`, so keep it valid. The subtitle shows the place type and
+  the parish, without a Core page (Jose).
+- **Page references:** the subtitles of places carry none. In running text, `#lr(<label>)` is fine.
+- **Page-only adjustments go inside `book-only()`**, such as breaks, sizes and placed art, so the HTML export (site,
+  Foundry) skips them.
+- **Chapter themes:** a page's background reads the theme state at the start of the page, so a theme change must
+  come before its page break (`chapter-opener` does this).
+
+## 3. Build and check
+
+```sh
+python3 tools/build.py      # kit art → build/kit, Core page table, dist/Caracas_2010_ES.pdf, build/places.json + pins
+```
+
+Before saying "done": the build prints no Typst warnings and no «LR pág. ??»; render the changed pages to PNG and look
+at them next to the kit's sample pages; list new Claude-written Spanish text in `CHANGELOG.md`.
+
+## 4. Typst traps
+
+- `place` is Typst's own: don't shadow built-ins (the gazetteer function is `site`).
+- There is no `currentcolor`: read `text.fill` inside `context`.
+- `set page(...)` inside a function starts a new page; an explicit `page(...)` makes its own page.
+- `typst query` is deprecated in 0.15: use `typst eval 'query(<site>).map(it => it.value)' --in book/book.typ`.
+- Show rules see the text as written, before `upper()` changes it: `dfw()` matches lower- and upper-case accented
+  letters. Text in Dead Font Walking that falls back to Times means a letter `dfw()` doesn't handle.
+
+## 5. Where things are
+
+| Need | Look in |
+|---|---|
+| Plan, decisions, Newcastle → Caracas table | `notes/plan.md` |
+| Kit measurements, styles, fonts | `notes/community-kit.md` |
+| What existing stories already say about Caracas | `notes/existing-canon.md` |
+| Real 2010 places and facts to verify | `notes/caracas-2010-candidates.md` |
+| Source notes (git-ignored) | `sources/notes/` (Damnation City ch. 6, Covenant ch. 6, Core index, friend's post, Venezuela Nocturno) |
+| Template | `book/template.typ` |
+| Chapters | `book/chapters/*.typ` |

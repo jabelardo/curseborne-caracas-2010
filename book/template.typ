@@ -1,0 +1,254 @@
+// Book template: the look of the Storypath Nexus community content kit (notes/community-kit.md), rebuilt in Typst.
+// Code and comments in English; the book's text is Spanish. Measurements come from the kit's interior IDML.
+//
+// Pages are 603 × 783 pt. Body pages: margins top 36, bottom 54, inside 58.5, outside 45; two columns of 243.75 pt
+// with a 12 pt gutter. Each chapter has a colour theme: a two-page background image (white paper with torn coloured
+// edges) whose left half goes on left pages and right half on right pages.
+
+// ---------------------------------------------------------------------------------------------------------------
+// Fonts and colours
+
+#let body-font = "Times New Roman"
+#let heading-font = "Dead Font Walking"
+#let title-font = "CRUMPLED"
+#let folio-font = ("Veteran Typewriter", "Times New Roman")   // Times supplies « » —, which Veteran Typewriter lacks
+#let hand-font = "Bad Handwriting 7.2"
+
+#let blood = rgb(126, 15, 32)              // kit swatch «Blood»
+#let cream = cmyk(1%, 5%, 19%, 0%)         // chapter titles, contents
+#let purple = cmyk(57%, 100%, 31%, 0%)     // style «i»
+#let ink = cmyk(0%, 0%, 0%, 100%)
+#let box-dark = rgb(24, 20, 26)            // sidebars and dark bars
+
+#let page-width = 603pt
+#let page-height = 783pt
+#let bleed-x = 18pt        // outside bleed of the kit's spread images
+#let bleed-y = 13.5pt
+
+// Chapter themes: background spread per chapter (files made by tools/prepare_kit.py).
+#let themes = (
+  purple: "/build/kit/spread-purple.png",
+  teal: "/build/kit/spread-teal.png",
+  blue: "/build/kit/spread-blue.png",
+  dark: "/build/kit/spread-dark.png",
+)
+#let theme-state = state("theme", "purple")
+#let section-state = state("section", "")   // running foot on right pages
+
+// ---------------------------------------------------------------------------------------------------------------
+// Dead Font Walking has only basic Latin. Draw Á É Í Ó Ú Ü Ñ ¿ ¡ from its own strokes (decided with Jose,
+// 2026-12-06): the acute is its «/» scaled down, the tilde a drawn curve, Ü two dots, ¿ ¡ its ? ! upside down.
+
+#let _acute = scale(x: 70%, y: 42%, text("/"))
+#let _tilde(paint) = box(width: 0.42em, height: 0.14em, curve(
+  stroke: (thickness: 0.085em, cap: "round", paint: paint),
+  curve.move((0em, 0.11em)),
+  curve.cubic((0.08em, -0.03em), (0.17em, -0.01em), (0.21em, 0.06em)),
+  curve.cubic((0.25em, 0.13em), (0.34em, 0.15em), (0.42em, 0.02em)),
+))
+#let _dot(paint) = box(width: 0.1em, height: 0.1em, radius: 50%, fill: paint)
+#let _diaeresis(paint) = box(_dot(paint) + h(0.08em) + _dot(paint))
+#let _with-mark(base, mark, dy) = box(base + place(top + center, dy: dy, mark))
+#let _accented = ("Á": "A", "É": "E", "Í": "I", "Ó": "O", "Ú": "U")
+
+// Use for any text set in the heading font; it upper-cases, like the kit's All Caps styles.
+// Titles never split a word across lines (Jose, 2026-12-06).
+#let dfw(body) = {
+  set text(font: heading-font, hyphenate: false)
+  // the text is upper-cased after these rules match, so match both cases
+  show regex("[ÁÉÍÓÚÜÑáéíóúüñ]"): it => context {
+    let c = upper(it.text)
+    if c == "Ñ" { _with-mark("N", _tilde(text.fill), -0.24em) }
+    else if c == "Ü" { _with-mark("U", _diaeresis(text.fill), -0.20em) }
+    else { _with-mark(_accented.at(c), _acute, -0.30em) }
+  }
+  show "¿": box(baseline: 0.18em, rotate(180deg, "?"))
+  show "¡": box(baseline: 0.18em, rotate(180deg, "!"))
+  upper(body)
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Output helpers. The same .typ files also build the website and the Foundry journals through Typst's HTML export:
+// anything purely about page layout goes inside book-only() so the HTML export skips it.
+
+#let book-only(body) = context if target() != "html" { body }
+#let html-only(body) = context if target() == "html" { body }
+
+// Page reference to the Spanish Libro de Reglas: #lr(<c8-ES-06454>) → «LR pág. 361». The table comes from
+// tools/core_pages.py (build/core-pages.json).
+#let core-pages = json("/build/core-pages.json")
+#let lr(label, prefix: "LR pág. ") = {
+  let key = str(label)
+  if key in core-pages { prefix + str(core-pages.at(key)) } else { text(fill: red)[LR pág. ??] }
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Page furniture
+
+#let _is-left(page) = calc.even(page)
+
+#let _background = context {
+  let file = themes.at(theme-state.get())
+  let left = _is-left(here().page())
+  box(width: page-width, height: page-height, clip: true,
+    place(dx: if left { -bleed-x } else { -(page-width + bleed-x) }, dy: -bleed-y,
+      image(file, width: 2 * page-width + 2 * bleed-x, height: page-height + 2 * bleed-y)))
+}
+
+#let _footer = context {
+  let n = here().page()
+  set text(font: folio-font, size: 8pt, fill: ink, tracking: 0.3pt)
+  if _is-left(n) [#str(n) #h(8pt) CARACAS 2010]
+  else [#h(1fr) #upper(section-state.get()) #h(8pt) #str(n)]
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// The document
+
+#let book(title: "Caracas 2010", body) = {
+  set document(title: title, author: "Jose Abelardo Gutierrez")
+  set page(
+    width: page-width, height: page-height,
+    margin: (top: 36pt, bottom: 54pt, inside: 58.5pt, outside: 45pt),
+    columns: 2,
+    background: _background,
+    footer: _footer,
+    footer-descent: 40%,
+  )
+  set columns(gutter: 12pt)
+  set text(font: body-font, size: 10pt, lang: "es", region: "ve", hyphenate: true,
+    top-edge: 0.8em, bottom-edge: -0.2em)     // a 10 pt line box, so leading 2 pt gives the kit's 10/12
+  set par(justify: true, leading: 2pt, spacing: 2pt + 1.44pt * 2, first-line-indent: 9pt)
+
+  // style «1»: 30/24, all caps, 110 % wide, rule below, spans both columns, right-aligned
+  show heading.where(level: 1): it => {
+    place(top, scope: "parent", float: true, clearance: 10pt, block(width: 100%, {
+      set align(right)
+      set text(size: 30pt, top-edge: 0.8em, bottom-edge: -0.2em)
+      block(below: 3.6pt, scale(x: 110%, origin: right, reflow: true, dfw(it.body)))
+      line(length: 100%, stroke: 1.2pt + ink)
+    }))
+  }
+  // style «2»: 18/20, all caps
+  show heading.where(level: 2): it => block(above: 18pt, below: 4.5pt, sticky: true,
+    text(size: 18pt, dfw(it.body)))
+  // style «3»: 15, all caps
+  show heading.where(level: 3): it => block(above: 9pt, below: 4.5pt, sticky: true,
+    text(size: 15pt, dfw(it.body)))
+
+  body
+}
+
+// Start a chapter: sets the colour theme and the running foot. Book-only (the HTML export has no pages).
+#let chapter(theme: "purple", section: "") = {
+  theme-state.update(theme)
+  section-state.update(section)
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Boxes and pieces
+
+// Sidebar: dark box, title in Times Bold caps white («sb1»), text in Times white («sb2»).
+#let sidebar(title: none, body) = block(width: 100%, fill: box-dark, inset: (x: 10pt, top: 9pt, bottom: 10pt),
+  radius: 1pt, breakable: false, {
+    set text(fill: white)
+    set par(first-line-indent: 0pt)
+    if title != none {
+      align(center, text(font: body-font, weight: "bold", size: 14pt, hyphenate: false, upper(title)))
+      v(2pt)
+    }
+    body
+  })
+
+// Bold all-caps label on a dark bar (style «b»), as the kit's coloured field bars.
+#let bar(label) = block(width: 100%, fill: box-dark, inset: (x: 4.5pt, y: 3pt), above: 9pt, below: 4.68pt,
+  sticky: true, text(font: body-font, weight: "bold", size: 11pt, fill: white, hyphenate: false, upper(label)))
+
+// Bulleted lines (style «bullets»: 9.5/14, hanging indent 18 / −13.5).
+#let bullets(..items) = {
+  set text(size: 9.5pt)
+  set par(first-line-indent: 0pt, leading: 4.5pt)
+  list(marker: text(fill: blood, "✦"), indent: 4.5pt, body-indent: 6pt, spacing: 4.5pt, ..items)
+}
+
+// A run-in field: «Amenazas Comunes:» then text (as the Core does).
+#let field(name, body) = par(first-line-indent: 0pt)[#strong[#name:] #body]
+
+// ---------------------------------------------------------------------------------------------------------------
+// A site of the gazetteer (called site, because place is Typst's own). Its data are arguments, so tools can read them with typst eval (see tools/build.py);
+// the text is the body. Field names follow the Core's «Preparar el Escenario».
+//
+//   name, zone, parish: the 2010 parish (and municipality where it matters), as text
+//   kind: the Core place type (e.g. "Muelles") with its label, kind-ref: <c7-ES-06112>
+//   coords: (lat, lng) for the map pin; pin: osm-world-map pin type (port, airport, danger, church…)
+//   body: what you see there, then its history (plain paragraphs)
+//   hope, wound: the «Carácter» pair, Esperanza and Herida, each (title, text)
+//   accursed: «Los Malditos aquí» (content): who has interests here, who holds it
+//   threats, curses: Amenazas Comunes (array of content) and Maldiciones Comunes (content)
+//   complications, boons: arrays of content (Complicaciones, Mejoras)
+//   hooks: array of content (Ganchos)
+//   examples: «Ejemplo:» sites inside the place, as the Core has them: an array of
+//     (name: [..], body: [..], coords: (lat, lng) or none, pin: "..."); each with coords gets its own map pin
+
+#let site(
+  name: none, slug: none, zone: none, parish: none, kind: none, kind-ref: none, coords: none, pin: "generic",
+  hope: none, wound: none, accursed: none, threats: (), curses: none, complications: (), boons: (), hooks: (),
+  examples: (),
+  body,
+) = {
+  [#metadata((name: name, slug: slug, zone: zone, parish: parish, kind: kind, kind-ref: kind-ref, coords: coords,
+    pin: pin)) <site>]
+  heading(level: 2, name)
+  // subtitle: the Core place type and the parish (Jose, 2026-12-06: no Core page number here; kind-ref stays as data)
+  if kind != none or parish != none {
+    par(first-line-indent: 0pt, emph({
+      if kind != none [#kind]
+      if kind != none and parish != none [. ]
+      if parish != none [#parish]
+    }))
+  }
+  body
+  if hope != none or wound != none {
+    bar[Carácter]
+    if hope != none { par(first-line-indent: 0pt)[#strong[Esperanza: #hope.at(0).] #hope.at(1)] }
+    if wound != none { par(first-line-indent: 0pt)[#strong[Herida: #wound.at(0).] #wound.at(1)] }
+  }
+  if accursed != none { bar[Los Malditos aquí]; accursed }
+  if threats.len() > 0 { field[Amenazas Comunes][#threats.join(", ").] }
+  if curses != none { field[Maldiciones Comunes][#curses] }
+  if complications.len() > 0 { bar[Complicaciones]; bullets(..complications) }
+  if boons.len() > 0 { bar[Mejoras]; bullets(..boons) }
+  if hooks.len() > 0 { bar[Ganchos]; bullets(..hooks) }
+  for (i, ex) in examples.enumerate() {
+    [#metadata((site: slug, index: i, name: ex.name, coords: ex.at("coords", default: none),
+      pin: ex.at("pin", default: pin))) <site-example>]
+    heading(level: 3)[Ejemplo: #ex.name]
+    ex.body
+  }
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Chapter opener (kit page 4): dark page, chapter number and the chapter name set vertically in CRUMPLED, cream.
+// Then the fiction page (kit page 5): Dead Font Walking 16/15, white, centred, slanted 10°.
+
+#let chapter-opener(number: none, title: none, theme: "purple", section: none, fiction: none) = book-only({
+  // a page's background reads the state at the page's start, so each theme change goes before its page break
+  theme-state.update("dark")
+  pagebreak(to: "even", weak: true)
+  page(columns: 1, footer: none, margin: 0pt, {
+    place(left + bottom, dx: 70pt, dy: -60pt, rotate(-90deg, origin: bottom + left, reflow: false,
+      box(width: 680pt, {
+        text(size: 13pt, fill: cream, dfw(number))
+        linebreak()
+        text(font: title-font, size: 96pt, fill: cream, hyphenate: false, upper(title))
+      })))
+  })
+  page(columns: 1, footer: none, margin: (x: 90pt), {
+    set align(center + horizon)
+    set text(fill: white, size: 16pt)
+    set par(first-line-indent: 0pt, justify: false, leading: 5pt)
+    skew(ax: -10deg, dfw(fiction))
+    theme-state.update(theme)
+    section-state.update(if section != none { section } else { title })
+  })
+})

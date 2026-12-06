@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Build the book PDF and the place data from the .typ sources.
+
+Steps: convert the kit art (prepare_kit.py, if needed), write the Core page table (core_pages.py, if missing or
+older than the Core PDF), compile book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts, then extract every
+#site's data to build/places.json and an osm-world-map pins file, build/osm-world-map-pins.json.
+
+    python3 tools/build.py            # needs typst 0.15.1, ImageMagick; the Core step needs PyMuPDF
+"""
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+BUILD, DIST = ROOT / 'build', ROOT / 'dist'
+FONTS = ROOT / 'kit' / 'layout-templates' / 'interior' / 'Document fonts'
+CORE_PDF = ROOT.parent / 'curseborne-es' / 'dist' / 'Curseborne_Libro_de_Reglas_ES.pdf'
+CORE_PYTHON = ROOT.parent / 'curseborne-es' / '.venv' / 'bin' / 'python'
+TYPST_VERSION = '0.15.1'
+BOOK = ROOT / 'book' / 'book.typ'
+PDF = DIST / 'Caracas_2010_ES.pdf'
+
+TYPST_ARGS = ['--root', str(ROOT), '--font-path', str(FONTS), '--ignore-system-fonts']
+
+
+def run(cmd, **kw):
+    result = subprocess.run(cmd, capture_output=True, text=True, **kw)
+    if result.stderr.strip():
+        print(result.stderr.strip(), file=sys.stderr)
+    if result.returncode:
+        sys.exit(f'Failed: {" ".join(map(str, cmd))}')
+    return result.stdout
+
+
+def main():
+    version = run(['typst', '--version']).split()[1]
+    if version != TYPST_VERSION:
+        print(f'AVISO: typst {version}; the book is pinned to {TYPST_VERSION}', file=sys.stderr)
+    run([sys.executable, str(ROOT / 'tools' / 'prepare_kit.py')])
+    pages = BUILD / 'core-pages.json'
+    if not pages.exists() or pages.stat().st_mtime < CORE_PDF.stat().st_mtime:
+        run([str(CORE_PYTHON), str(ROOT / 'tools' / 'core_pages.py')])
+
+    DIST.mkdir(exist_ok=True)
+    run(['typst', 'compile', *TYPST_ARGS, str(BOOK), str(PDF)])
+    print(f'{PDF.relative_to(ROOT)}')
+
+    places = query('site')
+    examples = query('site-example')
+    for p in places:
+        p['examples'] = [e for e in examples if e['site'] == p['slug']]
+    (BUILD / 'places.json').write_text(json.dumps(places, ensure_ascii=False, indent=1), encoding='utf-8')
+    pins = [pin(p['slug'], p) for p in places if p.get('coords')]
+    pins += [pin(f'{e["site"]}--{e["index"]}', e) for e in examples if e.get('coords')]
+    (BUILD / 'osm-world-map-pins.json').write_text(
+        json.dumps({'module': 'osm-world-map', 'markers': pins}, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(f'build/places.json: {len(places)} places, {len(examples)} examples; '
+          f'build/osm-world-map-pins.json: {len(pins)} pins')
+
+
+def query(label):
+    """The values of every metadata(...) <label> in the book, through typst eval."""
+    return json.loads(run(['typst', 'eval', *TYPST_ARGS, '--in', str(BOOK), '--format', 'json',
+                           f'query(<{label}>).map(it => it.value)']))
+
+
+def pin(pin_id, data):
+    """An osm-world-map marker for a place or an example site."""
+    return {
+        'id': pin_id, 'lat': data['coords'][0], 'lng': data['coords'][1], 'label': text_of(data['name']),
+        'type': data['pin'], 'nameDisplay': 'always', 'note': '', 'secret': '', 'visible': False,
+        'journalUuid': None,   # filled in by the Foundry build, which knows the journal ids
+    }
+
+
+def text_of(value):
+    """Plain text of a content value as typst eval serialises it ({'func': 'text', 'text': …} or nested)."""
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        if 'text' in value:
+            return value['text']
+        return ''.join(text_of(c) for c in value.get('children', []))
+    if isinstance(value, list):
+        return ''.join(text_of(c) for c in value)
+    return ''
+
+
+if __name__ == '__main__':
+    main()
