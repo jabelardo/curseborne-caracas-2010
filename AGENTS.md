@@ -55,13 +55,15 @@ keys, these docs, commit messages) is **English**.
 - **The look:** the community kit's look (`notes/community-kit.md`, reference `kit/Curseborne_CommunityContent_Interior.pdf`).
   - Pages are 603 × 783 pt, with two columns of 243.75 pt.
   - Body text is Times New Roman 10/12.
-  - Headings use Dead Font Walking.
+  - Headings use Londrina Solid Black, the website's font (`site/fonts`, OFL), in place of the kit's Dead Font
+    Walking.
   - Chapter titles use CRUMPLED.
   - Folios use Veteran Typewriter.
-- **Dead Font Walking has no Spanish letters.** Always set it through `dfw()`, which draws Á É Í Ó Ú Ü Ñ ¿ ¡. Never
-  patch the font. The website uses Londrina Solid Black instead.
-- **Titles never split a word across lines** (Jose): `dfw()`, the field bars, sidebar titles and the chapter name
-  set `hyphenate: false`; the body text is hyphenated.
+- **Dead Font Walking has no Spanish letters** (no Á É Í Ó Ú Ü Ñ ¿ ¡ « »), so neither the book nor the site uses it
+  (Jose, 2026-12-06). Set heading text through `heading-text()`, which picks the font and upper-cases. Drawing the
+  missing marks was tried and dropped: a title copied from the PDF lost its accents («ALEMA/N»).
+- **Titles never split a word across lines** (Jose): `heading-text()`, the field bars, sidebar titles and the
+  chapter name set `hyphenate: false`; the body text is hyphenated.
 - **Every place of the gazetteer is a `#site(...)` call.** Its data are arguments:
   - name, slug, zone, parish, `kind` (a few words of our own on what the place is in 2010), coordinates, pin type;
   - «Carácter» (Esperanza and Herida), «Los Malditos aquí»;
@@ -102,8 +104,9 @@ at them next to the kit's sample pages; list new Claude-written Spanish text in 
 - There is no `currentcolor`: read `text.fill` inside `context`.
 - `set page(...)` inside a function starts a new page; an explicit `page(...)` makes its own page.
 - `typst query` is deprecated in 0.15: use `typst eval 'query(<site>).map(it => it.value)' --in book/book.typ`.
-- Show rules see the text as written, before `upper()` changes it: `dfw()` matches lower- and upper-case accented
-  letters. Text in Dead Font Walking that falls back to Times means a letter `dfw()` doesn't handle.
+- Show rules see the text as written, before `upper()` changes it: a rule on upper-cased text must match both cases.
+- An `image` with a fixed size larger than the space it is laid out in (say, `place`d inside a narrow box) is shrunk
+  to that space and its drawing centred in it: wrap it in a `box` of its own size.
 
 ## 5. Where things are
 

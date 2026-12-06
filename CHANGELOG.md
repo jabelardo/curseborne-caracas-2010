@@ -328,22 +328,69 @@
     1967, *Cometierra* and *Pelea de gallos*, the precursors' years in `notes/research/gothic-latam.md`); «ninguna
     víctima real tiene nombre en estas páginas» must stay true as the book grows.
 - Personas y amenazas (2026-12-06, `book/chapters/12-personas.typ`): chapter four, after the Recorrido, as in the
-  plan's outline (NPCs and adversaries on Core templates). Seven pages: the opener, the fiction page and five pages
-  of text; the image credits now take two pages and the book has 160. Pages before it are unchanged except the
+  plan's outline (NPCs and adversaries on Core templates). Eight pages: the opener, the fiction page, five pages
+  of text and a full-page photo; the image credits now take two pages. Pages before it are unchanged except the
   Introducción's four, whose contents list gained the chapter.
   - «La gente de la ciudad»: the Core's Policías, Delincuentes Callejeros, Delincuentes de Cuello Blanco and Brujas,
     each with a paragraph on what they are in Caracas in 2010 and a small change (the police's «Cobrar matraca»
     Mejora, the malandros' and the vivos' Motivación); new blocks for Secuestradores, Escoltas and Profanadores (the
     last one names Yorman «Calavera» Piñango of the Cementerio General del Sur).
-  - A sidebar, «La gente que ayuda»: the minimal 3/2/1 block of the Caracas adventures' mortals, with eight examples.
+  - A sidebar, «La gente que ayuda»: the minimal 3/2/1 block of the Caracas adventures' mortals, with ten examples;
+    as Jose asked, each also has its points and contact tags for when it is a character's contact (the Core's
+    Contactos, one «LR pág.»), which not every helper is. Two tags are new, in italics: _Salud_ and _Transporte_.
+    The sidebar floats to the top of the next column (template `#float-top`), so it no longer leaves a gap.
   - «Los mayores de la ciudad»: eight of chapter three's elders as Terrors (don Severo, Madre Camila, doña
     Clementina, Misia Eloína, doña Leonor, doña Chela, doña Nieves, don Ceferino), each from the closest Core Accursed
     block and the Recorrido's facts. The abuela Apolonia has no block: her canon one would give away «El lobo al que
     alimentas».
-  - Core references only to stat blocks and the adversary templates (five «LR pág.»).
+  - Core references only to stat blocks, the adversary templates and the contacts rule (six «LR pág.»).
   - Template: `#ficha[…]`, a stat block in a light box (on the site, `<div class="ficha">` with the zone's accent).
   - Image bank: «centro-metro-fantasma» (Edwin Toro, CC BY-SA 4.0, 2015), a blurred walker in a Metro concourse, is
     the opener, with a darkened copy.
+  - A full-page photo closes the chapter (template `#art-page`, no text): «centro-lluvia» (blogefl, CC BY 2.0, 2007),
+    rain over a central avenue, on the right page before the «Historias» opener that would otherwise be blank.
+- Historias (2026-12-06, `book/chapters/13-historias.typ`): chapter five, after «Personas y amenazas», as in the
+  plan's outline (§5 item 8). Eight pages: the opener, the fiction page and six pages of text; the book has 169.
+  Pages before it are unchanged except the Introducción's four (the contents list gained the chapter).
+  - The Core's names for story sizes («Diseñar Historias»): the places already have ganchos; the chapter adds
+    semillas and pistas de historia («historias largas»). No new rules and no «LR pág.».
+  - «Semillas de historia»: three d10 tables read together, «Lo que pasa», «Lo que lo complica» and «Dónde» (the
+    eight zones, where the characters live, or two places), with a worked example in a sidebar.
+  - «Historias largas»: five stories built only from hooks the Recorrido already has, each with when, where, four
+    or five scenes, who may be behind it (three answers) and how it can end: «Las velas negras» (Cementerio General
+    del Sur, the morgue; January to March), «El año sin palmas» (the Ávila fires, the Silla, Chacao; 3 March to
+    4 April), «El cuaderno del alemán» (Knoche's notebook, the frozen Hyde of the Humboldt, Galipán, don Severo),
+    «El contenedor» (doña Nieves's container in the port) and «El velorio» (Misia Eloína's wake for the old Sombra;
+    November). Where two stories cross, the text says so.
+  - Sidebar «Las treguas rotas»: three readings of chapter three's broken truces (three separate stories, one hand,
+    or the city itself), still without naming a culprit.
+  - «Un año de historias»: a calendar of the Recorrido's dated hooks, one table per month (Jose, 2026-12-06: the
+    first version, paragraphs full of «(ver «…»)», was almost impossible to read): the day or «En el mes» on the
+    left, the hook, then the place or story where it is told in italics (84 of them, linked on the site).
+  - Introducción: the contents list gains the chapter; «ver» may now name a section of any chapter (it said «de los
+    primeros capítulos»); «El año entero» also points to «Un año de historias».
+  - Template: `#roll-table(title, ..rows)`, a table to roll on (dark title bar, numbered rows, every other one on the
+    stat blocks' ground; on the site, `<table class="roll">`; the bar repeats when a table runs on into the next
+    column); `#calendar-month(title, ..rows)`, the same table with a day or a few words in place of the number
+    (`<table class="roll calendar">`); `#see[name]`, a name in italics that the site links like «ver «…»»
+    (`<em class="see">`, `tools/website.py`); `#float-top(body)`, a box that floats to the top of
+    the next column with room (used for «La gente que ayuda»); a chapter opener now reaches its left page with
+    `pagebreak(to: "even")`: the old test on its own page did not converge once a blank page was really needed
+    (this chapter is the first), and the footer leaves the folio off that blank page.
+  - Image bank: «silla-cruz-de-los-palmeros-noche» (Adolfo Jeritson, CC BY-SA 4.0, 2013), the Cruz de los Palmeros
+    over the lit valley at night, is the opener, with a darkened copy.
+  - **To check:** that the palmeros' route reaches the Cruz de los Palmeros («Arriba, junto a la Cruz de los
+    Palmeros…»); «más de dos siglos» for the palmeros (the Recorrido dates the epidemic to the eighteenth century).
+- Heading font (2026-12-06, Jose): the book's headings, fiction pages and opener numbers are set in **Londrina Solid
+  Black**, the website's font (`site/fonts`, OFL), in place of the kit's Dead Font Walking. Dead Font Walking has no
+  Spanish letters, and the marks the template drew for them were not text: a title copied from the PDF read «EL ANO
+  SIN PALMAS» or «EL CUADERNO DEL ALEMA/N». Now every title copies as printed.
+  - Template: `dfw()` is now `heading-text()` (font, weight and upper case); the drawn accents, tilde, diaeresis
+    and turned ¿ ¡ are gone. `tools/build.py` adds `site/fonts` to Typst's font path.
+  - Londrina's cap height is close to Dead Font Walking's (0.72 em against 0.70) and it is about 8 % narrower, so
+    the kit's sizes stay. Narrower headings moved text on 24 pages (64–66, 78–96, 110–111); the book still has
+    169 pages, and no column was left short.
+  - CRUMPLED (chapter titles) has the Spanish letters and stays.
 
 ### Written by Claude (drafts, not approved)
 
@@ -887,10 +934,27 @@
 - **Personas y amenazas** (`book/chapters/12-personas.typ`), all of its Spanish text, for Jose's review:
   - the opener's «Capítulo cuatro» and fiction, «En Caracas todo se resuelve con un contacto… y nunca pregunte dos
     veces por el mismo muerto»;
-  - the Caracas notes on the Core's blocks, the sidebar «La gente que ayuda» and the elders' descriptions (from the
+  - the Caracas notes on the Core's blocks, the sidebar «La gente que ayuda» (with the contact points and tags of
+    its ten examples, and the new tags _Salud_ and _Transporte_) and the elders' descriptions (from the
     Recorrido; one new line for doña Clementina: «Nadie la ha visto nunca levantar la mano. Nadie quiere ser el
     primero.»);
   - **new rules, to check:** the three new blocks and the eight elders' blocks. Their actions, Mejoras, choice of Core
     qualities and dread powers and every «Especial» line are Claude's, among them don Severo's forgetting, Madre
     Camila's blood bath, doña Clementina's truce, doña Chela not killing (from the Sombras), doña Nieves's flood and
     don Ceferino's poison (from the Vid Rota's inheritance); the Introducción's contents line for the chapter.
+- **Historias** (`book/chapters/13-historias.typ`), all of its Spanish text, for Jose's review:
+  - the opener's «Capítulo cinco» and fiction, Misia Eloína's voice at the door of a wake: «En este velorio nadie
+    entra con las manos vacías… pasan de mano en mano, como el café en los velorios»;
+  - the three tables, the example sidebar, the five stories, «Las treguas rotas», and the calendar: its one-line
+    summaries, its labels («Desde enero», «En el mes», «Con las lluvias», «Una madrugada»…) and the sentence
+    on the italics («Al final de cada línea, en cursiva, el lugar o la historia donde se cuenta el gancho.»);
+  - invented characters: Yeraldine, a nine-year-old girl of the barrio El Cementerio whose name is on a candle; the
+    old gravedigger, a Guardián dead for thirty years, in one of the answers; don Eleazar Tovar, «el Coronel», the
+    Sombra whose wake it is (the Recorrido leaves him nameless); the drowned sailor in one answer of «El
+    contenedor»;
+  - small inventions that tie hooks together: the black candles of the cemetery and of the Ávila fires made from
+    the same wax; the frozen Hyde of the Humboldt as the seller of Knoche's notebook; don Severo wanting the notebook
+    to drink what its reader knows; the campers on the Silla seeing barefoot people come down; the other containers
+    (an empresa de maletín's dollars, something Madre Camila's court awaits from Hungary); the three Families of the
+    wake's versions (Iscariotes, Gaki, Guardianes);
+  - the Introducción's new contents line and its two small changes.

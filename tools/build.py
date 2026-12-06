@@ -3,8 +3,8 @@
 
 Steps: convert the kit art (prepare_kit.py, if needed), prepare the image bank (art_bank.py: downloads and filters
 new photos only), write the Core page table (core_pages.py, if missing or older than the Core PDF), compile
-book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts, then extract every #site's data to build/places.json
-and an osm-world-map pins file, build/osm-world-map-pins.json.
+book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts and the website's Londrina Solid (headings), then
+extract every #site's data to build/places.json and an osm-world-map pins file, build/osm-world-map-pins.json.
 
     python3 tools/build.py            # needs typst 0.15.1, ImageMagick, poppler, Pillow, PyYAML;
                                       # the Core step needs PyMuPDF
@@ -17,13 +17,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BUILD, DIST = ROOT / 'build', ROOT / 'dist'
 FONTS = ROOT / 'kit' / 'layout-templates' / 'interior' / 'Document fonts'
+SITE_FONTS = ROOT / 'site' / 'fonts'
 CORE_PDF = ROOT.parent / 'curseborne-es' / 'dist' / 'Curseborne_Libro_de_Reglas_ES.pdf'
 CORE_PYTHON = ROOT.parent / 'curseborne-es' / '.venv' / 'bin' / 'python'
 TYPST_VERSION = '0.15.1'
 BOOK = ROOT / 'book' / 'book.typ'
 PDF = DIST / 'Caracas_2010_ES.pdf'
 
-TYPST_ARGS = ['--root', str(ROOT), '--font-path', str(FONTS), '--ignore-system-fonts']
+TYPST_ARGS = ['--root', str(ROOT), '--font-path', str(FONTS), '--font-path', str(SITE_FONTS), '--ignore-system-fonts']
 
 
 def run(cmd, **kw):

@@ -63,7 +63,9 @@ keeps vetted alternates; only the entries the chapters use are prepared.
   those panels must add an even number, or they change sides.
 
 The chapter openers (`chapter-opener`) take two pages, the kit's spread: the vertical title on a left page (with a
-blank page before it when needed) and the fiction on the right. The zones open on one page (`zone-opener`). The
+blank dark page before it when needed, through `pagebreak(to: "even")`, and no folio on it) and the fiction on the
+right. A chapter that ends on a left page can fill that blank right page with a full-page photo (`#art-page`, as
+«Personas y amenazas» does). The zones open on one page (`zone-opener`). The
 vertical title (`_opener-band`) is laid out as on the kit's page 4 and the Compact Edition's openers: it reads
 downwards from the top of the outer edge, the number above the name, over a faint copy of the name half as large
 again; a name broken with `\` stacks its lines inwards. On a right page (zone openers) it is mirrored.
@@ -96,7 +98,9 @@ section; the script warns (AVISO) about names it can't find, and about broken li
 In the HTML export the template marks what the site needs: `<blockquote class="fiction chapter">` (chapter
 openers), `<blockquote class="fiction">` (zone openers),
 `<section class="site">` (places, with `data-slug` and `data-zone`), `<section class="example">`, `<aside
-class="sidebar">`, `<h4 class="bar">` and `<div class="ficha">` (an adversary's stat block, `#ficha[…]`). Those
+class="sidebar">`, `<h4 class="bar">`, `<div class="ficha">` (an adversary's stat block, `#ficha[…]`), `<table
+class="roll">` (a table to roll on, `#roll-table(…)`; with `calendar` for a month of «Un año de historias»,
+`#calendar-month(…)`) and `<em class="see">` (a name `#see[…]` marks, linked like «ver «…»»). Those
 branches sit in `context if target() == "html" {…}`; the PDF doesn't change.
 
 Static files are in `site/`: `style.css`, `mapa.js` (the maps), Leaflet 1.9.4 and Londrina Solid Black, each with

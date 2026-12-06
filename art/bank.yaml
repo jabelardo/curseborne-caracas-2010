@@ -848,8 +848,9 @@
   opener: true
 
 - id: centro-lluvia
-  for: mood:centro
+  for: chapter:personas
   role: mood
+  opener: true
   source: commons
   file: File:Caracas - View from hotel window.jpg
   page: https://commons.wikimedia.org/wiki/File:Caracas_-_View_from_hotel_window.jpg
@@ -862,7 +863,8 @@
   date: '2007-10-30'
   subject: 'Pouring rain over a central Caracas avenue seen from a hotel window: wet lanes, an underpass, brown office towers
     in the grey'
-  note: 2007-10, CC BY 2.0, 1920 x 2560 portrait; window railing at the bottom can be cropped
+  note: '2007-10, CC BY 2.0, 1920 x 2560 portrait; window railing at the bottom can be cropped. Full-page art at the
+    end of «Personas y amenazas» (2026-12-06), on the page before the «Historias» opener that would otherwise be blank.'
 
 - id: centro-noche-2010
   for: chapter:caracas-2010
@@ -2630,8 +2632,9 @@
   note: Taken 2011 from the southeast; the classic valley view of the Silla.
 
 - id: silla-cruz-de-los-palmeros-noche
-  for: silla-de-caracas
-  role: alternate
+  for: chapter:historias
+  role: opener
+  opener: true
   source: commons
   file: File:Cruz de los Palmeros.jpg
   page: https://commons.wikimedia.org/wiki/File:Cruz_de_los_Palmeros.jpg
@@ -2643,7 +2646,8 @@
   licence_url: https://creativecommons.org/licenses/by-sa/4.0
   date: '2013-06-22'
   subject: The Cruz de los Palmeros on Pico Oriental at night above the lit valley
-  note: 6016 px, very dark; strong opener or filler.
+  note: '6016 px, very dark; strong opener or filler. The opener of «Historias» (2026-12-06): the palmeros'' cross
+    over the city, for a chapter whose stories include the palms that did not come down in 2010.'
 
 - id: pico-naiguata-cara-oeste
   for: pico-naiguata

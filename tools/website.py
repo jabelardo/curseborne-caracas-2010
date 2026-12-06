@@ -200,19 +200,23 @@ def site_parts(section):
 
 REF = re.compile(r'\bver((?:\s*(?:,|\by\b|\bo\b)?\s*«[^«»<>]+»)+)')
 QUOTED = re.compile(r'«([^«»<>]+)»')
+SEE = re.compile(r'<em class="see">([^<]+)</em>')
 
 
 def link_refs(text, targets, root):
-    """«ver «Nombre»» → a link to that place, sidebar or section, when the name is known."""
+    """«ver «Nombre»», and a name the template's #see marks (<em class="see">), → a link to that place, sidebar or
+    section, when the name is known."""
+    def target(name, whole, wrap):
+        key = norm(name)
+        if key in targets:
+            return wrap(f'<a href="{root}{targets[key]}">{name}</a>')
+        problems.append(f'unknown «ver» target: «{name}»')
+        return whole
+
     def one(m):
-        def inner(q):
-            key = norm(q.group(1))
-            if key in targets:
-                return f'«<a href="{root}{targets[key]}">{q.group(1)}</a>»'
-            problems.append(f'unknown «ver» target: «{q.group(1)}»')
-            return q.group(0)
-        return 'ver' + QUOTED.sub(inner, m.group(1))
-    return REF.sub(one, text)
+        return 'ver' + QUOTED.sub(lambda q: target(q.group(1), q.group(0), lambda a: f'«{a}»'), m.group(1))
+    text = REF.sub(one, text)
+    return SEE.sub(lambda m: target(m.group(1), m.group(0), lambda a: f'<em class="see">{a}</em>'), text)
 
 
 # ---------------------------------------------------------------------------------------------------------------

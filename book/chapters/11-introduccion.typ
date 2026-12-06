@@ -47,12 +47,13 @@ Este libro no es una guía de turismo ni un libro de historia, aunque tiene un p
   [*Capítulo tres, «La Caracas de los Malditos».* La ciudad que ven los Malditos: cuántos son, las reglas que se han dado, el terreno neutral, las Familias, los mayores, los que los cazan y la maldición de la ciudad.],
   [*El Recorrido.* El corazón del libro: más de ochenta lugares repartidos en ocho zonas, que son El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral y La periferia. Cada zona empieza con sus Malditos y sus reglas, y sigue con sus lugares.],
   [*Capítulo cuatro, «Personas y amenazas».* La gente de la ciudad que se cruza con los Malditos y ocho de los mayores, con sus fichas.],
+  [*Capítulo cinco, «Historias».* Tablas para sacar una semilla de historia en un minuto, cinco historias largas que enlazan lugares del Recorrido y un calendario del año con los ganchos que tienen fecha.],
   [*Apéndice.* Los créditos de las imágenes.],
 )
 
 == Una caja de herramientas
 
-Cada lugar del Recorrido se sostiene solo. Se lee en cinco minutos, antes de la sesión o en medio de ella, y trae lo que hace falta para una escena: lo que se ve al llegar, quién manda, qué puede salir mal y qué se puede ganar. Los lugares se citan unos a otros: cuando el texto dice «ver» y un nombre entre comillas, ese nombre es un lugar del Recorrido o una sección de los primeros capítulos.
+Cada lugar del Recorrido se sostiene solo. Se lee en cinco minutos, antes de la sesión o en medio de ella, y trae lo que hace falta para una escena: lo que se ve al llegar, quién manda, qué puede salir mal y qué se puede ganar. Los lugares se citan unos a otros: cuando el texto dice «ver» y un nombre entre comillas, ese nombre es un lugar del Recorrido o una sección de otro capítulo.
 
 Nada de lo que dice este libro es obligatorio. Si una Familia no le sirve a tu historia, sácala de la ciudad; si un mayor te estorba, que se muera; si una tregua funciona mejor rota, rómpela. Cambia nombres, cambia lugares de dueño, adelanta o atrasa lo que pasa durante el año. La Caracas de cada mesa es distinta, y debe serlo: el libro solo pone el punto de partida.
 
@@ -64,7 +65,7 @@ No hace falta preparar la ciudad entera. Basta con la zona más cercana a la vid
 
   *La tregua rota.* En 2010 las tres grandes treguas de la ciudad amanecieron rotas (ver «Terreno neutral»). Alguien le pide al Círculo que averigüe quién fue, y cada respuesta posible enciende una guerra distinta.
 
-  *El año entero.* Una historia por mes, de enero a diciembre, con el calendario de fondo: la devaluación, el Ávila en llamas, el Bicentenario, el ataúd del Libertador, las lluvias (ver «2010, mes a mes»). La ciudad cambia aunque los personajes no hagan nada.
+  *El año entero.* Una historia por mes, de enero a diciembre, con el calendario de fondo: la devaluación, el Ávila en llamas, el Bicentenario, el ataúd del Libertador, las lluvias (ver «2010, mes a mes» y «Un año de historias»). La ciudad cambia aunque los personajes no hagan nada.
 
   *Un solo lugar.* Toda la crónica en un lugar grande y en la gente que lo vive: un barrio, un bloque o un puerto alcanzan para años de juego (ver «Los barrios de Petare», «El 23 de Enero» o «El puerto de La Guaira»).
 ]

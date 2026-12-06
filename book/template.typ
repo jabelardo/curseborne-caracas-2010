@@ -9,7 +9,7 @@
 // Fonts and colours
 
 #let body-font = "Times New Roman"
-#let heading-font = "Dead Font Walking"
+#let heading-font = "Londrina Solid"   // the website's (site/fonts, OFL): the kit's Dead Font Walking has no Á Ñ ¿
 #let title-font = "CRUMPLED"
 #let folio-font = ("Veteran Typewriter", "Times New Roman")   // Times supplies « » —, which Veteran Typewriter lacks
 #let hand-font = "Bad Handwriting 7.2"
@@ -36,37 +36,10 @@
 #let section-state = state("section", "")   // running foot on right pages
 
 // ---------------------------------------------------------------------------------------------------------------
-// Dead Font Walking has only basic Latin. Draw Á É Í Ó Ú Ü Ñ ¿ ¡ from its own strokes (decided with Jose,
-// 2026-12-06): the acute is its «/» scaled down, the tilde a drawn curve, Ü two dots, ¿ ¡ its ? ! upside down.
-
-#let _acute = scale(x: 70%, y: 42%, text("/"))
-#let _tilde(paint) = box(width: 0.42em, height: 0.14em, curve(
-  stroke: (thickness: 0.085em, cap: "round", paint: paint),
-  curve.move((0em, 0.11em)),
-  curve.cubic((0.08em, -0.03em), (0.17em, -0.01em), (0.21em, 0.06em)),
-  curve.cubic((0.25em, 0.13em), (0.34em, 0.15em), (0.42em, 0.02em)),
-))
-#let _dot(paint) = box(width: 0.1em, height: 0.1em, radius: 50%, fill: paint)
-#let _diaeresis(paint) = box(_dot(paint) + h(0.08em) + _dot(paint))
-#let _with-mark(base, mark, dy) = box(base + place(top + center, dy: dy, mark))
-#let _accented = ("Á": "A", "É": "E", "Í": "I", "Ó": "O", "Ú": "U")
-
-// Use for any text set in the heading font; it upper-cases, like the kit's All Caps styles.
-// Titles never split a word across lines (Jose, 2026-12-06).
-#let dfw(body) = {
-  set text(font: heading-font, hyphenate: false)
-  // Each drawn letter is a box, and a line may break next to an inline box («BÁ / RBARO»), so the whole word that
-  // holds one goes in a single box. The text is upper-cased after this rule matches, so match both cases.
-  show regex("[^\s]*[ÁÉÍÓÚÜÑáéíóúüñ¿¡][^\s]*"): it => context box({
-    for c in upper(it.text).clusters() {
-      if c == "Ñ" { _with-mark("N", _tilde(text.fill), -0.24em) }
-      else if c == "Ü" { _with-mark("U", _diaeresis(text.fill), -0.20em) }
-      else if c in _accented { _with-mark(_accented.at(c), _acute, -0.30em) }
-      else if c == "¿" { box(baseline: 0.18em, rotate(180deg, "?")) }
-      else if c == "¡" { box(baseline: 0.18em, rotate(180deg, "!")) }
-      else { c }
-    }
-  })
+// Use for any text set in the heading font; it upper-cases, like the kit's All Caps styles. Titles never split a word
+// across lines (Jose, 2026-12-06).
+#let heading-text(body) = {
+  set text(font: heading-font, weight: "black", hyphenate: false)
   upper(body)
 }
 
@@ -101,6 +74,10 @@
 #let _footer = context {
   let n = here().page()
   if query(<no-folio>).any(m => m.location().page() == n) { return }   // art over the folio (kit pp. 8, 12)
+  // the blank page before a chapter opener: the opener is on the next page and no text ends on this one (and the
+  // book's first page, blank before the first opener)
+  if n == 1 or (query(<opener-page>).any(m => m.location().page() == n + 1)
+    and not query(<text-end>).any(m => m.location().page() == n)) { return }
   set text(font: folio-font, size: 8pt, fill: ink, tracking: 0.3pt)
   if _is-left(n) [#str(n) #h(8pt) CARACAS 2010]
   else [#h(1fr) #upper(section-state.get()) #h(8pt) #str(n)]
@@ -130,17 +107,17 @@
     place(top, scope: "parent", float: true, clearance: 10pt, block(width: 100%, {
       set align(right)
       set text(size: 30pt, top-edge: 0.8em, bottom-edge: -0.2em)
-      block(below: 3.6pt, scale(x: 110%, origin: right, reflow: true, dfw(it.body)))
+      block(below: 3.6pt, scale(x: 110%, origin: right, reflow: true, heading-text(it.body)))
       line(length: 100%, stroke: 1.2pt + ink)
     }))
   }
   // style «2»: 18/20, all caps
   show heading.where(level: 2): it => context if target() == "html" { it } else {
-    block(above: 18pt, below: 4.5pt, sticky: true, text(size: 18pt, dfw(it.body)))
+    block(above: 18pt, below: 4.5pt, sticky: true, text(size: 18pt, heading-text(it.body)))
   }
   // style «3»: 15, all caps
   show heading.where(level: 3): it => context if target() == "html" { it } else {
-    block(above: 9pt, below: 4.5pt, sticky: true, text(size: 15pt, dfw(it.body)))
+    block(above: 9pt, below: 4.5pt, sticky: true, text(size: 15pt, heading-text(it.body)))
   }
 
   body
@@ -172,6 +149,12 @@
   })
 }
 
+// A box that floats to the top of the next column with room for it, so the text after it keeps filling the column
+// instead of leaving a gap (for a long sidebar that can't break). On the site it stays where it is.
+#let float-top(body) = context if target() == "html" { body } else {
+  place(top, float: true, clearance: 12pt, body)
+}
+
 // Bold all-caps label on a dark bar (style «b»), as the kit's coloured field bars.
 #let bar(label) = context if target() == "html" { html.elem("h4", attrs: (class: "bar"), label) } else {
   block(width: 100%, fill: box-dark, inset: (x: 4.5pt, y: 3pt), above: 9pt, below: 4.68pt, sticky: true,
@@ -201,6 +184,43 @@
     body
   })
 }
+
+// A table under a dark title bar: one row per entry, its key in bold blood red on the left, every other row on the
+// stat blocks' light ground. On the site, a <table class="roll"> (plus `class`) with the title as caption and each
+// key in a <th>.
+#let _bar-table(title, keys, rows, key-width: 15pt, key-align: right, row-inset: 3.5pt, gap: (9pt, 10pt),
+  class: "roll") = context if target() == "html" {
+  html.elem("table", attrs: (class: class), {
+    html.elem("caption", title)
+    html.elem("tbody", for (key, row) in keys.zip(rows) {
+      html.elem("tr", { html.elem("th", key); html.elem("td", row) })
+    })
+  })
+} else {
+  // The title bar is the table's header, so a table that runs on into the next column repeats it there.
+  block(width: 100%, breakable: true, above: gap.at(0), below: gap.at(1), {
+    set text(size: 9pt)
+    set par(first-line-indent: 0pt, justify: false, leading: 2.5pt)
+    table(columns: (key-width, 1fr), stroke: none, inset: (x: 4pt, y: row-inset), align: (key-align + top, left + top),
+      fill: (_, y) => if y > 0 and calc.even(y) { rgb(238, 233, 228) },
+      table.header(table.cell(colspan: 2, fill: box-dark, inset: (x: 4.5pt, y: 3pt), align: left,
+        text(font: body-font, weight: "bold", size: 11pt, fill: white, hyphenate: false, upper(title)))),
+      ..keys.zip(rows).map(((key, row)) => (text(weight: "bold", fill: blood, hyphenate: false, key), row)).flatten())
+  })
+}
+
+// A table to roll on: one numbered row per result (1, 2, 3…).
+#let roll-table(title, ..rows) = _bar-table(title, range(1, rows.pos().len() + 1).map(str), rows.pos())
+
+// A month of a calendar: each row is (when, what), «when» a day or a few words («Desde enero», «En el mes»), left
+// empty for more of the same; set a little tighter than a roll table, as twelve of them follow each other. On the
+// site, <table class="roll calendar">.
+#let calendar-month(title, ..rows) = _bar-table(title, rows.pos().map(r => r.at(0)), rows.pos().map(r => r.at(1)),
+  key-width: 48pt, key-align: left, row-inset: 3pt, gap: (7pt, 7pt), class: "roll calendar")
+
+// A place, sidebar or section named without «ver» (in the calendar): italics in the book; on the site,
+// <em class="see">, which tools/website.py turns into a link like «ver «…»».
+#let see(name) = context if target() == "html" { html.elem("em", attrs: (class: "see"), name) } else { emph(name) }
 
 // ---------------------------------------------------------------------------------------------------------------
 // A site of the gazetteer (called site, because place is Typst's own). Its data are arguments, so tools can read them with typst eval (see tools/build.py);
@@ -394,8 +414,8 @@
 }))
 
 // A full page of art with a short text over it (kit page 5, «using this pattern for additional material»): the
-// picture, in its darkened copy, bleeds off every edge; the text is set as the openers' fiction (white Dead Font
-// Walking, slanted 10°), centred on the page. A float of the whole text area: it takes the next whole page and the
+// picture, in its darkened copy, bleeds off every edge; the text is set as the openers' fiction (white heading
+// font, slanted 10°), centred on the page. A float of the whole text area: it takes the next whole page and the
 // columns flow on around it. No folio. Never inside a section (Jose, 2026-12-06): the float lands on the next page,
 // so a whole page cuts into the entry's text. Not used at present.
 #let art-page(id, focus: none, body) = book-only(place(top, float: true, scope: "parent", clearance: 0pt, context {
@@ -408,7 +428,7 @@
       set align(center)
       set text(fill: white, size: 16pt)
       set par(first-line-indent: 0pt, justify: false, leading: 5pt)
-      skew(ax: -10deg, dfw(body))
+      skew(ax: -10deg, heading-text(body))
     }))
   })
   _art-use(id)
@@ -451,15 +471,17 @@
 
 // ---------------------------------------------------------------------------------------------------------------
 // Chapter opener (kit page 4): dark page, chapter number and the chapter name set vertically in CRUMPLED, cream.
-// Then the fiction page (kit page 5): Dead Font Walking 16/15, white, centred, slanted 10°.
+// Then the fiction page (kit page 5): the kit's Dead Font Walking 16/15 (here the heading font), white, centred,
+// slanted 10°.
 
 // The opener's title band, as on the kit's page 4 and the Compact Edition's chapter openers (Jose, 2026-12-06: the
 // first version read upwards from the bottom and looked wrong): the chapter number (optional) and the name set
 // vertically, reading downwards from the top of the outer edge, over a faint copy of the name half as large again.
 // Measured in the kit's PDF: name CRUMPLED 72 pt at 110 % width, colour #FEF8EE at 80 %, baseline 40.75 pt from the
-// edge, text starting 27 pt from the top; number Dead Font Walking 14 pt, white, baseline 10.7 pt beyond the name's
-// cap height, starting 13.5 pt further down; copy CRUMPLED 108 pt at 110 %, 33 % in the kit and 15 % in the Compact
-// (15 % here, over the dark photos), baseline 12 pt from the edge, starting 23 pt from the top. A name broken with \
+// edge, text starting 27 pt from the top; number Dead Font Walking (here the heading font) 14 pt, white, baseline
+// 10.7 pt beyond the name's cap height, starting 13.5 pt further down; copy CRUMPLED 108 pt at 110 %, 33 % in the kit
+// and 15 % in the Compact (15 % here, over the dark photos), baseline 12 pt from the edge, starting 23 pt from the
+// top. A name broken with \
 // stacks its lines inwards, 43 pt from baseline to baseline as in the Compact's «What Do I Do in Curseborne?», so the
 // last line stays on the edge. On a right page (zone openers only, which have no number) the band is mirrored: the
 // name's cap height lies 40.75 pt from the right edge.
@@ -476,7 +498,7 @@
   if number != none {   // the zones have no number line (Jose, 2026-12-06: no «Recorrido» over the zone name)
     name = stack(spacing: 10.7pt,
       pad(left: 13.5pt, box(text(size: 14pt, fill: rgb(255, 255, 255, 80%), top-edge: "cap-height",
-        bottom-edge: "baseline", dfw(number)))),
+        bottom-edge: "baseline", heading-text(number)))),
       name)
   }
   // Always placed from the left edge: right-aligning a rotated box wider than the page loses it (Typst 0.15.1).
@@ -503,11 +525,14 @@
   }
   book-only({
   // a page's background reads the state at the page's start, so each theme change goes before its page break
+  [#metadata(none) <text-end>]
   theme-state.update("dark")
-  pagebreak(weak: true)
-  // the opener goes on a left page: if this one is a right page, leave it blank (dark, no folio)
-  context if not _is-left(here().page()) { page(columns: 1, footer: none, margin: 0pt)[] }
+  // the opener goes on a left page: if the next page is a right one, Typst leaves it blank (dark; the footer leaves
+  // out the folio, see _footer). Deciding this in a context on here().page() did not converge: the context's own
+  // page moved with the blank page it added.
+  pagebreak(weak: true, to: "even")
   page(columns: 1, footer: none, margin: 0pt, {
+    [#metadata(none) <opener-page>]
     if art != none {
       place(top + left, _cover(art, page-width, page-height, focus: focus, dark: true))
       _art-use(art)
@@ -518,7 +543,7 @@
     set align(center + horizon)
     set text(fill: white, size: 16pt)
     set par(first-line-indent: 0pt, justify: false, leading: 5pt)
-    skew(ax: -10deg, dfw(fiction))
+    skew(ax: -10deg, heading-text(fiction))
     theme-state.update(theme)
     section-state.update(if section != none { section } else { title })
   })
@@ -553,7 +578,7 @@
           set align(center)
           set text(fill: white, size: 16pt)
           set par(first-line-indent: 0pt, justify: false, leading: 5pt)
-          skew(ax: -10deg, dfw(fiction))
+          skew(ax: -10deg, heading-text(fiction))
         }))
     }
     theme-state.update(theme)

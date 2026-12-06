@@ -62,12 +62,12 @@ Named colours used: Blood (RGB 126 15 32), cream C1 M5 Y19 K0, purple C57 M100 Y
 
 Not supplied: Berthold Akzidenz Grotesk BE (one unused style), Manticore (one character style).
 
-Dead Font Walking gap, decided (Jose, 2026-12-06): **the book keeps Dead Font Walking** and the missing marks are
-drawn in Typst, with the font file untouched: the acute is the font's own «/» scaled to 70 % × 42 %, the tilde a drawn
-curve, Ü two dots, ¿ ¡ its ? ! rotated 180°. **The website uses Londrina Solid Black** (OFL), since the kit fonts
-may not be licensed as web fonts. Comparison sheet: `notes/img/heading-fonts.png`.
-Confirmed (Jose, 2026-12-06) after the lower-case accent fix, against Londrina Solid Black and Creepster on the
-real coast pages: **Dead Font Walking stays**.
+Dead Font Walking gap: **the book and the website use Londrina Solid Black** (OFL, `site/fonts`) for every text the
+kit sets in Dead Font Walking (Jose, 2026-12-06). Its cap height is close (0.72 em against 0.70) and it is about 8 %
+narrower, so the kit's sizes are kept. History: the book first kept Dead Font Walking with the missing marks drawn
+in Typst (the font's «/» scaled down as the acute, a drawn tilde, ? ! turned for ¿ ¡); a title copied from the PDF
+then read «ALEMA/N» or «ANO», and Jose chose the website's font over fixing that. Comparison sheet:
+`notes/img/heading-fonts.png`. CRUMPLED (chapter titles) has the accents and stays.
 
 ## Required elements (from the template)
 

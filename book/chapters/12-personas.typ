@@ -1,7 +1,8 @@
 // Capítulo cuatro: Personas y amenazas. Written by Claude for Jose's review (2026-12-06); not approved yet.
 // The people a Guía Narrativo needs to play, after the Recorrido: the city's mundane people (the Core's own stat
 // blocks as they look in Caracas, and three new ones the Core lacks: kidnappers, bodyguards, grave robbers), a
-// sidebar with a minimal block for helpful mortals (3/2/1, as in Jose's adventures), and eight of chapter three's
+// sidebar with a minimal block for helpful mortals (3/2/1, as in Jose's adventures) and, as Jose asked
+// (2026-12-06), each example's points and tags for when it is a character's contact, and eight of chapter three's
 // elders as Terrors, each built from the closest Core Accursed adversary (Hambriento Parásito, Proscrito Apóstata,
 // Muerto Soplón, Primordial Depredador, Hechicero Tirano) and from what the Recorrido says of them. The abuela
 // Apolonia has no block: her canon one (in «El lobo al que alimentas») would give away the adventure. Only Core
@@ -38,26 +39,32 @@ Caracas está llena de gente, y casi toda es más peligrosa de lo que parece. Es
 
 Las fichas siguen las plantillas de adversarios del Libro de Reglas (#lr(<c8-ES-06438>)), donde están también las Cualidades y los Poderes Temibles que se nombran aquí. Ninguna ficha es la última palabra. Un mayor puede ser una Pesadilla si la historia lo necesita, y un malandro de esquina puede ser un Espanto si la esquina es suya.
 
-#sidebar(title: [La gente que ayuda])[
+#float-top(sidebar(title: [La gente que ayuda])[
   #set par(first-line-indent: 0pt, spacing: 6pt)
-  No todo el mundo es un adversario. La vecina, el conserje y la enfermera de guardia casi nunca pelean, pero a veces hace falta tirar por ellos. Para eso basta una ficha mínima, más débil que la de un Escalofrío: Reserva Principal 3, Reserva Secundaria 2, Reserva de Desesperación 1, Defensa 1, Integridad 1, Heridas 1 e Iniciativa 1. Dale dos acciones a la reserva principal y una a la secundaria. Por ejemplo:
+  No todo el mundo es un adversario. La vecina, el conserje y la enfermera de guardia casi nunca pelean, pero a veces hace falta tirar por ellos. Para eso basta una ficha mínima, más débil que la de un Escalofrío: Reserva Principal 3, Reserva Secundaria 2, Reserva de Desesperación 1, Defensa 1, Integridad 1, Heridas 1 e Iniciativa 1. Dale dos acciones a la reserva principal y una a la secundaria.
 
-  *El gestor.* Conseguir papeles, saltarse una cola; saber a quién sobornar.
+  Algunos son, o llegan a ser, contactos de los personajes (#lr(<c4-ES-04023>)), y entonces funcionan como dice el Libro de Reglas: de 1 a 3 puntos, una etiqueta de contacto por punto, y cuando hacen algo por el personaje dentro de lo que dicen sus etiquetas, 8 dados más sus puntos como Mejora. Pedirles un favor es invocar una Senda. No todos lo son: la enfermera que te cosió una vez no es tu contacto hasta que lo es. Las etiquetas en cursiva son nuevas, como el Libro de Reglas invita a hacer. Por ejemplo:
 
-  *La enfermera de guardia.* Curar, saber quién entró anoche; callarse.
+  *El gestor.* Conseguir papeles, saltarse una cola; saber a quién sobornar. Como contacto (2): Influyente, Comerciante ilícito.
 
-  *El periodista de sucesos.* Llegar primero, hacer hablar a los testigos; conseguir la foto.
+  *La enfermera de guardia.* Curar, saber quién entró anoche; callarse. Como contacto (2): Informante, _Salud_.
 
-  *El taxista de confianza.* Manejar, conocer los atajos; oír sin preguntar.
+  *El periodista de sucesos.* Llegar primero, hacer hablar a los testigos; conseguir la foto. Como contacto (2): Investigador, Informante.
 
-  *El conserje.* Saber quién entra y quién sale, abrir puertas; chismear.
+  *El taxista de confianza.* Manejar, conocer los atajos; oír sin preguntar. Como contacto (2): Sigiloso, _Transporte_.
 
-  *La vecina.* Vigilar la cuadra, enterarse de todo; rezar por ti.
+  *El conserje.* Saber quién entra y quién sale, abrir puertas; chismear. Como contacto (2): Informante, Sigiloso.
 
-  *La espiritista.* Leer el tabaco, consolar; ver lo que otros no ven.
+  *La vecina.* Vigilar la cuadra, enterarse de todo; rezar por ti. Como contacto (2): Informante, Seguridad.
 
-  *El cura de la parroquia.* Conocer a todo el mundo, consolar; guardar secretos.
-]
+  *El pana de la Metropolitana.* Pelear, saber quién está preso; que nadie le discuta. Como contacto (2): Peligroso, Informante.
+
+  *El tío con dólares.* Prestar plata, conocer a medio club; cobrar. Como contacto (2): Adinerado, Influyente.
+
+  *La espiritista.* Leer el tabaco, consolar; ver lo que otros no ven. Como contacto (2): Sobrenatural, Mentor.
+
+  *El cura de la parroquia.* Conocer a todo el mundo, consolar; guardar secretos. Como contacto (3): Influyente, Informante, Archivo, por los libros de bautismos y defunciones de la parroquia.
+])
 
 == La gente de la ciudad
 
@@ -478,3 +485,7 @@ En 2010 el parque está cerrado, el monte arde y las palmas no bajaron. Don Cefe
 
   *Especial:* Una vez por escena, como acción refleja, don Ceferino puede untar un arma con uno de sus brebajes: el siguiente ataque con ella gana una Mejora +3 acumulable y la etiqueta Venenoso.
 ]
+
+// The chapter ends on a left page, and the next chapter opener needs one: a full-page photo fills the right page
+// between them, which would otherwise be blank.
+#art-page("centro-lluvia", focus: (0.5, 0.5))[]

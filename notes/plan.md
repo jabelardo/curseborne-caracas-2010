@@ -59,7 +59,8 @@ Built from the three sources (field names in Spanish in the book):
 5. **Conspiraciones**: later.
 6. **Personas y amenazas**: NPCs and adversaries on Core templates. Drafted 2026-12-06 (`12-personas.typ`, chapter
    four, after the Recorrido), for Jose's review: the Core's mundane blocks as they look in Caracas, three new ones,
-   a minimal block for helpful mortals and eight elders as Terrors.
+   a minimal block for helpful mortals (with contact points and tags for when they are a character's contact) and
+   eight elders as Terrors.
 7. **Leyendas y espantos** (Jose, 2026-12-06; later): new antagonists for the city drawn from Venezuelan folklore
    and legend, both traditional (La Sayona, El Silbón, La Llorona, El Carretón de la Trinidad, the Enano de la Torre,
    the Ánima Sola…) and urban (Metro ghosts, highway and hospital stories, the 2010 rumours). Each gets Core adversary
@@ -67,7 +68,10 @@ Built from the three sources (field names in Spanish in the book):
    whistler), the canon inventory, and Venezuela Nocturno's warning (no indigenous gods turned into monsters).
    Candidates so far: `notes/research/dark-histories.md` §B and the folk-religion list in
    `notes/caracas-2010-candidates.md`.
-8. **Historias**: a 2d10 story-seed table and longer hooks.
+8. **Historias**: a 2d10 story-seed table and longer hooks. Drafted 2026-12-06 (`13-historias.typ`, chapter five,
+   after Personas), for Jose's review: three d10 tables read together (what happens, what complicates it, where),
+   five longer stories built from the Recorrido's hooks, three readings of the broken truces and a calendar of the
+   dated hooks.
 Appendices: maps (valley, coast, Metro), index, and the image credits last («Apéndice: Créditos de las imágenes»;
 Jose, 2026-12-06).
 
@@ -161,7 +165,9 @@ names research, and the website is live. **Jose: the zones are good to move on f
 stays a draft he may come back to. **La Caracas de los Malditos drafted** (chapter 3, `09-malditos.typ`, 8 pages
 before the Recorrido), for Jose's review, **Caracas, 2010** (chapter 2, `10-caracas-2010.typ`, 6 pages
 before it) the **Introducción** (chapter 1, `11-introduccion.typ`, 6 pages first in the book) and **Personas y amenazas**
-(chapter 4, `12-personas.typ`, 7 pages after the Recorrido). Next: Historias (§5 item 8).
+(chapter 4, `12-personas.typ`, 8 pages after the Recorrido, the last a full-page photo) and **Historias** (chapter 5,
+`13-historias.typ`, 8 pages). The outline's chapters are all drafted except the two marked «later» (Conspiraciones,
+Leyendas y espantos); the appendices' maps and index are still to do.
 
 ## 9. Decisions
 
@@ -193,8 +199,9 @@ Jose's answers (2026-12-06):
 9. **Titles never split a word** across lines (Jose, 2026-12-06).
 10. **A chapter of folklore antagonists**, traditional and urban legends, comes later (Jose, 2026-12-06): §5,
     chapter 7.
-11. **Heading font**: the book keeps **Dead Font Walking** with the drawn Spanish letters (Jose, 2026-12-06, after
-    comparing it with Londrina Solid Black and Creepster on real pages); the website keeps Londrina Solid Black.
+11. **Heading font**: **Londrina Solid Black** in the book and on the website (Jose, 2026-12-06). The book first kept
+    Dead Font Walking with the Spanish letters drawn in Typst, but titles copied from the PDF lost their accents
+    («EL ANO SIN PALMAS», «ALEMA/N»), and Jose chose the website's font over fixing the drawings.
 12. **Landmarks are never skipped** because a character's story uses them (Jose, 2026-12-06): they get full entries
     with plots; the story's facts stay true and its plot isn't copied. The player characters still stay out.
 13. **El Este and Los Cerros** (Jose, 2026-12-06): El Este is the valley floor from Plaza Venezuela to Petare

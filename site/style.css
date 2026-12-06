@@ -1,6 +1,6 @@
 /* Caracas 2010 website. Colours from the book: paper, the dark bars and sidebars, the «Blood» swatch and the
-   chapter themes (purple, teal, blue); headings in Londrina Solid Black (the book's Dead Font Walking is the kit's,
-   for the PDF only). */
+   chapter themes (purple, teal, blue); headings in Londrina Solid Black, as in the book (the kit's Dead Font Walking
+   has no Spanish letters). */
 
 @font-face {
   font-family: "Londrina Solid";
@@ -111,6 +111,13 @@ aside.sidebar a { color: #f0b9c9; }
   line-height: 1.45;
 }
 .ficha p { margin: 0 0 .25rem; padding-left: 1rem; text-indent: -1rem; }
+.roll { width: 100%; border-collapse: collapse; margin: 1rem 0 1.2rem; font-size: .95rem; }
+.roll caption { caption-side: top; text-align: left; background: #18141a; color: #fff; font-weight: bold;
+  text-transform: uppercase; letter-spacing: .03em; padding: .3rem .6rem; }
+.roll th { width: 2.2rem; text-align: right; vertical-align: top; color: #7e0f20; padding: .35rem .6rem .35rem .3rem; }
+.roll td { padding: .35rem .6rem .35rem 0; vertical-align: top; }
+.roll tr:nth-child(even) { background: #eee9e4; }
+.calendar th { width: 7.5rem; text-align: left; }
 .breadcrumb { font-size: .9rem; color: var(--muted); margin: 1rem 0 .4rem; }
 .breadcrumb a { color: var(--muted); }
 
