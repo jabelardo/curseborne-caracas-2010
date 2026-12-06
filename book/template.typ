@@ -437,18 +437,40 @@
 // Chapter opener (kit page 4): dark page, chapter number and the chapter name set vertically in CRUMPLED, cream.
 // Then the fiction page (kit page 5): Dead Font Walking 16/15, white, centred, slanted 10°.
 
-// The opener's title band: the chapter number (optional) and name set vertically, reading upwards. Placed by its rotated
-// footprint (reflow), so the number line stays on the page; on the outer edge of the page.
-#let _opener-band(number, title, outer-left: true) = place(
-  if outer-left { left + bottom } else { right + bottom }, dx: if outer-left { 40pt } else { -40pt }, dy: -60pt,
-  rotate(-90deg, reflow: true, box(width: 680pt, {
-    set align(left)   // place()'s alignment would otherwise push the name to the top on right pages
-    if number != none {   // the zones have no number line (Jose, 2026-12-06: no «Recorrido» over the zone name)
-      text(size: 13pt, fill: cream, dfw(number))
-      linebreak()
-    }
-    text(font: title-font, size: 96pt, fill: cream, hyphenate: false, upper(title))
-  })))
+// The opener's title band, as on the kit's page 4 and the Compact Edition's chapter openers (Jose, 2026-12-06: the
+// first version read upwards from the bottom and looked wrong): the chapter number (optional) and the name set
+// vertically, reading downwards from the top of the outer edge, over a faint copy of the name half as large again.
+// Measured in the kit's PDF: name CRUMPLED 72 pt at 110 % width, colour #FEF8EE at 80 %, baseline 40.75 pt from the
+// edge, text starting 27 pt from the top; number Dead Font Walking 14 pt, white, baseline 10.7 pt beyond the name's
+// cap height, starting 13.5 pt further down; copy CRUMPLED 108 pt at 110 %, 33 % in the kit and 15 % in the Compact
+// (15 % here, over the dark photos), baseline 12 pt from the edge, starting 23 pt from the top. A name broken with \
+// stacks its lines inwards, 43 pt from baseline to baseline as in the Compact's «What Do I Do in Curseborne?», so the
+// last line stays on the edge. On a right page (zone openers only, which have no number) the band is mirrored: the
+// name's cap height lies 40.75 pt from the right edge.
+#let _band-lines(body, size, fill) = scale(x: 110%, reflow: true, origin: top + left,
+  box(width: 2 * page-height, {   // wide enough that no line wraps; what runs past the page is cut off
+    set align(left)
+    set text(font: title-font, size: size, fill: fill, hyphenate: false, top-edge: "cap-height",
+      bottom-edge: "baseline")
+    set par(first-line-indent: 0pt, justify: false, leading: (43 / 72 - 0.515) * size, spacing: 0pt)
+    upper(body)
+  }))
+#let _opener-band(number, title, outer-left: true) = context {
+  let name = _band-lines(title, 72pt, rgb(254, 248, 238, 80%))
+  if number != none {   // the zones have no number line (Jose, 2026-12-06: no «Recorrido» over the zone name)
+    name = stack(spacing: 10.7pt,
+      pad(left: 13.5pt, box(text(size: 14pt, fill: rgb(255, 255, 255, 80%), top-edge: "cap-height",
+        bottom-edge: "baseline", dfw(number)))),
+      name)
+  }
+  // Always placed from the left edge: right-aligning a rotated box wider than the page loses it (Typst 0.15.1).
+  let at(body, edge, dy) = {
+    let band = rotate(90deg, reflow: true, body)
+    place(top + left, dy: dy, dx: if outer-left { edge } else { page-width - edge - measure(band).width }, band)
+  }
+  pdf.artifact(at(_band-lines(title, 108pt, rgb(254, 248, 238, 15%)), 12pt, 23pt))   // decoration, not text
+  at(name, 40.75pt, 27pt)
+}
 
 // With `art`, a bank image (its darkened copy, so the cream title stays readable) fills the band page, as the kit's
 // opener puts an illustration behind the chapter name. `title` may break into lines with \ (a long chapter name

@@ -63,7 +63,10 @@ keeps vetted alternates; only the entries the chapters use are prepared.
   those panels must add an even number, or they change sides.
 
 The chapter openers (`chapter-opener`) take two pages, the kit's spread: the vertical title on a left page (with a
-blank page before it when needed) and the fiction on the right. The zones open on one page (`zone-opener`).
+blank page before it when needed) and the fiction on the right. The zones open on one page (`zone-opener`). The
+vertical title (`_opener-band`) is laid out as on the kit's page 4 and the Compact Edition's openers: it reads
+downwards from the top of the outer edge, the number above the name, over a faint copy of the name half as large
+again; a name broken with `\` stacks its lines inwards. On a right page (zone openers) it is mirrored.
 - `#art-credits()` writes the appendix «Apéndice: Créditos de las imágenes», the book's last pages, from the bank,
   in page order, with what each licence asks for.
 

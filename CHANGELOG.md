@@ -267,6 +267,12 @@
 - El Oeste and El Sur: «las Furias», «una Furia», as in the Core (Jose); they read «los Furias», «un Furia» in six
   places (Catia, El Pérez Carreño, El Paraíso, El Cementerio General del Sur), and one pronoun followed
   («detenerlas»).
+- Chapter and zone openers (Jose, 2026-12-06: the vertical titles looked wrong; the Compact Edition's page 12
+  looks right): the title band now follows the kit's page 4, measured in its PDF. It reads downwards from the top
+  of the outer edge instead of upwards from the bottom; the name is CRUMPLED 72 pt at 110 % width and 80 %, the
+  number line Dead Font Walking 14 pt just above it, and a faint copy of the name at 108 pt (15 %, as in the
+  Compact) sits behind; the lines of a two-line name are 43 pt apart, as in the Compact, instead of the wide gaps.
+  Right-page zone openers mirror it. Only the nine opener pages changed.
 - Fewer Core page references (Jose, 2026-12-06): none for the game's widespread concepts. 43 «LR pág.» went: the
   Lineages and Families of «La Caracas de los Malditos», its «Tejido y Entramado» and liminality references, and the
   four liminality references of the zones (the Boquerón tunnel, Carmen de Uria, the Puerta de Caracas, Crespo's
