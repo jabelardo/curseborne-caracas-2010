@@ -90,10 +90,10 @@ In the HTML export the template marks what the site needs: `<blockquote class="f
 class="sidebar">` and `<h4 class="bar">`. Those branches sit in `context if target() == "html" {…}`; the PDF
 doesn't change.
 
-Static files are in `site/`: `style.css`, `mapa.js` (the maps), Leaflet 1.9.4 and Londrina Solid Black, each
-with its licence. The maps use tiles that need no key: OpenStreetMap's (also as «Oscuro», under a CSS filter) and
-OpenTopoMap («Relieve»). OpenStreetMap's tiles refuse pages opened as files, so look at the site through
-`--serve`. `mapa.html?base=Claro` opens the city map in a given style.
+Static files are in `site/`: `style.css`, `mapa.js` (the maps), Leaflet 1.9.4 and Londrina Solid Black, each with
+its licence. The maps use tiles that need no key: OpenStreetMap's («Claro», the default; also as «Oscuro», under a
+CSS filter) and OpenTopoMap («Relieve»). OpenStreetMap's tiles refuse pages opened as files, so look at the site
+through `--serve`. `mapa.html?base=Claro` opens the city map in a given style.
 
 To publish it on GitHub Pages (https://jabelardo.github.io/curseborne-caracas-2010/):
 

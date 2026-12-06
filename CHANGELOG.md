@@ -216,6 +216,8 @@
   - «ver «X»» becomes a link; broken links and unknown names are reported.
   - published on GitHub Pages (Jose, 2026-12-06), https://jabelardo.github.io/curseborne-caracas-2010/, from the `gh-pages`
     branch (`tools/publish_site.py`); the credits page reads «Las fotografías de este sitio».
+  - the maps open in «Claro» (Jose); the «Mapa» link in the top bar looks like the zone links (it was always
+    bold, as if it were the current page).
 - Character names checked against `notes/research/names.md` (Jose, 2026-12-06): 21 of the 84 invented
   characters with a name that no other project uses were renamed, so that the cast is a fair sample of the names
   research (more muy comunes and comunes, rare names kept where the character's age, region or origin calls for

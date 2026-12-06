@@ -61,7 +61,6 @@ img { max-width: 100%; display: block; }
   font-size: .95rem;
 }
 .top nav a:hover, .top nav a[aria-current] { color: #fff; text-decoration: underline; }
-.top nav .map-link { color: var(--cream); font-weight: bold; }
 
 /* headings */
 h1, h2, h3, .card-title {
