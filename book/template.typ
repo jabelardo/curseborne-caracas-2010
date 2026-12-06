@@ -134,6 +134,91 @@
 }
 
 // ---------------------------------------------------------------------------------------------------------------
+// The table of contents (Jose, 2026-12-06: «like the Core and Compacta books have»): before the first chapter, on
+// the openers' dark ground, white text in three columns. Each chapter opener (<toc-chapter>) gives a chapter line in
+// the heading font with its number; in the Recorrido each zone opener (<toc-zone>) gives a bold line, its places
+// (level 2) a plain one and its «Ejemplo:» sites (level 3) an italic one; elsewhere level 2 is bold, level 3 plain
+// and level 4 italic. Level-1 headings are left out (the opener already names the chapter or zone). Every line
+// links to its page. Book-only: the site has its own navigation.
+
+// The plain text of a heading's body (strings, sequences, styled or emphasised text; a line break becomes a space).
+#let _plain(it) = {
+  if type(it) == str { it }
+  else if it == none { "" }
+  else if it.func() == linebreak or it.func() == parbreak { " " }
+  else if it.has("text") { it.text }
+  else if it.has("children") { it.children.map(_plain).join("") }
+  else if it.has("body") { _plain(it.body) }
+  else if it.func() == smartquote { if it.double { "\"" } else { "'" } }
+  else if it.func() == [ ].func() { " " }
+  else { "" }
+}
+
+#let table-of-contents(size: 10pt, gap: 3pt) = book-only(page(
+  columns: 3,
+  background: box(width: page-width, height: page-height, clip: true, context {
+    let left = _is-left(here().page())
+    place(dx: if left { -bleed-x } else { -(page-width + bleed-x) }, dy: -bleed-y,
+      image(themes.dark, width: 2 * page-width + 2 * bleed-x, height: page-height + 2 * bleed-y))
+  }),
+  footer: context {
+    let n = here().page()
+    if n == 1 { return }
+    set text(font: folio-font, size: 8pt, fill: white, tracking: 0.3pt)
+    if _is-left(n) [#str(n) #h(8pt) CARACAS 2010] else [#h(1fr) ÍNDICE #h(8pt) #str(n)]
+  },
+  {
+    set columns(gutter: 14pt)
+    set text(fill: white, size: size, hyphenate: false)
+    set par(first-line-indent: 0pt, justify: false, leading: 0.3em, spacing: 0pt)
+    place(top, scope: "parent", float: true, clearance: 14pt, block(width: 100%, {
+      set align(right)
+      set text(size: 30pt, top-edge: 0.8em, bottom-edge: -0.2em)
+      block(below: 3.6pt, scale(x: 110%, origin: right, reflow: true, heading-text[Índice]))
+      line(length: 100%, stroke: 1.2pt + white)
+    }))
+    context {
+      // (a chapter or zone line, or a bold one, keeps with the line after it: none is left alone at a column's foot)
+      let row(loc, indent, body, num, above: 0pt, below: gap, sticky: false) = block(above: above, below: below,
+        breakable: false, sticky: sticky, link(loc, grid(columns: (1fr, auto), column-gutter: 5pt,
+          align: (left + bottom, right + bottom), pad(left: indent, par(hanging-indent: 8pt, body)), num)))
+      let page-of(loc) = str(counter(page).at(loc).first())
+      let in-zone = false
+      let first = true
+      for it in query(selector(<toc-chapter>).or(<toc-zone>).or(heading)) {
+        let loc = it.location()
+        if it.func() == metadata and it.label == <toc-chapter> {
+          let v = it.value
+          let name = if type(v.name) == str { v.name } else { _plain(v.name) }
+          // as in the Core: the number on its own line, the name under it
+          let big(x) = text(size: size * 1.55, heading-text(x))
+          let line = if v.number != none [#big(_plain(v.number) + ":") \ #big(name)] else { big(name) }
+          row(loc, 0pt, { set par(leading: 0.15em, hanging-indent: 0pt); line }, big(page-of(loc)),
+            above: if first { 0pt } else { 10pt }, below: gap + 3pt, sticky: true)
+          in-zone = false
+          first = false
+        } else if it.func() == metadata {
+          let name = if type(it.value) == str { it.value } else { _plain(it.value) }
+          row(loc, 0pt, strong(name), strong(page-of(loc)), above: 3pt, sticky: true)
+          in-zone = true
+        } else if it.level == 2 {
+          if in-zone { row(loc, 9pt, _plain(it.body), page-of(loc)) }
+          else { row(loc, 0pt, strong(_plain(it.body)), strong(page-of(loc)), above: 2pt, sticky: true) }
+        } else if it.level == 3 {
+          let t = _plain(it.body)
+          if in-zone {
+            if t.starts-with("Ejemplo: ") { t = t.slice("Ejemplo: ".len()) }
+            row(loc, 17pt, emph(t), emph(page-of(loc)))
+          } else { row(loc, 9pt, t, page-of(loc)) }
+        } else if it.level == 4 {
+          row(loc, 17pt, emph(_plain(it.body)), emph(page-of(loc)))
+        }
+      }
+    }
+  },
+))
+
+// ---------------------------------------------------------------------------------------------------------------
 // Boxes and pieces
 
 // Sidebar: dark box, title in Times Bold caps white («sb1»), text in Times white («sb2»).
@@ -539,6 +624,7 @@
   pagebreak(weak: true, to: "even")
   page(columns: 1, footer: none, margin: 0pt, {
     [#metadata(none) <opener-page>]
+    [#metadata((number: number, name: if section != none { section } else { title })) <toc-chapter>]
     if art != none {
       place(top + left, _cover(art, page-width, page-height, focus: focus, dark: true))
       _art-use(art)
@@ -572,6 +658,7 @@
   theme-state.update("dark")
   pagebreak(weak: true)
   page(columns: 1, footer: none, margin: 0pt, {
+    [#metadata(if section != none { section } else { title }) <toc-zone>]
     if art != none {
       place(top + left, _cover(art, page-width, page-height, focus: focus, dark: true))
       _art-use(art)

@@ -463,6 +463,18 @@
     (Los de Abajo), «litoral-lanchas-al-anochecer» (La Aduana) and «avila-incendio-2010» (El Monte) go inside. The last
     three keep their places on the site.
   - Template: the comment on `art-page` says how it is used now (a page before an opener, after a page break).
+- Contents (2026-12-06, Jose: like the Core's and the Compact Edition's): «Índice», pages 1 to 3, before the
+  Introducción (`book/chapters/indice.typ`, `table-of-contents()` in the template). Three columns on the dark spread
+  background, white text: each chapter in large heading letters with its number and page, the zones in bold, the
+  places in roman, their «Ejemplo» sites in italic (without the word «Ejemplo:»); chapter two's parts in bold with
+  their sections under them. Every line links to its page. The pages come from the book itself, so they follow it.
+  - Markers: `chapter-opener` and `zone-opener` leave `<toc-chapter>` and `<toc-zone>` metadata on their opener
+    page; the credits leave a `<toc-chapter>` for «Apéndice: Créditos de las imágenes».
+  - A chapter, zone or bold line is never left alone at the foot of a column.
+  - Three pages, an odd number, so every page after them keeps its side: openers now at Introducción 4, Bienvenidos 10,
+    El Recorrido 22, Territorios 156, Personas 168, Historias 182, credits 190; 191 pages. Every page but the credits
+    is unchanged apart from its folio; the credits list the photos' new pages.
+  - Book only: the site has its own contents.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1070,3 +1082,5 @@
   - **links between hooks that are ours:** the dead Hyde of the Humboldt as one of Los de la Central; the gold in the
     dead Hambriento's hands and the Red's «compro oro»; La Aduana wanting the Camino de los Españoles for when the
     viaduct closes; La Corte as the Tacoa client who wants the engineer for itself.
+- **Contents** (2026-12-06): the title «Índice» (the Core's word) and «ÍNDICE» in its running foot; the lines
+  themselves are the book's own headings.

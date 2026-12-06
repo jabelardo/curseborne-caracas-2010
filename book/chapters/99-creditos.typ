@@ -7,6 +7,7 @@
 #book-only({
   pagebreak(weak: true)
   chapter(theme: "purple", section: "Apéndice")
+  [#metadata((number: [Apéndice], name: "Créditos de las imágenes")) <toc-chapter>]   // its line in the contents
 })
 
 = Apéndice: Créditos de las imágenes

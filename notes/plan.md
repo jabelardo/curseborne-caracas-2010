@@ -170,8 +170,9 @@ placed only in the kit guide's layouts; the credits are an appendix at the end),
 names research, and the website is live. **Jose: the zones are good to move on for now** (2026-12-06); their text
 stays a draft he may come back to. All six chapters are drafted, for Jose's review, in the order of §5 (2026-12-06): the Introducción (6 pages), Bienvenidos
 a Caracas (12, ending on a full-page photo), the Recorrido (its opener and one page, then the zones), Territorios de
-los Malditos (12), Personas y amenazas (14, the last a full-page photo) and Historias (8); 189 pages in all. The
-appendices' maps and index are still to do.
+los Malditos (12), Personas y amenazas (14, the last a full-page photo) and Historias (8). The contents
+(«Índice», three pages before the Introducción) are in; 191 pages in all. The appendices' maps and alphabetical
+index are still to do.
 
 ## 9. Decisions
 

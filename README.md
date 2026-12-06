@@ -69,6 +69,9 @@ right. A chapter that ends on a left page can fill that blank right page with a 
 vertical title (`_opener-band`) is laid out as on the kit's page 4 and the Compact Edition's openers: it reads
 downwards from the top of the outer edge, the number above the name, over a faint copy of the name half as large
 again; a name broken with `\` stacks its lines inwards. On a right page (zone openers) it is mirrored.
+- `#table-of-contents()` (in `chapters/indice.typ`, book only) writes «Índice», the book's first three pages: three
+  columns on the dark background, chapters from the openers' `<toc-chapter>` markers, zones from `<toc-zone>`, then
+  the headings (places, «Ejemplo» sites, sections), each line linked to its page.
 - `#art-credits()` writes the appendix «Apéndice: Créditos de las imágenes», the book's last pages, from the bank,
   in page order, with what each licence asks for.
 

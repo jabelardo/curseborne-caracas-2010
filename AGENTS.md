@@ -100,6 +100,11 @@ keys, these docs, commit messages) is **English**.
 - **Blank pages:** a chapter opener needs a left page. When the chapter before it ends on a left page, fill the
   right one with `#book-only(pagebreak(weak: true))` and `#art-page(id)[]` (a full-page photo; its bank entry needs
   `opener: true` for the darkened copy). Without the break the float lands on the chapter's last page.
+- **Contents:** `book/chapters/indice.typ` (`table-of-contents()`) is the book's first three pages. It reads the
+  `<toc-chapter>` and `<toc-zone>` markers the openers leave (and the credits' own) plus the level 2 to 4 headings,
+  so it follows the book without edits. A new chapter needs only `chapter-opener`; an appendix without an opener
+  needs a `<toc-chapter>` marker like the credits'. If it grows to a fourth page, keep it odd (five) or every page
+  after it swaps sides.
 - **Keep the zones' sides:** the zones' side art (`art-side`) is placed for the side its page has now. Anything that
   adds or removes an odd number of pages before the Recorrido swaps every zone page and drops that art in an inner
   column (a red box in the PDF). Keep the Recorrido's introduction, with «Cómo leer un lugar», on one page.
