@@ -85,9 +85,127 @@
     Uzcátegui), Marisela Bracho (canon has an Ochoa), Fermín Mendible (canon has Ovidio «el Gocho» Contreras), Teófilo
     Antequera (canon has Wilmer Colmenares), Cruz Figuera (canon has Kevin «Cero» Marcano), Saúl Ledezma (Saúl Pineda
     read like the Ruiz Pineda barrio).
+- Los Cerros (2026-12-06): `book/chapters/06-cerros.typ`, eleven places in the hills of Baruta and El Hatillo
+  (plan decision 13), walked south across the Guaire from Las Mercedes, east to El Cafetal, south-west to the casco
+  of Baruta and its barrios, down the motorway to Prados del Este, to the Simón Bolívar in Sartenejas, then through
+  El Hatillo: Las Mercedes, El Tamanaco y Valle Arriba, El Cafetal y Chuao, El casco de Baruta, Las Minas de Baruta,
+  Prados del Este y La Trinidad, La Universidad Simón Bolívar, El casco de El Hatillo, La Lagunita y Alto Hatillo, El
+  Cementerio del Este, El Volcán y los caseríos. Blue theme. Facts checked in `notes/research/cerros-facts.md`. The
+  book now runs El Centro, El Oeste, El Sur, El Este, Los Cerros, El Litoral (94 pages).
+  - The CCCT and the Cubo Negro are in Municipio Chacao, not Baruta: the El Cafetal entry says so in its parish line.
+    The Cementerio del Este is in El Hatillo; El Volcán's peak is in El Hatillo and its antennas in Baruta.
+  - The sidebar «El cerro y los cerros», on the word's two meanings in Caracas (the hill and the barrio), asked for
+    by Jose.
+  - Names changed while drafting to avoid the other zones: the Gaki doctor is Gonzalo Báez (El Este has Ernesto
+    Maragall), the Munificente of La Trinidad is don Evaristo Sanoja (El Este has Bernardo Arismendi), and the
+    Custodio of El Volcán is Venancio Camejo.
+- Plan decision 14 (Jose): the book gives no number of Malditos; it says Caracas has a few more than the rest of the
+  country, who came from the interior like everyone else («Caracas es Caracas y lo demás es monte y culebra»). The
+  estimate (about 300 in the valley and the coast) stays in `notes/research/accursed-density.md` with the research
+  behind it; `notes/research/names.md` holds the research on Venezuelan first names.
+- Research for the tone and the «Fuentes de inspiración» (Jose, 2026-12-06): the new Latin American Gothic
+  (`notes/research/gothic-latam.md`), Venezuelan gothic, horror and dark-urban works (`gothic-venezuela.md`) and
+  Venezuelan folklore, legend and folk religion (`folklore.md`). From them, `notes/style-guide.md`: rules for the
+  book's prose and a draft «Fuentes de inspiración» for the Introducción (Claude's text, not placed yet).
 - El Centro: «Las Rapaces» → «Los Rapaces» (twice), as the Core names the Serpientes Emplumadas.
 - Template: a title word that holds a drawn letter (Á, É, Í, Ó, Ú, Ü, Ñ, ¿, ¡) now sits in one box, so a line can't
   break beside the drawn letter. Before, «Bárbaro» and «Mónica» split as «BÁ / RBARO» and «SANTA MÓ / NICA».
+- El Ávila (2026-12-06): `book/chapters/07-avila.typ`, eight places on the mountain, walked west to east: El
+  Camino de los Españoles, Los Venados, El Teleférico, El Hotel Humboldt, Galipán, Sabas Nieves, La Silla de Caracas,
+  El pico Naiguatá. San Bernardino, at the foot of the mountain, will open the zone when its research is in. Purple
+  theme. Facts checked in `notes/research/avila-facts.md`. The book now runs El Centro, El Oeste, El Sur, El Este,
+  Los Cerros, El Ávila, El Litoral (107 pages).
+  - Sources disagree, so the text hedges: where the José Martí crashed in 1956 («cerca de la Silla, según unos, y
+    más al oeste, según otros»); the dates of the Los Venados casona («según la historia que cuenta el parque»); the
+    years of the Mesteatti legend (the ruins are spelt Mesteatti, the 2004 legend Mestiatti; the book uses the
+    first). The 1872 rockets from the Silla are credited to James Mudie Spence's party, as the source has it.
+- El Este, Chacao: the palmeros were wrong for 2010. The entry said they came down from the Ávila «como todos los
+  años»; in March 2010, with the mountain burnt and closed, they cut their palms in Barlovento (Salmerón, Cúpira, San
+  José) on 24–25 March and came down Sabas Nieves only symbolically on Saturday 27 March (El Universal, 18 and 25
+  March 2010). The last body sentence and the first hook are rewritten to match: don Ceferino says the Barlovento
+  palms don't hold the pact.
+- El Centro: the head paragraph now names the plaza Bolívar («los edificios que rodean la plaza Bolívar»); before,
+  «la plaza» was unclear (Jose).
+- Plan decisions 15 and 16 (Jose, 2026-12-06): which real people can be named (politicians who died in 2010 or
+  before; dead famous people who are not controversial or political; living ones only after asking Jose; the
+  «Fuentes de inspiración» names its authors), and the metro-area gaps to add (decision 16 in `notes/plan.md`).
+  Los Cerros now names Carlos Andrés Pérez.
+- La periferia (2026-12-06, plan decision 16): `book/chapters/08-periferia.typ`, a short section after El Litoral,
+  with four places: Los Teques y San Antonio de los Altos, Guarenas y Guatire, Los Valles del Tuy, La Colonia Tovar.
+  Each entry has a body, «Los Malditos aquí», two Ganchos and two «Ejemplo:» sites, without the other field bars of
+  the full zones. Blue theme. Facts checked in `notes/research/periferia-facts.md`. The book now has 113 pages.
+- `notes/research/names.md` §8–9: first names and surnames ranked by how common they are (muy comunes, comunes, menos
+  comunes, raros pero reales), with first names by decade of birth and names tied to one period. No Caracas counts
+  could be reached (the phone directory is not online); the counts are national (CNE 2013, Forebears, a cédula
+  dataset by year of birth). Surnames that point at one famous living person are left out.
+- The metro-area gaps of plan decision 16 (2026-12-06), as full entries:
+  - El Ávila opens with San Bernardino (examples: El Hotel Ávila, La Quinta de Anauco);
+  - El Centro: La Candelaria (after La Torre de David) and Altagracia (after El Silencio), which points to El
+    Silencio for Miraflores and to La Pastora for the Cuartel San Carlos instead of repeating them;
+  - El Oeste: Macarao, after Caricuao (Las Adjuntas stays in Caricuao);
+  - El Este: La Urbina, El Marqués y Macaracuay, after Los Ruices y Boleíta, and the Sheikh Ibrahim mosque as a third
+    example in Plaza Venezuela y Sabana Grande;
+  - El Litoral: Naiguatá and «Los extremos de la costa» (Chichiriviche de la Costa and Chuspa), after Carmen de Uria.
+  - Facts checked in `notes/research/gaps-libertador-facts.md` and `gaps-sucre-coast-facts.md`. The book now has 123
+    pages, 81 places and 132 examples.
+  - Unknown for 2010, so the text either hedges or assumes, for Jose to check: the Hotel Ávila is assumed to be open
+    (no dated 2010 source; it closed in 2024); the church of Curucay is assumed still closed (closed in 1996); the
+    Hospital Domingo Luciani's 1987 opening comes from a blog («dicen»); the October 2010 landslide that cut Chuspa off
+    is a search snippet («según contó la radio de Chuspa»); the Macaracuay kidnapping is dated «un viernes de
+    noviembre» (probably the 12th).
+- El Este: the Sambil La Candelaria was not expropriated in December 2008; the government ordered it stopped then, the
+  expropriation decree came on 2 November 2010, and it opened as a refuge for flood victims on 2 December 2010. The
+  body line and La Flaca's hook are corrected, and La Candelaria's first hook picks up the refuge.
+- Implicit names made explicit (Jose, 2026-12-06, after an audit of places, institutions and people the text
+  described without naming; real people under plan decision 15):
+  - Places: the casa de José María España (La Guaira), the Macuto Sheraton (three times in Macuto y Caraballeda), the
+    plaza Bolívar (Palacio de las Academias), the avenida Páez (three times in El Paraíso), the avenida Teherán
+    (UCAB), the terminal de La Bandera and the vieja Calle Real (El Sur), the quebrada Chacaíto (Country Club), the
+    autopista de Prados del Este (El Cafetal) and the autopista Francisco Fajardo (El Este's head, its first mention
+    in the book). Events: the Caracazo (twice at the Nuevo Circo).
+  - Institutions: the UCV, the Corte Interamericana de Derechos Humanos, the Policía Nacional Bolivariana, Sidetur,
+    RCTV, El Nacional.
+  - Real people, all dead: Marcos Pérez Jiménez (seven passages in El Centro, El Oeste and El Sur), Carlos Andrés
+    Pérez and Rafael Caldera (once more each in Los Cerros), José Gregorio Hernández, Francisco Linares Alcántara (as
+    the rumour about Knoche, which the text says can't be proved), David Brillembourg, Gio Ponti, Cornelis Zitman,
+    Ernesto Mayz Vallenilla, Arthur Froehlich, George Foreman and Ken Norton, the cacique Tamanaco, Baltasar de León,
+    Ruy Fernández de Fuenmayor.
+  - Correction: Chacao's 1641 line said a governor proposed rebuilding Caracas in Chacao. Spanish and English
+    Wikipedia say the Ayuntamiento proposed it and the governor, Ruy Fernández de Fuenmayor, opposed it; the line now
+    says so.
+  - Left unnamed, not confirmed: the quebrada that took Reverón's Castillete in 1999; the barrio across the quebrada
+    from the Country Club (perhaps Chapellín); the acting president of 1892 at the Manicomio (Guillermo Tell Villegas
+    or his nephew Villegas Pulido, who held the office that year in turn); the governor who made El Hatillo a parish
+    in 1784; La Planta's avenue (the notes say only «El Paraíso's main avenue», so «la avenida principal» stays).
+    The sculptor of the USB's _La lucha del hombre por la cima_ (born 1944) and the artist of the Mástiles in Las
+    Mercedes stay unnamed until Jose decides.
+- Image bank (Jose, 2026-12-06), placed only in the kit guide's layouts (`Curseborne_CommunityContent_Interior.pdf`):
+  - `art/bank.yaml`: photos from Wikimedia Commons, only CC0, public domain, CC BY or CC BY-SA, each with author,
+    licence, source and the place it is for, plus the kit art pack's Family portraits and scenes. It keeps vetted
+    alternates too; the chapters use only some. The photos were chosen against a brief: no identifiable people, no
+    famous living people, no political murals or propaganda, nothing visibly later than 2010 (the agents' caveats
+    are kept as `note:`).
+  - `tools/art_bank.py` (a build step): downloads each photo used once, as its original from Wikimedia's CDN, after
+    checking its licence again; one API query for all new files; the project's site as contact in the User-Agent
+    (Jose). Each photo gets a light painterly filter: Kuwahara (radius 5 at 2200 px), a light oil-paint pass, the
+    photo's own brightness, contrast and saturation given back (Jose: the first filter made the photos too dull),
+    a faint canvas grain and a barely visible vignette. Photos for openers and art pages also get a darkened copy,
+    darkened to a set brightness with capped highlights so white text stays readable.
+  - Template, one function per layout of the guide: `zone-opener(art: …, focus: …)` (page 4), `#art-page` (page 5,
+    full-page art with a short centred text, no folio), `#art-top` (page 7, top half, torn bottom edge),
+    `#art-bottom` (page 8, bottom half, torn top edge, hides the folio) and `#art-side` (page 12, a full-height panel
+    on the outer side, torn inner edge, no folio). The torn edges are the kit's own, measured from its art frames into
+    `build/kit/tear.json` by `tools/prepare_kit.py`, and drawn in paper colour over plain JPEGs (no soft masks).
+  - Every zone has an opener photo, an `#art-top` at its start and one to three more bands or panels at its places.
+    Each zone also had an `#art-page` quoting a legend of a nearby entry; they are out (Jose): the float lands on
+    the next page, so a whole page cut into the middle of an entry. `#art-page` stays in the template, unused. Some
+    bands are shorter than the guide's frame (226–413 pt instead of 386 or 332) so that each chapter ends on a full
+    page; `#art-side` panels sit in El Centro's Helicoide, at El Oeste's end and in El Ávila's Silla.
+  - Not placed: the kit art. The guide has no layout for cut-out figures, and the art pack's images are too small for
+    the full-width and full-page frames. The entries stay in the bank.
+  - «Créditos de las imágenes» (`book/chapters/99-creditos.typ`), at the end, listing every photo used, in page
+    order, with title, author, licence and links, «modificada (filtro pictórico)» and, for CC BY-SA, «publicada bajo
+    la misma licencia»; plus a line for the kit. The book now has 132 pages.
 
 ### Written by Claude (drafts, not approved)
 
@@ -360,7 +478,225 @@
     two hungers of the east (Los Palos Grandes and Petare). Not used: the canon's places in Sabana Grande (the antique
     shop, the bookstall, the pawnshop, El Purgatorio, the café Artes Oscuras), the Galería Volsce, Alex Volkov's
     penthouse, El Artesano, Sofía's cybercafés and Gasquet's shooting at Los Ruices.
+- **Los Cerros** (`book/chapters/06-cerros.typ`), all of its Spanish text, for Jose's review:
+  - the chapter introduction, «Los Malditos de los Cerros» with its three rules («cada loma tiene dueño», «a nadie se
+    le saca de su casa», «lo enterrado no se desentierra»), the sidebars «El cerro y los cerros», «El secuestro
+    exprés» and «Los caciques», and the opener fiction;
+  - the eleven entries: descriptions, history summaries, «Carácter», «Los Malditos aquí», Complicaciones, Mejoras,
+    Ganchos and «Ejemplo:» sites. Amenazas Comunes are taken from the Core's adversaries.
+  - New canon: the three rules of the hills; the dog Amigo that killed Tamanaco still barking on the hotel's hill;
+    the cacique Baruta's red feather headdress, buried with no one and held by someone unknown.
+  - Invented characters:
+    - the profesora Celeste Monasterios (Hydes), whose modelling academy gives its girls a second face;
+    - Néstor Guanipa, «el Llavero» (La Red), boss of the Las Mercedes parking attendants and their key board;
+    - doña Leonor Brandt (Herederos), who owns the Tamanaco's hill;
+    - Faustino Loyo (Sombras), at the Valle Arriba golf club;
+    - the señora Zoraida Arvelo (Archivistas), who waits for the Circunvalación del Sol to open;
+    - the licenciado Humberto Paz (Zeds), an insurance broker who works with Z.E.D. & Colleagues;
+    - Florencio Aponte (Guardianes), the sacristan of Baruta's church, and «el Monaguillo» (Corazones Negros), who
+      stole the Virgin's rosaries;
+    - Dayana Ropero (Progenie de Vodník), who keeps the Laguna Negra and sells information;
+    - the cabo Ferney Ospina (Ángeles del Campo de Batalla, son of Miguel), a Colombian who served at the border;
+    - Ciro Paredes (Iscariotes), a gate guard in Prados del Este;
+    - don Evaristo Sanoja (Munificentes), who wants La Trinidad's new tobacco;
+    - Andreína Escobar and her Camada de Lyka at the Simón Bolívar, and the profesor Augusto Berti (Quimeras);
+    - doña Felipa Sosa (Liga de la Encrucijada Oculta), who sells sweets and keeps El Hatillo's plague pact with a
+      Forastero;
+    - Montserrat Gilabert (La Premiere), a new member of the canon family, patron of the El Hatillo jazz festival;
+    - Escoltas del Este, C.A. (Sin Rostro), a bodyguard firm that kidnaps its own clients, and the señora Beatriz
+      Olavarría (Ascetas), who interviews the families who want to join the Lagunita club;
+    - the doctor Gonzalo Báez (Gaki), who keeps the ghosts of the Cementerio del Este, and the señora Nelly Carvallo
+      (Mavens), who makes mourners confess at wakes;
+    - Venancio Camejo (Custodios), at the El Encantado ruins.
+  - Invented situations (the Ganchos):
+    - a casino behind a bingo's false wall; a Monasterios girl whose second face stays by day, and the Hermanas de la
+      Cruz; someone buying the Llavero's routes for kidnappers;
+    - Amigo barking in the Tamanaco's new wing; a club member digging at the fourteenth hole for the Marque aquí
+      treasure; night meetings at the US embassy's lookout after the ambassador left;
+    - the Circunvalación del Sol opening at the 21 December eclipse; a kidnapped client with a death certificate
+      already signed; a car left in the CCCT car park since the 1993 bomb;
+    - the stolen rosaries in another church tower; bones found under a jabillo at the new city hall; a passenger who
+      pays with old coins;
+    - water rising from the ground at Santa Cruz del Este; picks heard inside the hill and a lost boy (the mine is
+      invented); a man who followed the cabo Ospina across the border;
+    - a death behind a locked door the night Ciro opened the gate; new tobacco in the La Trinidad sheds; a car that
+      enters the La Trinidad tunnel and doesn't come out;
+    - the Lyka feeding students after the dining halls closed; a signal from nowhere in Berti's lab; the students'
+      December march against the university law;
+    - a cough in El Hatillo and the plague pact; films of the viewer's life in the old cinema; a saxophonist's lost
+      sound;
+    - Escoltas del Este's kidnapping of a girl who turns out to be Maldita; a father who lost his past to Olavarría;
+      something a Romanian priest brought for Easter;
+    - an old tomb opened from inside on the presidents' terrace after another former president dies; a widow's
+      confession at a wake; the chapel's iron Christ turned towards the valley;
+    - a voice on the El Volcán antennas; the 1897 turbine of El Encantado uncovered by the November rains; a caserío
+      cut off by the Turgua road.
+  - The supernatural side of every real place is invented, among them: the bolero and the applause in the plaza
+    Alfredo Sadel, the mirror sculptures of the Trasnocho, the Calder mobile moving without wind at the Villa Planchart,
+    the 1953 water in the Tamanaco pool, the lights of the Christmas sleigh on the CCCT, the footsteps in Plaza Las
+    Américas' unbuilt corridor, the sweeping in Baruta's sacristy, the old buildings reflected in the Laguna Negra, the
+    patients with pick wounds at the ambulatorio, the closing flowers of the Jardín Lumínico, the trapiche under the
+    Rectorado fountain, the climbing figures of «La lucha del hombre por la cima», the saint's wet mantle in El
+    Hatillo, the ceiba that repeats secrets, the 1974 golf balls, the Romanian church smelling of snow, the golden
+    plates of the cemetery chapel, the painted hands in the Cuevas del Indio, the voices in the antennas and the
+    bulbs without wires at El Encantado.
+  - Legends from late or weak sources, used as 2010 folklore (Jose's rule): the Laguna Negra of La Bonita (a 2023
+    article, seen as a snippet); the ánima of «Marque aquí» and the Las Mercedes hacienda treasure (Revista Fairway,
+    2017); the dog Amigo that killed Tamanaco (an old legend; the chapter says historians doubt the details); the
+    cacique Baruta as Guaicaipuro's son and his red feather headdress (the municipality's publications, as «según las
+    publicaciones del municipio»). The mine inside the Las Minas hill and El Hatillo's plague pact are invented.
+  - Recent real people named: Rafael Caldera (died 24 December 2009), for the motorway links built in his first
+    government (1969–1974), the USB's name and his burial at the Cementerio del Este without official honours; and
+    Carlos Andrés Pérez, who dies in Miami on 25 December 2010 (named after Jose's decision 15 of 2026-12-06).
+  - Maldiciones Comunes: all invented. Some build on real things: the jabillo's spiny trunk and the fruit that
+    bursts with a bang, the old taboo on toasting with an empty glass, the Santa Rosalía festival's paper balloons.
+  - Canon used: Madre Camila Hadrid and her Country Club court (only as a distant power, and her wish to catch the
+    Monaguillo); the abuela Apolonia (only her name, her wish for peace on her mountain and her chained dirt road;
+    none of her secrets); Z.E.D. & Colleagues (ver «La morgue de Bello Monte»); the Gilabert (La Premiere), with
+    Montserrat as a new relative. Not used: the Las Mercedes clubs of the canon (Aurora, the Champagne Room), Evi's
+    agency, the Tamanaco bar of the stories, tía Shiori's house, the Volsce mansion, Apolonia's finca as a place to
+    visit, Ren's raves in the El Hatillo haciendas, and Colinas de Bello Monte.
+- **El Ávila** (`book/chapters/07-avila.typ`), all of its Spanish text, for Jose's review:
+  - the zone introduction, the sidebars «Waraira Repano» and «El volcán», «Los Malditos del Ávila» with its three
+    rules («al Ávila se le pide permiso», «en la cumbre no se cobra», «en la montaña no se prende candela») and what
+    the Malditos say sleeps under the Silla, and the opener fiction;
+  - the eight entries: descriptions, history summaries, «Carácter», «Los Malditos aquí», Complicaciones, Mejoras,
+    Ganchos and «Ejemplo:» sites. Amenazas Comunes are taken from the Core's adversaries.
+  - New canon: the three rules of the mountain; the summit truce between the Malditos of Caracas and of the Litoral,
+    held in the empty Hotel Humboldt; something asleep under the Silla that fire wakes; the dead palmeros of Chacao
+    who keep guard on the south face.
+  - Invented characters:
+    - the primo Celestino (Sin Rostro), who smuggles by mule along the Camino de los Españoles;
+    - the engineer Abdón Rondón (Custodios), at the Los Venados superintendency since 1975, who thinks the mountain
+      needs fire;
+    - Rigoberto Yánez (Ocho Manos), in the teleférico's machine room at Maripérez;
+    - Ermelindo Salas (Guardianes), the Muerto night watchman of the Hotel Humboldt since 1979, keeper of the summit
+      truce;
+    - doña Candelaria Abreu (Quimeras), a flower grower of San José de Galipán who hides the city's Quimeras («sus
+      sobrinos»);
+    - the sargento Nubia Carreño (Ángeles del Campo de Batalla, devoted to Uriel), who keeps watch on the Silla;
+    - Jhonatan Mendible (Rapaces), grandson of El Este's Fermín Mendible, a mechanic on the firefighting
+      helicopters;
+    - a child Poltergeist of the 1930s children's home at Los Venados; a Munificente of the eastern casinos; the
+      count Mesteatti's jilted bride.
+    - Reused from other zones: don Ceferino Ortega (Vid Rota; Chacao), now also at Sabas Nieves and Galipán; doña
+      Leonor Brandt (Herederos; El Tamanaco), who danced at the Humboldt's opening; the Hydes of the Hacienda Buena
+      Vista; Z.E.D. & Colleagues; the Liga de la Encrucijada Oculta; the Archivistas. Canon: the antiquarian Salomón
+      Toledano of San Bernardino, only as a would-be buyer.
+  - Invented situations (the Ganchos):
+    - a knocking box carried up the Camino on the night of the Lourdes pilgrimage; the Castillo Negro's walls turning
+      white; a 4×4 club's crossing on Sunday;
+    - a 1930s trunk and a rag doll found in the casona; Abdón's price for opening the closed Cotiza road to doña
+      Candelaria; a lost child who answers from higher up each time;
+    - two passengers missing after the Carnival Sunday record; an old cabin on the broken line to the sea, shut from
+      inside; the March blackout with cabins stuck at nightfall;
+    - doña Leonor's hidden thing in the suite; a frost-covered dead Hyde in the empty pool after a truce meeting; a TV
+      crew's Halloween night in the hotel during a meeting;
+    - venadores hunting a sobrino in Galipán; a stone vault uncovered by the March rain; the November rains cutting
+      the Cotiza road before the December flowers;
+    - black candles and burnt palm hearts at the 3 March fires; Ávila palm hearts that appear in the Chacao church on
+      Palm Sunday, brought by the dead palmeros; the Sunday holdups at the same curve;
+    - a yellow egg-shaped light over the Silla, like the 1967 one; a 1956 suitcase from Idlewild found below Pico
+      Occidental; campers cut off by the Sebucán fire (invented, though the fire is real);
+    - the Mendible's feathers along the ridge against the first rule; dice heard at the Mesteatti ruins; «Vemos otra
+      cruz más arriba» on 1 December.
+  - The supernatural side of every real place is invented, among them: someone who musters the troops at the fortín
+    de La Cumbre, the Castillo Negro unseen until you're on it, the cold chapel and the Galipán flowers at the casona,
+    a second cross above the Cruz del Ávila, the 1956 cabin that comes down alone, the skater in the fog at the Ávila
+    station, the 1956 party in the Humboldt's vaults, the vela of the Virgen Milagrosa seen too far, the phantom ships
+    seen from the Picacho, machetes above the cueva de los Palmeros, the walker between the fire lines on the
+    cortafuegos, the breathing under the Pico Oriental and the warm rock of the hondonada, the drying coffee at the
+    Mesteatti ruins and the Anfiteatro's spring that tastes of salt.
+  - Legends from late or weak sources, used as 2010 folklore (Jose's rule): the dictator's mistress who killed herself
+    in the Humboldt (guards' stories, no source names her); the count Mesteatti (el-avila.com, 2004, and a later fan
+    site seen as a snippet); the old teleférico cabins of 1956 «nadie sabe bien adónde fueron a parar»; the rangers'
+    name for Sabas Nieves, after a ranger who died at his post in 1974 (a recent fan site, «según cuentan»). The
+    Ávila volcano rumours (1812–2001) are documented; the sentence «la profecía solo se equivocó en eso» is ours.
+  - Real people named, all dead: Humboldt and Bonpland, Manuel Cabré, Marcos Pérez Jiménez, Tomás José Sanabria (the
+    architect of the Humboldt and the teleférico), Rómulo Betancourt (the quip «más barato cerrado», told as
+    attributed), Gottfried Knoche (only his hacienda), James Mudie Spence and Anton Goering, the corsair Amyas Preston,
+    the governor Diego de Osorio, the president Julián Castro (the Galipanada of 1858) and Bolívar (his remains brought
+    up the Camino in 1842); Pacheco, the flower seller of the La Pastora saying, as in El Centro.
+  - Maldiciones Comunes: all invented. Some build on real things: the Silbón's rule that a near whistle sounds far,
+    the Platos del Diablo rocks on the Naiguatá, the flowers left at the Galipán grotto.
+- **La periferia** (`book/chapters/08-periferia.typ`), all of its Spanish text, for Jose's review:
+  - the introduction (the ring of dormitory towns, the half-built trains, the water rationing; the Malditos who come
+    down to Caracas with the morning commute) and the opener fiction, built on «Caracas es Caracas y lo demás es
+    monte y culebra» (decision 14);
+  - the four entries: bodies, «Los Malditos aquí», Ganchos and «Ejemplo:» sites.
+  - Invented characters:
+    - Visitación Graterol (Poltergeists), a tisis patient of 1947 who lives in the never-opened floors of the
+      Hospital Victorino Santaella, and the night watchman she has kept for eleven years;
+    - Isaías Carrasquel (Iscariotes), a camioneta owner who was at the Guarenas terminal on 27 February 1989;
+    - the señora Zulay (Liberados), who left a bank job in 2001 to live by La Bonanza and reads Caracas's garbage;
+    - a Lyka pack of colonists' descendants in the forest above the Colonia Tovar, led by die Alte (told as what the
+      Malditos of Caracas say); a Vorare of Caracas; an unnamed Furia of 1989.
+    - Reused: the Hermanas de la Cruz, the Herederos, the Archivistas, and Andreína Escobar's camada (Los Cerros).
+  - Invented situations (the Ganchos): the hospital's empty floors to open before Christmas; an old wooden train car
+    stopped in the Carrizalito tunnel; a fare rise for 1 March 2010 and the Caracazo's anniversary; a cemetery of the
+    enslaved uncovered by the Guarenas metro works before San Pedro; a sealed Heredero box dumped at La Bonanza; a
+    four-horned devil whose mask doesn't surrender at Yare; a girl lost in the fog on the Colonia's 8 April parade;
+    the 1930s skull-measurer's notebook given to the Colonia's archive.
+  - The supernatural side of every real place is invented: the cough among the eucalyptus of the Parque Knoop, the
+    unmade beds of the hospital, the burnt-rubber smell at the Guarenas terminal, San Pedro's earthy feet, the voices
+    under La Bonanza's fresh cells, the spare mask of the Yare devils, the singing from the forest at the Colonia's
+    midnight mass, and the old man at the cemetery gate who asks whether the war is over (built on the documented
+    question of 1953).
+  - Handled with care, for Jose to check: the Furia of the Caracazo dead (invented, unnamed, as the Retén's Furias in
+    El Oeste); the cemetery of the enslaved; the Lyka pack among the descendants of a real, living community; and two
+    living traditions, the Parranda de San Pedro and the Diablos Danzantes, which stay on the protecting side (the
+    trouble is an intruder, not the tradition). Guaicaipuro, one of the tres potencias of espiritismo, is named only
+    as history and as a living devotion that the Malditos leave alone.
+  - Real people named, all dead: Guaicaipuro, Juan Rodríguez Suárez, Oviedo y Baños, the bishop Mariano Martí,
+    Humboldt, Gustav Knoop, Henri Pittier, Teresa de la Parra, Juan Vicente Gómez, Carlos Andrés Pérez (who opened the
+    hospital in 1988), Rafael Caldera (the 1994 pardon), Rómulo Betancourt (born in Guatire), Rosete and Boves, José
+    Antonio Páez, Agustín Codazzi and Manuel Felipe Tovar. The leaders of the February 1992 coup are not named.
+- **The decision-16 entries** (San Bernardino; La Candelaria, Altagracia; Macarao; La Urbina, El Marqués y
+  Macaracuay and the mosque; Naiguatá; Los extremos de la costa), all of their Spanish text, for Jose's review.
+  - Invented characters:
+    - doña Aura Lovera (Esfinge), at the Hotel Ávila since 1951, who keeps Escalante's suite;
+    - don Manolo Castiñeira (Gaki), a Galician exile's son and tasca waiter in La Candelaria who eats its ghosts;
+    - Ligia Bastidas (La Red), a gestora at the esquina de Bolero who is paid only in favours;
+    - Fidelina Aular (Custodios), a retired Inparques ranger who keeps the Macarao watershed;
+    - the licenciado William Perozo (Corazones Negros), a kidnapping negotiator in La Urbina;
+    - Yusmary Landaeta (Mavens), a singer who died on the Los Caracas road in 2006 and sings at Playa Los Ángeles;
+    - Nerio Malavé (Progenie de Vodník), cousin of the Brito, who keeps the shore at Chuspa, and his cousin at
+      Chichiriviche;
+    - unnamed: an Asceta who steals José Gregorio's petitions, a Maven and a Gaki in the Hotel Ávila and Miraflores
+      hooks, a dead petitioner at Bolero, a Maldito who wants the 2010 drought to last.
+  - Invented situations (the Ganchos): Escalante's words in a guest's mouth; a carey fan at the Quinta Anauco; the
+    Anauco rising; the Sambil refuge over La Flaca's car parks; salt and the 1752 post under a building site; the
+    stolen petitions; the families in Miraflores and Juancho's ghost; Misia Jacinta's ledger of debts; the old man
+    who waited at Bolero since 1989; curucay wood arriving at the closed church; a commando lost in the park; red mud
+    on a Metro car; a kidnapping that asks for the negotiator; the conde Mestiatis's poker debt; the unfinished
+    floor of the Domingo Luciani; a buyer for the Sardina in the dry year; a voice in the ruined USB Litoral; the San
+    Juan drums stolen; the underwater Christ turned to the sea; a drowning at the Pozo del Cura; a stranger landed
+    at Chuspa while the road is cut.
+  - The supernatural side of every real place is invented: the rehearsed speech in the Hotel Ávila, the smell of
+    wax at the Quinta Anauco, the praying woman of the Parque Carabobo, the cofradía in the pews of Altagracia, the
+    portraits of the Salón de la Patria, the bird whose cry gets you lost in the Macarao park, the water and the
+    molasses smell in the trapiche of La Urbina, the lift of the Domingo Luciani, the footsteps inside the church of
+    Naiguatá, the walkers of Los Caracas, the extra step at playa Caribe. The Pozo del Cura and the conde Mestiatis
+    are legends recorded before (the second from a weak source); the Virgin of Curucay and the Virgin in the
+    windows of the Hospital de Clínicas (2007) are documented.
+  - Handled with care, for Jose to check: José Gregorio's devotion (the trouble is a Maldito stealing the
+    petitions, not the faith); the mosque gets facts and a Malditos' custom of respect, no supernatural side; the
+    2009 attack on the Tiferet Israel synagogue is told as fact; the Macaracuay kidnapping and the 1966 killing name
+    no victims; the Diablos of Naiguatá and the San Juan drums stay on the protecting side; the leprosy patients of
+    Los Caracas are a sympathetic ghost, not a frightening one.
+  - Real people named, all dead: Medina Angarita, Rockefeller, Wallace K. Harrison, Diógenes Escalante, Maurice
+    Rotival, the marqués del Toro, Bolívar and María Antonia Bolívar, Juan Francisco de León, José María España and
+    Joaquina Sánchez, Baltasar de Soto, José Gregorio Hernández, Joaquín Crespo and Jacinta Parejo de Crespo, Juancho
+    Gómez (by reference), Luis Malaussena, Pérez Jiménez, Francisco José Cardozo, Antonio Herrera Toro, Graziano
+    Gasparini, the bishop Mariano Martí, Guzmán Blanco, Manuel Cabré, Juan Queipo del Llano, Manuel de Urbina, the
+    conde Adolfo Mestiatis, Domingo Luciani, Carlos Raúl Villanueva, Francisco Fajardo, the cacique Naiguatar and
+    Manuel Piar. Also named, to check: the engineer Armando Vegas (Los Caracas, 1938–54), whose death date I didn't
+    confirm.
 - **Place subtitles**: the short descriptions in every entry's `kind`, such as «Urbanización de quintas venida a
   menos» or «Pueblo colonial tragado por la ciudad».
 - Field labels: «Carácter», with «Esperanza» and «Herida» (Claude proposed «Esperanza / Herida» as an option; Jose chose
   it, then shortened the bar to «Carácter»), «Ganchos», «Los Malditos aquí».
+- **«Créditos de las imágenes»**: the page title, its introduction («Las fotografías de este libro vienen de
+  Wikimedia Commons…») and the wording of each credit line («Pág. N: «título», de autor, licencia, vía Wikimedia
+  Commons; modificada (filtro pictórico) y publicada bajo la misma licencia.») and of the kit art line («Las
+  ilustraciones de _Curseborne_ son de Onyx Path Publishing… y se usan bajo la licencia de ese programa.»).

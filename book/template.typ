@@ -100,6 +100,7 @@
 
 #let _footer = context {
   let n = here().page()
+  if query(<no-folio>).any(m => m.location().page() == n) { return }   // art over the folio (kit pp. 8, 12)
   set text(font: folio-font, size: 8pt, fill: ink, tracking: 0.3pt)
   if _is-left(n) [#str(n) #h(8pt) CARACAS 2010]
   else [#h(1fr) #upper(section-state.get()) #h(8pt) #str(n)]
@@ -232,6 +233,193 @@
 }
 
 // ---------------------------------------------------------------------------------------------------------------
+// Art: the image bank (art/bank.yaml, prepared by tools/art_bank.py into build/art/), placed only as the kit's
+// guide places illustrations: half-page art bleeding off the top (page 7, art-top) or the bottom (page 8,
+// art-bottom) with a torn inner edge, full-height art on the outer side of the page (page 12, art-side), full pages
+// of art with a short text (page 5, art-page) and full pages behind the zone openers' titles (page 4,
+// zone-opener(art: …)). The torn edge is the kit's own, measured
+// from its art frames (build/kit/tear.json), drawn in paper colour over the picture's edge: the pictures stay
+// plain JPEGs and the PDF gets no soft masks. Every use is recorded (<art-use>) for the credits page.
+
+#let art-bank = { let b = yaml("/art/bank.yaml"); if b == none { () } else { b } }.fold((:), (d, e) => {
+  d.insert(e.id, e)
+  d
+})
+#let art-index = json("/build/art/index.json")
+#let _tear = json("/build/kit/tear.json")
+#let paper = rgb(253, 252, 253)      // the spreads' paper under the art's torn edges
+#let _tear-depth(prof) = calc.max(..prof) * 1pt
+
+// A bank image cropped to cover w × h. The crop keeps `focus` (x, y from 0 to 1 across the picture; from the
+// argument, else the bank entry, else the centre) in view. A missing image shows as a grey box with its id.
+#let _cover(id, w, h, focus: none, dark: false) = {
+  let info = art-index.at(id, default: none)
+  if info == none {
+    return box(width: w, height: h, fill: luma(55%),
+      align(center + horizon, text(fill: white, size: 9pt, font: body-font)[falta la imagen #raw(id)]))
+  }
+  let f = if focus != none { focus } else { art-bank.at(id, default: (:)).at("focus", default: (0.5, 0.5)) }
+  let ratio = info.w / info.h
+  let (iw, ih) = if ratio > w / h { (h * ratio, h) } else { (w, w / ratio) }
+  box(width: w, height: h, clip: true, place(dx: -(iw - w) * f.at(0), dy: -(ih - h) * f.at(1),
+    image("/build/art/" + id + (if dark { "-dark" } else { "" }) + ".jpg", width: iw, height: ih)))
+}
+
+// The kit's torn edge along a horizontal side of a picture w wide: a paper-coloured shape that bites up to the
+// edge's depth into the picture. `start` shifts where in the kit's edge it begins, so pieces don't repeat it.
+#let _tear-h(w, side: bottom, start: 0) = {
+  let prof = _tear.h
+  let step = _tear.step * 1pt
+  let depth = _tear-depth(prof)
+  let n = calc.ceil(w / step) + 1
+  let edge = range(n).map(i => {
+    let o = prof.at(calc.rem(i + start, prof.len())) * 1pt
+    (calc.min(i * step, w), if side == bottom { o } else { depth - o })
+  })
+  let rest = if side == bottom { ((w, depth + 1pt), (0pt, depth + 1pt)) } else { ((w, -1pt), (0pt, -1pt)) }
+  polygon(fill: paper, stroke: none, ..edge, ..rest)
+}
+
+// The same along a vertical side h high (the kit's tall frame, page 12); side: left or right.
+#let _tear-v(h, side: right, start: 0) = {
+  let prof = _tear.v
+  let step = _tear.step * 1pt
+  let depth = _tear-depth(prof)
+  let n = calc.ceil(h / step) + 1
+  let edge = range(n).map(i => {
+    let o = prof.at(calc.rem(i + start, prof.len())) * 1pt
+    (if side == right { o } else { depth - o }, calc.min(i * step, h))
+  })
+  let rest = if side == right { ((depth + 1pt, h), (depth + 1pt, 0pt)) } else { ((-1pt, h), (-1pt, 0pt)) }
+  polygon(fill: paper, stroke: none, ..edge, ..rest)
+}
+
+// A picture w × h with torn edges on the given sides (top, bottom, left, right: true/false).
+#let _art-piece(id, w, h, focus: none, tears: (:), start: 0) = box(width: w, height: h, {
+  _cover(id, w, h, focus: focus)
+  if tears.at("top", default: false) { place(top + left, _tear-h(w, side: top, start: start)) }
+  if tears.at("bottom", default: false) {
+    place(top + left, dy: h - _tear-depth(_tear.h), _tear-h(w, side: bottom, start: start + 311))
+  }
+  if tears.at("left", default: false) { place(top + left, _tear-v(h, side: left, start: start)) }
+  if tears.at("right", default: false) {
+    place(top + left, dx: w - _tear-depth(_tear.v), _tear-v(h, side: right, start: start + 401))
+  }
+})
+
+#let _art-use(id) = [#metadata(id) <art-use>]
+
+// Where a piece starts in the kit's edge profile: from its id unless given, so no two pieces tear alike.
+#let _start(id, start) = if start != auto { start } else {
+  calc.rem(id.codepoints().map(c => str.to-unicode(c)).enumerate().map(((i, u)) => u * (i + 7)).sum(), 997)
+}
+
+// Half-page art at the top of the page (kit page 7): across both columns, bleeding off the top and the sides,
+// torn along its bottom edge. `height` is the visible height from the top of the page (the kit's frame: 386 pt).
+// Before a chapter's level-1 heading it sits above the title, as on the kit's page.
+#let art-top(id, height: 386pt, focus: none, start: auto) = book-only(place(top, float: true, scope: "parent",
+  clearance: 14pt, context {
+    let on-left = _is-left(here().page())
+    let m-left = if on-left { 45pt } else { 58.5pt }
+    block(width: 100%, height: height - 36pt, place(top + left, dx: -m-left - (if on-left { bleed-x } else { 0pt }),
+      dy: -36pt - bleed-y, _art-piece(id, page-width + bleed-x, height + bleed-y, focus: focus,
+        tears: (bottom: true), start: _start(id, start))))
+    _art-use(id)
+  }))
+
+// Half-page art at the bottom of the page (kit page 8): across both columns, bleeding off the bottom and the
+// sides, over the folio, torn along its top edge. `height` is the visible height from the bottom of the page (the
+// kit's frame: 332 pt).
+#let art-bottom(id, height: 332pt, focus: none, start: auto) = book-only(place(bottom, float: true, scope: "parent",
+  clearance: 14pt, context {
+    let on-left = _is-left(here().page())
+    let m-left = if on-left { 45pt } else { 58.5pt }
+    block(width: 100%, height: height - 54pt, place(top + left, dx: -m-left - (if on-left { bleed-x } else { 0pt }),
+      _art-piece(id, page-width + bleed-x, height + bleed-y, focus: focus, tears: (top: true),
+        start: _start(id, start))))
+    _art-use(id)
+    [#metadata(none) <no-folio>]   // the footer leaves this page without a folio
+  }))
+
+// Full-height art on the outer side of the page (kit page 12): it fills the outer column and its margin, bleeding
+// off the top, the bottom and the outer edge, torn along its inner edge (the column's inner side); the text runs in
+// the other column only. It is a float of the column's full height, so it goes to the next column when the current
+// one has text: call it in the column before the outer one (the left column of a right page, or the right column
+// of a left page). If it lands in an inner column, a red box says so.
+#let art-side(id, focus: none, start: auto) = book-only(place(top, float: true, clearance: 0pt, context {
+  let pos = here().position()
+  let on-left = _is-left(here().page())
+  let col-w = (page-width - 45pt - 58.5pt - 12pt) / 2
+  let in-left-col = pos.x < page-width / 3   // a left page's right column starts just short of the middle
+  block(width: 100%, height: page-height - 36pt - 54pt - 1pt, if on-left != in-left-col {
+    block(width: 100%, height: 100%, fill: red, inset: 8pt,
+      text(fill: white, size: 9pt)[art-side «#id» cayó en una columna interior: llámalo una columna antes])
+  } else {
+    place(top + left, dx: if on-left { -45pt - bleed-x } else { 0pt }, dy: -36pt - bleed-y,
+      _art-piece(id, col-w + 45pt + bleed-x, page-height + 2 * bleed-y, focus: focus,
+        tears: if on-left { (right: true) } else { (left: true) }, start: _start(id, start)))
+  })
+  _art-use(id)
+  [#metadata(none) <no-folio>]   // the art covers the folio's corner
+}))
+
+// A full page of art with a short text over it (kit page 5, «using this pattern for additional material»): the
+// picture, in its darkened copy, bleeds off every edge; the text is set as the openers' fiction (white Dead Font
+// Walking, slanted 10°), centred on the page. A float of the whole text area: it takes the next whole page and the
+// columns flow on around it. No folio. Never inside a section (Jose, 2026-12-06): the float lands on the next page,
+// so a whole page cuts into the entry's text. Not used at present.
+#let art-page(id, focus: none, body) = book-only(place(top, float: true, scope: "parent", clearance: 0pt, context {
+  let on-left = _is-left(here().page())
+  let m-left = if on-left { 45pt } else { 58.5pt }
+  block(width: 100%, height: page-height - 36pt - 54pt - 1pt, {
+    place(top + left, dx: -m-left - bleed-x, dy: -36pt - bleed-y,
+      _cover(id, page-width + 2 * bleed-x, page-height + 2 * bleed-y, focus: focus, dark: true))
+    place(center + horizon, dx: 51.75pt - m-left, dy: 9pt, box(width: page-width - 180pt, {
+      set align(center)
+      set text(fill: white, size: 16pt)
+      set par(first-line-indent: 0pt, justify: false, leading: 5pt)
+      skew(ax: -10deg, dfw(body))
+    }))
+  })
+  _art-use(id)
+  [#metadata(none) <no-folio>]
+}))
+
+// The image credits: every photo used in the book, in page order, with its author, licence and source, as the
+// licences ask (CC BY and CC BY-SA: credit, licence and link, and a note that the picture was changed).
+#let art-credits() = book-only(context {
+  let uses = query(<art-use>)
+  let seen = ()
+  let rows = ()
+  for u in uses {
+    let id = u.value
+    if id in seen { continue }
+    seen.push(id)
+    let e = art-bank.at(id, default: none)
+    if e == none or e.source == "kit" { continue }
+    let pages = uses.filter(x => x.value == id).map(x => str(x.location().page())).dedup()
+    rows.push((pages, e))
+  }
+  set par(first-line-indent: 0pt, justify: false, hanging-indent: 9pt)
+  set text(size: 8.5pt)
+  for (pages, e) in rows {
+    let title = e.file.replace(regex("^File:"), "").replace(regex("\.[A-Za-z]+$"), "")
+    let via = if e.source == "commons" { "Wikimedia Commons" } else {
+      e.source.replace("openverse:", "").replace("flickr", "Flickr")
+    }
+    let same = if e.licence.contains("SA") [ y publicada bajo la misma licencia]
+    let url = e.at("licence_url", default: "")
+    let lic = if url in ("", none) [dominio público] else { link(url, e.licence) }
+    par[*Pág. #pages.join(", ")*: «#link(e.page, title)», de #e.author, #lic, vía #via\;
+      modificada (filtro pictórico)#same.]
+  }
+  if uses.any(u => art-bank.at(u.value, default: (:)).at("source", default: "") == "kit") {
+    par[Las ilustraciones de _Curseborne_ son de Onyx Path Publishing, del paquete de arte del programa de
+      contenido comunitario Storypath Nexus, y se usan bajo la licencia de ese programa.]
+  }
+})
+
+// ---------------------------------------------------------------------------------------------------------------
 // Chapter opener (kit page 4): dark page, chapter number and the chapter name set vertically in CRUMPLED, cream.
 // Then the fiction page (kit page 5): Dead Font Walking 16/15, white, centred, slanted 10°.
 
@@ -269,10 +457,17 @@
 
 // Zone opener for the Recorrido's sections (Jose, 2026-12-06: too many separation pages between zones): one dark
 // page with the chapter opener's vertical title band and the fiction beside it, on whichever side comes next.
-#let zone-opener(number: none, title: none, theme: "purple", section: none, fiction: none) = book-only({
+// With `art`, a bank image fills the page behind the band and the fiction (the kit's opener puts a full-colour
+// illustration behind the chapter name), in its darkened version so the white text stays readable.
+#let zone-opener(number: none, title: none, theme: "purple", section: none, fiction: none, art: none,
+  focus: none) = book-only({
   theme-state.update("dark")
   pagebreak(weak: true)
   page(columns: 1, footer: none, margin: 0pt, {
+    if art != none {
+      place(top + left, _cover(art, page-width, page-height, focus: focus, dark: true))
+      _art-use(art)
+    }
     context {
       let on-left = _is-left(here().page())
       _opener-band(number, title, outer-left: on-left)

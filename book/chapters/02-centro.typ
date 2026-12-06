@@ -1,9 +1,12 @@
 // Recorrido: El Centro. Written by Claude for Jose's review (2026-12-06); not approved yet.
-// Real facts are checked in notes/research/centro-facts.md; what is invented is listed in CHANGELOG.md.
+// Real facts are checked in notes/research/centro-facts.md (La Candelaria and Altagracia:
+// notes/research/gaps-libertador-facts.md); what is invented is listed in CHANGELOG.md.
 // Order of the places: a walk from the plaza Bolívar, west, north, east and south.
 #import "../template.typ": *
 
 #zone-opener(
+  art: "torre-de-david-tormenta",
+  focus: (0.5, 0.4),
   title: [El Centro],
   theme: "purple",
   fiction: [
@@ -20,13 +23,15 @@
   ],
 )
 
+#art-top("plaza-bolivar-catedral", focus: (0.5, 0.3))
+
 = El Centro
 
 El centro de Caracas cabe en una caminata, y en esa caminata cabe el país entero. Empieza en la plaza Bolívar, la cuadra donde los conquistadores trazaron la ciudad en 1567, y se extiende en cuadras iguales hacia los cuatro lados: al oeste, los bloques de El Silencio y la avenida Baralt; al norte, el Panteón y las cuestas de La Pastora; al este, la avenida Urdaneta con sus bancos y, más allá, las torres de Parque Central y los teatros de Bellas Artes; al sur, el Nuevo Circo, los cerros de San Agustín y la espiral del Helicoide. Ministerios, tribunales, iglesias coloniales, joyerías, areperas, vendedores de lotería, colas en todas partes y, encima de todo, el Ávila.
 
 Cada gobierno ha querido dejar su marca en el centro, y casi siempre lo ha hecho tumbando lo que había. Guzmán Blanco derribó conventos e iglesias para levantar el Capitolio, el Panteón y un teatro con su nombre, y vistió de París la ciudad colonial. Gómez llenó La Rotunda de presos. En los años cuarenta y cincuenta se arrasó el barrio de El Tartagal para construir El Silencio, se abrió la avenida Bolívar y se levantaron las torres gemelas del Centro Simón Bolívar. Los setenta trajeron Parque Central; los ochenta, el Teresa Carreño y el Metro. Debajo de todo eso siguen los cementerios de las iglesias, los muertos del terremoto de 1812 y las cárceles que nadie quiere recordar.
 
-En 2010 el centro es, además, el escenario del poder. Aquí se celebra el Bicentenario del 19 de abril, aquí se ordena en vivo la expropiación de los edificios que rodean la plaza, aquí se abre ante las cámaras el ataúd del Libertador. Desde 2009, la vieja Gobernación frente a la plaza es la sede de un Jefe de Gobierno nombrado por el presidente, y el alcalde metropolitano electo se quedó sin palacio. Las marchas llenan la avenida Bolívar, y junto a la plaza, en la «esquina caliente», los partidarios del gobierno se reúnen a diario desde finales de 2002. Y sin embargo el centro sigue siendo de todos: de la señora que viene a sacar la cédula, del muchacho que vende chupetas en el vagón del Metro, de quien viene a pagarle una promesa al Nazareno. Nadie en Caracas puede decir que no lo necesita.
+En 2010 el centro es, además, el escenario del poder. Aquí se celebra el Bicentenario del 19 de abril, aquí se ordena en vivo la expropiación de los edificios que rodean la plaza Bolívar, aquí se abre ante las cámaras, en el Panteón Nacional, el ataúd del Libertador. Desde 2009, la vieja Gobernación frente a la plaza es la sede de un Jefe de Gobierno nombrado por el presidente, y el alcalde metropolitano electo se quedó sin palacio. Las marchas llenan la avenida Bolívar, y junto a la plaza, en la «esquina caliente», los partidarios del gobierno se reúnen a diario desde finales de 2002. Y sin embargo el centro sigue siendo de todos: de la señora que viene a sacar la cédula, del muchacho que vende chupetas en el vagón del Metro, de quien viene a pagarle una promesa al Nazareno de San Pablo. Nadie en Caracas puede decir que no lo necesita.
 
 #sidebar(title: [Las esquinas])[
   En el centro de Caracas nadie vive en la avenida Oeste 8 ni en la calle Sur 4, aunque así digan los planos: uno vive «de Gradillas a Sociedad», «de Ánimas a Platanal», de una esquina a otra. Más de cuatrocientas esquinas tienen nombre propio, y muchas cuentan una historia. La Torre se llama así por el campanario de la Catedral; Gradillas, por las escaleritas que subían a la Plaza Mayor; Las Monjas, por el convento de las concepcionistas que Guzmán Blanco tumbó para hacer el Capitolio. En Misericordia hubo, a finales del siglo XVIII, una casa donde se recogía a locos, huérfanos y enfermos, y donde también se encerraba a presos políticos. En Peligro asaltaban a los que salían de la ciudad, y un bodeguero de la cuadra de abajo bautizó su negocio «Pele el ojo al Peligro». En El Muerto, cuentan, un soldado al que recogían entre los cadáveres de la Guerra Federal se sentó en la camilla y pidió que no se lo llevaran, que no estaba muerto. Nadie recuerda qué pasó en Ánimas, y quizá es mejor así.
@@ -169,7 +174,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
     [En los fondos sin catalogar hay planos de la Caracas colonial con pozos, túneles y cementerios que ya no salen en ningún mapa.],
   ),
   hooks: (
-    [Un título de tierras de 1750 demuestra que media manzana frente a la plaza nunca fue de quien dice serlo. Los Herederos lo quieren para negociar con el gobierno; los Archivistas lo quieren quemar, porque saben qué más dice ese papel, y de quién.],
+    [Un título de tierras de 1750 demuestra que media manzana frente a la plaza Bolívar nunca fue de quien dice serlo. Los Herederos lo quieren para negociar con el gobierno; los Archivistas lo quieren quemar, porque saben qué más dice ese papel, y de quién.],
     [Doña Clementina busca en los libros parroquiales el acta de bautizo de un Maldito que dice pertenecer a una familia mantuana que ella no tiene registrada. Los Archivistas ya arrancaron la página y piden por ella un recuerdo que nadie quiere dar.],
     [Dos semanas después de la exhumación del Libertador, la Academia Nacional de la Historia dice públicamente que no hacía falta. Durante unos días el palacio se llena de periodistas, de visitas incómodas y de gente que anota quién entra y quién sale. Lo que tenga que salir del archivo sin que nadie lo vea tiene que esperar a que pase la tormenta, o arriesgarse ya.],
   ),
@@ -272,9 +277,55 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
 )[
   Al oeste de la plaza Bolívar la ciudad se vuelve de pronto ordenada: bloques de cuatro pisos, y uno de siete, con arcadas, balcones y patios con árboles, todos de 1945. Es El Silencio, la reurbanización que Carlos Raúl Villanueva levantó sobre un barrio pobre. En el centro, la plaza O'Leary y su fuente de las Toninas, con las ninfas y los delfines de Francisco Narváez; hacia el este, la avenida Bolívar corre entre las torres gemelas del Centro Simón Bolívar, que en 1954 fueron los edificios más altos del país. Bajo las arcadas hay zapaterías, ferreterías, loncherías y ventas de lotería. La avenida Baralt baja de norte a sur entre ventas de repuestos, oficinas sin ascensor, el Tribunal Supremo de Justicia y el Ministerio de Finanzas, hasta el mercado de Quinta Crespo.
 
+  #art-top("el-silencio-arcadas", focus: (0.5, 0.55))
+
   Antes de 1942 esto se llamaba El Tartagal: ranchos, bares, burdeles y miseria. El gobierno lo tumbó entero y construyó encima la ciudad obrera que quería mostrar. El nombre de El Silencio, dicen, viene de una peste que dejó el barrio tan vacío que solo quedó eso, silencio; nadie ha encontrado un papel que lo pruebe, pero en El Silencio nadie lo duda.
 
   La avenida Bolívar, abierta en 1949, es la avenida de las grandes concentraciones políticas. En el puente Llaguno, sobre la Baralt, a pocos pasos de Miraflores, sonaron los disparos del 11 de abril de 2002, de los que cada bando cuenta su propia versión. En enero de 2010 un decreto manda liquidar la empresa del Estado que administraba las torres del Centro Simón Bolívar, y nadie sabe muy bien quién va a cuidarlas ahora.
+]
+
+#site(
+  name: [Altagracia],
+  slug: "altagracia",
+  zone: "centro",
+  parish: [Parroquia Altagracia],
+  kind: [Parroquia de ministerios, tribunales y cuarteles al norte del casco],
+  coords: (10.51113, -66.91476),
+  pin: "church",
+  hope: ([La iglesia de los pardos], [La iglesia de Altagracia no la levantó ningún mantuano: la construyó y la adornó a su costa una cofradía de mulatos libres fundada en 1614, en una ciudad que no los dejaba entrar a muchas otras puertas. El terremoto de 1812 la tumbó, y en 1857 se volvió a levantar, con tres naves. Rodeada de ministerios, tribunales y cuarteles, sigue siendo la iglesia del barrio, la de los bautizos y las misas de difuntos de la gente que vive en estas cuadras.]),
+  wound: ([La zona de seguridad], [A pocas cuadras, ya en la parroquia Catedral, está el palacio de Miraflores, y desde 2002 todo lo que lo rodea es zona de seguridad: no se protesta, no se estaciona, no se toman fotos, y las calles las vigilan soldados, no policías. En la esquina de Bolero, en el borde, se juntan cada mañana los que vienen a pedir: una casa, un trabajo, una operación, una pensión. Esperan con su carpeta debajo del brazo, y casi nunca pasan de la esquina.]),
+  accursed: [
+    Ligia Bastidas es gestora: por una comisión, sabe a qué funcionario hay que llevarle cada carpeta, en qué ventanilla, a qué hora y con qué recomendación. Trabaja desde una mesa de la panadería de la esquina, a la vista de los que esperan en Bolero, y lleva en una libreta de tapas negras los favores que debe y los que le deben. Es de La Red, la Familia para la que las conexiones son la única moneda que vale, y en 2010 no hay conexiones más valiosas en Caracas que las que llegan al otro lado del cerco. Les consigue citas a vivos y a Malditos, y nunca cobra en efectivo: cobra en favores, y los cobra todos.
+  ],
+  threats: ([Policías], [Delincuentes de Cuello Blanco], [Espectros], [Muerto Soplón], [Delincuentes Callejeros]),
+  curses: [No le tomes fotos a nada cerca del palacio: lo que sale en la foto te sigue a la casa. No le debas un favor a nadie en la esquina de Bolero. Si ves luz en la ventana de un ministerio a las tres de la mañana, no cuentes los pisos.],
+  complications: (
+    [Soldados en las esquinas, carteles que prohíben fotos y estacionamiento, cédula en mano a cada paso: en la zona de seguridad, cualquiera que se detenga demasiado rato es sospechoso.],
+    [Las marchas que vienen hacia el palacio se detienen en el cerco, y entonces se cierran la Urdaneta, la Baralt y media parroquia.],
+  ),
+  boons: (
+    [La Biblioteca Nacional, en el Foro Libertador, guarda periódicos, mapas y papeles de siglos, para quien sepa pedirlos.],
+    [En los cafés y panaderías de la parroquia almuerzan funcionarios del Tribunal Supremo, del Banco Central y de los ministerios: el que escucha bien se entera de lo que todavía no ha salido en la Gaceta.],
+  ),
+  hooks: (
+    [El 28 de noviembre, el presidente anuncia que veinticinco familias que perdieron sus casas con las lluvias vivirán dentro de Miraflores. A la semana, un niño de una de esas familias les cuenta a los soldados que de noche un señor con ropa vieja camina por los pasillos y pregunta quién lo mató (ver «El Silencio y la avenida Baralt»). Ligia quiere vender lo que sabe el niño; un Gaki quiere entrar a comerse al fantasma antes de que alguien le conteste; y las familias pasan su primera Navidad en el palacio.],
+    [Ligia consiguió, en una caja de papeles viejos que alguien vendió en la esquina, una libreta de cuentas de 1890: las deudas de la construcción de Miraflores, las mismas por las que demandaron a la viuda de Crespo, Misia Jacinta. Al lado de cada nombre de artesano hay una cruz, y al lado de cada cruz, una fecha que todavía no ha llegado. La próxima es el 16 de abril, el día en que murieron Crespo y su viuda, con dieciséis años de distancia.],
+    [En la esquina de Bolero hay un viejo que espera desde 1989 con la misma carpeta; los demás lo saludan y nadie le pregunta qué pide. Es un Muerto, y esta semana se le acercó un soldado nuevo y le dijo que su carpeta ya había llegado. El viejo se fue con él detrás del cerco, y desde entonces nadie ha vuelto a ver al soldado. Ligia quiere saber quién le contestó al viejo desde adentro, y qué le prometieron.],
+  ),
+  examples: (
+    (name: [La iglesia de Altagracia], coords: (10.50880, -66.91541), pin: "church", body: [
+      Entre las esquinas de Altagracia y Mijares, la iglesia de la cofradía de los mulatos libres fue, según las crónicas, la quinta que se construyó en Caracas, y un cronista colonial escribió que la habían levantado y adornado los pardos libres a su costa. El terremoto de 1812 la derribó; la que se ve hoy, con tres naves y un estilo entre neoclásico y neogótico, es de 1857. El retablo mayor lo hizo en 1817 Francisco José Cardozo, y tiene pinturas de Antonio Herrera Toro. En el barrio dicen que, los días de misa de difuntos, la cofradía todavía se sienta en los primeros bancos, y que el sacristán les deja el sitio.
+    ]),
+    (name: [El Palacio Blanco], coords: (10.50919, -66.91883), pin: "danger", body: [
+      Frente a Miraflores, al otro lado de la avenida Urdaneta, está el Palacio Blanco, que diseñó Luis Malaussena y se inauguró el 2 de diciembre de 1956, en tiempos de Pérez Jiménez. En él están el Salón de la Patria y el cuartel de la Guardia de Honor, que con el palacio forma un solo conjunto. Los soldados de guardia dicen que en el Salón de la Patria, de madrugada, los retratos cambian de lugar, y que nadie escribe eso en el libro de novedades.
+    ]),
+  ),
+)[
+  Altagracia es la parroquia que sube del casco hacia el Ávila, al norte de la plaza Bolívar: unos cuatro kilómetros y medio cuadrados y unos cuarenta y dos mil habitantes, cada vez menos desde 1990. Se creó en 1750 y es la segunda parroquia de Caracas. Es la parroquia del Estado: en ella están el Tribunal Supremo de Justicia, el Banco Central de Venezuela, la Biblioteca Nacional, los ministerios de Finanzas y de Educación, el Panteón Nacional (ver «El Panteón Nacional») y las ruinas del Cuartel San Carlos (ver «La Pastora»). La cruzan las avenidas Urdaneta, Panteón y Baralt, y por arriba la Cota Mil. Miraflores, el palacio de gobierno, queda a pocas cuadras, ya en la parroquia Catedral (ver «El Silencio y la avenida Baralt»).
+
+  Detrás de los edificios oficiales vive gente: casas viejas de techo de teja, edificios de los años cincuenta, panaderías, ferreterías y las esquinas de siempre, Altagracia, Mijares, Jesuitas. Desde 2002, la ley de seguridad de la nación prohíbe las protestas frente al palacio, y alrededor hay carteles que prohíben las fotos y el estacionamiento; la zona la vigila la Fuerza Armada. A la esquina de Bolero llega cada mañana gente de todo el país a pedirle algo al gobierno.
+
+  En 2010, Altagracia ve pasar la historia por la ventana. En la madrugada del 16 de julio, la televisión transmite en vivo la exhumación de los restos de Bolívar en el Panteón. A finales de noviembre, con las lluvias, el presidente anuncia que veinticinco familias que se quedaron sin casa vivirán dentro de Miraflores. En las cuadras de la parroquia, mientras tanto, la gente sigue yendo a misa a la iglesia de los pardos.
 ]
 
 #site(
@@ -340,7 +391,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
     Y cada año, cuando baja el frío, baja también Pacheco. Los vecinos creen que es un dicho; los Malditos más viejos saben que es un hombre de poncho que vende flores y dulces, que no ha envejecido en un siglo y que lo que se lleva cuando cobra no siempre es dinero.
   ],
   threats: ([Cuco], [El Silbador Nocturno], [Guardianes del Cruce], [Hobgobs], [Espectros], [Diablillos]),
-  curses: [Cuando baja el frío y dicen «llegó Pacheco», no le compres flores a un hombre de poncho después del anochecer. En las escaleras de La Pastora, cuenta los escalones al subir y al bajar: si no te dan el mismo número, no sigas. Pasa con respeto por la esquina de Amadores y deja una flor: el doctor todavía atiende.],
+  curses: [Cuando baja el frío y dicen «llegó Pacheco», no le compres flores a un hombre de poncho después del anochecer. En las escaleras de La Pastora, cuenta los escalones al subir y al bajar: si no te dan el mismo número, no sigas. Pasa con respeto por la esquina de Amadores y deja una flor: el doctor José Gregorio todavía atiende.],
   complications: (
     [Las calles son estrechas, empinadas y cortadas por escaleras; un carro no entra, y una persecución termina en un callejón sin salida.],
     [Los vecinos lo ven todo desde las ventanas y lo comentan en la panadería antes del mediodía.],
@@ -408,11 +459,55 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
     ]),
   ),
 )[
-  Al final de la avenida Andrés Bello, donde terminan los bancos de la avenida Urdaneta, se levanta una torre de cuarenta y cinco pisos sin vidrios: el Centro Financiero Confinanzas, al que todo el mundo llama la Torre de David por el financista que la mandó a construir. Es un esqueleto de concreto con un helipuerto en el techo. Desde la autopista se ve la ropa tendida en los bordes de las losas y, de noche, luz solo en los pisos de abajo.
+  Al final de la avenida Andrés Bello, donde terminan los bancos de la avenida Urdaneta, se levanta una torre de cuarenta y cinco pisos sin vidrios: el Centro Financiero Confinanzas, al que todo el mundo llama la Torre de David por David Brillembourg, el financista que la mandó a construir. Es un esqueleto de concreto con un helipuerto en el techo. Desde la autopista se ve la ropa tendida en los bordes de las losas y, de noche, luz solo en los pisos de abajo.
 
   Se empezó a construir en 1990 para ser un centro financiero. La crisis bancaria de 1994 hundió al grupo que la levantaba y la obra se paró con la torre a dos tercios: sin electricidad, sin agua, sin ascensores. La heredó el Estado a través del fondo que garantizaba los depósitos; en 2001 salió a subasta y nadie ofreció nada, y los ladrones se llevaron el aluminio de las ventanas. En octubre de 2007 la ocuparon unas doscientas familias.
 
   En 2010 viven en ella unas quinientas familias, organizadas desde 2009 en una cooperativa: tienen un coordinador de seguridad, han echado a ladrones y drogadictos y multan al que bota basura por el borde. Las paredes de bloque reemplazan poco a poco a las carpas y las sábanas, hay bodegas en casi todos los pisos y la ocupación llegó al estacionamiento. Por encima de los pisos habitados, hasta el techo, solo hay concreto desnudo, sin ventanas ni barandas.
+]
+
+#site(
+  name: [La Candelaria],
+  slug: "la-candelaria",
+  zone: "centro",
+  parish: [Parroquia La Candelaria],
+  kind: [Parroquia de tascas, oficinas y esquinas viejas al este del casco],
+  coords: (10.50514, -66.90473),
+  pin: "church",
+  hope: ([Las tascas], [A mediodía, medio centro baja a comer a La Candelaria. Las tascas que abrieron los canarios, los gallegos, los vascos y los portugueses siguen sirviendo tortilla, pulpo y fabada en mesas de manteles blancos, con mesoneros que llevan cuarenta años atendiendo a los mismos clientes y que saben quién come con quién. En la parroquia todavía se oye el español de Galicia, y en una tasca de La Candelaria se cierran negocios que no se cierran en ninguna oficina.]),
+  wound: ([El solar de la sal], [En 1749, el canario Juan Francisco de León salió de su casa, en el lado oeste de la plaza, con ochocientos hombres contra la Compañía Guipuzcoana, y volvió en agosto con nueve mil. En febrero de 1752 la Corona le arrasó la casa, sembró de sal el terreno y clavó en él un poste de ignominia, que la república arrancó en 1811. En 1907 el solar todavía no se había vuelto a construir como es debido, y los viejos de la parroquia dicen que allí no dura ningún negocio.]),
+  accursed: [
+    Don Manolo Castiñeira llegó a La Candelaria en 1947, con diez años, detrás de su padre, un republicano gallego que había pasado por la cárcel en Vigo, y desde los quince años sirve mesas en la misma tasca de la esquina de Manduca. Es un Gaki, de la Familia de Hambrientos que se alimenta de fantasmas, y en La Candelaria nunca le ha faltado comida: durante más de un siglo los entierros de Caracas cruzaron la parroquia hasta el cementerio que había junto a la iglesia, y después de cada terremoto las familias acamparon en sus plazas. Don Manolo come con discreción, y solo lo que molesta. Los Muertos de la parroquia lo toleran porque mantiene la calle tranquila; los vecinos lo quieren porque nunca se le olvida un pedido. En su tasca, en la mesa del rincón, cualquier Maldito puede pedir audiencia, y don Manolo escucha mientras sirve.
+  ],
+  threats: ([Espectros], [Muerto Soplón], [Delincuentes Callejeros], [Policías], [Venadores]),
+  curses: [No te sientes en la mesa del rincón de una tasca si el mesonero no te la ofrece. No abras un negocio en el lado oeste de la plaza. Si oyes de noche una campanilla por la calle que va a la iglesia, no te asomes: son los entierros de antes.],
+  complications: (
+    [Desde agosto de 2010 hay un punto de control de la Guardia Nacional en la plaza La Candelaria, con apoyo de la policía nacional: piden cédulas, revisan bolsos y anotan a quien les parece raro.],
+    [Buhoneros en las aceras, tráfico en todas las esquinas y arrebatones de carteras y teléfonos: en la parroquia hay mucha gente y pocos policías para tanta calle.],
+  ),
+  boons: (
+    [Los mesoneros de las tascas lo ven y lo oyen todo, y un buen cliente se entera de quién almorzó con quién.],
+    [Por el borde sur pasa la línea 1 del Metro, con las estaciones La Hoyada, Parque Carabobo y Bellas Artes; en la parroquia están el Ministerio Público, el CICPC y la redacción de _El Universal_: gente que sabe cosas.],
+  ),
+  hooks: (
+    [El 2 de diciembre, el gobierno abre el Sambil de La Candelaria, expropiado un mes antes, como refugio para las familias que perdieron sus casas con las lluvias: llegan cientos, de San Agustín, de El Valle, de La Vega, de La Guaira. La pandilla de la Flaca se había mudado a los estacionamientos (ver «Chacao»), y lo que vivía allí antes que ellos sigue abajo. Don Manolo quiere que los refugiados duerman tranquilos; la Flaca quiere que se vayan; y esta noche las primeras familias duermen en el nivel más bajo.],
+    [En el lado oeste de la plaza, unos obreros empiezan a cavar los cimientos de un edificio, y la retroexcavadora saca sal: capas de sal blanca bajo la tierra, y entre ellas un trozo de madera negra con clavos de hierro. Los Archivistas dicen que es el poste de 1752 y lo quieren para su archivo; don Manolo dice que la sal está ahí para que algo no salga, y que hay que volver a taparla; el lunes vuelven las máquinas.],
+    [Alguien se lleva de noche los papelitos con promesas y peticiones que los devotos de José Gregorio Hernández dejan en el baptisterio de la iglesia. Don Manolo lo notó porque las peticiones que desaparecen son las únicas que no se cumplen. El ladrón es un Asceta, de la Familia que bebe recuerdos, y se alimenta de la esperanza que la gente escribe en esos papeles; el 26 de octubre, día del nacimiento del médico, la iglesia se llena, y habrá papelitos para un año.],
+  ),
+  examples: (
+    (name: [La iglesia de La Candelaria], coords: (10.50540, -66.90424), pin: "church", body: [
+      La levantaron los inmigrantes canarios, y el 14 de diciembre de 1708 la inauguraron con una procesión de la imagen de la Candelaria que habían traído de las islas. Es monumento histórico nacional desde 1960. Desde el 23 de octubre de 1975 guarda en su baptisterio los restos de José Gregorio Hernández, el médico de los pobres, que los trajeron del Cementerio General del Sur después de que las velas de sus devotos incendiaran la tumba (ver «El Cementerio General del Sur»). En 2010 su causa está detenida: en 2009 un segundo milagro no pasó la primera revisión en Roma, y la parroquia sigue esperando. Los devotos no esperan: le dejan flores, placas y papelitos, y cuentan que el médico se les aparece en sueños y que despiertan curados.
+    ]),
+    (name: [El Parque Carabobo], coords: (10.50157, -66.90483), pin: "danger", body: [
+      Donde hoy está el parque, con su estación del Metro, estuvo a finales del siglo dieciocho la Casa de Misericordia, que recogía a los pobres y encerraba para corregirlas a las «mujeres de mala vida». Allí estuvo presa de 1799 a 1807 Joaquina Sánchez, la viuda del conspirador José María España, al que habían ahorcado en la plaza mayor. De 1810 a 1812 la casa fue cuartel de caballería de los patriotas. Los buhoneros que cierran tarde dicen que, cuando el parque se vacía, se oye a una mujer rezar en voz baja, siempre la misma oración, y que nadie la ha visto.
+    ]),
+  ),
+)[
+  La Candelaria es una parroquia pequeña y apretada al este del casco, entre la avenida Urdaneta y el Parque Carabobo: poco más de un kilómetro cuadrado de esquinas con nombre, edificios de oficinas, comercios y tascas. Tiene clase media de toda la vida, muchas familias de origen canario, y gallegos, vascos y portugueses que llegaron en los siglos diecinueve y veinte. En ella están las sedes del Banco Provincial, del Banco Mercantil y de _El Universal_, la CTV, el Ministerio Público en la esquina de Pele el Ojo, el CICPC, el Museo de Bellas Artes y el de Ciencias (ver «Bellas Artes») y la Torre de David (ver «La Torre de David»). Las plazas La Candelaria y Urdaneta son dos plazas en una, frente a la iglesia.
+
+  En 1693 se le dieron estas tierras al regidor Baltasar de Soto y el obispo autorizó una capilla; en 1708 los canarios levantaron la iglesia, y en 1750 se creó la parroquia. Durante más de un siglo los entierros de Caracas cruzaron la parroquia hasta el cementerio junto a la iglesia, y después, hasta 1856, a otro cementerio en las afueras. Después de los terremotos de 1766, 1812 y 1900, las familias acamparon en sus plazas. El 11 de mayo de 1831, a ochenta varas de la esquina de Candilito, se reunieron los hombres que iban a asaltar la cárcel de San Jacinto en la que se llamó la revolución de los negros, y varios, entre ellos una mujer, terminaron fusilados. Las esquinas guardan las historias: Peligro era un solar oscuro donde esperaban los ladrones, y un bodeguero de la esquina de al lado colgó un aviso, «pele el ojo al Peligro», que le dio nombre a su propia esquina.
+
+  En 2010 la parroquia vive del comercio y lo sufre: buhoneros, tráfico, robos a tiendas y a carros, arrebatones, gente que bebe en la calle y venta de droga al menudeo. En agosto se instala en la plaza un punto de control de la Guardia Nacional, que los vecinos agradecen y que no alcanza. El Sambil que iba a abrir en 2008 sigue a medio terminar, y en diciembre se llena de familias que lo perdieron todo con las lluvias. En el baptisterio de la iglesia, los devotos de José Gregorio siguen haciendo cola.
 ]
 
 #site(
@@ -503,6 +598,8 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
 )[
   Al este del centro, junto a Bellas Artes, Parque Central es una ciudad de concreto: ocho torres residenciales de cuarenta y cuatro pisos, terminadas en los años setenta, y dos torres de oficinas, la Oeste y la Este, que durante años fueron las más altas del país. Entre ellas hay niveles peatonales, comercios, colegios, estacionamientos, el Museo de Arte Contemporáneo y, desde enero de 2010, la estación de arranque del Metrocable de San Agustín. Se pensó como un mundo completo, donde uno pudiera vivir sin salir a la calle.
 
+  #art-top("parque-central-2010", focus: (0.5, 0.45))
+
   En la madrugada del 17 de octubre de 2004 se declaró un incendio en el piso treinta y cuatro de la Torre Este, ocupado por oficinas del gobierno y casi vacío a esa hora. El fuego subió por los ductos hasta el piso cincuenta; los rociadores y las tuberías contra incendios no funcionaron, los bomberos tuvieron que retirarse por miedo a un derrumbe y los helicópteros tiraron agua sobre la torre durante horas. No murió nadie. En 2010 la Torre Este sigue en reconstrucción, con andamios, obreros y una veintena de pisos vacíos.
 
   En las torres residenciales la vida sigue: ascensores viejos, filtraciones, juntas de condominio, vecinos que llevan cuarenta años en el mismo apartamento y niños que nunca han visto la ciudad sin la torre quemada al lado.
@@ -517,7 +614,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   coords: (10.4998, -66.9085),
   pin: "generic",
   hope: ([El tambor], [San Agustín toca: tambores, salsa, son, gaitas en diciembre. Aquí la música se aprende en la calle y se les enseña a los niños para que tengan algo mejor que hacer que lo que les ofrecen las esquinas. Grupo Madera se perdió en el Orinoco y el barrio siguió cantando.]),
-  wound: ([La partida], [Del Nuevo Circo sale la gente que vive lejos y trabaja aquí, la que no encontró casa en Caracas, la que se va. En 1989, según algunos, la rabia de toda una ciudad empezó en estas colas. El terminal es un lugar de paso, y en un lugar de paso nadie se queda a ver qué les pasa a los demás.]),
+  wound: ([La partida], [Del Nuevo Circo sale la gente que vive lejos y trabaja aquí, la que no encontró casa en Caracas, la que se va. En 1989, según algunos, el Caracazo, la rabia de toda una ciudad, empezó en estas colas. El terminal es un lugar de paso, y en un lugar de paso nadie se queda a ver qué les pasa a los demás.]),
   accursed: [
     Los Liberados tienen en San Agustín del Sur algunas de sus casas ocupadas, sin dueño y sin cerradura, donde cualquiera que llegue sin nada puede quedarse. Los vecinos los ven como hippies raros; los Malditos saben que más de un pacto con el Afuera se ha sellado en esos patios.
 
@@ -536,7 +633,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   hooks: (
     [Desde que abrió el Metrocable, alguien deja plumas en las cabinas de madrugada y dos operadores han renunciado. Los Rapaces quieren que el cable se pare de noche, porque el cielo del barrio es su coto de caza; los Liberados dicen que el cielo no es de nadie y van a seguir subiendo, de día y de noche.],
     [Los Mavens organizan de noche, en el ruedo vacío del Nuevo Circo, peleas como las de antes: boxeadores del barrio, apuestas y sangre de verdad. Los talleristas del centro cultural encuentran la arena removida cada mañana; los Guardianes, que sacaron de ahí a un muchacho medio muerto, quieren acabar con las peleas.],
-    [Los choferes de la ruta de Charallave anuncian paro para el lunes por el precio del pasaje. Si hay paro, medio Tuy no llega a trabajar y la cola del terminal se vuelve un polvorín, como en 1989; y alguien a quien el Círculo protege tiene que salir de Caracas antes de que eso pase.],
+    [Los choferes de la ruta de Charallave anuncian paro para el lunes por el precio del pasaje. Si hay paro, medio Tuy no llega a trabajar y la cola del terminal se vuelve un polvorín, como en el Caracazo de 1989; y alguien a quien el Círculo protege tiene que salir de Caracas antes de que eso pase.],
   ),
   examples: (
     (name: [El Metrocable], coords: (10.4942, -66.9098), pin: "generic", body: [
@@ -592,7 +689,9 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
 )[
   Sobre la Roca Tarpeya, entre San Agustín y San Pedro, una espiral de rampas envuelve el cerro y termina en una cúpula geodésica. Se construyó entre 1956 y 1961 para ser un centro comercial donde uno subiría en carro por la rampa hasta estacionar frente a la tienda: unos trescientos locales, cines, un hotel, un helipuerto. Para levantarlo hubo que desalojar los ranchos del cerro.
 
-  La dictadura cayó en 1958, se cortaron los créditos y la obra se paró en 1961, casi terminada; ese mismo año se expuso en el Museo de Arte Moderno de Nueva York. Después de las inundaciones de diciembre de 1979 lo ocuparon unas diez mil personas, que vivieron en él hasta que las desalojaron en 1982. Desde mediados de los años ochenta, la policía política ocupa sus niveles bajos, donde están los calabozos. El 2 de junio de 2010 la DISIP pasa a llamarse SEBIN; para los caraqueños sigue siendo «el Helicoide».
+  La dictadura de Pérez Jiménez cayó en 1958, se cortaron los créditos y la obra se paró en 1961, casi terminada; ese mismo año se expuso en el Museo de Arte Moderno de Nueva York. Después de las inundaciones de diciembre de 1979 lo ocuparon unas diez mil personas, que vivieron en él hasta que las desalojaron en 1982. Desde mediados de los años ochenta, la policía política ocupa sus niveles bajos, donde están los calabozos. El 2 de junio de 2010 la DISIP pasa a llamarse SEBIN; para los caraqueños sigue siendo «el Helicoide».
+
+  #art-side("el-helicoide-atardecer", focus: (0.55, 0.5))
 
   De lo que pasa en sus sótanos se habla poco y en voz baja.
 ]

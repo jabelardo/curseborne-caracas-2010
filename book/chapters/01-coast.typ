@@ -1,9 +1,12 @@
 // Capítulo: El Litoral (pilot zone). Written by Claude for Jose's review (2026-12-06); not approved yet.
-// Real facts are checked in notes/research/ (litoral-facts.md, knoche.md); what is invented is listed in CHANGELOG.md.
+// Real facts are checked in notes/research/ (litoral-facts.md, knoche.md; Naiguatá and the two ends of the coast:
+// gaps-sucre-coast-facts.md); what is invented is listed in CHANGELOG.md.
 // Order of the places: the walk from Caracas, west to east.
 #import "../template.typ": *
 
 #zone-opener(
+  art: "litoral-anochecer-desde-galipan",
+  focus: (0.5, 0.5),
   title: [El Litoral],
   theme: "teal",
   fiction: [
@@ -17,6 +20,8 @@
     algo que todavía pregunta por su casa.
   ],
 )
+
+#art-top("autopista-desde-carretera-vieja", focus: (0.5, 0.5))
 
 = El Litoral
 
@@ -43,7 +48,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
 #sidebar(title: [Diciembre de 1999])[
   Entre el 14 y el 16 de diciembre de 1999, después de semanas de lluvia, el Ávila se vino abajo sobre Vargas: en poco más de dos días cayó sobre Maiquetía casi un metro de agua. Las quebradas de San Julián, Uria, Cerro Grande, Camurí, Osorio y tantas otras bajaron en avalanchas de lodo, troncos y piedras enormes que borraron barrios completos y empujaron la costa mar adentro. El país votaba ese mismo día una nueva constitución, y durante horas casi nadie en Caracas supo lo que pasaba del otro lado de la montaña.
 
-  Los muertos se cuentan en cientos según unos y en decenas de miles según otros; muchos nunca aparecieron. Y no todos los desaparecidos se los llevó el lodo: en los días del rescate hubo detenidos que nunca volvieron, y años después una corte internacional condenó al Estado por ello. Miles de familias fueron trasladadas a otros estados y no volvieron. En el Litoral se le dice «la tragedia», «el deslave» o, simplemente, «el 99». Para los Malditos, aquella fue la noche en que algo más que lodo bajó de la montaña.
+  Los muertos se cuentan en cientos según unos y en decenas de miles según otros; muchos nunca aparecieron. Y no todos los desaparecidos se los llevó el lodo: en los días del rescate hubo detenidos que nunca volvieron, y años después la Corte Interamericana de Derechos Humanos condenó al Estado por ello. Miles de familias fueron trasladadas a otros estados y no volvieron. En el Litoral se le dice «la tragedia», «el deslave» o, simplemente, «el 99». Para los Malditos, aquella fue la noche en que algo más que lodo bajó de la montaña.
 ]
 
 #site(
@@ -73,7 +78,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   ),
   hooks: (
     [El Gocho Sanabria quiere salir de su trato antes de que el Forastero venga a cobrarlo, y busca a alguien que ocupe su lugar; la Liga de la Encrucijada Oculta, que ganó con él, no piensa dejar que se rompa un pacto tan útil.],
-    [Unos geólogos de la universidad aseguran que la ladera del viaducto nuevo se está moviendo; la Progenie de Vodník quiere que la vía se cierre y el Litoral quede aislado unas semanas, y la Red necesita que siga abierta.],
+    [Unos geólogos de la UCV aseguran que la ladera del viaducto nuevo se está moviendo; la Progenie de Vodník quiere que la vía se cierre y el Litoral quede aislado unas semanas, y la Red necesita que siga abierta.],
     [Se anuncia el cierre de un tubo del Boquerón por mantenimiento durante un mes. Todo lo que tiene que bajar o subir antes de esa fecha, incluido lo que no puede pasar por la alcabala, tiene que moverse ya.],
   ),
   examples: (
@@ -210,6 +215,8 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
 )[
   El puerto de La Guaira es el segundo del país, después de Puerto Cabello: grúas pórtico, pilas de contenedores de colores, galpones de techo de zinc, gandolas haciendo cola en la avenida para entrar o salir. Huele a gasoil, a pescado y a mar sucio. Tiene también un muelle de pasajeros donde atracan los cruceros. El rompeolas lo encierra como un brazo, y al este, pasando el muro, empieza el casco viejo, con sus casas coloniales y sus balcones de madera.
 
+  #art-bottom("puerto-la-guaira-carguero", height: 358pt, focus: (0.5, 0.5))
+
   Por La Guaira entró casi todo lo que hizo a Caracas: el cacao que se fue y los esclavos que llegaron, los inmigrantes de la posguerra con una maleta de cartón, los carros, la comida, las armas. En 2009 el gobierno central les quitó a los estados la administración de los puertos, la puso en manos de una empresa estatal y tomó también los almacenes privados. En 2010, cuando aparecen en Puerto Cabello miles de contenedores de comida podrida, en los comedores del muelle de La Guaira nadie se sorprende: aquí también hay contenedores así desde hace años, y se habla de ellos en voz baja.
 ]
 
@@ -229,7 +236,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
     Los Brito tienen aquí sus casas, y los Ascetas de don Severo vienen a buscar en los archivos de la Casa Guipuzcoana lo que la Compañía anotó y nadie ha leído.
   ],
   threats: ([Espectros], [El Haint], [Delincuentes Callejeros], [Barghests], [Casa Embrujada]),
-  curses: [No silbes en la calle Bolívar después de las seis, que los de antes vienen a ver quién llama. Cuando pases frente a la casa del conspirador, quítate el sombrero. Si alguien te cuenta una historia triste en un bar del puerto, págale el trago: no pagarlo es quedarte con su pena.],
+  curses: [No silbes en la calle Bolívar después de las seis, que los de antes vienen a ver quién llama. Cuando pases frente a la casa de José María España, quítate el sombrero. Si alguien te cuenta una historia triste en un bar del puerto, págale el trago: no pagarlo es quedarte con su pena.],
   complications: (
     [Las calles del casco son estrechas, empinadas y llenas de escaleras: perfectas para perder a alguien, o para perderse.],
     [Los vecinos ven todo y no le dicen nada a un extraño hasta que alguien de confianza responda por él.],
@@ -300,7 +307,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
 )[
   La Hacienda Buena Vista está en la ladera norte del Ávila, a unos mil metros de altura sobre La Guaira y Macuto, donde la montaña se enfría y la vegetación se cierra en bosque nublado. Desde allí arriba se ve todo el Litoral: el puerto, la pista de Maiquetía, el mar hasta el horizonte. Se llega por senderos de la montaña o por los caminos de tierra de Galipán, en los rústicos que suben desde Cotiza, del lado de Caracas, o desde Macuto, y hay días en que la neblina no deja ver la mano delante de la cara.
 
-  Gottfried August Knoche, médico alemán nacido en 1813, llegó a La Guaira en 1840 como doctor de la colonia alemana y fue uno de los fundadores del hospital San Juan de Dios del puerto. Se hizo famoso en la epidemia de cólera de 1854 a 1856, y también por una fórmula para embalsamar cadáveres que probó primero en animales y luego en un soldado muerto en el hospital al que nadie reclamó: José Pérez, al que todos llamaron El Coriano. En 1880 compró esta vieja hacienda de café y se retiró a vivir en ella con dos enfermeras, mientras su esposa volvía a Alemania. Allí construyó un laboratorio y, hacia 1883, un mausoleo para su familia. Murió en 1901. Sus muertos, en cambio, tardaron mucho más en irse: fueron los saqueadores, los curiosos y los estudiantes del siglo veinte los que rompieron los nichos y se llevaron lo que quedaba. En 2010 la casa es una ruina de muros y columnas, y el mausoleo, recién restaurado, tiene otra vez momias, aunque falsas. Por el Litoral se cuentan muchas más cosas de Knoche, desde un presidente embalsamado hasta voluntarios vivos; pocas se pueden probar.
+  Gottfried August Knoche, médico alemán nacido en 1813, llegó a La Guaira en 1840 como doctor de la colonia alemana y fue uno de los fundadores del hospital San Juan de Dios del puerto. Se hizo famoso en la epidemia de cólera de 1854 a 1856, y también por una fórmula para embalsamar cadáveres que probó primero en animales y luego en un soldado muerto en el hospital al que nadie reclamó: José Pérez, al que todos llamaron El Coriano. En 1880 compró esta vieja hacienda de café y se retiró a vivir en ella con dos enfermeras, mientras su esposa volvía a Alemania. Allí construyó un laboratorio y, hacia 1883, un mausoleo para su familia. Murió en 1901. Sus muertos, en cambio, tardaron mucho más en irse: fueron los saqueadores, los curiosos y los estudiantes del siglo veinte los que rompieron los nichos y se llevaron lo que quedaba. En 2010 la casa es una ruina de muros y columnas, y el mausoleo, recién restaurado, tiene otra vez momias, aunque falsas. Por el Litoral se cuentan muchas más cosas de Knoche, desde un presidente embalsamado, Linares Alcántara, hasta voluntarios vivos; pocas se pueden probar.
 ]
 
 #site(
@@ -312,11 +319,11 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   coords: (10.6064, -66.8938),
   pin: "town",
   hope: ([La terquedad de quedarse], [En diciembre de 1999 la montaña bajó por las quebradas y se llevó medio litoral. Los que volvieron reconstruyeron con sus manos, casa por casa, sobre el mismo barro. Cada fachada repintada en el paseo de Macuto dice que ni el mar ni la montaña tienen la última palabra.]),
-  wound: ([La espera], [Macuto lleva diez años esperando: que reabra el hotel, que llegue la indemnización, que aparezcan los que nunca aparecieron. La espera se volvió costumbre, la costumbre se volvió resignación, y algo en las ruinas se alimenta de ella.]),
+  wound: ([La espera], [Macuto lleva diez años esperando: que reabra el Macuto Sheraton, que llegue la indemnización, que aparezcan los que nunca aparecieron. La espera se volvió costumbre, la costumbre se volvió resignación, y algo en las ruinas se alimenta de ella.]),
   accursed: [
     Los Gilabert, la rama caraqueña de La Premiere, quieren comprar los hoteles cerrados de Caraballeda y devolverles el brillo de los años sesenta, con galas, casino y lista de invitados. Para eso necesitan que los que viven ahora en ellos se vayan.
 
-    Los que viven en ellos son los Liberados. Una comunidad de la Familia ocupa desde hace años un ala del viejo hotel de Caraballeda junto con damnificados del 99 que nunca recibieron casa: comparten la comida, el agua que suben en baldes y la electricidad que le roban al poste. Para los Liberados, ese hotel es el único lugar del Litoral donde nadie se queda atrás.
+    Los que viven en ellos son los Liberados. Una comunidad de la Familia ocupa desde hace años un ala del viejo Macuto Sheraton junto con damnificados del 99 que nunca recibieron casa: comparten la comida, el agua que suben en baldes y la electricidad que le roban al poste. Para los Liberados, ese hotel es el único lugar del Litoral donde nadie se queda atrás.
 
     En el paseo de Macuto, cerca del Castillete, hay un comedor popular que da almuerzo a cien personas al día. Lo lleva doña Altagracia Mendoza, que murió en el deslave y nunca se fue: es una Muerta de los Guardianes y cocina con las manos de Yolanda, la vecina que la hospeda y que la quiere como a una madre. Los vecinos adoran el comedor; pocos saben que los Guardianes buscan la desesperación para convertirla en esperanza, y que en Macuto la desesperación nunca se acaba.
   ],
@@ -331,7 +338,7 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
     [Las ruinas de los hoteles ofrecen refugio a quien no tema compartirlo.],
   ),
   hooks: (
-    [Los Gilabert le ofrecen a la comunidad del hotel apartamentos en Caracas a cambio de desalojar sin escándalo; los Liberados se niegan, y los Gilabert empiezan a buscar a alguien que los convenza de otra forma.],
+    [Los Gilabert le ofrecen a la comunidad del Sheraton apartamentos en Caracas a cambio de desalojar sin escándalo; los Liberados se niegan, y los Gilabert empiezan a buscar a alguien que los convenza de otra forma.],
     [En el comedor de doña Altagracia la gente ha empezado a soñar todos el mismo sueño: un hotel iluminado, una fiesta, una puerta que se abre al mar. Los Guardianes creen que es una señal; La Premiere cree que es una invitación.],
     [La alcaldía promete demoler las casas «en zona de riesgo» de la quebrada de San Julián antes de las lluvias de noviembre. Las familias tienen hasta entonces para encontrar otro lugar, o para resistir.],
   ),
@@ -345,6 +352,8 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   ),
 )[
   Por la playa de Macuto desembarcó en 1595 el corsario inglés Amyas Preston, que subió por un sendero de la montaña y cayó sobre Caracas por sorpresa. Tres siglos después, Macuto era el balneario de los caraqueños pudientes: Guzmán Blanco se hizo allí su casa de veraneo, La Guzmania, y luego vinieron el paseo frente al mar, las casas de veraneo y, desde 1928, el Hotel Miramar, un palacio blanco del arquitecto Alejandro Chataing levantado en tiempos de Juan Vicente Gómez. Caraballeda, al lado, creció en los años cincuenta y sesenta con su club, su marina y su gran hotel de lujo; el terremoto de 1967 le derrumbó el edificio Charaima. El pintor Armando Reverón levantó en Macuto su Castillete. La montaña se llevó buena parte de todo eso en 1999, y el Miramar, cerrado como hotel desde 1958, es una ruina con columnas al final del paseo.
+
+  #art-top("macuto-caraballeda-playas", height: 413pt, focus: (0.5, 0.5))
 
   Hoy el paseo está repintado y los domingos se llena de familias del valle, con los vendedores de raspados, los toldos y la música a todo volumen, pero basta caminar dos cuadras hacia la montaña para encontrar el otro Macuto: casas tapiadas, lechos de piedra donde antes había calles, el esqueleto de hoteles que nadie ha vuelto a abrir.
 ]
@@ -390,4 +399,92 @@ La tercera nadie la dice en voz alta: *la montaña todavía tiene hambre*. Desde
   Carmen de Uria era un pueblo de pescadores y obreros al oeste de Naiguatá, en la desembocadura de la quebrada de Uria: unas cuantas calles entre la montaña y el mar, una iglesia, casas de bloque con techo de zinc y familias que llevaban generaciones allí. La noche del 15 al 16 de diciembre de 1999, la quebrada bajó con una avalancha de piedras y lodo que lo sepultó casi por completo. El gobierno cerró la zona, la declaró de riesgo y nunca la reconstruyó.
 
   Diez años después, la carretera de la costa pasa junto a un abanico de rocas enormes, cubiertas de monte, que llega hasta el mar. Entre las piedras asoman los muros de la iglesia, techos aplastados, una escalera, la esquina de una casa. Unas pocas familias se negaron a irse y viven en los bordes, junto a la carretera y al pie del cerro Zapatero, con sus cabras pastando entre las ruinas. Hay cruces con nombres, flores secas, una virgen en una gruta pequeña que alguien sigue cuidando. Por el día, Carmen de Uria es un lugar triste. De noche es otra cosa.
+]
+
+#site(
+  name: [Naiguatá],
+  slug: "naiguata",
+  zone: "litoral",
+  parish: [Parroquia Naiguatá],
+  kind: [Pueblo de pescadores, clubes y diablos al este del litoral],
+  coords: (10.62048, -66.73945),
+  pin: "town",
+  hope: ([Los Diablos], [Cada Corpus Christi, los Diablos Danzantes de Naiguatá suben con sus máscaras en bolsas negras al Cerro Colorado, se visten, rezan con el Diablo Mayor y, a mediodía, cuando suenan las campanas, los cohetes y la caja, bajan por las calles Bolívar, Sucre y Miranda hasta las puertas cerradas de la iglesia. Avanzan de rodillas, en dos filas, los treinta metros que hay entre la cruz y la puerta, y pagan su promesa. Llevan máscaras de alambre y papel con forma de pez, de monstruo marino, de toro o de gallo, y ropa blanca pintada con cruces y círculos contra el mal; dicen que el diablo no tiene rostro. Nunca entran a la iglesia ni le dan la cara al Santísimo, y en el pueblo saben que mientras los diablos bailen, el mal se queda afuera. En 2010 bailan el miércoles 2 y el jueves 3 de junio.]),
+  wound: ([El río y la montaña], [Del 15 al 17 de febrero de 1951, el río Naiguatá cambió de cauce y se llevó muchas casas. En diciembre de 1999 bajaron las avalanchas, destruyeron buena parte del pueblo y borraron del mapa a Carmen de Uria, que es de esta misma parroquia (ver «Carmen de Uria»). Once años después, en Naiguatá nadie duerme tranquilo cuando llueve en la montaña, y a finales de noviembre de 2010 vuelve a llover.]),
+  accursed: [
+    Los sábados en la noche, en un bar de techo de palma frente a la playa Los Ángeles, canta Yusmary Landaeta: boleros, salsa y lo que le pidan. Cantaba en los clubes de la costa hasta que en 2006 se mató en un choque en la carretera de Los Caracas, y volvió. Es una Maven, de los muertos a medias que despiertan en los vivos lo que sienten con más fuerza, y cuando canta la gente llora, se enamora y se pelea en la misma canción. La orilla es de la Progenie de Vodník (ver «Los Malditos del Litoral»), y Yusmary le paga a los Brito con lo único que tiene: una canción cuando la piden. Para Corpus se va del pueblo los tres días; dice que es por respeto, y es verdad.
+  ],
+  threats: ([Espectros], [El Haint], [Bestia Cazadora], [Delincuentes Callejeros], [Policías]),
+  curses: [No le veas la cara a un diablo cuando se quita la máscara. Si el mar te devuelve algo tuyo que no habías perdido, no lo guardes. No te bañes en el río cuando llueve en la montaña, aunque en la playa haga sol.],
+  complications: (
+    [Después de Caraballeda hay una sola carretera, la de la costa, y los fines de semana la playa Los Ángeles, la más concurrida del estado, la llena de carros hasta la tarde.],
+    [Los clubes de la costa, Puerto Azul, Playa Azul, Camurí Grande, tienen portones, vigilantes y listas de socios: adentro no entra quien quiere.],
+  ),
+  boons: (
+    [Los pescadores conocen cada playa y cada ensenada de la costa, y en un peñero se llega adonde no llega la carretera.],
+    [Los socios de los clubes no miran a los pescadores, y los pescadores lo ven todo: quién llegó en qué lancha, a qué hora y con quién.],
+  ),
+  hooks: (
+    [Después del velorio, el Miércoles de Ceniza, el 17 de febrero, la gente lleva la sardina al mar y la tira al agua; los viejos dicen que a los tres días llueve, que la siembra se recupera y que el pescado se multiplica. En 2010, el año más seco en un siglo, un hombre de Caracas ofrece una fortuna por la sardina antes de que la tiren. La sociedad de la Sardina dice que no se vende; Yusmary sabe que el comprador es un Maldito que necesita que no llueva; y el cortejo sale el miércoles a las cinco.],
+    [El núcleo del Litoral de la Universidad Simón Bolívar, en Camurí Grande, quedó destrozado en 1999 y sus carreras se mudaron a Sartenejas. Un grupo de estudiantes viene a medir las ruinas para una tesis, y uno de ellos graba, de noche, a una mujer que canta en el auditorio sin techo. La grabación circula en Internet; Yusmary dice que esa no es su voz; y los estudiantes vuelven el viernes a terminar las medidas.],
+    [La cofradía de San Juan guarda los tambores todo el año en la casa del santo, y los toca allí. Una semana antes del 23 de junio, los tambores desaparecen, y en el pueblo miran a la cantante muerta del bar de la playa. Yusmary no fue, y sabe quién: alguien que no puede oír los tambores sin que se le note lo que es. Sin tambores no hay velorio, y sin velorio, dicen los viejos, el santo no baja al mar.],
+  ),
+  examples: (
+    (name: [La iglesia de San Francisco de Asís], coords: (10.62295, -66.73812), pin: "church", body: [
+      Ante su puerta se arrodillan los diablos cada Corpus, sin entrar nunca. En 1772, el obispo Mariano Martí anotó que el curato de San Francisco de Naiguatá era «de Indios y Españoles», con cuarenta y ocho casas en el pueblo; ese año la parroquia tenía unos mil habitantes, doscientos cuarenta de ellos esclavos. El 4 de octubre, día de San Francisco, el pueblo saca a su patrón. Los diablos viejos dicen que el miércoles de Corpus, cuando las filas llegan de rodillas hasta la puerta cerrada, se oye adentro, en la iglesia vacía, el paso de alguien que va de un lado a otro, y que los diablos están ahí precisamente para eso: para que no salga.
+    ]),
+    (name: [Los Caracas], coords: (10.62453, -66.57174), pin: "town", body: [
+      Más al este, en un valle de selva entre los ríos Grande y Botuco, Carlos Raúl Villanueva y el ingeniero Armando Vegas proyectaron entre 1938 y 1954 una ciudad jardín de cien hectáreas para los enfermos del leprocomio de Cabo Blanco, en lo que había sido la hacienda Los Caracas. En 1954, Pérez Jiménez mandó convertirla en ciudad vacacional para los trabajadores, con mirador, balneario, piscinas, un restaurante y un mural, y se inauguró el 13 de agosto de 1955. Con los años se fue abandonando; en 1995 se reconstruyó una parte, y el Estado alquila allí cabañas y habitaciones de hotel, mientras los edificios recreativos de los cincuenta se caen a pedazos. Los que se quedan en las cabañas dicen que de noche, en el camino de las piscinas, se cruzan con gente que camina despacio hacia el mar, como quien llega por fin al lugar que le prometieron, y que nadie la ha visto llegar.
+    ]),
+  ),
+)[
+  Naiguatá es el pueblo grande del este del litoral, a la orilla del mar, con comercios, clubes y playas públicas adonde bajan los caraqueños los fines de semana; la playa Los Ángeles es la más concurrida del estado. La parroquia es enorme, de más de doscientos kilómetros cuadrados, y tiene unos quince mil habitantes repartidos entre el pueblo, Camurí Grande, Punta Care, Anare, Los Caracas, Quebrada Seca, Valle Verde y lo que queda de Carmen de Uria. Su patrón es San Francisco de Asís. Además de los Diablos, el pueblo tiene los tambores de San Juan y de San Antonio, el velorio de la Cruz de Mayo, el Carnaval y el Entierro de la Sardina.
+
+  El nombre viene, dicen, del cacique Naiguatar, el señor de los valles y la costa del este cuando llegó Francisco Fajardo, en 1558; los papeles hablan de la encomienda del valle y pueblo de Naiguatá desde 1617. Sus haciendas dieron cacao, caña y café, primero con trabajo de indios y después de esclavos africanos; cuando se abolió la esclavitud, en 1854, Naiguatá se quedó como un pueblo aislado de pescadores y agricultores. Desde 1939 llegaron españoles y portugueses que abrieron comercios; en 1957 se pavimentó la carretera de la costa de Tanaguarena a Los Caracas, se abrieron los clubes, y el pueblo pasó de la pesca y el conuco a trabajar en ellos. En 1976 se aprobó el núcleo del Litoral de la Universidad Simón Bolívar en Camurí Grande.
+
+  En 2010, Naiguatá vive entre los clubes, la playa y la pesca, con las marcas de 1999 todavía en las laderas y en los cauces. El núcleo de la universidad sigue en ruinas, el pueblo sigue bailando sus diablos y tocando sus tambores, y el instituto del patrimonio anota sus tradiciones en sus censos. En diciembre, cuando llueve otra vez sobre la montaña, la gente mira el río.
+]
+
+#site(
+  name: [Los extremos de la costa],
+  slug: "extremos-costa",
+  zone: "litoral",
+  parish: [Chichiriviche de la Costa, parroquia Carayaca; Chuspa, parroquia Caruao],
+  kind: [Pueblos de pescadores en las dos puntas del litoral],
+  coords: (10.54663, -67.24203),
+  pin: "town",
+  hope: ([Donde se acaba la carretera], [En las dos puntas del litoral, lejos del puerto y del aeropuerto, quedan pueblos de pescadores donde la carretera se acaba: Chichiriviche de la Costa al oeste, al que se llega por tierra en camioneta rústica, y Chuspa al este, donde termina el asfalto. No hay centros comerciales ni colas; hay peñeros en la orilla, posadas pequeñas, tambores de San Juan y gente que saluda a todo el que pasa. Los caraqueños que llegan hasta aquí dicen que encontraron la costa de antes.]),
+  wound: ([Una sola vía], [Cada pueblo depende de un camino, y el camino depende de la montaña. A Chichiriviche se llega por una carretera de tierra; entre Caruao y Chuspa, según contó la radio de Chuspa, los derrumbes de finales de octubre de 2010 dejaron incomunicada la vía. El 30 de noviembre, con las lluvias, se suspenden las clases en Carayaca y en Caruao. En Caruao se acuerdan de que en diciembre de 1999 fueron el primer pueblo al que le cayó el agua.]),
+  accursed: [
+    Nerio Malavé tiene su peñero en el remanso del río Chuspa, antes de la desembocadura, con los de los demás pescadores, y no pesca nunca. Es de la Progenie de Vodník, primo de los Brito de La Guaira (ver «Los Malditos del Litoral») y pariente de los Walter de Patanemo, y es el que cuida la orilla en la punta este, donde la carretera se acaba y el mar sigue hacia Barlovento. Todo lo que entra o sale del litoral por mar sin pasar por La Guaira pasa delante de su casa, y Nerio cobra a su manera: a veces en plata, a veces en favores, a veces en algo que se lleva al agua. Tiene una prima en Chichiriviche, en la otra punta, que trabaja con los buzos y le avisa de todo.
+  ],
+  threats: ([Espectros], [Isópodo Miserable], [El Haint], [Delincuentes Callejeros], [Policías]),
+  curses: [No te bañes solo en el Pozo del Cura. Si buceas hasta el Cristo de la bahía, no le des la espalda. Cuando se cierra la carretera, no preguntes por qué hasta que la abran.],
+  complications: (
+    [A Chichiriviche se llega en camioneta de doble tracción por una carretera de tierra desde Catia La Mar, por Oricao; más allá de Chuspa, el camino hacia Barlovento por Chirimena es para rústicos fuertes.],
+    [En pueblos tan pequeños todo el mundo se conoce: el forastero se nota en la primera hora, y se comenta durante una semana.],
+  ),
+  boons: (
+    [Los peñeros de los pescadores van de un pueblo a otro de la costa, y en lancha se llega a playas que no tienen camino.],
+    [Las posadas no preguntan mucho, y en temporada baja no preguntan nada.],
+  ),
+  hooks: (
+    [Los buzos que bajan al Cristo sumergido en la bahía de Chichiriviche lo encuentran mirando hacia mar abierto, no hacia la playa. La prima de Nerio dice que alguien lo giró de noche; los viejos del pueblo dicen que el Cristo se volteó solo porque viene algo del mar; y la fiesta de San Miguel, con procesión y tambores, es el 29 de septiembre.],
+    [El domingo se ahogó en el Pozo del Cura un muchacho de Caracas que se bañó solo, y su cuerpo no ha salido, como el del cura. La familia contrató buzos; la gente de Caruao no quiere que nadie más baje; Nerio sabe que en el fondo del pozo, a trece metros, hay algo que no es un cura, y que se está despertando con el agua caliente.],
+    [Desde que los derrumbes cerraron la carretera, a Chuspa solo se llega por mar. Una noche llega en lancha un hombre que nadie conoce, paga una semana de posada por adelantado y pregunta por la casa de Pérez Jiménez en playa Caribe. Nerio no le vendió el viaje, y nadie sabe quién lo trajo; la carretera, dicen, la abren el lunes.],
+  ),
+  examples: (
+    (name: [Chuspa], coords: (10.61570, -66.31369), pin: "town", body: [
+      Chuspa es el último pueblo de Vargas antes de Miranda, en la desembocadura del río del mismo nombre: los pescadores guardan sus peñeros en el remanso del río, y hay algunas posadas, restaurantes, una marina y una playa de doscientos treinta metros. Tiene unos cuatro mil habitantes y su patrona es Nuestra Señora del Rosario. Dicen que se fundó en 1545; Francisco Fajardo desembarcó en sus playas en 1555, y a comienzos del siglo dieciocho sus haciendas tenían unas doscientas mil matas de cacao, trabajadas por esclavos africanos. El 18 de noviembre de 1813, frente a la costa, entre Chuspa y Puerto Francés, Manuel Piar ganó una batalla naval. A diez minutos en lancha hacia el este está playa Caribe, ya en Miranda, donde Pérez Jiménez se hizo una casa de la que solo quedan las escaleras. Los pescadores dicen que en las noches sin luna esas escaleras tienen un escalón más.
+    ]),
+    (name: [El Pozo del Cura], coords: (10.58218, -66.33847), pin: "danger", body: [
+      Entre Caruao y Chuspa, de un lugar señalado en la carretera sale un camino que sube por el río Aguas Calientes, y en diez o quince minutos llega a una cascada y a un pozo de trece metros de hondo, con manantiales tibios que echan vapor; cerca está otro salto, el Tobogán. Cuentan en Caruao que el cura del pueblo, un hombre violento y deshonesto, daba en el pozo fiestas escandalosas con mujeres del lugar, y que un día, aunque nadaba bien, el agua se lo tragó delante de sus amigos. Su cuerpo nunca apareció. Desde entonces se le ve agitar los brazos pidiendo ayuda, y les hala los pies hacia el fondo a los que se bañan solos, sobre todo de noche. La gente de Caruao les advierte a los visitantes que no se bañen allí.
+    ]),
+  ),
+)[
+  En la punta oeste del litoral, en la parroquia Carayaca, la más grande de Vargas, está Chichiriviche de la Costa: un pueblo de pescadores de unas novecientas personas sobre una bahía pequeña y honda, a unas dos horas de Caracas. Se llega desde Catia La Mar por Arrecife y luego por una carretera de tierra que pasa por Oricao, y de allí sale otro camino de tierra que sube hasta la Colonia Tovar (ver «La Colonia Tovar»). El pueblo tiene dos partes: la playa, con las posadas y los centros de buceo, y arriba, junto al río, el pueblo de verdad, con la iglesia y casi toda la gente; río arriba hay pozos de agua tibia. Es uno de los mejores sitios de buceo del país: frente a la punta la bahía tiene unos setenta metros de fondo, y a unos veintidós metros los buzos pusieron un Cristo. El patrón es San Miguel Arcángel, el 29 de septiembre; la Virgen del Carmen, patrona de los pescadores, sale el 16 de julio, y el 24 de junio suenan los tambores de San Juan.
+
+  En la punta este, la carretera de la costa que sale de La Guaira y pasa por Los Caracas, Osma, Todasana y Caruao termina en Chuspa, el último pueblo de Vargas. La parroquia Caruao son seis pueblos afrovenezolanos, Osma, Oritapo, Todasana, La Sabana, Caruao y Chuspa, que tienen sus parrandas de San Juan, sus velorios de Cruz y su parranda de los Inocentes, el 28 de diciembre. En la colonia, su cacao tenía fama de bueno.
+
+  En 2010, los dos extremos viven lejos de todo: del turismo de fin de semana, de la pesca y de lo que dejan los buzos y los mochileros. Cuando llueve, se quedan solos, y entre octubre y diciembre de este año llueve mucho.
 ]

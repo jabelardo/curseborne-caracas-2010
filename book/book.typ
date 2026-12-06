@@ -6,4 +6,8 @@
 #include "chapters/03-oeste.typ"
 #include "chapters/04-sur.typ"
 #include "chapters/05-este.typ"
+#include "chapters/06-cerros.typ"
+#include "chapters/07-avila.typ"
 #include "chapters/01-coast.typ"
+#include "chapters/08-periferia.typ"
+#include "chapters/99-creditos.typ"

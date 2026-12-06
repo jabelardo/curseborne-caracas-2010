@@ -320,6 +320,8 @@ Research note for gazetteer drafting. Facts are summarised from the sources list
 - **Before the town:**
   - The valley was named after **Cacique Chacao**, said to have died defending it against the Spaniards in **1567**.
   - After the earthquake of **11 June 1641** survivors from Caracas settled there. A governor even proposed rebuilding Caracas in Chacao, which the bishop refused.
+    - **Corrected (2026-12-06):** Spanish and English Wikipedia («Terremoto de Caracas de 1641») say the **Ayuntamiento** (city council) proposed
+      rebuilding the city in the savannah of Chacao, and the governor **Ruy Fernández de Fuenmayor** opposed it. The book follows that.
   - In **1764** Governor **José Solano y Bote** began moving people out of epidemic-hit Caracas.
 - **Founding.** The town was laid out in **1768**. Wikipedia credits Solano with founding it in April 1768; guiaccs says the founder and planner are unknown.
   - Residents petitioned on 15 April 1769 for their own parish, separate from La Candelaria. The decree came on **30 September 1769** (English Wikipedia: 27 September), with the same limits as today's municipality.

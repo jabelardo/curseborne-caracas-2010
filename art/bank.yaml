@@ -1,0 +1,3436 @@
+# Image bank of the book (tools/art_bank.py prepares it into build/art/; the template places it only in the kit
+# guide's layouts: zone-opener(art: …) (page 4), art-page (page 5, not used), art-top (page 7), art-bottom (page 8) and art-side
+# (page 12); the credits page reads this file). The bank also keeps vetted alternates that the book doesn't use.
+#
+# Photos: only licences that allow commercial use and changes (CC0, public domain, CC BY, CC BY-SA). Every photo
+# gets the painterly filter, so each is credited as modified. No identifiable person as the subject, no famous
+# living people, no politicians' murals or propaganda, nothing visibly later than 2010.
+# Kit art (source: kit) comes from Onyx Path's community kit, used under the Community Content Agreement; it is
+# never copied into the repository.
+#
+# Fields: id (unique), for (place slug, zone:<zone> or mood:<zone>), source (commons | openverse:<provider> | kit),
+# file (Commons title or kit path), page, url, width, height, author, licence, licence_url, date, subject (English),
+# paint (Kuwahara radius, default 5; 0 = no filter), focus ([x, y], 0–1, the point the crops keep in view),
+# opener (true: also make the darkened copy for white text, for zone openers and art pages), role (where it was
+# meant to go), note (caveats: anachronisms, weak stand-ins).
+
+# Kit art. Not placed at present: the kit guide has no layout for cut-out figures, and the art pack is too small
+# for the full-width and full-page frames. Kept for a possible art-side panel.
+- id: kit-gaki
+  for: la-candelaria
+  source: kit
+  file: art-pack-1/Gaki_1.jpg
+  subject: "Family art: a Gaki among ghosts (beside don Manolo)"
+
+- id: kit-nephilim
+  for: plaza-bolivar
+  source: kit
+  file: art-pack-1/Nephilim_1.jpg
+  subject: "Family art: a Nephilim woman (beside doña Clementina)"
+
+- id: kit-keepers
+  for: macarao
+  source: kit
+  file: art-pack-1/Keepers_1.jpg
+  subject: "Family art: a Keeper woman with a sprig (beside Fidelina)"
+
+- id: kit-raptors
+  for: santa-monica
+  source: kit
+  file: art-pack-1/Raptors_1.jpg
+  subject: "Family art: a Raptor with a cane (beside the Ros)"
+
+- id: kit-bathorites
+  for: country-club
+  source: kit
+  file: art-pack-1/Bathorites_1.jpg
+  subject: "Family art: a Bathorite matriarch (beside Madre Camila)"
+
+- id: kit-munificents
+  for: sabana-grande
+  source: kit
+  file: art-pack-1/Munificents_1.jpg
+  subject: "Family art: a Munificent (beside don Lisandro)"
+
+- id: kit-heirs
+  for: tamanaco
+  source: kit
+  file: art-pack-1/Heirs_1.jpg
+  subject: "Family art: an Heir in an evening gown (beside doña Leonor)"
+
+- id: kit-sphinx
+  for: san-bernardino
+  source: kit
+  file: art-pack-1/Sphinx_1.jpg
+  subject: "Family art: the Sphinx (beside doña Aura)"
+
+- id: kit-eighthands
+  for: teleferico
+  source: kit
+  file: art-pack-1/EightHands_1.jpg
+  subject: "Family art: an Eight Hands spider (the cable car Maldito)"
+
+- id: kit-mavens
+  for: naiguata
+  source: kit
+  file: art-pack-1/Mavens_1.jpg
+  subject: "Family art: a Maven (beside Yusmary)"
+
+- id: kit-hydes
+  for: hacienda-buena-vista-knoche
+  source: kit
+  file: art-pack-1/Hydes_1.jpg
+  subject: "Family art: a Hyde (the Hydes of the hacienda)"
+
+- id: kit-poltergeists
+  for: los-teques
+  source: kit
+  file: art-pack-1/Poltergeists_1.jpg
+  subject: "Family art: a Poltergeist woman (beside Visitación)"
+
+- id: kit-airport
+  for: aeropuerto-maiquetia
+  source: kit
+  file: art-pack-1/CHAPTER-7_3_Airport_20250825.jpg
+  subject: "Scene: magic in an airport terminal"
+
+- id: kit-morgue
+  for: morgue-bello-monte
+  source: kit
+  file: art-pack-1/creppy-morgue-changes-R1-dark-hair-opaque.jpg
+  subject: "Scene: a creepy morgue"
+
+- id: kit-forest
+  for: mood:avila
+  source: kit
+  file: art-pack-1/Primal_Forest_1.jpg
+  subject: "Scene: a haunted primal forest"
+
+- id: kit-thedead
+  for: mood:centro
+  source: kit
+  file: art-pack-1/TheDead_3.jpg
+  subject: "Scene: a ghost on a wet street at night"
+
+- id: kit-law
+  for: catia
+  source: kit
+  file: art-pack-1/law-and-Order_1.jpg
+  subject: "Scene: police on a night street"
+
+- id: kit-highstreet
+  for: mood:este
+  source: kit
+  file: art-pack-1/High-Street_final_20250825.jpg
+  subject: "Scene: a shopping street with something wrong"
+
+- id: kit-mansion
+  for: mood:cerros
+  source: kit
+  file: art-pack-1/Curseborn_Mansion_Final_Revised.jpg
+  subject: "Scene: a dark mansion at night"
+
+- id: kit-chapel
+  for: mood:centro
+  source: kit
+  file: art-pack-1/Curseborn_Chapel.jpg
+  subject: "Scene: a red-lit chapel"
+
+
+# Photos: El Centro and El Oeste (search group A)
+- id: edificio-la-francia-fachada
+  for: edificio-la-francia
+  role: landmark
+  source: commons
+  file: File:Idaphot la francia.jpg
+  page: https://commons.wikimedia.org/wiki/File:Idaphot_la_francia.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Idaphot_la_francia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 5184
+  height: 3456
+  author: Idania Valero
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-09-17'
+  subject: The La Francia jewellers' building on the corner of Plaza Bolívar, seen past a colonial cornice and street lamps
+  note: '2017 photo after the restoration that followed the 2010 expropriation: the red pilaster paint and the newer sign
+    on the building behind may not match 2010. Crop the right edge to drop the neighbouring sign'
+
+- id: edificio-la-francia-esquina
+  for: edificio-la-francia
+  role: alternate
+  source: commons
+  file: File:Edificio La Francia, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Edificio_La_Francia,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/47/Edificio_La_Francia%2C_Caracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 1944
+  height: 2592
+  author: Luvilu67
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-04-14'
+  subject: The La Francia building, white facade with balconies, from the street corner (portrait)
+  note: 2017, scaffolding at street level; just under 2000 px tall-side 2592 px; small flag on the facade
+
+- id: palacio-academias-avenida
+  for: palacio-de-las-academias
+  role: landmark
+  source: commons
+  file: File:Conoce caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Conoce_caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ae/Conoce_caracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2048
+  height: 1536
+  author: Katherine Rojas Mujica
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-24'
+  subject: The neo-Gothic facade and spires of the Palacio de las Academias along Avenida Universidad, palms and street
+    lamps
+  note: '2014; only 2048 px wide; tower blocks in the background are pre-2010 People: small figures.'
+
+- id: palacio-academias-san-francisco
+  for: palacio-de-las-academias
+  role: alternate
+  source: commons
+  file: File:Iglesia de San Francisco (Caracas) 1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_(Caracas)_1.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Iglesia_de_San_Francisco_%28Caracas%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 5184
+  height: 3456
+  author: José Manuel España Figueroa
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-09-17'
+  subject: The colonial church of San Francisco beside the Palacio de las Academias, old ceiba tree on the left
+  note: 2017; city towers behind are pre-2010
+
+- id: santa-teresa-cielo
+  for: basilica-de-santa-teresa
+  role: landmark
+  source: commons
+  file: File:Santa Teresa Church.jpg
+  page: https://commons.wikimedia.org/wiki/File:Santa_Teresa_Church.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/55/Santa_Teresa_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY 2.5
+  licence_url: https://creativecommons.org/licenses/by/2.5
+  date: '2007-10-05'
+  subject: The white Basílica de Santa Teresa from below, domes and columns against a dark cloudy sky
+  note: 2007; Commons description says 'Santa Ana Church' by mistake, it is Santa Teresa (category Iglesia de Santa Teresa).
+    2048 px
+
+- id: teatro-municipal-sala
+  for: basilica-de-santa-teresa
+  role: alternate
+  source: commons
+  file: File:Teatro Municipal de Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/63/Teatro_Municipal_de_Caracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 7270
+  height: 5456
+  author: EneasMx
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-03-19'
+  subject: The empty gilded horseshoe auditorium of the Teatro Municipal under its chandelier
+  note: 2017; very large (7270 px); good dark interior for spot art
+  opener: true
+
+- id: el-silencio-arcadas
+  for: el-silencio
+  role: landmark
+  source: commons
+  file: File:El Silencio, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:El_Silencio,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e7/El_Silencio%2C_Caracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2592
+  height: 1944
+  author: Liliana Amundaraín
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2008-08-28'
+  subject: 'El Silencio: the arcaded 1940s housing blocks of the reurbanización, street with parked cars and the Ávila in
+    the distance'
+  note: '2008, CC BY 2.0; a few distant pedestrians under the arcades; shop sign on the right People: small figures.'
+
+- id: el-silencio-plaza-oleary
+  for: el-silencio
+  role: alternate
+  source: commons
+  file: File:Plaza O'Leary.jpg
+  page: https://commons.wikimedia.org/wiki/File:Plaza_O%27Leary.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6d/Plaza_O%27Leary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4160
+  height: 3120
+  author: Muago
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2021-10-30'
+  subject: The fountain of Plaza O'Leary framed by the El Silencio blocks under a grey sky
+  note: 2021 photo; the plaza and blocks looked the same in 2010 as far as can be seen
+
+- id: panteon-nacional-avila
+  for: panteon-nacional
+  role: landmark
+  source: commons
+  file: File:Panteon Nacional - Caracas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Panteon_Nacional_-_Caracas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4e/Panteon_Nacional_-_Caracas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 1800
+  height: 1350
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-06-13'
+  subject: The white towers of the Panteón Nacional seen from a nearby block, the green wall of the Ávila behind
+  note: '2008, before the 2013 mausoleum was built; only 1800 px wide: use as column or half-page art, not full page'
+
+- id: panteon-nacional-cupulas
+  for: panteon-nacional
+  role: alternate
+  source: commons
+  file: File:Cúpulas del Panteón Nacional.jpg
+  page: https://commons.wikimedia.org/wiki/File:C%C3%BApulas_del_Pante%C3%B3n_Nacional.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3d/C%C3%BApulas_del_Pante%C3%B3n_Nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 1999
+  height: 1499
+  author: Carlos Santos
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-02'
+  subject: The two red-and-white domed towers of the Panteón Nacional against a pale sky
+  note: '2014 but only the towers show (the 2013 mausoleum is out of frame); 1999 px. Avoid the other Commons photos of
+    the plaza: most show the post-2010 white mausoleum'
+
+- id: la-pastora-calle
+  for: la-pastora
+  role: landmark
+  source: commons
+  file: File:Idaphotolp (5).jpg
+  page: https://commons.wikimedia.org/wiki/File:Idaphotolp_(5).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Idaphotolp_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4622
+  height: 3456
+  author: Idania Valero
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-09-16'
+  subject: A sloping La Pastora street of pastel colonial houses with barred windows, tangled power lines and the hills
+    beyond
+  note: 2017; tower blocks on the left edge are pre-2010
+
+- id: la-pastora-cuartel-san-carlos
+  for: la-pastora
+  role: alternate
+  source: commons
+  file: File:Cuartel San Carlos 02.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cuartel_San_Carlos_02.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/44/Cuartel_San_Carlos_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2304
+  height: 1728
+  author: Antonio Gagliardi ( ToXmAn )
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2008'
+  subject: The long stone wall of the old Cuartel San Carlos on a wet street
+  note: 2008-11; 2304 px; tiny flag on the roof
+
+- id: torre-de-david-tormenta
+  for: torre-de-david
+  role: landmark
+  source: commons
+  file: File:Torre de David - Centro Financiero Confinanzas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Torre_de_David_-_Centro_Financiero_Confinanzas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Torre_de_David_-_Centro_Financiero_Confinanzas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2987
+  height: 4476
+  author: EneasMx
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-03-20'
+  subject: The unfinished Torre de David (Centro Financiero Confinanzas) rising dark and half-glazed against the shadowed
+    Ávila
+  note: 2017, after the 2014 eviction, but the shell looks as in 2010; strong portrait image, also an opener candidate for
+    el Centro
+  opener: true
+
+- id: torre-de-david-fachada
+  for: torre-de-david
+  role: alternate
+  source: commons
+  file: File:Vertical Slum Invasion in Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vertical_Slum_Invasion_in_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Vertical_Slum_Invasion_in_Caracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2704
+  height: 2848
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-03-30'
+  subject: 'Close view of the Torre de David facade: raw concrete floors filled in with brick by the squatters, laundry
+    hanging'
+  note: 2014, CC0; shows the occupied tower as it was from 2007 on
+
+- id: bellas-artes-museo
+  for: bellas-artes
+  role: landmark
+  source: commons
+  file: File:Bellas Artes de Caracas 2013 001.JPG
+  page: https://commons.wikimedia.org/wiki/File:Bellas_Artes_de_Caracas_2013_001.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/d/da/Bellas_Artes_de_Caracas_2013_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4320
+  height: 3240
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-07-13'
+  subject: The neoclassical colonnade of the Museo de Bellas Artes with the Ávila and a tower block behind
+  note: '2013; exhibition banners on the facade carry small text; a few walkers in front, not identifiable People: small
+    figures.'
+
+- id: bellas-artes-columnas
+  for: bellas-artes
+  role: alternate
+  source: commons
+  file: File:Bellas Artes de Caracas 2013 005.jpg
+  page: https://commons.wikimedia.org/wiki/File:Bellas_Artes_de_Caracas_2013_005.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Bellas_Artes_de_Caracas_2013_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3240
+  height: 4320
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-07-13'
+  subject: The museum's courtyard and minaret-like tower framed between two columns (portrait)
+  note: 2013; good column-width spot art
+
+- id: parque-central-2010
+  for: parque-central
+  role: landmark
+  source: commons
+  file: File:Caracas central park.jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas_central_park.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/32/Caracas_central_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3648
+  height: 2736
+  author: Cristóbal Alvarado Minic
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-06-24'
+  subject: The twin towers of Parque Central rising over the packed blocks of the centre, barrios climbing the hills behind
+  note: 'Taken 2010-06-24: exactly the period. Haze; good half-page art'
+
+- id: parque-central-atardecer
+  for: zone:centro
+  role: opener
+  source: commons
+  file: File:Atardecer Parque Central.jpg
+  page: https://commons.wikimedia.org/wiki/File:Atardecer_Parque_Central.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/02/Atardecer_Parque_Central.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2536
+  height: 3804
+  author: Giovannic93
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-03-27'
+  subject: The two Parque Central towers in silhouette against an orange dusk sky, palm frond at the edge (portrait)
+  note: 2013; 2536 x 3804, already portrait; dark sky top and bottom leaves room for white poem text
+
+- id: parque-central-desde-arriba
+  for: parque-central
+  role: alternate
+  source: commons
+  file: File:CaracasParqueCentral.jpg
+  page: https://commons.wikimedia.org/wiki/File:CaracasParqueCentral.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d8/CaracasParqueCentral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3872
+  height: 2592
+  author: Paulino Moran
+  licence: CC BY-SA 2.0
+  licence_url: https://creativecommons.org/licenses/by-sa/2.0
+  date: '2009-06-09'
+  subject: 'View from the top of a Parque Central tower: the second tower and the city spreading toward the hills'
+  note: 2009, CC BY-SA 2.0
+
+- id: nuevo-circo-anochecer
+  for: nuevo-circo-san-agustin
+  role: landmark
+  source: commons
+  file: File:Anochecer en Caracas, Octubre del año 2007.jpg
+  page: https://commons.wikimedia.org/wiki/File:Anochecer_en_Caracas,_Octubre_del_a%C3%B1o_2007.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/00/Anochecer_en_Caracas%2C_Octubre_del_a%C3%B1o_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2048
+  height: 1536
+  author: Cristian Borquez
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2007-10-27'
+  subject: The empty stands of the Nuevo Circo bullring at nightfall under a heavy blue sky, tower blocks and a lit billboard
+    beyond
+  note: 2007-10; 2048 px; the lit billboard on the skyline could be cropped or toned down
+
+- id: metrocable-san-agustin
+  for: nuevo-circo-san-agustin
+  role: alternate
+  source: commons
+  file: File:Metrocableccs.jpg
+  page: https://commons.wikimedia.org/wiki/File:Metrocableccs.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Metrocableccs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2472
+  height: 3296
+  author: tatadbb - María Leandro
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2009-08-27'
+  subject: A red Metrocable gondola on its cable in San Agustín, a Parque Central tower behind (portrait)
+  note: 2009-08, during trials; the San Agustín Metrocable opened in January 2010
+
+- id: el-helicoide-atardecer
+  for: el-helicoide
+  role: landmark
+  source: commons
+  file: File:Atardecer y Helicoide.JPG
+  page: https://commons.wikimedia.org/wiki/File:Atardecer_y_Helicoide.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Atardecer_y_Helicoide.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2560
+  height: 1920
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2009-04-10'
+  subject: El Helicoide's dome and spiral in black silhouette against a pink and orange sunset over the hills
+  note: 2009, CC BY-SA 3.0 (found via Openverse, metadata from Commons); dark lower half, good for white text; also an opener
+    candidate
+
+- id: el-helicoide-2008
+  for: el-helicoide
+  role: alternate
+  source: commons
+  file: File:El Helicoide 2008.jpg
+  page: https://commons.wikimedia.org/wiki/File:El_Helicoide_2008.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/ef/El_Helicoide_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2259
+  height: 1272
+  author: Jesús Rincón
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2008-07-18'
+  subject: The spiral ramps and dome of El Helicoide on its rock above the barrios, under a grey sky
+  note: '2008; only 2259 x 1272: half-page width at most. The rest of the Commons category is 2018 protest photos (rejected)'
+
+- id: el-helicoide-maqueta-1957
+  for: el-helicoide
+  role: historic
+  source: commons
+  file: File:Correio da Manhã AN 006.jpg
+  page: https://commons.wikimedia.org/wiki/File:Correio_da_Manh%C3%A3_AN_006.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Correio_da_Manh%C3%A3_AN_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 1862
+  height: 1327
+  author: autor desconocido
+  licence: Public domain
+  date: '1957-04-09'
+  subject: 'Architectural model of El Helicoide as planned in the 1950s: spiral ramps, dome and access roads'
+  note: Public domain (Correio da Manhã collection, Arquivo Nacional, Brazil), 1957; photo of a model, black and white
+
+- id: el-calvario-arco-capilla
+  for: el-calvario
+  role: landmark
+  source: commons
+  file: File:Arco del Calvario y Capilla de Lourdes.jpg
+  page: https://commons.wikimedia.org/wiki/File:Arco_del_Calvario_y_Capilla_de_Lourdes.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/18/Arco_del_Calvario_y_Capilla_de_Lourdes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3533
+  height: 2355
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-03-30'
+  subject: The Arco de la Federación at El Calvario among dry-season trees, the Gothic spire of the Lourdes chapel behind
+  note: 2014, CC0
+
+- id: el-calvario-vista-centro
+  for: el-calvario
+  role: alternate
+  source: commons
+  file: File:Caracas, El Calvario.jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas,_El_Calvario.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/38/Caracas%2C_El_Calvario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2048
+  height: 1537
+  author: Esclasans
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-27'
+  subject: View from the wooded hill of El Calvario over a railing to the towers of the centre
+  note: 2014; 2048 px; towers are pre-2010
+
+- id: 23-de-enero-superbloques
+  for: 23-de-enero
+  role: landmark
+  source: commons
+  file: File:Parte de Los Bloques del 23 de Enero.JPG
+  page: https://commons.wikimedia.org/wiki/File:Parte_de_Los_Bloques_del_23_de_Enero.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4e/Parte_de_Los_Bloques_del_23_de_Enero.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4608
+  height: 3456
+  author: Alexis Carmona
+  licence: CC BY 3.0
+  licence_url: https://creativecommons.org/licenses/by/3.0
+  date: '2013-09-25'
+  subject: The long superbloques of the 23 de Enero above a hillside of brick ranchos, grey sky and mountains
+  note: 2013, CC BY 3.0
+
+- id: 23-de-enero-tormenta
+  for: 23-de-enero
+  role: alternate
+  source: commons
+  file: File:Tormenta Eléctrica 23 de Enero.jpg
+  page: https://commons.wikimedia.org/wiki/File:Tormenta_El%C3%A9ctrica_23_de_Enero.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ad/Tormenta_El%C3%A9ctrica_23_de_Enero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2048
+  height: 1356
+  author: Alejandro Matheus
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-01'
+  subject: Lightning in a violet storm sky over the lit blocks of the 23 de Enero at night
+  note: '2014; 2048 px; very atmospheric: also fits mood or a half-page opener'
+
+- id: el-junquito-crepusculo
+  for: el-junquito
+  role: landmark
+  source: commons
+  file: File:Vista al avila desde el Junquito.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vista_al_avila_desde_el_Junquito.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/31/Vista_al_avila_desde_el_Junquito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3264
+  height: 2448
+  author: Melissa0221
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2016-06-08'
+  subject: 'Twilight from El Junquito: dark ridges in silhouette under a red and violet sky'
+  note: 2016; the landscape is timeless. No usable photo of the town itself on Commons
+
+- id: la-yaguara-estacion
+  for: la-yaguara
+  role: landmark
+  source: commons
+  file: File:Estación La Yaguara, Caracas, Venezuela, 2007.jpg
+  page: https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_La_Yaguara,_Caracas,_Venezuela,_2007.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Estaci%C3%B3n_La_Yaguara%2C_Caracas%2C_Venezuela%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3056
+  height: 2292
+  author: Lisandro 2017
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2007-01-06'
+  subject: The concrete La Yaguara Metro station under an overcast sky
+  note: '2007; a few people sitting at the entrance, far and small. Industrial zone itself not found on Commons People:
+    small figures.'
+
+- id: perez-carreno-hospital
+  for: perez-carreno
+  role: landmark
+  source: commons
+  file: File:Hospital General Dr. Miguel Pérez Carreño.jpg
+  page: https://commons.wikimedia.org/wiki/File:Hospital_General_Dr._Miguel_P%C3%A9rez_Carre%C3%B1o.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Hospital_General_Dr._Miguel_P%C3%A9rez_Carre%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4160
+  height: 3120
+  author: Muago
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2022-05-31'
+  subject: The tall blue-striped block of the Hospital Miguel Pérez Carreño behind a fence, an ambulance in front
+  note: '2022 photo, CC0; building unchanged since the 1970s but the ambulance livery is recent: crop or paint it out'
+
+- id: antimano-crepusculo
+  for: antimano
+  role: landmark
+  source: commons
+  file: File:Crepúsculo de Antímano - Antimano's twilight..JPG
+  page: https://commons.wikimedia.org/wiki/File:Crep%C3%BAsculo_de_Ant%C3%ADmano_-_Antimano%27s_twilight..JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/2/25/Crep%C3%BAsculo_de_Ant%C3%ADmano_-_Antimano%27s_twilight..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3198
+  height: 2132
+  author: RivasCAI
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-01-09'
+  subject: 'Night falling over Antímano: the lights of the hillside barrios under a deep blue dusk, seen from Montalbán'
+  note: 2014; dark and moody, also usable as filler or mood. The 1890 railway-station photo on Commons carries watermarks
+    (rejected)
+
+- id: caricuao-bloques
+  for: caricuao
+  role: landmark
+  source: commons
+  file: File:Ecomontaña Caricuao - Venezuela II Parte 04.JPG
+  page: https://commons.wikimedia.org/wiki/File:Ecomonta%C3%B1a_Caricuao_-_Venezuela_II_Parte_04.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/6/69/Ecomonta%C3%B1a_Caricuao_-_Venezuela_II_Parte_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3264
+  height: 2448
+  author: Maatrals
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-23'
+  subject: The apartment blocks of Caricuao scattered in a green valley among dry hills
+  note: '2014'
+
+- id: caricuao-zamuros
+  for: caricuao
+  role: alternate
+  source: commons
+  file: File:Huyen los Cuervos.jpg
+  page: https://commons.wikimedia.org/wiki/File:Huyen_los_Cuervos.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Huyen_los_Cuervos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4000
+  height: 2248
+  author: Saravir
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-03-03'
+  subject: Black vultures circling over the trees of the Caricuao zoo under heavy clouds
+  note: 2014; uncanny filler or spot art
+  opener: true
+
+- id: macarao-cordillera
+  for: macarao
+  role: landmark
+  source: commons
+  file: File:Extenciones de montaña que protejen la cordillera de la costa.jpg
+  page: https://commons.wikimedia.org/wiki/File:Extenciones_de_monta%C3%B1a_que_protejen_la_cordillera_de_la_costa.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Extenciones_de_monta%C3%B1a_que_protejen_la_cordillera_de_la_costa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3648
+  height: 2736
+  author: Arnaldo Noguera Sifontes
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-04-05'
+  subject: Forested ridges of the Parque Nacional Macarao seen through bare, dead trunks
+  note: 2015; the national park, not the urban parish (no usable photo of Curucay church or barrio Kennedy on Commons)
+
+- id: macarao-pinar
+  for: macarao
+  role: alternate
+  source: commons
+  file: File:Bosque de pinos en La Culebra.jpg
+  page: https://commons.wikimedia.org/wiki/File:Bosque_de_pinos_en_La_Culebra.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Bosque_de_pinos_en_La_Culebra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2736
+  height: 3648
+  author: Arnaldo Noguera Sifontes
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-04-05'
+  subject: A dark pine wood in Macarao national park (La Culebra), straight trunks and a red dirt path (portrait)
+  note: 2015; pines planted, eerie and dim; on the Miranda side of the park
+
+- id: la-candelaria-iglesia
+  for: la-candelaria
+  role: landmark
+  source: commons
+  file: File:La Candelaria Church.jpg
+  page: https://commons.wikimedia.org/wiki/File:La_Candelaria_Church.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c4/La_Candelaria_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 1844
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY 2.5
+  licence_url: https://creativecommons.org/licenses/by/2.5
+  date: '2007'
+  subject: The blue-and-white facade of the church of La Candelaria framed by the dark crowns of the plaza's trees
+  note: '2007, CC BY 2.5; 1844 px wide: column or half-page art. The church holds the tomb of José Gregorio Hernández'
+
+- id: la-candelaria-iglesia-plaza
+  for: la-candelaria
+  role: alternate
+  source: commons
+  file: File:Iglesia de Nuestra Señora de la Candelaria.jpg
+  page: https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Candelaria.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Candelaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 1840
+  height: 4000
+  author: Muago
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2021-10-25'
+  subject: The church of La Candelaria and its bell tower seen across the plaza (portrait)
+  note: '2021, CC0; 1840 x 4000; a few distant figures. Façade colour may have been repainted since 2010 (white/grey here,
+    blue in 2007) People: small figures.'
+
+- id: altagracia-palacio-blanco
+  for: altagracia
+  role: landmark
+  source: commons
+  file: File:Palacio Blanco.JPG
+  page: https://commons.wikimedia.org/wiki/File:Palacio_Blanco.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Palacio_Blanco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4608
+  height: 3456
+  author: Alexis Carmona
+  licence: CC BY 3.0
+  licence_url: https://creativecommons.org/licenses/by/3.0
+  date: '2013-09-25'
+  subject: The long white Palacio Blanco across a sports field, tower blocks and the clouded Ávila behind
+  note: 2013, CC BY 3.0; the Iglesia de Altagracia itself has no usable large photo on Commons
+
+- id: altagracia-calle
+  for: altagracia
+  role: alternate
+  source: commons
+  file: File:Centro de Caracas, Altagracia..jpg
+  page: https://commons.wikimedia.org/wiki/File:Centro_de_Caracas,_Altagracia..jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/46/Centro_de_Caracas%2C_Altagracia..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2048
+  height: 1536
+  author: LHommeDuMonde
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-31'
+  subject: A tree-lined paved street in Altagracia with old buildings and a few walkers
+  note: '2014; 2048 px People: small figures.'
+
+- id: centro-luna
+  for: mood:centro
+  role: mood
+  source: commons
+  file: File:01 - Luna en Caracas.JPG
+  page: https://commons.wikimedia.org/wiki/File:01_-_Luna_en_Caracas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cf/01_-_Luna_en_Caracas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 5184
+  height: 3456
+  author: Luis Jaimes
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-10-19'
+  subject: A full moon rising behind dark tower blocks and a radio mast, mist drifting over the night city
+  note: 2013; exact place not given (a Caracas skyline); very dark, good filler
+
+- id: centro-guaire-autopista
+  for: mood:centro
+  role: mood
+  source: commons
+  file: File:"Río" Guaire a la altura de Colinas de Bello Monte.jpg
+  page: https://commons.wikimedia.org/wiki/File:%22R%C3%ADo%22_Guaire_a_la_altura_de_Colinas_de_Bello_Monte.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/49/%22R%C3%ADo%22_Guaire_a_la_altura_de_Colinas_de_Bello_Monte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 4272
+  height: 2602
+  author: Jesus Enrique Morao Blanco
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-12-24'
+  subject: The Guaire river running in its concrete channel under a highway overpass, walls covered in graffiti
+  note: 2012; at Colinas de Bello Monte, just east of the centre; black bars top and bottom of the file must be cropped
+
+- id: centro-metro-fantasma
+  for: mood:centro
+  role: mood
+  source: commons
+  file: File:Corriendo.Metro de Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Corriendo.Metro_de_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/24/Corriendo.Metro_de_Caracas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3264
+  height: 2448
+  author: Edwin Toro
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-04-21'
+  subject: A Caracas Metro station concourse with a ghostly motion-blurred walker crossing toward the turnstiles
+  note: '2015; the blurred figure is not identifiable; a few small figures at the edges. Ticket hall and signs as in 2010
+    People: small figures.'
+
+- id: centro-lluvia
+  for: mood:centro
+  role: mood
+  source: commons
+  file: File:Caracas - View from hotel window.jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas_-_View_from_hotel_window.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Caracas_-_View_from_hotel_window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 1920
+  height: 2560
+  author: blogefl
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2007-10-30'
+  subject: 'Pouring rain over a central Caracas avenue seen from a hotel window: wet lanes, an underpass, brown office towers
+    in the grey'
+  note: 2007-10, CC BY 2.0, 1920 x 2560 portrait; window railing at the bottom can be cropped
+
+- id: centro-noche-2010
+  for: zone:centro
+  role: opener
+  source: commons
+  file: File:Caracas night year 2010.jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas_night_year_2010.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/37/Caracas_night_year_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3264
+  height: 2448
+  author: Erik Cleves Kristensen
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-09-23'
+  subject: 'Caracas at night from a hillside: a highway curving in streaks of light between dark tower blocks, a lit building
+    site'
+  note: 'Taken 2010-09-23, CC BY 2.0; 3264 x 2448: for a portrait page crop around the highway curve; black sky at the top
+    for the poem'
+
+- id: plaza-bolivar-catedral
+  for: plaza-bolivar
+  role: landmark
+  source: commons
+  file: File:Catedral de Caracas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Catedral_de_Caracas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/4/47/Catedral_de_Caracas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 3456
+  height: 4608
+  author: Alexis Carmona
+  licence: CC BY 3.0
+  licence_url: https://creativecommons.org/licenses/by/3.0
+  date: '2013-09-11'
+  subject: The white Caracas Cathedral and its bell tower on the corner of Plaza Bolívar under a cloudy sky, passers-by
+    small at its foot (portrait)
+  note: '2013, CC BY 3.0; 3456 x 4608 People: small figures.'
+
+- id: plaza-bolivar-1870
+  for: plaza-bolivar
+  role: historic
+  source: commons
+  file: File:Lessman, Federico Carlos - Plaza Major mit Kathedrale (Zeno Fotografie).jpg
+  page: https://commons.wikimedia.org/wiki/File:Lessman,_Federico_Carlos_-_Plaza_Major_mit_Kathedrale_(Zeno_Fotografie).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/40/Lessman%2C_Federico_Carlos_-_Plaza_Major_mit_Kathedrale_%28Zeno_Fotografie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  width: 2024
+  height: 2195
+  author: Lessman, Federico Carlos
+  licence: Public domain
+  date: c. 1870
+  subject: The cathedral tower and the old Plaza Mayor around 1870, the Ávila behind (Federico Lessmann)
+  note: 'Public domain, c. 1870; black and white, worn print edges People: small figures.'
+
+
+# Photos: El Centro and El Oeste, second part (search group A)
+- id: catia-propatria-cerro
+  for: catia
+  role: landmark
+  source: commons
+  file: File:PROPATRIA-CARACAS VENEZUELA.JPG
+  page: https://commons.wikimedia.org/wiki/File:PROPATRIA-CARACAS_VENEZUELA.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b1/PROPATRIA-CARACAS_VENEZUELA.JPG
+  width: 3648
+  height: 2736
+  author: Ronaldy Lugo
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-12'
+  subject: A hillside of brick ranchos stacked one above another in the barrio of Propatria, Catia, under a hard blue sky
+  note: 2013, CC BY-SA 3.0 (photographed from a home in the barrio). The Catia boulevard and market have no usable photo
+    on Commons
+
+- id: catia-propatria-azoteas
+  for: catia
+  role: alternate
+  source: commons
+  file: File:PROPATRIA - CARACAS - VENEZUELA.JPG
+  page: https://commons.wikimedia.org/wiki/File:PROPATRIA_-_CARACAS_-_VENEZUELA.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/3/31/PROPATRIA_-_CARACAS_-_VENEZUELA.JPG
+  width: 3648
+  height: 2736
+  author: Ronaldy Lugo
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-12'
+  subject: Rooftops of unfinished brick houses in Propatria looking out over the tower blocks of Catia to the mountains,
+    power lines overhead
+  note: 2013, CC BY-SA 3.0; a plant with pink flowers in the right foreground
+
+- id: el-paraiso-tunel
+  for: el-paraiso
+  role: landmark
+  source: commons
+  file: File:El Paraíso tunnel main gate of Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:El_Para%C3%ADso_tunnel_main_gate_of_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/95/El_Para%C3%ADso_tunnel_main_gate_of_Caracas.jpg
+  width: 4156
+  height: 2716
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2013-12-25'
+  subject: The El Paraíso tunnel mouth on the Francisco Fajardo motorway, a whole hillside of brick barrio houses piled
+    above it
+  note: '2013-12-25, CC0; Commons calls it the El Paraíso tunnel (built 1967-68). A small vertical banner above the tunnel
+    has unreadable content: paint it out in case it is political. No usable photo of the old quintas, La Planta or the hipódromo'
+
+- id: el-paraiso-rcr
+  for: el-paraiso
+  role: alternate
+  source: commons
+  file: File:RCR building - Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:RCR_building_-_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/24/RCR_building_-_Caracas.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-08-10'
+  subject: The brick tower of Radio Caracas Radio crowned with satellite dishes and antennas, red RCR letters on the wall
+  note: 2008, CC BY-SA 3.0; 2048 px; Commons category places it in El Paraíso
+
+- id: la-vega-hacienda
+  for: la-vega
+  role: landmark
+  source: commons
+  file: File:Hacienda La Vega, El Paraiso, Caracas, Venezuela 2.jpg
+  page: https://commons.wikimedia.org/wiki/File:Hacienda_La_Vega,_El_Paraiso,_Caracas,_Venezuela_2.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Hacienda_La_Vega%2C_El_Paraiso%2C_Caracas%2C_Venezuela_2.jpg
+  width: 2048
+  height: 1237
+  author: SoftGirl2021
+  licence: CC BY 3.0
+  licence_url: https://creativecommons.org/licenses/by/3.0
+  date: '2019-11-30'
+  subject: The colonnaded colonial house of the Hacienda La Vega with its tiled roof, garden and palm
+  note: 2019, CC BY 3.0, 2048 x 1237 (half-page at most); Commons labels it El Paraíso, it stands on the La Vega side. No
+    usable photo of the barrio, the cement-works chimneys or the UCAB campus outdoors
+
+- id: zona-oeste-bruma
+  for: zone:oeste
+  role: opener
+  source: commons
+  file: File:Atardecer con bruma en Caracas..JPG
+  page: https://commons.wikimedia.org/wiki/File:Atardecer_con_bruma_en_Caracas..JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/6/67/Atardecer_con_bruma_en_Caracas..JPG
+  width: 3648
+  height: 2736
+  author: Ymmer Vanegas
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-08-23'
+  subject: 'Sunset haze over Caracas: mountains in silhouette above a bank of mist, dark rooftops and barrios in the foreground'
+  note: Taken 2010-08-23 from Colinas de Bello Monte looking west over the valley; 3648 x 2736; crop to portrait around
+    the bright mist, dark lower third for text
+  opener: true
+
+- id: zona-oeste-viaducto
+  for: zone:oeste
+  role: opener
+  source: commons
+  file: File:Barrio Federico Quiroz 2.JPG
+  page: https://commons.wikimedia.org/wiki/File:Barrio_Federico_Quiroz_2.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Barrio_Federico_Quiroz_2.JPG
+  width: 3872
+  height: 2592
+  author: Tyraelux
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-05-22'
+  subject: 'From Barrio Federico Quiroz: green hills, scattered ranchos and the highway viaduct toward La Guaira under misty
+    blue mountains'
+  note: 2011, CC BY-SA 3.0, 3872 x 2592; the new viaduct replaced the collapsed one in 2007, so it matches 2010
+
+- id: oeste-niebla-caricuao
+  for: mood:oeste
+  role: mood
+  source: commons
+  file: File:Ecomontaña Caricuao - Venezuela 08.JPG
+  page: https://commons.wikimedia.org/wiki/File:Ecomonta%C3%B1a_Caricuao_-_Venezuela_08.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2b/Ecomonta%C3%B1a_Caricuao_-_Venezuela_08.JPG
+  width: 3264
+  height: 2448
+  author: Maatrals
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-23'
+  subject: A sea of cloud filling the valleys below the Caricuao ridges, red-tipped grass in the foreground
+  note: 2014; fog in the mountains of the west
+
+- id: oeste-barrio-ladera
+  for: mood:oeste
+  role: mood
+  source: commons
+  file: File:Slums in Libertador Municipality, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Slums_in_Libertador_Municipality,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Slums_in_Libertador_Municipality%2C_Caracas.jpg
+  width: 4288
+  height: 2496
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2013-12-25'
+  subject: A whole hillside of self-built brick houses in a Caracas barrio under a pale sky
+  note: 2013, CC0; Libertador municipality, exact barrio not given
+
+- id: oeste-ranchos-2010
+  for: mood:oeste
+  role: mood
+  source: commons
+  file: File:Ranchos en Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Ranchos_en_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Ranchos_en_Caracas.jpg
+  width: 2592
+  height: 3456
+  author: Olga Berrios
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-06-20'
+  subject: Tin and brick roofs of ranchos crowded below tall apartment blocks (portrait)
+  note: Taken 2010-06-20, CC BY 2.0, 2592 x 3456; exact place not given
+
+- id: oeste-metro-adjuntas
+  for: mood:oeste
+  role: mood
+  source: commons
+  file: File:2007 Caracas Metrobus.jpg
+  page: https://commons.wikimedia.org/wiki/File:2007_Caracas_Metrobus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/13/2007_Caracas_Metrobus.jpg
+  width: 2560
+  height: 1920
+  author: Killman2.0
+  licence: CC BY-SA 2.5
+  licence_url: https://creativecommons.org/licenses/by-sa/2.5
+  date: '2007-02-17'
+  subject: A Metro train and an orange-striped Metrobús at Las Adjuntas, tracks under repair, hillside housing behind
+  note: '2007, CC BY-SA 2.5; the bus driver is visible small through the windscreen People: small figures.'
+
+
+# Photos: El Sur, El Este and Los Cerros (search group B)
+- id: ucv-aula-magna-avila
+  for: ciudad-universitaria
+  role: landmark
+  source: commons
+  file: File:UCV (5).jpg
+  page: https://commons.wikimedia.org/wiki/File:UCV_(5).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2c/UCV_%285%29.jpg
+  width: 3664
+  height: 2748
+  author: Mitchell Maniglia
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2009-01-21'
+  subject: The Aula Magna's grey concrete shell and its mural wall under an overcast sky, the Ávila behind
+  note: 2009 photo; flat light, takes a dark filter well
+
+- id: ucv-pasillos-cubiertos
+  for: ciudad-universitaria
+  role: alternate
+  source: commons
+  file: File:Pasillo a Tierra de Nadie.JPG
+  page: https://commons.wikimedia.org/wiki/File:Pasillo_a_Tierra_de_Nadie.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/9/90/Pasillo_a_Tierra_de_Nadie.JPG
+  width: 4608
+  height: 3059
+  author: Marcela Martínez
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-02'
+  subject: Villanueva's wavy covered walkway leading to Tierra de Nadie, among trees and a mural
+  note: 2014; looked the same in 2010
+
+- id: ucv-pasillo-medicina-bn
+  for: mood:sur
+  role: mood
+  source: commons
+  file: File:Medicina experimental UCV (4309004810).jpg
+  page: https://commons.wikimedia.org/wiki/File:Medicina_experimental_UCV_(4309004810).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6c/Medicina_experimental_UCV_%284309004810%29.jpg
+  width: 2516
+  height: 1867
+  author: franzconde from Amsterdam, The Netherlands
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-01-25'
+  subject: 'Black-and-white corridor of the Instituto de Medicina Experimental (UCV): barred gates, payphones, long empty
+    hallway'
+  note: '2010-01-25; uncanny, good for «el cuarto oscuro» or a filler; one tiny distant figure at the far end People: small
+    figures.'
+
+- id: tres-gracias-diluvio
+  for: santa-monica
+  role: landmark
+  source: commons
+  file: File:Las Tres Gracias ante el diluvio, Caracas, Venezuela. (2178443736).jpg
+  page: https://commons.wikimedia.org/wiki/File:Las_Tres_Gracias_ante_el_diluvio,_Caracas,_Venezuela._(2178443736).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fa/Las_Tres_Gracias_ante_el_diluvio%2C_Caracas%2C_Venezuela._%282178443736%29.jpg
+  width: 1606
+  height: 1128
+  author: R Barraez D´Lucca from Caracas, Venezuela
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2008-01-08'
+  subject: The Three Graces statue (Plaza Las Tres Gracias, Los Chaguaramos) in silhouette against a storm sky
+  note: '2008; 1606 px wide: column-width or half-page at most'
+  opener: true
+
+- id: plaza-tres-gracias-fuente
+  for: santa-monica
+  role: alternate
+  source: commons
+  file: File:Plaza Las Tres Gracias, Municipio Libertador.JPG
+  page: https://commons.wikimedia.org/wiki/File:Plaza_Las_Tres_Gracias,_Municipio_Libertador.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Plaza_Las_Tres_Gracias%2C_Municipio_Libertador.JPG
+  width: 3648
+  height: 2736
+  author: Auxi84
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-28'
+  subject: 'Plaza Las Tres Gracias: the statue on its pool among palms, a Los Chaguaramos apartment block behind'
+  note: 2013 daylight, 3648 px
+
+- id: cementerio-sur-panteon-abandonado
+  for: cementerio-general-del-sur
+  role: landmark
+  source: commons
+  file: File:Panteón abandonado.Cementerio General del Sur. Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Pante%C3%B3n_abandonado.Cementerio_General_del_Sur._Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d3/Pante%C3%B3n_abandonado.Cementerio_General_del_Sur._Caracas.jpg
+  width: 4000
+  height: 3000
+  author: Edwin Toro
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2009-01-31'
+  subject: A looted, abandoned pantheon with a Virgin statue under a stone canopy; barrio and the Ávila beyond
+  note: 2009-01-31; exactly the neglected mood of the entry
+
+- id: cementerio-sur-angel-sin-brazos
+  for: cementerio-general-del-sur
+  role: alternate
+  source: commons
+  file: File:Brazos cortados.Cementerio General del Sur. Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Brazos_cortados.Cementerio_General_del_Sur._Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Brazos_cortados.Cementerio_General_del_Sur._Caracas.jpg
+  width: 3264
+  height: 2448
+  author: Edwin Toro
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-06-02'
+  subject: Marble angel with broken-off arms among the tombs, red flowers behind
+  note: 2015; uncanny close detail, good spot art
+
+- id: cementerio-sur-calle-solitaria
+  for: mood:sur
+  role: mood
+  source: commons
+  file: File:Calle solitaria. Cementerio General del Sur. Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Calle_solitaria._Cementerio_General_del_Sur._Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/54/Calle_solitaria._Cementerio_General_del_Sur._Caracas.jpg
+  width: 3264
+  height: 2448
+  author: Edwin Toro
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-06-02'
+  subject: An empty, weedy lane between railings and tomb monuments in the Cementerio General del Sur
+  note: 2015; «se visualiza el olvido»; quiet and desolate
+
+- id: proceres-corredor-crepusculo
+  for: fuerte-tiuna
+  role: landmark
+  source: commons
+  file: File:Monumento de la Nación a sus Próceres, corredor de las Estatuas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Monumento_de_la_Naci%C3%B3n_a_sus_Pr%C3%B3ceres,_corredor_de_las_Estatuas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/3/31/Monumento_de_la_Naci%C3%B3n_a_sus_Pr%C3%B3ceres%2C_corredor_de_las_Estatuas.JPG
+  width: 4000
+  height: 3000
+  author: Angel Castillo
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-25'
+  subject: 'Paseo Los Próceres at dusk: the corridor of bronze statues in silhouette between the monoliths, hills and lights
+    beyond'
+  note: 2013-09-25 (not the March 2013 funeral period); blue-hour mood
+
+- id: proceres-monolitos-2008
+  for: fuerte-tiuna
+  role: alternate
+  source: commons
+  file: File:Monolitos en Los Proceres.JPG
+  page: https://commons.wikimedia.org/wiki/File:Monolitos_en_Los_Proceres.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/9/91/Monolitos_en_Los_Proceres.JPG
+  width: 1950
+  height: 1463
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-07-04'
+  subject: The two marble monoliths of Los Próceres under a heavy grey sky
+  note: 2008; 1950 px wide
+
+- id: hipodromo-la-rinconada-tribuna
+  for: la-rinconada
+  role: landmark
+  source: commons
+  file: File:Hipódromo de La Rinconada, Coche, Caracas, Venezuela Octubre 2024 (6).jpg
+  page: https://commons.wikimedia.org/wiki/File:Hip%C3%B3dromo_de_La_Rinconada,_Coche,_Caracas,_Venezuela_Octubre_2024_(6).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Hip%C3%B3dromo_de_La_Rinconada%2C_Coche%2C_Caracas%2C_Venezuela_Octubre_2024_%286%29.jpg
+  width: 3000
+  height: 3000
+  author: Warairarepano&Guaicaipuro
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2024-10-22'
+  subject: The Hipódromo La Rinconada grandstand with its wave-shaped roof (1959), seen across a water channel
+  note: 2024 photo; the grandstand was the same in 2010; daylight, needs the filter for mood
+
+- id: poliedro-jardin-acuatico
+  for: la-rinconada
+  role: alternate
+  source: commons
+  file: File:Jardín Acuático de La Rinconada Coche, Caracas, Venezuela Octubre 2024 (1).jpg
+  page: https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Acu%C3%A1tico_de_La_Rinconada_Coche,_Caracas,_Venezuela_Octubre_2024_(1).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Jard%C3%ADn_Acu%C3%A1tico_de_La_Rinconada_Coche%2C_Caracas%2C_Venezuela_Octubre_2024_%281%29.jpg
+  width: 3000
+  height: 3000
+  author: Warairarepano&Guaicaipuro
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2024-10-22'
+  subject: The Poliedro de Caracas dome beyond the water garden and a cycle path, hills behind
+  note: '2024; check nothing post-2010 dominates (the cycle path is recent; crop to the dome and water) People: small figures.'
+
+- id: plaza-venezuela-2007
+  for: sabana-grande
+  role: landmark
+  source: commons
+  file: File:2007-05-05 Driving Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:2007-05-05_Driving_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1b/2007-05-05_Driving_Caracas.jpg
+  width: 3072
+  height: 2304
+  author: Cirofono
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2007-05-05'
+  subject: 'Plaza Venezuela in 2007 from the motorway: the Pepsi globe, the Nescafé cup tower and the El Mundo billboard,
+    the Ávila behind'
+  note: '2007: the 2010 look of the plaza''s rooftop signs; slightly soft and hazy'
+
+- id: la-previsora-silueta
+  for: sabana-grande
+  role: alternate
+  source: commons
+  file: File:Edificio La Previsora y la Torre Domus, Caracas, Venezuela.jpg
+  page: https://commons.wikimedia.org/wiki/File:Edificio_La_Previsora_y_la_Torre_Domus,_Caracas,_Venezuela.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Edificio_La_Previsora_y_la_Torre_Domus%2C_Caracas%2C_Venezuela.jpg
+  width: 4288
+  height: 3216
+  author: George Miquilena
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-05-18'
+  subject: La Previsora tower and the Torre Domus as dark silhouettes against clouds and the Ávila
+  note: 2012; moody, strong shapes
+
+- id: plaza-venezuela-noche
+  for: mood:este
+  role: mood
+  source: commons
+  file: File:Autopista Francisco Fajardo y el cerro el Ávila en la noche noche, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Autopista_Francisco_Fajardo_y_el_cerro_el_%C3%81vila_en_la_noche_noche,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Autopista_Francisco_Fajardo_y_el_cerro_el_%C3%81vila_en_la_noche_noche%2C_Caracas.jpg
+  width: 4288
+  height: 3216
+  author: George Miquilena
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-05-18'
+  subject: 'Night by Plaza Venezuela: lit apartment towers, light trails on the Francisco Fajardo motorway, the Ávila black
+    above'
+  note: 2012; good dark filler or opener material (landscape)
+
+- id: plaza-brion-2008
+  for: chacaito
+  role: landmark
+  source: commons
+  file: File:Plaza Brión - Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Plaza_Bri%C3%B3n_-_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8d/Plaza_Bri%C3%B3n_-_Caracas.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-11-05'
+  subject: 'Plaza Brión in Chacaíto: the paved square, Brión''s statue and trees, towers behind'
+  note: '2008; one man walking mid-distance (not a portrait) People: small figures.'
+
+- id: el-rosal-autopista-2007
+  for: el-rosal
+  role: landmark
+  source: commons
+  file: File:Caracas (El Rosal, Chacao).jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas_(El_Rosal,_Chacao).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Caracas_%28El_Rosal%2C_Chacao%29.jpg
+  width: 2304
+  height: 1728
+  author: AlfredoRG
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2007-12-28'
+  subject: 'The Francisco Fajardo motorway past El Rosal in 2007: Banesco tower, rooftop billboards and office blocks'
+  note: '2007, through a windscreen: crop off the dashboard strip at the bottom; billboards are period-correct'
+
+- id: el-rosal-torres-tarde
+  for: el-rosal
+  role: alternate
+  source: commons
+  file: File:El Rosal Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:El_Rosal_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/09/El_Rosal_Caracas.jpg
+  width: 3264
+  height: 2448
+  author: QuinteroP
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2018-04-05'
+  subject: El Rosal office towers in late-afternoon light, a hillside of Las Mercedes/Valle Arriba behind
+  note: 2018; check no tower dominating the frame was built after 2010
+
+- id: altamira-obelisco-avila-nublado
+  for: altamira
+  role: landmark
+  source: commons
+  file: File:Alta Mira, Caracas, Venezuela.jpg
+  page: https://commons.wikimedia.org/wiki/File:Alta_Mira,_Caracas,_Venezuela.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Alta_Mira%2C_Caracas%2C_Venezuela.jpg
+  width: 2560
+  height: 1920
+  author: Beatrice Murch
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2006-11-01'
+  subject: 'Plaza Altamira (Plaza Francia): the obelisk below a cloud-capped Ávila, traffic and a traveller''s palm in front'
+  note: '2006; two small figures on the metro stairs at lower left People: small figures.'
+  opener: true
+
+- id: altamira-obelisco-fuente
+  for: altamira
+  role: alternate
+  source: commons
+  file: File:Altamira Square.jpg
+  page: https://commons.wikimedia.org/wiki/File:Altamira_Square.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Altamira_Square.jpg
+  width: 3537
+  height: 3880
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-03-06'
+  subject: The Altamira obelisk and its long fountain pool, office tower at left, clouds
+  note: '2014, CC0, nearly square (3537x3880): survives a portrait crop'
+
+- id: altamira-seis-de-la-tarde
+  for: mood:este
+  role: mood
+  source: commons
+  file: File:Altamira Seis de La Tarde.jpg
+  page: https://commons.wikimedia.org/wiki/File:Altamira_Seis_de_La_Tarde.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Altamira_Seis_de_La_Tarde.jpg
+  width: 2000
+  height: 1125
+  author: Alejandro Matheus
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-07-02'
+  subject: 'Altamira at blue hour: the moon over the dark Ávila, the lit towers of the east below'
+  note: 2012; 2000x1125, dusk mood; filler or spot art
+
+- id: country-club-golf-desde-avila
+  for: country-club
+  role: landmark
+  source: commons
+  file: File:Volando sobre los Campos de Golf Caracas Country Club.jpg
+  page: https://commons.wikimedia.org/wiki/File:Volando_sobre_los_Campos_de_Golf_Caracas_Country_Club.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Volando_sobre_los_Campos_de_Golf_Caracas_Country_Club.jpg
+  width: 4608
+  height: 3456
+  author: Edwin Toro
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2013-11-30'
+  subject: The Caracas Country Club golf course among quintas and trees, seen from the Ávila, the towers of the east beyond
+  note: 2013 aerial-like view from the mountain; hazy
+
+- id: country-club-fairway
+  for: country-club
+  role: alternate
+  source: commons
+  file: File:Mas cerca de... Campos de Golf Caracas Country Club.jpg
+  page: https://commons.wikimedia.org/wiki/File:Mas_cerca_de..._Campos_de_Golf_Caracas_Country_Club.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Mas_cerca_de..._Campos_de_Golf_Caracas_Country_Club.jpg
+  width: 4608
+  height: 3456
+  author: Edwin Toro
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2013-11-30'
+  subject: A fairway of the Country Club with bunkers, ringed by dense trees, a quinta roof at the edge
+  note: 2013, from the Ávila
+
+- id: la-carlota-tormenta
+  for: parque-del-este
+  role: alternate
+  source: commons
+  file: File:Base Aerea La Carlota 2017.jpg
+  page: https://commons.wikimedia.org/wiki/File:Base_Aerea_La_Carlota_2017.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Base_Aerea_La_Carlota_2017.jpg
+  width: 2560
+  height: 1440
+  author: NoonIcarus
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-06-19'
+  subject: 'La Carlota air base under a storm sky: runway grass, hangars and the Chuao/Valle Arriba hills'
+  note: 2017; a red fence across the foreground (crop)
+
+- id: los-ruices-avenida-avila
+  for: los-ruices
+  role: landmark
+  source: commons
+  file: File:Avenida principal de los Ruices Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Avenida_principal_de_los_Ruices_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/33/Avenida_principal_de_los_Ruices_Caracas.jpg
+  width: 3264
+  height: 2448
+  author: Cabruta08
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2008-12-02'
+  subject: 'Avenida Principal de Los Ruices from a high window: warehouses, offices and the Ávila with a band of cloud'
+  note: 2008; a dark window edge on the right must be cropped
+
+- id: los-palos-grandes-noche-panorama
+  for: los-palos-grandes
+  role: alternate
+  source: commons
+  file: File:Foto panorámica de Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Foto_panor%C3%A1mica_de_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Foto_panor%C3%A1mica_de_Caracas.jpg
+  width: 7040
+  height: 2000
+  author: Cirofono
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2007-04-28'
+  subject: 'Night panorama from Los Palos Grandes looking north: lit apartment blocks and a glowing avenue'
+  note: '2007; very wide (7040x2000): crop a section; dark, good under text'
+
+- id: los-dos-caminos-noche
+  for: los-ruices
+  role: alternate
+  source: commons
+  file: File:Los Dos Caminos.jpg
+  page: https://commons.wikimedia.org/wiki/File:Los_Dos_Caminos.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/7/74/Los_Dos_Caminos.jpg
+  width: 1887
+  height: 1474
+  author: Asdrubal Yanez
+  licence: Public domain
+  date: '2010-04-17'
+  subject: 'Los Dos Caminos at night: the glass prow of the Millennium mall lit up over the empty avenue'
+  note: 2010-04-17, public domain; 1887 px; mood shot
+
+- id: la-urbina-silla-de-caracas
+  for: la-urbina
+  role: landmark
+  source: commons
+  file: File:Caracas, La Urbina.jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas,_La_Urbina.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ad/Caracas%2C_La_Urbina.jpg
+  width: 2048
+  height: 1530
+  author: Esclasans
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-27'
+  subject: La Silla de Caracas rising over La Urbina, low buildings and trees in front, wind-streaked clouds
+  note: '2014; a low building painted in flag colours with stars at bottom left: crop it out or keep it small'
+
+- id: la-urbina-tejados-tarde
+  for: la-urbina
+  role: alternate
+  source: commons
+  file: File:La Urbina 2012 003.jpg
+  page: https://commons.wikimedia.org/wiki/File:La_Urbina_2012_003.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/38/La_Urbina_2012_003.jpg
+  width: 2016
+  height: 1504
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-12-26'
+  subject: Rooftops of La Urbina and El Marqués from a high floor, hills of Petare beyond, evening light
+  note: 2012; 2016 px
+
+- id: las-mercedes-desde-arriba-2008
+  for: las-mercedes
+  role: landmark
+  source: commons
+  file: File:Las Mercedes - Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Las_Mercedes_-_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/7/78/Las_Mercedes_-_Caracas.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-06-28'
+  subject: 'Las Mercedes from above in 2008: the main avenue lined with trees and traffic, low commercial blocks and the
+    Ávila behind'
+  note: 2008; daylight, 2048 px
+
+- id: las-mercedes-quinta-noche
+  for: las-mercedes
+  role: alternate
+  source: commons
+  file: File:Arquitectura de Las Mercedes. Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Arquitectura_de_Las_Mercedes._Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/61/Arquitectura_de_Las_Mercedes._Caracas.jpg
+  width: 3264
+  height: 2448
+  author: QuinteroP
+  licence: CC BY 4.0
+  licence_url: https://creativecommons.org/licenses/by/4.0
+  date: '2018-05-18'
+  subject: An old turreted house among the restaurants of Las Mercedes, floodlit at night
+  note: 2018; old building, nothing modern dominates; dark, good for a filler
+
+- id: hotel-tamanaco-colina-2007
+  for: tamanaco
+  role: landmark
+  source: commons
+  file: File:Tamanaco Hotel, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Tamanaco_Hotel,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/85/Tamanaco_Hotel%2C_Caracas.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY 2.5
+  licence_url: https://creativecommons.org/licenses/by/2.5
+  date: '2007'
+  subject: The Hotel Tamanaco stepped down its green hill, the Inter-Continental sign and a tower above, the motorway below
+  note: 2007, 2048 px
+
+- id: avila-desde-villa-planchart
+  for: tamanaco
+  role: alternate
+  source: commons
+  file: File:Waraira Repano, vista desde la Villa Planchart (Quinta El Cerrito).jpg
+  page: https://commons.wikimedia.org/wiki/File:Waraira_Repano,_vista_desde_la_Villa_Planchart_(Quinta_El_Cerrito).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Waraira_Repano%2C_vista_desde_la_Villa_Planchart_%28Quinta_El_Cerrito%29.jpg
+  width: 3264
+  height: 2448
+  author: Jonathan Alvarez C
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-12-12'
+  subject: The Ávila at sunset under burning clouds, seen from the Villa Planchart (Quinta El Cerrito) above the city
+  note: 2013; dramatic sky; landscape
+
+- id: el-cafetal-vista-avila
+  for: el-cafetal
+  role: landmark
+  source: commons
+  file: File:El Cafetal. Dtto. Capital..JPG
+  page: https://commons.wikimedia.org/wiki/File:El_Cafetal._Dtto._Capital..JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/1/17/El_Cafetal._Dtto._Capital..JPG
+  width: 3264
+  height: 2448
+  author: Ramyz18
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-24'
+  subject: 'From the hills of El Cafetal: dark treetops and red roofs in front, the valley of the east and the Ávila beyond'
+  note: 2014; plain daylight, wide view
+
+- id: ccct-feria-desde-arriba
+  for: el-cafetal
+  role: alternate
+  source: commons
+  file: File:La Feria del CCCT, Chuao, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:La_Feria_del_CCCT,_Chuao,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/21/La_Feria_del_CCCT%2C_Chuao%2C_Caracas.jpg
+  width: 2592
+  height: 1944
+  author: Liliana Amundaraín
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2006-11-09'
+  subject: 'The food court (La Feria) of the CCCT in Chuao seen straight down from an upper floor: red and blue tables,
+    diners from above'
+  note: '2006; diners seen only from above (no faces), still check before use People: small figures.'
+
+- id: atardecer-desde-valle-arriba
+  for: mood:cerros
+  role: mood
+  source: commons
+  file: File:Caracas de Tarde.JPG
+  page: https://commons.wikimedia.org/wiki/File:Caracas_de_Tarde.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/1/10/Caracas_de_Tarde.JPG
+  width: 1600
+  height: 1200
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2006-01-12'
+  subject: 'Dusk from Valle Arriba: a band of cloud lying under the Ávila, the moon above, the city lights starting'
+  note: '2006; 1600 px: spot art or filler'
+
+- id: baruta-cae-la-tarde
+  for: mood:cerros
+  role: mood
+  source: commons
+  file: File:CAE LA TARDE EN CARACAS.jpg
+  page: https://commons.wikimedia.org/wiki/File:CAE_LA_TARDE_EN_CARACAS.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4a/CAE_LA_TARDE_EN_CARACAS.jpg
+  width: 2592
+  height: 1936
+  author: mafephoto
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-17'
+  subject: Storm-cloud sunset over the southeast of Caracas from Baruta, rays breaking through, hills in silhouette
+  note: 2014; dark and dramatic
+
+- id: bello-monte-mirador-atardecer
+  for: morgue-bello-monte
+  role: landmark
+  source: commons
+  file: File:Caracas City from Bello Monte.jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas_City_from_Bello_Monte.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b0/Caracas_City_from_Bello_Monte.jpg
+  width: 4032
+  height: 2552
+  author: Paolo Costa Baldi
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-05-29'
+  subject: 'Sunset from a lookout in Colinas de Bello Monte: rays through heavy clouds over the dark hills and towers of
+    the city'
+  note: 2011; no usable photo of the Medicatura Forense itself exists on Commons; this is the hill it stands on, looking
+    out
+
+- id: bello-monte-puente-guaire-2007
+  for: morgue-bello-monte
+  role: alternate
+  source: commons
+  file: File:Bello Monte, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Bello_Monte,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Bello_Monte%2C_Caracas.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY 2.5
+  licence_url: https://creativecommons.org/licenses/by/2.5
+  date: '2007-07-05'
+  subject: 'Bello Monte in 2007: a tower wrapped in a Coca-Cola billboard, apartment blocks and the arched bridge over the
+    Guaire'
+  note: 2007; branded billboard dominates the tower (crop or accept as period detail)
+
+- id: terminal-la-bandera
+  for: la-bandera
+  role: landmark
+  source: commons
+  file: File:Terminal de Buses La Bandera, Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Terminal_de_Buses_La_Bandera,_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/68/Terminal_de_Buses_La_Bandera%2C_Caracas.jpg
+  width: 4288
+  height: 2848
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-05-20'
+  subject: The multi-storey La Bandera bus terminal with its red railings and stair tower, cars and a few travellers in
+    front
+  note: '2014; the terminal was given new signage after 2010 (not visible here); small figures only People: small figures.'
+
+- id: metro-la-bandera-anden
+  for: la-bandera
+  role: alternate
+  source: commons
+  file: File:Metro De Caracas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Metro_De_Caracas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/2/23/Metro_De_Caracas.JPG
+  width: 3264
+  height: 2448
+  author: Ricardo Juliao
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-07-14'
+  subject: 'La Bandera Metro platform: a Line 3 train with its rainbow stripe, the «El Valle – La Rinconada» sign, stairs'
+  note: '2010-07-14; one motion-blurred figure on the stairs; good Metro mood People: small figures.'
+
+- id: usb-jardines-2010
+  for: usb
+  role: landmark
+  source: commons
+  file: File:Jardines de la Universidad Simón Bolívar.tif
+  page: https://commons.wikimedia.org/wiki/File:Jardines_de_la_Universidad_Sim%C3%B3n_Bol%C3%ADvar.tif
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Jardines_de_la_Universidad_Sim%C3%B3n_Bol%C3%ADvar.tif
+  width: 3582
+  height: 2398
+  author: hiesus
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-01-31'
+  subject: 'The gardens of the Universidad Simón Bolívar at Sartenejas: lawns, royal palms, low buildings and wooded hills'
+  note: 2010-01-31; the original is a TIFF (3582x2398)
+
+- id: iglesia-san-jose-chacao-2007
+  for: chacao
+  role: landmark
+  source: commons
+  file: File:San José de Chacao Church.jpg
+  page: https://commons.wikimedia.org/wiki/File:San_Jos%C3%A9_de_Chacao_Church.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6f/San_Jos%C3%A9_de_Chacao_Church.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY 2.5
+  licence_url: https://creativecommons.org/licenses/by/2.5
+  date: '2007-07-05'
+  subject: The colonial church of San José de Chacao, its façade half in shadow under a deep blue sky
+  note: 2007; strong contrast, takes a dark filter well
+
+- id: chacao-casco-desde-arriba-2009
+  for: chacao
+  role: alternate
+  source: commons
+  file: File:Chacao downtown.jpg
+  page: https://commons.wikimedia.org/wiki/File:Chacao_downtown.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/83/Chacao_downtown.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2009-10-03'
+  subject: 'Old Chacao from above in 2009: the church dome and bell tower among red roofs, apartment towers and the hills
+    behind'
+  note: '2009'
+
+- id: parque-cristal-los-palos-grandes
+  for: los-palos-grandes
+  role: landmark
+  source: commons
+  file: File:Parque Cristal, Caracas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Parque_Cristal,_Caracas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/1/18/Parque_Cristal%2C_Caracas.JPG
+  width: 3000
+  height: 2441
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-05-21'
+  subject: The Parque Cristal glass tower on Avenida Francisco de Miranda at Los Palos Grandes, palms and traffic in front,
+    the Ávila faint behind
+  note: '2014, CC0; the tower dates from the 1970s-80s; slightly processed look, tone it down People: small figures.'
+
+- id: parque-del-este-isla-palmas
+  for: parque-del-este
+  role: landmark
+  source: commons
+  file: File:Panoramic view of Miranda Park, Caracas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Miranda_Park,_Caracas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/7/72/Panoramic_view_of_Miranda_Park%2C_Caracas.JPG
+  width: 2622
+  height: 1500
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-05-21'
+  subject: Burle Marx's island of royal palms reflected in the lagoon of the Parque del Este
+  note: '2014, CC0; 2622x1500 panorama: half-page width at most'
+
+- id: petare-iglesia-al-pie-del-cerro
+  for: casco-petare
+  role: landmark
+  source: commons
+  file: File:Petare 1.JPG
+  page: https://commons.wikimedia.org/wiki/File:Petare_1.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Petare_1.JPG
+  width: 3264
+  height: 2448
+  author: Fev
+  licence: Public domain
+  date: '2009-01-26'
+  subject: The bell tower of the Dulce Nombre de Jesús church in Petare's colonial core, a cut hillside and tower blocks
+    rising behind it
+  note: 2009, public domain; sums up «colonial town at the foot of the barrios»
+
+- id: petare-iglesia-fachada-2009
+  for: casco-petare
+  role: alternate
+  source: commons
+  file: File:Dulce Nombre de Jesús de Petare Church.jpg
+  page: https://commons.wikimedia.org/wiki/File:Dulce_Nombre_de_Jes%C3%BAs_de_Petare_Church.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Dulce_Nombre_de_Jes%C3%BAs_de_Petare_Church.jpg
+  width: 1536
+  height: 2048
+  author: Guillermo Ramos Flamerich
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2009-01-08'
+  subject: The pink-and-white façade of the Dulce Nombre de Jesús church framed by trees, a few people on the plaza
+  note: '2009; portrait 1536x2048 People: small figures.'
+
+- id: barrio-petare-bn-2010
+  for: barrios-petare
+  role: landmark
+  source: commons
+  file: File:Barrio de Petare.jpg
+  page: https://commons.wikimedia.org/wiki/File:Barrio_de_Petare.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Barrio_de_Petare.jpg
+  width: 4752
+  height: 3168
+  author: Daniel Zambrano
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-06-10'
+  subject: Black-and-white view of a vast Petare barrio covering the hills above the motorway, cars and a few walkers below
+  note: '2010-06-10; tiny figures on the roadside only People: small figures.'
+
+- id: barrio-ladera-ladrillo
+  for: barrios-petare
+  role: alternate
+  source: commons
+  file: File:Slums in Caracas, Venezuela.jpg
+  page: https://commons.wikimedia.org/wiki/File:Slums_in_Caracas,_Venezuela.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Slums_in_Caracas%2C_Venezuela.jpg
+  width: 4288
+  height: 2379
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2013-12-25'
+  subject: Self-built brick houses packed over a steep hillside, a few trees between them
+  note: 2013, CC0; in Category:Slums in Petare
+
+- id: mezquita-minarete-barrio-2010
+  for: mezquita
+  role: landmark
+  source: commons
+  file: File:Mezquita de Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Mezquita_de_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Mezquita_de_Caracas.jpg
+  width: 2624
+  height: 3480
+  author: Cristóbal Alvarado Minic
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-01-21'
+  subject: The 113 m minaret of the Sheikh Ibrahim mosque rising over Quebrada Honda, towers and a barrio-covered hillside
+    behind
+  note: 2010-01-21; portrait 2624x3480, also works as an opener
+
+- id: mezquita-minarete-tormenta-2009
+  for: mezquita
+  role: alternate
+  source: commons
+  file: File:Mosquée de Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Mosqu%C3%A9e_de_Caracas.jpg
+  width: 2077
+  height: 2838
+  author: Cristóbal Alvarado Minic
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2009-02-20'
+  subject: The white minaret lit by low sun against a dark storm sky and the shadowed mountain
+  note: 2009; moody, portrait
+
+- id: las-minas-carretera-vieja-2007
+  for: las-minas
+  role: landmark
+  source: commons
+  file: File:Asentamiento informal en Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Asentamiento_informal_en_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Asentamiento_informal_en_Caracas.jpg
+  width: 2816
+  height: 2112
+  author: Nano Anderson
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2007-07-23'
+  subject: Brick houses of the Las Minas barrio stacked above the trees of the old Las Minas road, tower blocks of the urbanizations
+    behind
+  note: '2007'
+
+- id: las-minas-bruma-2012
+  for: las-minas
+  role: alternate
+  source: commons
+  file: File:Barrio.JPG
+  page: https://commons.wikimedia.org/wiki/File:Barrio.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/3/38/Barrio.JPG
+  width: 4320
+  height: 3240
+  author: Jmbenga
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-05-12'
+  subject: 'Las Minas de Baruta under a grey haze: roofs climbing the slope, misty hills beyond'
+  note: 2012; muted and gloomy
+
+- id: vista-desde-cementerio-del-este
+  for: cementerio-este
+  role: landmark
+  source: commons
+  file: File:Caracas vista de la Guairita.JPG
+  page: https://commons.wikimedia.org/wiki/File:Caracas_vista_de_la_Guairita.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Caracas_vista_de_la_Guairita.JPG
+  width: 2560
+  height: 1920
+  author: LuisG67
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-09-02'
+  subject: Caracas and the Ávila seen from the green slopes of the Cementerio del Este at La Guairita, trees framing the
+    view
+  note: 2012; Openverse lists the same file as «vista desde el Cementerio del Este»; shows the setting, not the graves
+
+- id: iglesia-hatillo-noche
+  for: casco-hatillo
+  role: landmark
+  source: commons
+  file: File:El Hatillo Church.jpg
+  page: https://commons.wikimedia.org/wiki/File:El_Hatillo_Church.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/92/El_Hatillo_Church.jpg
+  width: 3357
+  height: 2219
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-03-29'
+  subject: The church of Santa Rosalía de Palermo in El Hatillo at night, its bell tower floodlit, house lights on the hill
+    behind
+  note: '2014, CC0; night hides the façade colour (the church was white in 2007, cream and peach by 2012) People: small
+    figures.'
+
+- id: calle-sucre-hatillo
+  for: casco-hatillo
+  role: alternate
+  source: commons
+  file: File:Calle Sucre de El Hatillo 2013 000.JPG
+  page: https://commons.wikimedia.org/wiki/File:Calle_Sucre_de_El_Hatillo_2013_000.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/0/09/Calle_Sucre_de_El_Hatillo_2013_000.JPG
+  width: 4320
+  height: 3240
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-07-05'
+  subject: 'Calle Sucre in El Hatillo: one-storey houses painted turquoise, yellow and purple running downhill, a wall of
+    greenery opposite'
+  note: '2013'
+
+- id: la-florida-avila-2011
+  for: chacaito
+  role: alternate
+  source: commons
+  file: File:Venezuela - Caracas - La Florida.jpg
+  page: https://commons.wikimedia.org/wiki/File:Venezuela_-_Caracas_-_La_Florida.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Venezuela_-_Caracas_-_La_Florida.jpg
+  width: 4050
+  height: 2612
+  author: Paolo Costa Baldi
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-01-22'
+  subject: La Florida's quintas and apartment blocks among trees below the Ávila, a clear afternoon
+  note: 2011; plain daylight
+
+- id: bello-monte-bruma-atardecer
+  for: zone:sur
+  role: opener
+  source: commons
+  file: File:Atardecer con bruma en Caracas..JPG
+  page: https://commons.wikimedia.org/wiki/File:Atardecer_con_bruma_en_Caracas..JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/6/67/Atardecer_con_bruma_en_Caracas..JPG
+  width: 3648
+  height: 2736
+  author: Ymmer Vanegas
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-08-23'
+  subject: 'Hazy sunset from Colinas de Bello Monte: low sun behind a veil of mist, the Ávila half hidden, roofs in shadow'
+  note: 2010-08-23, 3648x2736; the bright right half survives a portrait crop; dark lower third for text
+
+- id: proceres-monolitos-crepusculo
+  for: zone:sur
+  role: opener
+  source: commons
+  file: File:Monumento de la Nación a sus Próceres, los Monolitos.JPG
+  page: https://commons.wikimedia.org/wiki/File:Monumento_de_la_Naci%C3%B3n_a_sus_Pr%C3%B3ceres,_los_Monolitos.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/1/18/Monumento_de_la_Naci%C3%B3n_a_sus_Pr%C3%B3ceres%2C_los_Monolitos.JPG
+  width: 4000
+  height: 3000
+  author: Angel Castillo
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-09-25'
+  subject: The Los Próceres monoliths at dusk, one lit green, statues in silhouette, a deep blue sky
+  note: 2013-09-25, 4000x3000; vertical monoliths suit a portrait crop
+  opener: true
+
+- id: avila-en-llamas-2010
+  for: zone:este
+  role: opener
+  source: commons
+  file: File:Ojos de Fuego en El Avila (4515882737).jpg
+  page: https://commons.wikimedia.org/wiki/File:Ojos_de_Fuego_en_El_Avila_(4515882737).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Ojos_de_Fuego_en_El_Avila_%284515882737%29.jpg
+  width: 3872
+  height: 2592
+  author: Cabruta08
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-03-21'
+  subject: 'The Ávila burning at night in March 2010: lines of fire across the slope above dark rooftops and a church cross'
+  note: 2010-03-21, 3872x2592; very dark, ideal under white text; crop on the fire lines
+
+- id: este-luna-noche-2010
+  for: zone:este
+  role: opener
+  source: commons
+  file: File:Caracas, vista al Este (4412290460).jpg
+  page: https://commons.wikimedia.org/wiki/File:Caracas,_vista_al_Este_(4412290460).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/aa/Caracas%2C_vista_al_Este_%284412290460%29.jpg
+  width: 3872
+  height: 2592
+  author: Cabruta08
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-02-28'
+  subject: 'A moonlit night over the east of Caracas: apartment blocks, a lit avenue and the black shoulder of the Ávila'
+  note: 2010-02-28, 3872x2592; dark sky gives room for the poem
+  opener: true
+
+- id: canon-guaire-hatillo-bruma
+  for: zone:cerros
+  role: opener
+  source: commons
+  file: File:Cañón del río Guaire 2013 001.jpg
+  page: https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_del_r%C3%ADo_Guaire_2013_001.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/55/Ca%C3%B1%C3%B3n_del_r%C3%ADo_Guaire_2013_001.jpg
+  width: 4320
+  height: 3240
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-07-26'
+  subject: 'The misty canyon of the Guaire east of El Hatillo: forested ridges fading into haze, the Peñón de Las Guacas'
+  note: 2013, 4320x3240; soft and atmospheric; portrait crop on the canyon
+  opener: true
+
+- id: plaza-bolivar-hatillo-noche
+  for: zone:cerros
+  role: opener
+  source: commons
+  file: File:Bolivar Square in El Hatillo 3.jpg
+  page: https://commons.wikimedia.org/wiki/File:Bolivar_Square_in_El_Hatillo_3.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/00/Bolivar_Square_in_El_Hatillo_3.jpg
+  width: 4288
+  height: 2534
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-03-29'
+  subject: 'Plaza Bolívar of El Hatillo at night: street lamps under big trees, steps and a few strollers'
+  note: '2014, CC0, 4288x2534; dark; crop the centre for portrait People: small figures.'
+
+- id: autopista-valle-coche-noche
+  for: mood:sur
+  role: mood
+  source: commons
+  file: File:Autopista Valle-Coche - Caracas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Autopista_Valle-Coche_-_Caracas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/8/89/Autopista_Valle-Coche_-_Caracas.JPG
+  width: 1800
+  height: 1350
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-06-22'
+  subject: 'The Valle–Coche motorway at night from above: red and white light trails, lit hills of the south beyond'
+  note: 2008, 1800x1350
+
+- id: guaire-bajo-autopista
+  for: mood:sur
+  role: mood
+  source: commons
+  file: File:"Río" Guaire a la altura de Colinas de Bello Monte.jpg
+  page: https://commons.wikimedia.org/wiki/File:%22R%C3%ADo%22_Guaire_a_la_altura_de_Colinas_de_Bello_Monte.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/49/%22R%C3%ADo%22_Guaire_a_la_altura_de_Colinas_de_Bello_Monte.jpg
+  width: 4272
+  height: 2602
+  author: Jesus Enrique Morao Blanco
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-12-24'
+  subject: The Guaire river running under a motorway viaduct at Colinas de Bello Monte, graffiti on the concrete banks
+  note: '2012; the file has black bars top and bottom: crop them'
+
+- id: avila-incendio-2010
+  for: mood:este
+  role: mood
+  source: commons
+  file: File:Incendio en Caracas (4515878847).jpg
+  page: https://commons.wikimedia.org/wiki/File:Incendio_en_Caracas_(4515878847).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8d/Incendio_en_Caracas_%284515878847%29.jpg
+  width: 3872
+  height: 2592
+  author: Cabruta08
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-03-21'
+  subject: Fire running down a slope of the Ávila at night, March 2010, orange smoke against black
+  note: 2010-03-21, 3872x2592
+
+- id: avila-anochecer-este
+  for: mood:este
+  role: mood
+  source: commons
+  file: File:Montaña "El Ávila".JPG
+  page: https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_%22El_%C3%81vila%22.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Monta%C3%B1a_%22El_%C3%81vila%22.JPG
+  width: 4320
+  height: 3240
+  author: Daniela 1997 books
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-03-12'
+  subject: The Ávila at dusk above the towers of the east, the city lights just coming on
+  note: 2011, 4320x3240; quiet, also usable as an opener
+
+- id: quebrada-tunel-la-boyera
+  for: mood:cerros
+  role: mood
+  source: commons
+  file: File:Confluencia de las Quebradas La Guairita y La Boyera 2013 000.JPG
+  page: https://commons.wikimedia.org/wiki/File:Confluencia_de_las_Quebradas_La_Guairita_y_La_Boyera_2013_000.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Confluencia_de_las_Quebradas_La_Guairita_y_La_Boyera_2013_000.JPG
+  width: 4320
+  height: 3240
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-03-04'
+  subject: The dark tunnel mouth where the La Guairita and La Boyera streams meet below Prados del Este, overgrown concrete
+    banks
+  note: 2013; uncanny spot art
+
+- id: cumulonimbo-sureste
+  for: mood:cerros
+  role: mood
+  source: commons
+  file: File:Cumulonimbo SE de Caracas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cumulonimbo_SE_de_Caracas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/58/Cumulonimbo_SE_de_Caracas.jpg
+  width: 1920
+  height: 1080
+  author: Fev
+  licence: Public domain
+  date: '2009-09-27'
+  subject: A towering storm cloud lit orange at sunset over the southeast of Caracas, trees in silhouette
+  note: 2009, public domain, 1920x1080
+
+- id: encantado-grabado-1872
+  for: el-volcan
+  role: historic
+  source: commons
+  file: File:Vista del Peñón de El Encantado.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vista_del_Pe%C3%B1%C3%B3n_de_El_Encantado.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/54/Vista_del_Pe%C3%B1%C3%B3n_de_El_Encantado.jpg
+  width: 1389
+  height: 1705
+  author: Ramón Bolet (1836-1876).
+  licence: Public domain
+  date: '2011-07-13'
+  subject: Engraving of the Peñón de El Encantado on the Guaire, with James Mudie Spence's excursion party of 1872 (after
+    a watercolour by Ramón Bolet)
+  note: 'Public domain engraving (Spence, The Land of Bolívar, 1878); 1389x1705; for «las ruinas de El Encantado» People:
+    small figures.'
+
+- id: usb-casa-rectoral-2010
+  for: usb
+  role: alternate
+  source: commons
+  file: File:Casa Rectoral USB.tif
+  page: https://commons.wikimedia.org/wiki/File:Casa_Rectoral_USB.tif
+  url: https://upload.wikimedia.org/wikipedia/commons/7/79/Casa_Rectoral_USB.tif
+  width: 3836
+  height: 2568
+  author: hiesus
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-01-31'
+  subject: 'The Casa Rectoral of the USB: a long white colonial hacienda house with a red-tiled roof and columned gallery
+    under royal palms'
+  note: 2010-01-31; the original is a TIFF (3836x2568); slightly wide-angle, level it
+
+- id: hacienda-la-trinidad-tabacaleras
+  for: prados-del-este
+  role: landmark
+  source: commons
+  file: File:Conjunto Hacienda La Trinidad.jpg
+  page: https://commons.wikimedia.org/wiki/File:Conjunto_Hacienda_La_Trinidad.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Conjunto_Hacienda_La_Trinidad.jpg
+  width: 4272
+  height: 2848
+  author: Jesus Maita
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-09-27'
+  subject: The old brick tobacco barns of the Hacienda La Trinidad under big shade trees
+  note: 2017; the hacienda buildings are colonial-era and unchanged
+
+- id: la-trinidad-desde-arriba
+  for: prados-del-este
+  role: alternate
+  source: commons
+  file: File:La Trinidad (Caracas).jpg
+  page: https://commons.wikimedia.org/wiki/File:La_Trinidad_(Caracas).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/42/La_Trinidad_%28Caracas%29.jpg
+  width: 4160
+  height: 3120
+  author: Muago
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2022-03-02'
+  subject: 'La Trinidad and Prados del Este from above: tiled roofs of gated quintas among trees, a low modern building
+    and car park in front, towers far off'
+  note: CC0, date on Commons partial («2 March 20…»); plain daylight
+
+- id: iglesia-rumana-la-lagunita
+  for: la-lagunita
+  role: landmark
+  source: commons
+  file: File:Iglesia Ortodoxa Rumana De San Constantino Y Santa Elena.jpg
+  page: https://commons.wikimedia.org/wiki/File:Iglesia_Ortodoxa_Rumana_De_San_Constantino_Y_Santa_Elena.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Iglesia_Ortodoxa_Rumana_De_San_Constantino_Y_Santa_Elena.jpg
+  width: 4272
+  height: 2848
+  author: Jesus Maita
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-09-28'
+  subject: The dark wooden Romanian Orthodox church of San Constantino y Santa Elena, its shingled spire rising over the
+    trees of La Lagunita
+  note: 2017; the church dates from the 1990s; wood looks almost black, eerie under a dark filter
+
+- id: lagunita-country-club-entrada
+  for: la-lagunita
+  role: alternate
+  source: commons
+  file: File:La Lagunita Country Club 2013 000.JPG
+  page: https://commons.wikimedia.org/wiki/File:La_Lagunita_Country_Club_2013_000.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/2/21/La_Lagunita_Country_Club_2013_000.JPG
+  width: 4320
+  height: 3240
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-07-03'
+  subject: The gatehouse and tiled-roof entrance of the Lagunita Country Club among palms and bamboo
+  note: '2013; a guard figure small under the canopy People: small figures.'
+
+- id: cerro-el-volcan-antenas
+  for: el-volcan
+  role: landmark
+  source: commons
+  file: File:Cerro El Volcán 2013 011.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cerro_El_Volc%C3%A1n_2013_011.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/59/Cerro_El_Volc%C3%A1n_2013_011.jpg
+  width: 2048
+  height: 1536
+  author: EL Guarito
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-06-02'
+  subject: The forested ridge of Cerro El Volcán crowned with a line of antenna masts, seen between pines from the slopes
+    below
+  note: 2013, 2048x1536; plain daylight, needs the filter for mood
+  opener: true
+
+- id: iglesia-baruta-2007
+  for: casco-baruta
+  role: landmark
+  source: commons
+  file: File:Nuestra Señora del Rosario Church, 2007.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nuestra_Se%C3%B1ora_del_Rosario_Church,_2007.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Nuestra_Se%C3%B1ora_del_Rosario_Church%2C_2007.jpg
+  width: 2048
+  height: 1536
+  author: Guillermo Ramos Flamerich
+  licence: CC BY 2.5
+  licence_url: https://creativecommons.org/licenses/by/2.5
+  date: '2007'
+  subject: The white-and-ochre church of Nuestra Señora del Rosario de Baruta with its bell tower against heaped clouds
+  note: 2007, 2048x1536
+
+- id: baruta-calle-iglesia-cerros-2008
+  for: casco-baruta
+  role: alternate
+  source: commons
+  file: File:Nuestra Señora del Rosario de Baruta.jpg
+  page: https://commons.wikimedia.org/wiki/File:Nuestra_Se%C3%B1ora_del_Rosario_de_Baruta.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cb/Nuestra_Se%C3%B1ora_del_Rosario_de_Baruta.jpg
+  width: 1536
+  height: 2048
+  author: Guillermo Ramos Flamerich
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-07-18'
+  subject: A street of old Baruta running down to the church, trees on one side, barrio houses and tower blocks on the hills
+    behind
+  note: '2008, portrait 1536x2048; shows the «pueblo between barrios and urbanizaciones» People: small figures.'
+
+- id: el-valle-bloques-barrio-san-antonio
+  for: el-valle
+  role: landmark
+  source: commons
+  file: File:Asentamiento informal, barrio San Antonio al fondo, Caracas, Venezuela.jpg
+  page: https://commons.wikimedia.org/wiki/File:Asentamiento_informal,_barrio_San_Antonio_al_fondo,_Caracas,_Venezuela.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/82/Asentamiento_informal%2C_barrio_San_Antonio_al_fondo%2C_Caracas%2C_Venezuela.jpg
+  width: 4288
+  height: 3216
+  author: George Miquilena
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-05-17'
+  subject: Tall residential blocks by the Valle-Coche road with the red-brick barrio San Antonio climbing the hill behind
+  note: 'Weak fallback: 2012, the only El Valle photo at 1500 px or more that fits; no usable photo of the old church or
+    the centre. A flag-painted column and a small mural under the overpass at the bottom: crop to the upper half (blocks
+    and barrio)'
+
+
+# Photos: El Ávila, El Litoral and La periferia (search group C)
+- id: camino-espanoles-empedrado
+  for: camino-de-los-espanoles
+  role: landmark
+  source: commons
+  file: File:Piso Camino los españoles.jpg
+  page: https://commons.wikimedia.org/wiki/File:Piso_Camino_los_espa%C3%B1oles.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Piso_Camino_los_espa%C3%B1oles.jpg
+  width: 2736
+  height: 3648
+  author: Arnaldo Noguera Sifontes
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2011-09-18'
+  subject: Moss-green river stones of the colonial Camino de los Españoles paving, in the Ávila forest
+  note: Portrait. The only usable photo of the road itself; the fortines (La Cumbre, Castillo Negro) have only small files
+    on Commons.
+
+- id: camino-espanoles-castillo-negro-ocaso
+  for: camino-de-los-espanoles
+  role: alternate
+  source: commons
+  file: File:Desde el Castillo Negro, Parque Nacional Waraira Repano (12749685384).jpg
+  page: https://commons.wikimedia.org/wiki/File:Desde_el_Castillo_Negro,_Parque_Nacional_Waraira_Repano_(12749685384).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4f/Desde_el_Castillo_Negro%2C_Parque_Nacional_Waraira_Repano_%2812749685384%29.jpg
+  width: 5104
+  height: 3403
+  author: Fernando Flores from Caracas, Venezuela
+  licence: CC BY-SA 2.0
+  licence_url: https://creativecommons.org/licenses/by-sa/2.0
+  date: '2014-02-22'
+  subject: Sunset over a sea of clouds seen from the Castillo Negro ruins on the old road
+  note: 'The ruin itself is not in the frame: a view from it. Dark lower half; could also open a chapter.'
+
+- id: los-venados-casona
+  for: los-venados
+  role: landmark
+  source: commons
+  file: File:La Casona.jpg
+  page: https://commons.wikimedia.org/wiki/File:La_Casona.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4e/La_Casona.jpg
+  width: 4752
+  height: 3168
+  author: Luis Ovalles
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2009-12-08'
+  subject: La Casona, the whitewashed house of the old Los Venados coffee hacienda, under a dappled sky
+  note: '2009.'
+
+- id: los-venados-cruz-del-avila
+  for: los-venados
+  role: alternate
+  source: commons
+  file: File:Cruz del Avila 1.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cruz_del_Avila_1.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/04/Cruz_del_Avila_1.jpg
+  width: 5654
+  height: 3111
+  author: Adolfo Jeritson
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2013-01-30'
+  subject: The steel lattice Cruz del Ávila above the treetops, unlit, under grey cloud
+  note: Daytime; the cross is the one lit at Christmas, seen from the Los Venados side.
+
+- id: teleferico-cabina-bosque
+  for: teleferico
+  role: landmark
+  source: commons
+  file: File:Caracas desde el teleférico.JPG
+  page: https://commons.wikimedia.org/wiki/File:Caracas_desde_el_telef%C3%A9rico.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Caracas_desde_el_telef%C3%A9rico.JPG
+  width: 4288
+  height: 3214
+  author: GeraldineRyden
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-01-01'
+  subject: A cable car cabin climbing over the Ávila forest, the hazy city below
+  note: Taken through a cabin window (slight glare). EXIF date 2011-01-01 is a camera default; the cabins are the ones in
+    service in 2010.
+
+- id: teleferico-cabinas-niebla
+  for: teleferico
+  role: alternate
+  source: commons
+  file: File:Dic2008(019).jpg
+  page: https://commons.wikimedia.org/wiki/File:Dic2008(019).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/45/Dic2008%28019%29.jpg
+  width: 1600
+  height: 1200
+  author: Julianlopez70
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-12-13'
+  subject: Cable car cabins vanishing into fog over the forest
+  note: 'Only 1600 px wide: column-width spot art. For the Maripérez/Ávila stations see teleferico:24 (Ávila station with
+    the old cabins on display, July 2010).'
+
+- id: hotel-humboldt-niebla
+  for: hotel-humboldt
+  role: landmark
+  source: commons
+  file: File:Hotel Humboldt, vista desde la entrada.JPG
+  page: https://commons.wikimedia.org/wiki/File:Hotel_Humboldt,_vista_desde_la_entrada.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Hotel_Humboldt%2C_vista_desde_la_entrada.JPG
+  width: 4000
+  height: 3000
+  author: Angel Castillo
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-07-23'
+  subject: The Hotel Humboldt tower dissolving into fog, seen from the entrance (July 2010)
+  note: Low contrast, very moody; the curved roof of the station building in the lower corners.
+  opener: true
+
+- id: hotel-humboldt-sobre-nubes
+  for: hotel-humboldt
+  role: alternate
+  source: commons
+  file: File:Desde Lagunazo, El Avila. Hotel Humboldt.jpg
+  page: https://commons.wikimedia.org/wiki/File:Desde_Lagunazo,_El_Avila._Hotel_Humboldt.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Desde_Lagunazo%2C_El_Avila._Hotel_Humboldt.jpg
+  width: 4608
+  height: 3456
+  author: Edwin Toro
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2013-11-30'
+  subject: The Hotel Humboldt rising out of a sea of clouds, seen from El Lagunazo
+  note: 4608 px; also works as a chapter opener (tower in the left-centre survives a portrait crop).
+
+- id: galipan-casas-ladera
+  for: galipan
+  role: landmark
+  source: commons
+  file: File:Casa en galipan.JPG
+  page: https://commons.wikimedia.org/wiki/File:Casa_en_galipan.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0c/Casa_en_galipan.JPG
+  width: 2592
+  height: 1936
+  author: Yanelis
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-12-17'
+  subject: A path between Galipán houses and flower beds, the mountain and the sea below under grey cloud
+  note: 'One tiny figure walking on the path, no face visible. People: small figures.'
+
+- id: galipan-picacho-tormenta
+  for: galipan
+  role: alternate
+  source: commons
+  file: File:Silueta de Picacho de Galipán.jpg
+  page: https://commons.wikimedia.org/wiki/File:Silueta_de_Picacho_de_Galip%C3%A1n.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/83/Silueta_de_Picacho_de_Galip%C3%A1n.jpg
+  width: 3648
+  height: 2736
+  author: Arnaldo Noguera Sifontes
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2011-08-25'
+  subject: Silhouette of the Picacho de Galipán under storm clouds at sunset, seen from El Lagunazo
+  note: Dark and ominous; good chapter-end filler.
+
+- id: sabas-nieves-entrada
+  for: sabas-nieves
+  role: landmark
+  source: commons
+  file: File:Entrada Sabas Nieves al Avila.jpg
+  page: https://commons.wikimedia.org/wiki/File:Entrada_Sabas_Nieves_al_Avila.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Entrada_Sabas_Nieves_al_Avila.jpg
+  width: 4272
+  height: 2848
+  author: Jesus Enrique Morao Blanco
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-12-16'
+  subject: The Sabas Nieves trailhead in green bamboo gloom, stalls and parasols at the guard post
+  note: 'A hiker seen from behind in the foreground; distant small figures. People: small figures.'
+
+- id: sabas-nieves-quebrada-quintero
+  for: sabas-nieves
+  role: alternate
+  source: commons
+  file: File:Quebrada Quintero, Parque Nacional Waraira Repano..jpg
+  page: https://commons.wikimedia.org/wiki/File:Quebrada_Quintero,_Parque_Nacional_Waraira_Repano..jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/83/Quebrada_Quintero%2C_Parque_Nacional_Waraira_Repano..jpg
+  width: 2048
+  height: 1536
+  author: LHommeDuMonde
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-31'
+  subject: The rocky bed of the Quebrada Quintero under the forest canopy
+  note: 2048 px; 2014.
+
+- id: silla-de-caracas-amanecer
+  for: silla-de-caracas
+  role: landmark
+  source: commons
+  file: File:Montaña "El Ávila".JPG
+  page: https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_%22El_%C3%81vila%22.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Monta%C3%B1a_%22El_%C3%81vila%22.JPG
+  width: 4320
+  height: 3240
+  author: Daniela 1997 books
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-03-12'
+  subject: The twin peaks of the Silla de Caracas at dawn above eastern Caracas, street lights still on
+  note: Taken 2011 from the southeast; the classic valley view of the Silla.
+
+- id: silla-cruz-de-los-palmeros-noche
+  for: silla-de-caracas
+  role: alternate
+  source: commons
+  file: File:Cruz de los Palmeros.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cruz_de_los_Palmeros.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/7/70/Cruz_de_los_Palmeros.jpg
+  width: 6016
+  height: 4000
+  author: Adolfo Jeritson
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2013-06-22'
+  subject: The Cruz de los Palmeros on Pico Oriental at night above the lit valley
+  note: 6016 px, very dark; strong opener or filler.
+
+- id: pico-naiguata-cara-oeste
+  for: pico-naiguata
+  role: landmark
+  source: commons
+  file: File:Pico Naiguatá 2765 msnm, cara oeste, el más alto de la cordillera de la costa.jpg
+  page: https://commons.wikimedia.org/wiki/File:Pico_Naiguat%C3%A1_2765_msnm,_cara_oeste,_el_m%C3%A1s_alto_de_la_cordillera_de_la_costa.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Pico_Naiguat%C3%A1_2765_msnm%2C_cara_oeste%2C_el_m%C3%A1s_alto_de_la_cordillera_de_la_costa.jpg
+  width: 3648
+  height: 2736
+  author: Arnaldo Noguera Sifontes
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2013-02-09'
+  subject: The rocky west face of Pico Naiguatá, roof of the Ávila, with the trail climbing to it
+  note: Clear daylight; 2013.
+
+- id: pico-naiguata-sombra-mar
+  for: pico-naiguata
+  role: alternate
+  source: commons
+  file: File:La sombra del pico sobre el mar.jpg
+  page: https://commons.wikimedia.org/wiki/File:La_sombra_del_pico_sobre_el_mar.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ab/La_sombra_del_pico_sobre_el_mar.jpg
+  width: 3072
+  height: 2304
+  author: Leymer Auténtico
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2007-01-02'
+  subject: The shadow of Pico Naiguatá cast across the coast and the Caribbean at dawn
+  note: Uncanny. For the ruins of Mesteatti see pico-naiguata:1 (overgrown stone walls, 2011).
+
+- id: san-bernardino-quinta-anauco
+  for: san-bernardino
+  role: landmark
+  source: commons
+  file: File:Vista frontal de la Cochera, Salón Republicano, Quinta de Anauco.jpg
+  page: https://commons.wikimedia.org/wiki/File:Vista_frontal_de_la_Cochera,_Sal%C3%B3n_Republicano,_Quinta_de_Anauco.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/64/Vista_frontal_de_la_Cochera%2C_Sal%C3%B3n_Republicano%2C_Quinta_de_Anauco.jpg
+  width: 2592
+  height: 1936
+  author: Rube96pinto
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2016-09-17'
+  subject: The whitewashed coach house of the Quinta de Anauco (Museo de Arte Colonial), lanterns on the wall
+  note: '2016, but the colonial quinta looked the same in 2010. No usable photo of the Hotel Ávila found. People: small
+    figures.'
+
+- id: san-bernardino-al-pie-del-avila
+  for: san-bernardino
+  role: alternate
+  source: commons
+  file: File:Cerro El Ávila desde San Bernardino.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cerro_El_%C3%81vila_desde_San_Bernardino.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Cerro_El_%C3%81vila_desde_San_Bernardino.jpg
+  width: 2304
+  height: 1728
+  author: Robert Marcano
+  licence: Public domain
+  date: '2005-01-02'
+  subject: San Bernardino's buildings at the foot of the Ávila (2005)
+  note: 'Plain daylight. Historic option: san-bernardino:14, Arturo Michelena, "Paisaje de San Bernardino" (1892, public
+    domain, but a woman and a naked child in the foreground).'
+
+- id: avila-mar-de-fuego
+  for: zone:avila
+  role: opener
+  source: commons
+  file: File:Mar de Fuego.JPG
+  page: https://commons.wikimedia.org/wiki/File:Mar_de_Fuego.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/4/43/Mar_de_Fuego.JPG
+  width: 3648
+  height: 2736
+  author: Damián Loza
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-12-24'
+  subject: The Hotel Humboldt on its ridge as golden fog boils up at sunset, seen from El Lagunazo (2008)
+  note: '3648x2736: a portrait crop (about 2050 px wide) keeps the tower in the left third.'
+  opener: true
+
+- id: avila-amanecer-silueta-naiguata
+  for: zone:avila
+  role: opener
+  source: commons
+  file: File:Amanecer desde Pico Oriental, silueta del Pico Naiguatá.jpg
+  page: https://commons.wikimedia.org/wiki/File:Amanecer_desde_Pico_Oriental,_silueta_del_Pico_Naiguat%C3%A1.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/19/Amanecer_desde_Pico_Oriental%2C_silueta_del_Pico_Naiguat%C3%A1.jpg
+  width: 3648
+  height: 2736
+  author: Arnaldo Noguera Sifontes
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2012-08-31'
+  subject: 'Dawn from Pico Oriental: the black silhouette of Pico Naiguatá under a burning sky'
+  note: Dark lower half for white text; crop around the peak.
+
+- id: avila-neblina-pinos
+  for: mood:avila
+  role: mood
+  source: commons
+  file: File:Neblina en El Ávila.JPG
+  page: https://commons.wikimedia.org/wiki/File:Neblina_en_El_%C3%81vila.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d2/Neblina_en_El_%C3%81vila.JPG
+  width: 3264
+  height: 2448
+  author: Ramyz18
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-24'
+  subject: Fog swallowing an Ávila peak behind dark pines
+  note: '2014.'
+
+- id: avila-caracas-bajo-nubes
+  for: mood:avila
+  role: mood
+  source: commons
+  file: File:"Avila 5".JPG
+  page: https://commons.wikimedia.org/wiki/File:%22Avila_5%22.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/6/68/%22Avila_5%22.JPG
+  width: 2896
+  height: 1936
+  author: Víctor Vivas
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-06-23'
+  subject: Caracas glowing orange under a lid of cloud at dusk, the Humboldt silhouette on the ridge
+  note: 2896 px.
+
+- id: avila-tormenta-rayos-2010
+  for: mood:avila
+  role: mood
+  source: commons
+  file: File:Flash Desde El Cielo (10406635).jpeg
+  page: https://commons.wikimedia.org/wiki/File:Flash_Desde_El_Cielo_(10406635).jpeg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6f/Flash_Desde_El_Cielo_%2810406635%29.jpeg
+  width: 2048
+  height: 1536
+  author: Patricia Meiss Urdaneta
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-09-27'
+  subject: Lightning in a night storm over the Ávila, the lights of Caracas below (September 2010)
+  note: Found under Naiguatá on Commons, but the description says Caracas and the Ávila. 2048 px.
+
+- id: autopista-desde-carretera-vieja
+  for: autopista-caracas-la-guaira
+  role: landmark
+  source: commons
+  file: File:Autopista Caracas-La Guaira.JPG
+  page: https://commons.wikimedia.org/wiki/File:Autopista_Caracas-La_Guaira.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Autopista_Caracas-La_Guaira.JPG
+  width: 1800
+  height: 1350
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-10-27'
+  subject: The Caracas–La Guaira highway winding down its gorge, seen from the old road
+  note: '1800 px: column width or half page at most. Dark foreground frame.'
+
+- id: autopista-viaducto-1-obra
+  for: autopista-caracas-la-guaira
+  role: alternate
+  source: commons
+  file: File:Viaducto.JPG
+  page: https://commons.wikimedia.org/wiki/File:Viaducto.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Viaducto.JPG
+  width: 2560
+  height: 1920
+  author: Haridas Mederos Ocando
+  licence: CC BY-SA 2.5
+  licence_url: https://creativecommons.org/licenses/by-sa/2.5
+  date: '2007-03-23'
+  subject: The new Viaduct No. 1 under construction among the old pillars (March 2007)
+  note: Road sign in the foreground (crop it). The new viaduct opened in June 2007, so it stood finished in 2010.
+
+- id: planta-tacoa-aerea
+  for: planta-tacoa
+  role: landmark
+  source: commons
+  file: File:Maiquetia coast.jpg
+  page: https://commons.wikimedia.org/wiki/File:Maiquetia_coast.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/39/Maiquetia_coast.jpg
+  width: 4238
+  height: 2583
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2013-05-11'
+  subject: Aerial view of the Tacoa power station on the Vargas coast, smoke from its stacks, tankers offshore
+  note: CC0, 2013.
+
+- id: planta-tacoa-castillo-chimeneas
+  for: planta-tacoa
+  role: alternate
+  source: commons
+  file: File:Tacoa 012.jpg
+  page: https://commons.wikimedia.org/wiki/File:Tacoa_012.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/b/be/Tacoa_012.jpg
+  width: 2048
+  height: 1536
+  author: Veronidae
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2010-02-07'
+  subject: A gaunt, half-built concrete tower on a hill by the road, the Tacoa stacks smoking behind it (February 2010)
+  note: Taken from a car in Feb 2010 (series "Tacoa 000-012"); slight haze. Other frames of the same series show the plant
+    behind its wall.
+
+- id: maiquetia-vitral-ocaso
+  for: aeropuerto-maiquetia
+  role: landmark
+  source: commons
+  file: File:Maiquetía Nacional Airport.JPG
+  page: https://commons.wikimedia.org/wiki/File:Maiquet%C3%ADa_Nacional_Airport.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Maiquet%C3%ADa_Nacional_Airport.JPG
+  width: 2856
+  height: 2845
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-04-08'
+  subject: Evening light through the coloured-glass wall of the Maiquetía terminal, travellers in silhouette
+  note: 'Silhouettes only; 2012. People: small figures.'
+  opener: true
+
+- id: maiquetia-terminal-1948
+  for: aeropuerto-maiquetia
+  role: historic
+  source: commons
+  file: File:Het vliegveld Maiquetia van Venezuela bij Caracas, Bestanddeelnr 252-8422.jpg
+  page: https://commons.wikimedia.org/wiki/File:Het_vliegveld_Maiquetia_van_Venezuela_bij_Caracas,_Bestanddeelnr_252-8422.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Het_vliegveld_Maiquetia_van_Venezuela_bij_Caracas%2C_Bestanddeelnr_252-8422.jpg
+  width: 2625
+  height: 2572
+  author: Willem van de Poll
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '1948'
+  subject: The Maiquetía airfield, its 1940s terminal and control tower, seen past an aircraft propeller (1948)
+  note: Nationaal Archief (Willem van de Poll), CC0. The terminal of 1945 named in the entry.
+
+- id: puerto-la-guaira-carguero
+  for: puerto-la-guaira
+  role: landmark
+  source: commons
+  file: File:2001 La Guaira,Venezuela.Небо Каракаса. - panoramio.jpg
+  page: https://commons.wikimedia.org/wiki/File:2001_La_Guaira,Venezuela.%D0%9D%D0%B5%D0%B1%D0%BE_%D0%9A%D0%B0%D1%80%D0%B0%D0%BA%D0%B0%D1%81%D0%B0._-_panoramio.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/14/2001_La_Guaira%2CVenezuela.%D0%9D%D0%B5%D0%B1%D0%BE_%D0%9A%D0%B0%D1%80%D0%B0%D0%BA%D0%B0%D1%81%D0%B0._-_panoramio.jpg
+  width: 2441
+  height: 1653
+  author: Игорь Волков
+  licence: CC BY 3.0
+  licence_url: https://creativecommons.org/licenses/by/3.0
+  date: '2001'
+  subject: A container ship at the La Guaira docks, cranes and a red truck, the mountain behind
+  note: Date from the title ("2001 La Guaira"); uploaded 2012. The scene matches 2010.
+
+- id: puerto-la-guaira-1900
+  for: puerto-la-guaira
+  role: historic
+  source: commons
+  file: File:American fleet at La Guaira 1900-1905.jpg
+  page: https://commons.wikimedia.org/wiki/File:American_fleet_at_La_Guaira_1900-1905.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1c/American_fleet_at_La_Guaira_1900-1905.jpg
+  width: 7000
+  height: 5112
+  author: Unknown author
+  licence: Public domain
+  date: 1900-1905
+  subject: 'Warships anchored off La Guaira around 1900–1905: the mole, the harbour and the town from the hill'
+  note: Public domain, 7000 px; caption printed small at the bottom edge (crop it).
+
+- id: la-guaira-calle-colonial
+  for: la-guaira-casco-colonial
+  role: landmark
+  source: commons
+  file: File:Calle de la Guaira.jpg
+  page: https://commons.wikimedia.org/wiki/File:Calle_de_la_Guaira.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Calle_de_la_Guaira.jpg
+  width: 1600
+  height: 1200
+  author: William A Contreras
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2007-08-13'
+  subject: A narrow street of old La Guaira, blue shutters and stone paving, a lone walker in the distance
+  note: '1600 px (2007): column-width. People: small figures.'
+
+- id: la-guaira-bellermann-1844
+  for: la-guaira-casco-colonial
+  role: historic
+  source: commons
+  file: File:Ferdinand Bellermann 1844-45 000.jpg
+  page: https://commons.wikimedia.org/wiki/File:Ferdinand_Bellermann_1844-45_000.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/92/Ferdinand_Bellermann_1844-45_000.jpg
+  width: 1760
+  height: 2242
+  author: Ferdinand Bellermann
+  licence: Public domain
+  date: 1844-1845
+  subject: Ferdinand Bellermann's painting of a La Guaira street climbing the hill (1844–45)
+  note: Painting, public domain.
+
+- id: la-guaira-casa-guipuzcoana
+  for: la-guaira-casco-colonial
+  role: alternate
+  source: commons
+  file: File:Casa Guipuzcoana - panoramio.jpg
+  page: https://commons.wikimedia.org/wiki/File:Casa_Guipuzcoana_-_panoramio.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/25/Casa_Guipuzcoana_-_panoramio.jpg
+  width: 2560
+  height: 1920
+  author: Jonathan Suarez
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-05-14'
+  subject: The long whitewashed front of the Casa Guipuzcoana, balcony and green shutters, behind palm trunks
+  note: 2013; plain daylight.
+
+- id: knoche-mausoleo
+  for: hacienda-buena-vista-knoche
+  role: landmark
+  source: commons
+  file: File:Mausoleo Knoche.jpg
+  page: https://commons.wikimedia.org/wiki/File:Mausoleo_Knoche.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Mausoleo_Knoche.jpg
+  width: 2724
+  height: 3638
+  author: Arnaldo Noguera Sifontes
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2012-03-25'
+  subject: The stained, roofless Knoche mausoleum half swallowed by banana leaves on the Ávila north slope
+  note: Portrait, 2012. No photo of the hacienda house or the laboratory found; other "Knoche" files on Commons are unrelated
+    people.
+
+- id: macuto-caraballeda-playas
+  for: macuto-caraballeda
+  role: landmark
+  source: commons
+  file: File:Vista Playas de Macuto.JPG
+  page: https://commons.wikimedia.org/wiki/File:Vista_Playas_de_Macuto.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Vista_Playas_de_Macuto.JPG
+  width: 1800
+  height: 1350
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2006-12-02'
+  subject: 'Macuto and Caraballeda from above: breakwater beaches, the Macuto church and the Caraballeda towers'
+  note: 1800 px (2006). No usable photo of the Castillete or the old Sheraton found.
+
+- id: macuto-parque-las-palomas
+  for: macuto-caraballeda
+  role: alternate
+  source: commons
+  file: File:Parque Las Palomas - Macuto - Vargas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Parque_Las_Palomas_-_Macuto_-_Vargas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Parque_Las_Palomas_-_Macuto_-_Vargas.JPG
+  width: 1800
+  height: 1350
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2008-11-23'
+  subject: 'Parque Las Palomas on the Macuto seafront: dovecote columns, stone paving and almond trees'
+  note: '1800 px (2008). People: small figures.'
+
+- id: naiguata-muelle-anochecer
+  for: naiguata
+  role: landmark
+  source: commons
+  file: File:Venezuela - Naiguatá - Vista al muelle tras el atardecer.jpg
+  page: https://commons.wikimedia.org/wiki/File:Venezuela_-_Naiguat%C3%A1_-_Vista_al_muelle_tras_el_atardecer.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Venezuela_-_Naiguat%C3%A1_-_Vista_al_muelle_tras_el_atardecer.jpg
+  width: 3010
+  height: 1880
+  author: Paolo Costa Baldi
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-03-24'
+  subject: The Naiguatá marina after sunset, harbour lights trembling on the dark water
+  note: 2012. No usable photo of the church of San Francisco de Asís found.
+
+- id: los-caracas-piedra
+  for: naiguata
+  role: alternate
+  source: commons
+  file: File:Cuidadores de la Piedra - Los Caracas - Vargas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Cuidadores_de_la_Piedra_-_Los_Caracas_-_Vargas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/6/61/Cuidadores_de_la_Piedra_-_Los_Caracas_-_Vargas.JPG
+  width: 1350
+  height: 1800
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-12-30'
+  subject: Pelicans on a sea stack at the entrance to Los Caracas, surf breaking around it
+  note: Portrait, 1800 px (2012).
+
+- id: chichiriviche-de-la-costa-bahia
+  for: extremos-costa
+  role: landmark
+  source: commons
+  file: File:Panoramica Chichiriviche de la Costa.JPG
+  page: https://commons.wikimedia.org/wiki/File:Panoramica_Chichiriviche_de_la_Costa.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Panoramica_Chichiriviche_de_la_Costa.JPG
+  width: 3648
+  height: 2736
+  author: Lbendayan
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-05-25'
+  subject: The bay and village of Chichiriviche de la Costa between steep green headlands
+  note: '2013, bright daylight. Pozo del Cura: extremos-costa:11 (1920 px, 2014).'
+
+- id: chuspa-cruz-rompeolas
+  for: extremos-costa
+  role: alternate
+  source: commons
+  file: File:Chuspa, Playas.JPG
+  page: https://commons.wikimedia.org/wiki/File:Chuspa,_Playas.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/b/bf/Chuspa%2C_Playas.JPG
+  width: 2592
+  height: 1936
+  author: Hugo Guerrero G
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-04-16'
+  subject: A cross on the breakwater rocks at Chuspa under a heavy grey sky
+  note: Crop the blue sleeve of a passenger's arm at the right edge. 2014.
+
+- id: litoral-anochecer-desde-galipan
+  for: zone:litoral
+  role: opener
+  source: commons
+  file: File:Galipán.JPG
+  page: https://commons.wikimedia.org/wiki/File:Galip%C3%A1n.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/5/52/Galip%C3%A1n.JPG
+  width: 4272
+  height: 2848
+  author: IvánEReyes
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-01-05'
+  subject: 'Dusk over the Vargas coast from Galipán: black slopes and leaves, the lit shoreline far below'
+  note: 4272x2848, almost all dark; portrait crop on the coast lights (centre-right).
+  opener: true
+
+- id: litoral-cielo-sobre-nubes
+  for: zone:litoral
+  role: opener
+  source: commons
+  file: File:Cielo Vargüense desde Galipán.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cielo_Varg%C3%BCense_desde_Galip%C3%A1n.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/1/13/Cielo_Varg%C3%BCense_desde_Galip%C3%A1n.jpg
+  width: 4608
+  height: 3456
+  author: Alexander Marcucci
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-08-31'
+  subject: 'The Vargas sky from Galipán: a sea of clouds at sunset below streaked blue cloud, dark ridge'
+  note: 4608x3456; text in the sky area.
+
+- id: litoral-resplandor-mar-gris
+  for: mood:litoral
+  role: mood
+  source: commons
+  file: File:El resplandor.JPG
+  page: https://commons.wikimedia.org/wiki/File:El_resplandor.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/5/59/El_resplandor.JPG
+  width: 4320
+  height: 3240
+  author: Laura Mendible
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-08-14'
+  subject: The sun as a cold glare on a grey sea under heavy cloud, seen from a boat off the Vargas coast
+  note: 4320 px, 2013; very grey and quiet.
+
+- id: litoral-pescadores-chuspa
+  for: mood:litoral
+  role: mood
+  source: commons
+  file: File:Catching The Sunset.JPG
+  page: https://commons.wikimedia.org/wiki/File:Catching_The_Sunset.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/4/41/Catching_The_Sunset.JPG
+  width: 2848
+  height: 2134
+  author: Jesus Rafael Rodriguez J-Rude
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-06-25'
+  subject: Fishermen hauling nets at sunset on the beach at Chuspa, in silhouette
+  note: 'Silhouettes only, no faces. 2011. People: small figures.'
+
+- id: litoral-atardecer-la-guaira
+  for: mood:litoral
+  role: mood
+  source: commons
+  file: File:Atardecer costa de La guaira.jpg
+  page: https://commons.wikimedia.org/wiki/File:Atardecer_costa_de_La_guaira.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/88/Atardecer_costa_de_La_guaira.jpg
+  width: 2048
+  height: 1536
+  author: Wonder123
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-05-19'
+  subject: Sunset behind black tree silhouettes on the La Guaira coast
+  note: 2048 px, 2012.
+
+- id: litoral-lanchas-al-anochecer
+  for: mood:litoral
+  role: mood
+  source: commons
+  file: File:Atardecer en naiguata.jpg
+  page: https://commons.wikimedia.org/wiki/File:Atardecer_en_naiguata.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Atardecer_en_naiguata.jpg
+  width: 1536
+  height: 2048
+  author: Felixr26
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-07-02'
+  subject: Fishing boats riding a dusk-grey sea off the rocks of Naiguatá, the sun sinking in haze
+  note: Portrait, 2048 px (2013).
+
+- id: los-teques-calle-cables
+  for: los-teques
+  role: landmark
+  source: commons
+  file: File:Traffic climbing a steep street beneath dense utility wires in Los Teques, Venezuela.jpg
+  page: https://commons.wikimedia.org/wiki/File:Traffic_climbing_a_steep_street_beneath_dense_utility_wires_in_Los_Teques,_Venezuela.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8d/Traffic_climbing_a_steep_street_beneath_dense_utility_wires_in_Los_Teques%2C_Venezuela.jpg
+  width: 4125
+  height: 2740
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2014-03-29'
+  subject: A steep Los Teques street climbing under a tangle of power lines
+  note: 'CC0, 2014. People: small figures.'
+
+- id: los-teques-parque-knoop
+  for: los-teques
+  role: alternate
+  source: commons
+  file: File:Parque Knoop 2019.jpg
+  page: https://commons.wikimedia.org/wiki/File:Parque_Knoop_2019.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Parque_Knoop_2019.jpg
+  width: 5152
+  height: 3864
+  author: Oscar Costero
+  licence: CC BY-SA 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2019-06-09'
+  subject: A red-earth path through the tall trees of the Parque Knoop, Los Teques
+  note: '2019, but a park path that looked the same in 2010. Plain alternative: los-teques:7 (shopping street with wooded
+    hills, CC0, 2014).'
+
+- id: guarenas-27-de-febrero-noche
+  for: guarenas-guatire
+  role: landmark
+  source: commons
+  file: File:27 DE FEBRERO (DOÑA MENCA DE LEONI).JPG
+  page: https://commons.wikimedia.org/wiki/File:27_DE_FEBRERO_(DO%C3%91A_MENCA_DE_LEONI).JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b1/27_DE_FEBRERO_%28DO%C3%91A_MENCA_DE_LEONI%29.JPG
+  width: 4320
+  height: 3240
+  author: José Guarena
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-12-13'
+  subject: Night over the housing blocks of Urbanización 27 de Febrero (formerly Menca de Leoni), Guarenas, where the Caracazo
+    began
+  note: Sodium-lit; 2011.
+
+- id: guarenas-nocturna-luna
+  for: guarenas-guatire
+  role: alternate
+  source: commons
+  file: File:Guarenas.jpg
+  page: https://commons.wikimedia.org/wiki/File:Guarenas.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/37/Guarenas.jpg
+  width: 3072
+  height: 2304
+  author: Cirofono
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2007-12-26'
+  subject: Guarenas at night under a clouded moon, apartment blocks and a rooftop antenna
+  note: '2007.'
+
+- id: valles-del-tuy-tren
+  for: valles-del-tuy
+  role: landmark
+  source: commons
+  file: File:Via del Tren Cua - Charallave - Caracas - panoramio.jpg
+  page: https://commons.wikimedia.org/wiki/File:Via_del_Tren_Cua_-_Charallave_-_Caracas_-_panoramio.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/aa/Via_del_Tren_Cua_-_Charallave_-_Caracas_-_panoramio.jpg
+  width: 2048
+  height: 1536
+  author: Pedro Marcano
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2006-09-09'
+  subject: Aerial view of the green Tuy valley with the new Caracas–Cúa railway crossing it (2006)
+  note: 2048 px; plain daylight.
+
+- id: yare-monumento-diablo
+  for: valles-del-tuy
+  role: alternate
+  source: commons
+  file: File:Monumento Diablo de Yare.jpg
+  page: https://commons.wikimedia.org/wiki/File:Monumento_Diablo_de_Yare.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Monumento_Diablo_de_Yare.jpg
+  width: 3910
+  height: 2858
+  author: Rjcastillo
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-02-11'
+  subject: A giant red Dancing Devil statue rising over the trees on a green hillside at San Francisco de Yare
+  note: '2013 photo; I could not confirm the monument stood before 2010: check before use. Plain option: valles-del-tuy:13
+    (central Santa Teresa del Tuy from above).'
+
+- id: cua-ruinas-rojas-1882
+  for: valles-del-tuy
+  role: historic
+  source: commons
+  file: File:Cristobal Rojas 2012 015.jpg
+  page: https://commons.wikimedia.org/wiki/File:Cristobal_Rojas_2012_015.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/2/28/Cristobal_Rojas_2012_015.jpg
+  width: 2402
+  height: 1766
+  author: Cristóbal Rojas (1858-1890)
+  licence: Public domain
+  date: '1882'
+  subject: Cristóbal Rojas's painting of the ruins of Cúa after the 1812 earthquake (1882)
+  note: Painting, public domain, 2402 px.
+
+- id: colonia-tovar-iglesia
+  for: colonia-tovar
+  role: landmark
+  source: commons
+  file: File:Iglesia San Martin de Tours II.jpg
+  page: https://commons.wikimedia.org/wiki/File:Iglesia_San_Martin_de_Tours_II.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Iglesia_San_Martin_de_Tours_II.jpg
+  width: 4327
+  height: 2912
+  author: Rjcastillo
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-08-19'
+  subject: The half-timbered church of San Martín de Tours in Colonia Tovar
+  note: 2013, empty square.
+  opener: true
+
+- id: colonia-tovar-neblina
+  for: colonia-tovar
+  role: alternate
+  source: commons
+  file: File:Neblina en Colonia Tovar.JPG
+  page: https://commons.wikimedia.org/wiki/File:Neblina_en_Colonia_Tovar.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7b/Neblina_en_Colonia_Tovar.JPG
+  width: 2560
+  height: 1920
+  author: Valentino58
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-09-05'
+  subject: Fog rolling over the chalets and fields of Colonia Tovar
+  note: 2012; good chapter-end filler.
+
+- id: periferia-luna-sobre-guarenas
+  for: zone:periferia
+  role: opener
+  source: commons
+  file: File:La vista que yo me gasto.JPG
+  page: https://commons.wikimedia.org/wiki/File:La_vista_que_yo_me_gasto.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d2/La_vista_que_yo_me_gasto.JPG
+  width: 5184
+  height: 3456
+  author: José Guarena
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-09-30'
+  subject: Moonrise over the black hills and the lights of Guarenas
+  note: '5184x3456, almost all dark: white text fits anywhere.'
+
+- id: periferia-torre-colonia-tovar
+  for: zone:periferia
+  role: opener
+  source: commons
+  file: File:Iglesia Tovar.jpg
+  page: https://commons.wikimedia.org/wiki/File:Iglesia_Tovar.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/Iglesia_Tovar.jpg
+  width: 2400
+  height: 3600
+  author: Csar13
+  licence: CC BY 3.0
+  licence_url: https://creativecommons.org/licenses/by/3.0
+  date: '2009-03-08'
+  subject: The Colonia Tovar church tower against a dark storm sky
+  note: Already portrait (2400x3600).
+  opener: true
+
+- id: periferia-colonia-tovar-byn
+  for: mood:periferia
+  role: mood
+  source: commons
+  file: File:Colonia Tovar en blanco y negro.JPG
+  page: https://commons.wikimedia.org/wiki/File:Colonia_Tovar_en_blanco_y_negro.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Colonia_Tovar_en_blanco_y_negro.JPG
+  width: 2000
+  height: 1379
+  author: Enzo861
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-12-29'
+  subject: Black-and-white view of the Colonia Tovar steeple against the misty mountains
+  note: 2000 px.
+
+- id: periferia-mascara-diablo-yare
+  for: mood:periferia
+  role: mood
+  source: commons
+  file: File:Dancing Devils of Yare Mask from Venezuela.jpg
+  page: https://commons.wikimedia.org/wiki/File:Dancing_Devils_of_Yare_Mask_from_Venezuela.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/86/Dancing_Devils_of_Yare_Mask_from_Venezuela.jpg
+  width: 3326
+  height: 2607
+  author: Wilfredo Rodríguez (Wilfredor)
+  licence: CC0
+  licence_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2012-11-18'
+  subject: A painted Dancing Devil of Yare mask, horns and grinning teeth, cut out on white
+  note: CC0, 2012. An object, no person; spot art.
+
+- id: periferia-san-antonio-noche
+  for: mood:periferia
+  role: mood
+  source: commons
+  file: File:Sin city.JPG
+  page: https://commons.wikimedia.org/wiki/File:Sin_city.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Sin_city.JPG
+  width: 3264
+  height: 2448
+  author: Stf Jackson
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-08-14'
+  subject: San Antonio de los Altos at night, the town lights under a glowing orange cloud bank
+  note: 2013; also a possible opener.
+
+- id: periferia-amanecer-los-altos
+  for: mood:periferia
+  role: mood
+  source: commons
+  file: File:Amanecer desdeSan Antonio de los Altos - Venezuela.jpg
+  page: https://commons.wikimedia.org/wiki/File:Amanecer_desdeSan_Antonio_de_los_Altos_-_Venezuela.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/7/71/Amanecer_desdeSan_Antonio_de_los_Altos_-_Venezuela.jpg
+  width: 2560
+  height: 1920
+  author: Filamaestra
+  licence: CC BY-SA 3.0
+  licence_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-03-08'
+  subject: Sunrise from San Antonio de los Altos, fog lying in the valleys between dark hills
+  note: '2014.'
+
+
+# Photos: El Ávila (search group C, renamed id)
+- id: avila-incendio-ojos-2010
+  for: mood:avila
+  role: mood
+  source: commons
+  file: File:Ojos de Fuego en El Avila (4515882737).jpg
+  page: https://commons.wikimedia.org/wiki/File:Ojos_de_Fuego_en_El_Avila_(4515882737).jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Ojos_de_Fuego_en_El_Avila_%284515882737%29.jpg
+  width: 3872
+  height: 2592
+  author: Cabruta08
+  licence: CC BY 2.0
+  licence_url: https://creativecommons.org/licenses/by/2.0
+  date: '2010-03-21'
+  subject: Lines of fire crawling down the Ávila at night during the March 2010 fires, a cross in silhouette
+  note: Taken 2010-03-21 (the drought fires). Also usable as a chapter opener.

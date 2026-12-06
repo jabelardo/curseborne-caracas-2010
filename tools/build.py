@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Build the book PDF and the place data from the .typ sources.
 
-Steps: convert the kit art (prepare_kit.py, if needed), write the Core page table (core_pages.py, if missing or
-older than the Core PDF), compile book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts, then extract every
-#site's data to build/places.json and an osm-world-map pins file, build/osm-world-map-pins.json.
+Steps: convert the kit art (prepare_kit.py, if needed), prepare the image bank (art_bank.py: downloads and filters
+new photos only), write the Core page table (core_pages.py, if missing or older than the Core PDF), compile
+book/book.typ to dist/Caracas_2010_ES.pdf with the kit's fonts, then extract every #site's data to build/places.json
+and an osm-world-map pins file, build/osm-world-map-pins.json.
 
-    python3 tools/build.py            # needs typst 0.15.1, ImageMagick; the Core step needs PyMuPDF
+    python3 tools/build.py            # needs typst 0.15.1, ImageMagick, poppler, Pillow, PyYAML;
+                                      # the Core step needs PyMuPDF
 """
 import json
 import subprocess
@@ -38,6 +40,7 @@ def main():
     if version != TYPST_VERSION:
         print(f'AVISO: typst {version}; the book is pinned to {TYPST_VERSION}', file=sys.stderr)
     run([sys.executable, str(ROOT / 'tools' / 'prepare_kit.py')])
+    run([sys.executable, str(ROOT / 'tools' / 'art_bank.py')])
     pages = BUILD / 'core-pages.json'
     if not pages.exists() or pages.stat().st_mtime < CORE_PDF.stat().st_mtime:
         run([str(CORE_PYTHON), str(ROOT / 'tools' / 'core_pages.py')])

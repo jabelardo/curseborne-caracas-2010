@@ -1,10 +1,13 @@
 // Recorrido: El Oeste. Written by Claude for Jose's review (2026-12-06); not approved yet.
-// Real facts are checked in notes/research/oeste-facts.md; what is invented is listed in CHANGELOG.md.
+// Real facts are checked in notes/research/oeste-facts.md (Macarao: notes/research/gaps-libertador-facts.md); what
+// is invented is listed in CHANGELOG.md.
 // Order of the places: from El Calvario west through Catia, up to El Junquito, down to La Yaguara, east to
 // El Paraíso, then back west along the Guaire to Caricuao.
 #import "../template.typ": *
 
 #zone-opener(
+  art: "zona-oeste-bruma",
+  focus: (0.35, 0.5),
   title: [El Oeste],
   theme: "blue",
   fiction: [
@@ -20,13 +23,15 @@
   ],
 )
 
+#art-top("el-calvario-arco-capilla", height: 362pt, focus: (0.45, 0.45))
+
 = El Oeste
 
 En Caracas, el oeste es más que un punto cardinal. Empieza donde termina el centro, en la colina del Calvario, y sigue el valle del Guaire río arriba hasta donde nace, en Las Adjuntas: Catia y sus cerros al norte, contra el Ávila; los bloques del 23 de Enero en las colinas; El Paraíso y La Vega al otro lado del río; La Yaguara, Antímano y Carapita, donde el valle se estrecha tanto que apenas caben el río, la autopista y el Metro; Caricuao al fondo, entre montañas; y arriba, la carretera que sube a El Junquito entre la neblina. Es la Caracas de los barrios, de los bloques, de los mercados y de las fábricas; la de la gente que se levanta a las cuatro de la mañana para llegar a tiempo a trabajar en el este.
 
 Durante la colonia, el oeste eran pueblos de indios, como Antímano y La Vega, y haciendas de caña y café a lo largo del río. Por el oeste salían los caminos y, después, los trenes: el de La Guaira desde Caño Amarillo, el de los alemanes hacia los valles de Aragua por Antímano. En el siglo XX la ciudad mandó hacia acá todo lo que no quería ver en el centro: el manicomio, los tuberculosos, la cárcel de Catia, las fábricas, los barrios que desalojaba. Los que llegaban del interior y de Europa encontraron aquí su primera casa, y los cerros se llenaron de ranchos que, con los años, se volvieron casas de bloque de tres y cuatro pisos.
 
-En 2010, en las conversaciones de la ciudad, «el oeste» y «el este» son también dos bandos: para muchos, el oeste es el país del gobierno y el este, el de la oposición. Como todos los mapas, ese miente bastante. Lo que sí es cierto es que el oeste es donde el Estado ensaya: la policía nueva patrulló por primera vez en Catia, las expropiaciones del año llegan a las fábricas de La Yaguara, y los hospitales del oeste reciben a los heridos de media ciudad con la mitad de los quirófanos cerrados. Y a fin de año, cuando llegan las lluvias, los cerros de La Vega, Carapita y Caricuao se vienen abajo.
+En 2010, en las conversaciones de la ciudad, «el oeste» y «el este» son también dos bandos: para muchos, el oeste es el país del gobierno y el este, el de la oposición. Como todos los mapas, ese miente bastante. Lo que sí es cierto es que el oeste es donde el Estado ensaya: la Policía Nacional Bolivariana patrulló por primera vez en Catia, las expropiaciones del año llegan a las fábricas de La Yaguara, y los hospitales del oeste reciben a los heridos de media ciudad con la mitad de los quirófanos cerrados. Y a fin de año, cuando llegan las lluvias, los cerros de La Vega, Carapita y Caricuao se vienen abajo.
 
 #sidebar(title: [Subir al cerro])[
   En el oeste, buena parte de la gente vive en el cerro: en barrios que empezaron como ranchos de tablas y zinc y que, con los años, se volvieron casas de bloque rojo de tres y cuatro pisos, pegadas unas a otras, sin frisar, con platabandas donde se tiende la ropa y se vuela papagayo. No hay calles sino escaleras, callejones y veredas; a los sectores altos se sube en los jeeps por puesto, que arrancan cuando se llenan, o a pie, contando escalones. Las direcciones no tienen número: «subiendo por la escalera de la bodega, la casa azul después del poste».
@@ -108,7 +113,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
   kind: [Superbloques y barrios],
   coords: (10.5076, -66.9312),
   pin: "tower",
-  hope: ([Los bloques son nuestros], [En 1958 la gente subió a los bloques que el dictador había construido y nunca los devolvió. Medio siglo después, el 23 de Enero se organiza solo: sus vecinos cuidan sus escaleras, sus canchas y a sus muertos, porque saben que si no lo hacen ellos no lo hará nadie.]),
+  hope: ([Los bloques son nuestros], [En 1958 la gente subió a los bloques que Pérez Jiménez había construido y nunca los devolvió. Medio siglo después, el 23 de Enero se organiza solo: sus vecinos cuidan sus escaleras, sus canchas y a sus muertos, porque saben que si no lo hacen ellos no lo hará nadie.]),
   wound: ([Disparos contra las ventanas], [El 27 de febrero de 1989, durante el Caracazo, los soldados dispararon contra los bloques porque creyeron que había francotiradores adentro. Murió gente en sus casas, en sus camas, en sus cocinas. El barrio aprendió que el Estado puede apuntarle en cualquier momento, y desde entonces prefiere hacerse justicia solo.]),
   accursed: [
     En los bloques siguen muchos de los muertos del Caracazo, y casi todos son Guardianes. No se quedaron por rabia, sino por costumbre de cuidar: cuando hay tiros, aparecen en las escaleras y llevan a los niños por el camino que no pasa frente a las ventanas; cuando se va la luz, se oye a alguien subir con una vela; cuando un ascensor se atasca, una voz desde afuera les dice a los de adentro que no se preocupen. La que manda entre ellos es la señora Petra, que murió en la cocina de su apartamento del piso once con una olla de caraotas en el fogón, y que todavía se asoma a la ventana cada vez que suena un tiro.
@@ -129,7 +134,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
   ),
   hooks: (
     [Un muchacho del bloque 7 lleva tres meses robando en las paradas de autobús de la avenida Sucre, y el Profesor ya lo juzgó. La señora Petra lo protege, porque es el niño que ella sacó de la escalera en 1989, ya crecido, y los Guardianes del bloque se han puesto entre él y el Profesor. Las patrullas del barrio también lo tienen en su lista, y le dieron hasta el sábado para irse de la parroquia.],
-    [En el sótano de uno de los superbloques hay una puerta de hierro soldada desde 1958; los vecinos dicen que allí la Seguridad Nacional del dictador guardaba algo. La junta del bloque quiere abrirla para poner un tanque de agua, porque con el racionamiento el bloque pasa dos días a la semana sin servicio, y la obra empieza el lunes. Los Herederos pagarían bien por los papeles que pueda haber adentro; los Guardianes del bloque no bajan nunca a ese sótano, y no quieren decir por qué.],
+    [En el sótano de uno de los superbloques hay una puerta de hierro soldada desde 1958; los vecinos dicen que allí la Seguridad Nacional de Pérez Jiménez guardaba algo. La junta del bloque quiere abrirla para poner un tanque de agua, porque con el racionamiento el bloque pasa dos días a la semana sin servicio, y la obra empieza el lunes. Los Herederos pagarían bien por los papeles que pueda haber adentro; los Guardianes del bloque no bajan nunca a ese sótano, y no quieren decir por qué.],
     [Durante décadas, a medianoche del 31 de diciembre, desde La Planicie se dispararon salvas de cañón para recibir el año. Los Ángeles saben para qué servían: cada salva espantaba algo que espera en el Ávila. Este año nadie ha previsto las salvas, y los Ángeles quieren dispararlas aunque tengan que sacar un cañón del museo en pleno cuartel de la Milicia. Y discuten a qué hora: si a la medianoche de ahora o a la de antes de 2007, cuando el país atrasó media hora sus relojes.],
   ),
   examples: (
@@ -141,7 +146,9 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
     ]),
   ),
 )[
-  El 23 de Enero es una ciudad dentro de la ciudad: treinta y ocho superbloques de quince pisos y decenas de bloques pequeños sobre las colinas al oeste de Miraflores. El Banco Obrero los levantó entre 1955 y 1957, con Carlos Raúl Villanueva como asesor, y para hacerlo tumbó los barrios que había en esas lomas: Monte Piedad, La Palestina, San José, Puerto Rico, Las Canarias. El dictador los inauguró como «Urbanización 2 de Diciembre», en honor al día en que había tomado el poder. El 23 de enero de 1958, el día que cayó, gente de toda la ciudad subió a ocupar los apartamentos vacíos, muchos todavía sin terminar, y entre los bloques crecieron ranchos que nunca se fueron. El nuevo gobierno le dio a la urbanización el nombre de esa fecha.
+  El 23 de Enero es una ciudad dentro de la ciudad: treinta y ocho superbloques de quince pisos y decenas de bloques pequeños sobre las colinas al oeste de Miraflores. El Banco Obrero los levantó entre 1955 y 1957, con Carlos Raúl Villanueva como asesor, y para hacerlo tumbó los barrios que había en esas lomas: Monte Piedad, La Palestina, San José, Puerto Rico, Las Canarias. Pérez Jiménez los inauguró como «Urbanización 2 de Diciembre», en honor al día en que había tomado el poder. El 23 de enero de 1958, el día que cayó, gente de toda la ciudad subió a ocupar los apartamentos vacíos, muchos todavía sin terminar, y entre los bloques crecieron ranchos que nunca se fueron. El nuevo gobierno le dio a la urbanización el nombre de esa fecha.
+
+  #art-top("23-de-enero-superbloques", height: 272pt, focus: (0.5, 0.5))
 
   Desde entonces el 23 de Enero tiene fama de rebelde. Entre 1958 y 1968 sus vecinos votaron por candidatos independientes mientras el resto de la ciudad votaba por los dos partidos grandes; en los años sesenta fue un foco de la guerrilla urbana, y en el Caracazo de 1989 fue de los primeros barrios en estallar. El 4 de febrero de 1992, el Cuartel de la Montaña, en la loma de La Planicie, fue el puesto de mando del alzamiento.
 
@@ -319,11 +326,11 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
     [La leche desaparece de los abastos de un barrio entero de Antímano, y la gente dice que es un castigo: la Red le cortó el suministro porque alguien del barrio no pagó un favor. Una vecina viene a pedir ayuda. El despachador de la Red quiere el nombre del deudor; el deudor es un niño de doce años que hizo un trato que no entendía.],
   ),
 )[
-  La Yaguara es donde el oeste trabaja. Aquí el valle del Guaire se estrecha tanto que apenas caben el río, la autopista y el Metro, y en las orillas se amontonan los galpones: depósitos de comida y refrescos, talleres, repuestos, una tostadora de café, una siderúrgica que hace cerca del cuarenta por ciento de la cabilla del país. Desde 1991 funciona hacia El Algodonal un gran centro de distribución por el que pasan cada día más de cien gandolas. La línea 2 del Metro llegó en 1987, con las estaciones La Yaguara, Carapita y Antímano.
+  La Yaguara es donde el oeste trabaja. Aquí el valle del Guaire se estrecha tanto que apenas caben el río, la autopista y el Metro, y en las orillas se amontonan los galpones: depósitos de comida y refrescos, talleres, repuestos, una tostadora de café, Sidetur, la siderúrgica que hace cerca del cuarenta por ciento de la cabilla del país. Desde 1991 funciona hacia El Algodonal un gran centro de distribución por el que pasan cada día más de cien gandolas. La línea 2 del Metro llegó en 1987, con las estaciones La Yaguara, Carapita y Antímano.
 
   Estas tierras eran de la hacienda La Vega, que en la colonia sembraba caña a orillas del río. En el siglo XX llegaron las fábricas: la primera cervecería de la Polar abrió en Antímano en 1941, y la siderúrgica, en los años cincuenta. El río, mientras tanto, se volvió la cloaca de la ciudad: nace en Las Adjuntas, donde se juntan el San Pedro y el Macarao, y aquí ya va negro. En 2005 el gobierno anunció un plan para sanearlo, y un ministro prometió el río limpio para 2014.
 
-  En 2010 La Yaguara vive el año de las expropiaciones. La tostadora de café pasó a manos del Estado a finales de 2009, y el 31 de octubre de 2010 el presidente ordena expropiar la siderúrgica. Y hay un galpón al fondo de una calle, clausurado desde diciembre de 2009, del que nadie habla.
+  En 2010 La Yaguara vive el año de las expropiaciones. La tostadora de café pasó a manos del Estado a finales de 2009, y el 31 de octubre de 2010 el presidente ordena expropiar Sidetur. Y hay un galpón al fondo de una calle, clausurado desde diciembre de 2009, del que nadie habla.
 ]
 
 #site(
@@ -384,7 +391,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
   accursed: [
     El Paraíso es desde hace décadas el barrio de los Archivistas de Caracas. Varias familias de la Familia viven en apartamentos y quintas de la zona, entre cajas de documentos que nadie puede abrir, y se visitan a la hora del café para comparar lo que saben. No les gusta llamar la atención: escogieron El Paraíso precisamente porque los demás Malditos dejaron de mirarlo cuando se fueron los ricos.
 
-    En la quinta Mi Retiro, una de las pocas que siguen en pie en su cuadra, vive todavía su dueña, la señora Amelia, que murió en 1961 y es una Sombra. Se alimenta de la tristeza dulce de la avenida: de los viejos que pasan frente a las casas donde crecieron, de los hijos que vienen a vaciar la quinta de sus padres, de las fotos de cuando aquí había bailes. Mientras El Paraíso siga echando de menos lo que fue, a la señora Amelia no le falta nada.
+    En la quinta Mi Retiro, una de las pocas que siguen en pie en su cuadra, vive todavía su dueña, la señora Amelia, que murió en 1961 y es una Sombra. Se alimenta de la tristeza dulce de la avenida Páez: de los viejos que pasan frente a las casas donde crecieron, de los hijos que vienen a vaciar la quinta de sus padres, de las fotos de cuando aquí había bailes. Mientras El Paraíso siga echando de menos lo que fue, a la señora Amelia no le falta nada.
 
     En La Planta manda un pran al que los presos llaman el Señor, y nadie lo ha visto dos veces con la misma cara. Es un Sin Rostro. Desde su pabellón dirige extorsiones, secuestros y entregas en medio Caracas con un teléfono celular, y por las visitas le entran armas, comida, mujeres y noticias. Los Archivistas del barrio le venden información; él les paga con secretos que solo se oyen en una cárcel.
   ],
@@ -399,9 +406,9 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
     [En los clubes de inmigrantes de la zona se cierran negocios, se consiguen fiadores y se averigua quién es quién entre los canarios, portugueses e italianos de Caracas.],
   ),
   hooks: (
-    [El 27 de enero, un tiroteo entre dos pabellones de La Planta deja diez muertos. Uno era el hijo de una vecina de la avenida, y ella jura que su hijo la llamó por teléfono la noche siguiente. El muchacho es ahora un Furia y quiere al Señor, que ordenó el tiroteo; el Señor quiere al muchacho callado para siempre. La madre solo quiere enterrarlo, y la medicatura forense todavía no le entrega el cuerpo.],
+    [El 27 de enero, un tiroteo entre dos pabellones de La Planta deja diez muertos. Uno era el hijo de una vecina de la avenida Páez, y ella jura que su hijo la llamó por teléfono la noche siguiente. El muchacho es ahora un Furia y quiere al Señor, que ordenó el tiroteo; el Señor quiere al muchacho callado para siempre. La madre solo quiere enterrarlo, y la medicatura forense todavía no le entrega el cuerpo.],
     [Un viejo Archivista de la avenida Páez murió en marzo sin herederos, y su apartamento, lleno de cajas, quedó sellado por un tribunal mientras se resuelve la sucesión. Las otras familias de Archivistas quieren las cajas antes de que lleguen los funcionarios a hacer inventario; la Red ya tiene comprador para dos de ellas. Un sobrino que nadie conocía acaba de aparecer con un abogado, y la audiencia es en dos semanas.],
-    [La quinta Mi Retiro va a ser demolida para hacer un edificio, y la constructora ya tiene el permiso. Si la casa cae, la señora Amelia no se va a ir sola: su tristeza se derramará por toda la avenida. La única forma de salvarla es que el Instituto del Patrimonio Cultural la declare patrimonio, y el expediente está en manos de la licenciada Sarmiento (ver «El Calvario»), que a cambio quiere lo que la señora Amelia recuerda. Las máquinas llegan el primer lunes de septiembre.],
+    [La quinta Mi Retiro va a ser demolida para hacer un edificio, y la constructora ya tiene el permiso. Si la casa cae, la señora Amelia no se va a ir sola: su tristeza se derramará por toda la avenida Páez. La única forma de salvarla es que el Instituto del Patrimonio Cultural la declare patrimonio, y el expediente está en manos de la licenciada Sarmiento (ver «El Calvario»), que a cambio quiere lo que la señora Amelia recuerda. Las máquinas llegan el primer lunes de septiembre.],
   ),
   examples: (
     (name: [La Planta], pin: "danger", body: [
@@ -427,7 +434,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
   kind: [Universidad católica y barrio de cerro],
   coords: (10.4633, -66.9773),
   pin: "archive",
-  hope: ([Estudiar para salir], [En la UCAB estudian juntos el hijo del comerciante de Montalbán y la hija de la señora que limpia casas en La Vega, la primera de su familia que entra a una universidad. Los jesuitas tienen al otro lado de la avenida un centro de salud para los barrios. Aquí todavía se cree que estudiar te cambia la vida.]),
+  hope: ([Estudiar para salir], [En la UCAB estudian juntos el hijo del comerciante de Montalbán y la hija de la señora que limpia casas en La Vega, la primera de su familia que entra a una universidad. Los jesuitas tienen al otro lado de la avenida Teherán un centro de salud para los barrios. Aquí todavía se cree que estudiar te cambia la vida.]),
   wound: ([El cerro se viene abajo], [Los barrios de La Vega cuelgan de laderas donde nadie debió construir, y cada vez que llueve fuerte el cerro se cobra a alguien. La madrugada del 1 de diciembre de 2010, un barranco cayó sobre una casa de Las Casitas y mató a tres niños. Al día siguiente todo el mundo sabía en qué otras casas podía pasar lo mismo.]),
   accursed: [
     Todos los jueves, en un salón de la universidad que se reserva a nombre de un grupo de estudio que no aparece en ninguna cartelera, se reúne el Club de los Jueves: la Liga de la Encrucijada Oculta en la UCAB. Son Proscritos de primera generación, muchachos y muchachas a quienes la Condena les cayó encima sin aviso y sin una Familia que les explicara nada. El Club les explica, les consigue lo que necesitan y les enseña a esconderse, y a cambio les pide favores. Todo, con contrato.
@@ -455,7 +462,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
     ]),
   ),
 )[
-  La Universidad Católica Andrés Bello ocupa treinta y dos hectáreas en Montalbán, entre la urbanización de clase media y los cerros de Antímano. La fundaron los jesuitas en 1953, en el viejo colegio San Ignacio de la esquina de Jesuitas, y se mudó aquí a partir de 1965: edificios de ladrillo con parasoles hexagonales de concreto, jardines y unos quince mil estudiantes. Al otro lado de la avenida Teherán, en el Parque Social Padre Manuel Aguirre, funciona desde 1999 un centro de salud para los barrios vecinos. En 2007, el movimiento estudiantil contra el cierre de un canal de televisión empezó en parte aquí. En 2010 la universidad estrena rector.
+  La Universidad Católica Andrés Bello ocupa treinta y dos hectáreas en Montalbán, entre la urbanización de clase media y los cerros de Antímano. La fundaron los jesuitas en 1953, en el viejo colegio San Ignacio de la esquina de Jesuitas, y se mudó aquí a partir de 1965: edificios de ladrillo con parasoles hexagonales de concreto, jardines y unos quince mil estudiantes. Al otro lado de la avenida Teherán, en el Parque Social Padre Manuel Aguirre, funciona desde 1999 un centro de salud para los barrios vecinos. En 2007, el movimiento estudiantil contra el cierre de RCTV empezó en parte aquí. En 2010 la universidad estrena rector.
 
   Al este de Montalbán está La Vega, un pueblo colonial que la ciudad se tragó. Su iglesia colonial se vino abajo con el terremoto de 1967; la nueva, de techos curvos, se inauguró en 1970, y en 1974 el gobierno del Distrito Federal le dio a la plaza una cara de pueblo colonial que nunca tuvo. Las tierras de la vieja hacienda La Vega se volvieron Vista Alegre, Bella Vista, Montalbán y la zona industrial de La Yaguara. Desde mediados del siglo XX los cerros se llenaron de barrios, como Los Paraparos, San Miguel, El Carmen o Las Casitas, adonde llegó gente del interior y de Europa, y después de Colombia, Perú y Ecuador.
 
@@ -551,7 +558,55 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
 )[
   Caricuao es la ciudad que el Banco Obrero construyó entre montañas, al suroeste de Caracas. Entre 1946 y 1959 el Estado compró las haciendas Santa Cruz, Tejerías y La Elvira, y en los sesenta y setenta levantó allí unidades enteras de bloques: Terrazas de Caricuao, la UD-2, la UD-3 y así hasta la UD-8, que todos llaman Ruiz Pineda. En 1962 se probó con un bloque experimental si el suelo aguantaba edificios altos, y los superbloques de los setenta se armaron con un sistema industrial. Son unos veinte mil apartamentos: el conjunto de vivienda pública más grande del país.
 
+  #art-bottom("caricuao-bloques", height: 226pt, focus: (0.5, 0.5))
+
   La parroquia se creó en 1975, y en 1977 abrió el zoológico. En 1987 llegó la línea 2 del Metro, con dos ramales que se separan en Mamera: uno termina en la estación Zoológico y el otro en Las Adjuntas, donde nace el Guaire. Entre los bloques crecieron barrios en las laderas, y más arriba empieza el monte, que sube hacia El Junquito y Macarao.
 
   En 2010 Caricuao tiene unos ciento cuarenta mil habitantes y, desde septiembre de 2009, el título de «parroquia ecológica». A fin de año, las lluvias la golpean de lleno: el 30 de noviembre hay derrumbes en Ruiz Pineda, la UD-2, la UD-5 y Terrazas; a principios de diciembre más de dos mil personas duermen en refugios, y el 28 de diciembre un derrumbe deja aislado a Colinas de Telares de Palo Grande.
 ]
+
+#site(
+  name: [Macarao],
+  slug: "macarao",
+  zone: "oeste",
+  parish: [Parroquia Macarao],
+  kind: [Pueblo colonial, barrios y montaña en el extremo oeste],
+  coords: (10.42601, -67.03470),
+  pin: "church",
+  hope: ([El parque], [Detrás del pueblo empieza el Parque Nacional Macarao: unas quince mil hectáreas de montaña y bosque que se protegen desde 1973 porque de ellas baja el agua de los ríos Macarao, San Pedro y Jarillo, hasta el Alto de Ño León. Es la montaña que la mayoría de los caraqueños no conoce, y la que le da agua a la ciudad desde que Guzmán Blanco hizo aquí, en 1874, el primer acueducto de Caracas.]),
+  wound: ([La iglesia cerrada], [La iglesia de Nuestra Señora del Rosario de Curucay tiene, según el historiador de la arquitectura Graziano Gasparini, el interior más bello de Caracas. En 1996, cuando la parroquia cumplía doscientos cincuenta años, la cerraron porque sus muros ya no aguantaban, dos años después de que un cardenal coronara su imagen. Desde entonces el pueblo vive pendiente de su iglesia, y cada temporada de lluvias mira las grietas.]),
+  accursed: [
+    Fidelina Aular fue guardaparques de Inparques durante treinta años, y cuando se jubiló no bajó: vive en una casa de bloque a la entrada del parque, encima del pueblo, con dos perros y un conuco. Es una Custodia, de la Familia que cuida el equilibrio entre la vida y la muerte como quien cuida un jardín, y su jardín es la cuenca entera. Sabe quién corta árboles, quién bota basura en las quebradas, quién levanta un rancho más arriba de lo que debe, y se encarga de cada uno a su manera: a veces con una conversación, a veces con una creciente. Los comandos de la Guardia Nacional que entrenan en el parque la saludan cuando bajan; ninguno se acuerda de haberla visto subir.
+  ],
+  threats: ([Bestia Cazadora], [Delincuentes Callejeros], [Policías], [Espectros], [Venadores]),
+  curses: [No saques del monte nada que no hayas traído. Si oyes un pájaro gritar «mayma» en el bosque, devuélvete por donde viniste. No te lleves madera vieja de la iglesia, aunque la encuentres en la calle: vuelve sola.],
+  complications: (
+    [Una sola carretera, la vieja de Los Teques, estrecha y con curvas, que se tranca con cualquier camión; muchos barrios solo tienen escaleras.],
+    [Dentro del parque entrenan los comandos de la Guardia Nacional, y un desconocido armado en el monte tiene que explicar muchas cosas.],
+  ),
+  boons: (
+    [En Las Adjuntas, la estación final de la línea 2, empalma desde 2006 el metro de Los Teques (ver «Los Teques y San Antonio de los Altos»): Macarao queda a un paso del centro y de la salida de Caracas.],
+    [El monte guarda bien lo que se esconde en él: caminos de bestias, haciendas viejas, quebradas donde no llega nadie.],
+  ),
+  hooks: (
+    [Una mañana aparecen frente a la iglesia cerrada unas tablas de madera vieja que nadie trajo, y a la mañana siguiente otras más, como en la leyenda de la Virgen de Curucay. Los vecinos dicen que la Virgen quiere su iglesia arreglada; un contratista quiere llevarse la madera, que es de curucay y vale dinero; Fidelina dice que esa madera salió del monte y que alguien allá arriba la está mandando. Las tablas siguen llegando, y el 7 de octubre es el día de la Virgen del Rosario.],
+    [Un recluta de los comandos se perdió tres días en el parque durante un entrenamiento y volvió solo, flaco, sin una herida, hablando de un pueblo en el monte donde le dieron de comer. Sus superiores quieren saber qué vio; Fidelina sabe que en el monte no hay ningún pueblo, y que la última vez que alguien volvió hablando de él, en la parroquia murió un niño a la semana. El recluta pidió permiso para volver a subir el sábado.],
+    [En los talleres del Metro en Las Adjuntas, donde duermen los trenes de la línea 2, los mecánicos encuentran cada lunes barro rojo del monte en las ruedas de un mismo vagón, que no ha salido del patio. Los Vodník de La Yaguara (ver «Caricuao») dicen que ese barro no es del Guaire; Fidelina dice que es de muy arriba, de donde nacen los ríos; el lunes que viene, los mecánicos piensan quedarse a ver.],
+  ),
+  examples: (
+    (name: [La iglesia de Curucay], coords: (10.42601, -67.03470), pin: "church", body: [
+      La iglesia de Nuestra Señora del Rosario de Curucay está en el lado oeste de una plaza Bolívar casi cuadrada y muy pequeña, rodeada de algunas casas de barro; en las afueras queda una de las casas de María Antonia Bolívar, la hermana del Libertador. En un testamento de 1737 ya se habla de la «iglesia de Curucay», todavía sin terminar. Cuenta la leyenda que un indio vio a la Virgen entre las ramas de un árbol de curucay, y que la gente juntó madera al pie del árbol para hacerle allí una iglesia; pero cada noche la madera aparecía, misteriosamente, junto a la iglesita de Macarao, y el pueblo entendió que la Virgen la quería allí. Es monumento histórico nacional desde 1960, y en 1996 la cerraron porque no aguantaba.
+    ]),
+    (name: [El Parque Nacional Macarao], coords: (10.40523, -67.13223), pin: "generic", body: [
+      El parque se creó el 5 de diciembre de 1973 para proteger la cuenca de los ríos que le dan agua a Caracas, y llega hasta el Alto de Ño León. Es bosque de montaña, y dentro entrena una unidad de comandos de la Guardia Nacional. En 1772, cuando el obispo Mariano Martí visitó la parroquia, anotó que había trescientos indios huidos dispersos por esos montes. Los que suben a cazar dicen que en el bosque se oye a veces el toromayma, el pájaro cuyo grito, «mayma», les dio el nombre a los indios del valle, y que quien lo oye se pierde.
+    ]),
+  ),
+)[
+  Macarao es la parroquia más occidental y la más grande de Caracas: más de ciento treinta kilómetros cuadrados, casi todos de montaña, y unos cincuenta mil habitantes. Tiene un casco colonial diminuto sobre una meseta estrecha, y alrededor unos treinta barrios que crecieron cerca de Las Adjuntas y a lo largo de la carretera vieja de Los Teques, con gente venida de todo el país y familias portuguesas y canarias. Uno de esos barrios es Kennedy, que tiene una capillita en la que caben treinta personas. En Las Adjuntas, donde el San Pedro y el Macarao se juntan y nace el Guaire (ver «Caricuao»), termina la línea 2 del Metro y están sus talleres, y desde 2006 empieza el metro de Los Teques.
+
+  En febrero de 1621 se fundó aquí el pueblo de misión de San Pedro y San Pablo, para los indios taramainas, que muy pronto se mudó a Antímano (ver «Antímano»); después lo volvieron a poblar los criollos, y en 1746 fue parroquia. Cuando el obispo Mariano Martí pasó en 1772, contó ciento ochenta y seis personas en el pueblo y más de mil doscientas en las haciendas de caña de alrededor. En 1874, Guzmán Blanco sacó de aquí el agua del primer acueducto de Caracas.
+
+  En 2010, Macarao es Caracas y no lo parece: la gente baja cada mañana en metro o en autobús al centro y vuelve de noche, y arriba, a pocos minutos, empieza un bosque donde no hay nadie. La iglesia sigue esperando, y el parque sigue dándole agua a una ciudad que no sabe de dónde le llega.
+]
+
+#art-side("macarao-pinar")

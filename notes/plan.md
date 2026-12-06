@@ -146,9 +146,12 @@ Later. Their notes are kept outside the repository.
    de Uria, La Guaira's old town). It is untouched by canon and has Jose's port and airport.
 4. Then zone by zone, then the chapters, the NPCs, the folklore antagonists, the maps and the conspiracies.
 
-Status (2026-12-06): El Litoral drafted and fact-checked; **El Centro drafted** (12 places, `02-centro.typ`), **El
-Oeste drafted** (11 places, `03-oeste.typ`), **El Sur drafted** (9 places, `04-sur.typ`) and **El Este drafted**
-(11 places, `05-este.typ`), waiting for Jose's review. Next zones: Los Cerros, El Ávila.
+Status (2026-12-06): El Litoral drafted and fact-checked (10 places with Naiguatá and the two ends of the coast); **El
+Centro drafted** (14 places, `02-centro.typ`), **El Oeste drafted** (12 places, `03-oeste.typ`), **El Sur drafted**
+(9 places, `04-sur.typ`), **El Este drafted** (12 places, `05-este.typ`), **Los Cerros drafted** (11 places,
+`06-cerros.typ`), **El Ávila drafted** (9 places, `07-avila.typ`) and **La periferia drafted** (4 short entries,
+`08-periferia.typ`), with the metro-area gaps of decision 16 now in; all waiting for Jose's review. The image bank
+is in (`art/bank.yaml`, photos placed only in the kit guide's layouts; credits page at the end), waiting for review.
 
 ## 9. Decisions
 
@@ -186,3 +189,23 @@ Jose's answers (2026-12-06):
     (Libertador's El Recreo, Chacao, Sucre); Los Cerros are the hills of Baruta and El Hatillo to the south-east (Las
     Mercedes, the Tamanaco, Prados del Este, La Lagunita, El Hatillo, the Simón Bolívar). Each zone keeps its own
     barrios.
+14. **How many Malditos** (Jose, 2026-12-06): the book gives **no number**. It says that Caracas has a slightly larger
+    share of Malditos than the rest of the country, for the same reason it has more of everyone: they came from the
+    interior with the migrants, as in the saying «Caracas es Caracas y lo demás es monte y culebra». For the GM's own
+    sense of scale, the notes keep an estimate of about 300 in the valley and the coast
+    (`notes/research/accursed-density.md`). Draft text for chapter 3, «La Caracas de los Malditos», is in that note.
+15. **Which real people can be named** (Jose, 2026-12-06; widens decision 6):
+    - **Politicians who died in 2010 or before** may be named (Rafael Caldera, Carlos Andrés Pérez).
+    - **Famous people who are dead today and are not controversial, polarizing or political** may be named
+      (Gabriel García Márquez, Carlos Cruz-Diez).
+    - **Living people of that kind: ask Jose first.** Every other living person stays unnamed (by office or role).
+    - The **«Fuentes de inspiración»** names its authors and filmmakers, living or dead, as the Core's list of media
+      inspiration does.
+16. **Metro-area gaps** (Jose, 2026-12-06): all of them are added.
+    - **El Centro:** La Candelaria; Altagracia, with Miraflores.
+    - **El Oeste:** Macarao.
+    - **El Este:** the Sheikh Ibrahim mosque, and Sucre's La Urbina, El Marqués, Macaracuay and Los Dos Caminos.
+    - **El Litoral:** Naiguatá and its Diablos Danzantes; Chichiriviche and Chuspa at the two ends of the coast.
+    - **El Ávila:** San Bernardino and the old Hotel Ávila, at the foot of the mountain.
+    - **A short «La periferia» section**, not a full zone: Los Teques and San Antonio de los Altos,
+      Guarenas–Guatire, the Tuy towns with the La Bonanza landfill, and the Colonia Tovar.

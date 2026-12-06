@@ -1,5 +1,7 @@
 // Recorrido: El Este. Written by Claude for Jose's review (2026-12-06); not approved yet.
-// Real facts are checked in notes/research/este-facts.md; what is invented is listed in CHANGELOG.md.
+// Real facts are checked in notes/research/este-facts.md (La Urbina, El Marqués, Macaracuay:
+// notes/research/gaps-sucre-coast-facts.md; the mosque: notes/research/gaps-libertador-facts.md); what is invented
+// is listed in CHANGELOG.md.
 // Order of the places: from Plaza Venezuela east along the valley floor: Sabana Grande, Chacaíto and La Florida, El
 // Rosal, the casco of Chacao, Altamira and La Castellana, Los Palos Grandes, the Country Club, the Parque del Este
 // and La Carlota, the Los Ruices–Boleíta strip, and Petare: its casco and its barrios. The hills of Baruta and El
@@ -7,6 +9,8 @@
 #import "../template.typ": *
 
 #zone-opener(
+  art: "este-luna-noche-2010",
+  focus: (0.5, 0.5),
   title: [El Este],
   theme: "teal",
   fiction: [
@@ -22,9 +26,11 @@
   ],
 )
 
+#art-top("plaza-venezuela-2007", focus: (0.5, 0.4))
+
 = El Este
 
-Al este de Plaza Venezuela, el valle de Caracas se alarga unos nueve kilómetros entre el Ávila, al norte, y el Guaire y la autopista, al sur, hasta que los cerros de Petare lo cierran. A lo largo de ese camino caben casi todas las caras de la ciudad: el bulevar de Sabana Grande y la frontera de Chacaíto, las torres de los bancos de El Rosal, el viejo pueblo de Chacao con su mercado y su centro comercial, las urbanizaciones al pie de la montaña, que son Altamira, La Castellana, Los Palos Grandes y el Country Club, el Parque del Este y la pista de La Carlota, las fábricas y los canales de televisión de Los Ruices y Boleíta, y al final el casco colonial de Petare, debajo de los barrios más grandes de Caracas. Son tres municipios: el Libertador, en el Distrito Capital, y Chacao y Sucre, en el estado Miranda.
+Al este de Plaza Venezuela, el valle de Caracas se alarga unos nueve kilómetros entre el Ávila, al norte, y el Guaire y la autopista Francisco Fajardo, al sur, hasta que los cerros de Petare lo cierran. A lo largo de ese camino caben casi todas las caras de la ciudad: el bulevar de Sabana Grande y la frontera de Chacaíto, las torres de los bancos de El Rosal, el viejo pueblo de Chacao con su mercado y su centro comercial, las urbanizaciones al pie de la montaña, que son Altamira, La Castellana, Los Palos Grandes y el Country Club, el Parque del Este y la pista de La Carlota, las fábricas y los canales de televisión de Los Ruices y Boleíta, y al final el casco colonial de Petare, debajo de los barrios más grandes de Caracas. Son tres municipios: el Libertador, en el Distrito Capital, y Chacao y Sucre, en el estado Miranda.
 
 Durante siglos, el este fue el camino a Petare entre haciendas de caña y de café. En 1768 se trazó el pueblo de Chacao, y en sus haciendas, dicen, se sirvió en 1784 la primera taza de café sembrado en el valle. En el siglo veinte, las haciendas se volvieron urbanizaciones: La Florida en 1929, el Country Club alrededor de un campo de golf que dibujaron paisajistas norteamericanos, Altamira con su obelisco en 1945. En los años cincuenta, Sabana Grande fue la calle más elegante de Caracas; en 1961 abrió el Parque del Este; en 1967 el terremoto tumbó cuatro edificios en Altamira y Los Palos Grandes. Después llegaron las torres de oficinas, el Metro y, en 1992, el municipio de Chacao, separado de Sucre.
 
@@ -33,7 +39,7 @@ En 2010, el este es donde la ciudad guarda su dinero y su miedo. En El Rosal, el
 #sidebar(title: [El centro comercial])[
   En el este de Caracas, la plaza del pueblo es el centro comercial. Allí se pasea los sábados porque adentro no roban, hay aire acondicionado y la luz no se va; allí los muchachos se citan en la feria de comida, las parejas van al cine y las familias dan vueltas por los pasillos aunque no compren nada. El más grande es el Sambil de Chacao, abierto en 1998, con más de quinientas tiendas en cinco niveles; pero cada urbanización tiene el suyo, y algunos, como el Centro Comercial Chacaíto, llevan cuarenta años.
 
-  En 2010, el centro comercial también se aprieta el cinturón. En los primeros meses del año, para ahorrar electricidad, los cines dejan de dar funciones después de las nueve de la noche, y hay tardes en que los pasillos se quedan medio vacíos. El otro Sambil de Caracas, el de La Candelaria, lo expropió el gobierno en diciembre de 2008, meses antes de abrir, y sigue vacío y sin terminar.
+  En 2010, el centro comercial también se aprieta el cinturón. En los primeros meses del año, para ahorrar electricidad, los cines dejan de dar funciones después de las nueve de la noche, y hay tardes en que los pasillos se quedan medio vacíos. El otro Sambil de Caracas, el de La Candelaria, lo mandó a parar el gobierno en diciembre de 2008, meses antes de abrir, y sigue vacío y sin terminar (ver «La Candelaria»).
 
   Para los Malditos, el centro comercial es un coto de caza con vigilantes. Hay Familias que se reparten los niveles como otras se reparten los barrios, y no hay mejor lugar para encontrarse con alguien en público que una mesa de la feria a la hora del almuerzo. Pero cuando cierran las santamarías y se apagan las vitrinas, los pasillos siguen ahí, y los vigilantes del turno de noche no bajan solos a los estacionamientos. Y en La Candelaria hay cientos de locales vacíos que nadie vigila.
 ]
@@ -92,6 +98,9 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
     ]),
     (name: [La fuente de Plaza Venezuela], coords: (10.4970, -66.8853), pin: "generic", body: [
       Desde 1940, la plaza ha tenido cinco fuentes distintas: la primera, con un grupo escultórico de Ernesto Maragall; otras después; y durante un tiempo, ninguna. La actual se inauguró el 9 de agosto de 2009, después de dos años de obras de PDVSA La Estancia, que también ha restaurado el _Abra Solar_ de Alejandro Otero y la _Fisicromía_ de Carlos Cruz-Diez: es la primera que baila con música, con luces de colores controladas por computadora, y le devolvió a la plaza la vida de noche. Los indigentes que duermen en la grama dicen que, cuando se va la luz y la fuente se queda a oscuras y en silencio, el agua sigue moviéndose al ritmo de una música que nadie oye, y que el que se acerca a escucharla se queda bailando hasta el amanecer.
+    ]),
+    (name: [La mezquita Sheikh Ibrahim], coords: (10.50184, -66.89544), pin: "church", body: [
+      Al noroeste de la plaza, en el sector Quebrada Honda, justo en el límite entre La Candelaria y El Recreo, se levanta la mezquita Sheikh Ibrahim bin Abdulaziz Al Ibrahim. Se empezó a construir en 1989 con el patrocinio de una fundación saudí y abrió en 1993. Su minarete mide ciento trece metros, y dicen que es el más alto de las Américas; la cúpula, veintitrés. En la sala caben unas tres mil quinientas personas, con un entrepiso para las mujeres, y tiene además canchas deportivas, un aula de árabe y de estudios islámicos y una sala para lavar y preparar a los difuntos. La mayoría de los musulmanes de Caracas son de origen sirio y libanés: los primeros llegaron después de la Primera Guerra Mundial con pasaportes otomanos, y por eso todavía les dicen turcos; empezaron de buhoneros y zapateros, y sus hijos tienen tiendas y empresas en media ciudad. A pocas cuadras hay una iglesia católica y la sinagoga Tiferet Israel. Los viernes al mediodía la calle se llena de carros de comerciantes que vienen de toda Caracas, y los Malditos que tienen tratos con alguno de ellos saben que a esa hora no se le interrumpe.
     ]),
   ),
 )[
@@ -214,9 +223,9 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
     [Entre la multitud de un sábado en el Sambil, con sus cinco niveles y sus estacionamientos, cualquiera puede encontrarse con cualquiera sin que nadie lo note.],
   ),
   hooks: (
-    [Este Domingo de Ramos, los palmeros contaron una palma más de las que cortaron, y nadie recuerda haberla cargado. El padre la bendijo con las demás y se repartió en la plaza. Desde entonces, en una casa del casco nadie se ha enfermado ni de gripe, y en las casas de alrededor hay dengue en cada cuarto. Don Ceferino quiere encontrar la palma y devolverla a la montaña; la familia que la tiene no piensa soltarla; esta semana ya hay tres niños hospitalizados en la cuadra.],
+    [Este año, por los incendios, las palmas del Domingo de Ramos no bajaron del Ávila: se cortaron en Barlovento. Don Ceferino dice que esas palmas no sirven, que el pacto se rompió y que lo que la epidemia dejó allá arriba ya viene bajando: en el casco hay dengue en cada cuadra, y la noche del sábado las huellas de pies descalzos que suben desde la quebrada no se detuvieron en la puerta de la iglesia, sino que entraron. Quiere subir a cortar las palmas de verdad, con el parque cerrado y el monte ardiendo; la Guardia tiene orden de detener a cualquiera que entre; y la Semana Santa se acaba el domingo 4 de abril.],
     [Anoche, una patrulla de la policía municipal detuvo en la plaza Bolívar a un muchacho que mordía a otro, y lo tiene en el calabozo. Es uno de los Corazones Negros de la Flaca, y había cazado en una quinta que la Casa Báthory considera suya. La Flaca lo quiere fuera; la corte quiere que pague; y mañana a las ocho lo llevan a la Fiscalía, donde un médico lo va a examinar.],
-    [La Flaca quiere un lugar propio para los suyos, y ya lo escogió: el Sambil de La Candelaria, vacío desde la expropiación de 2008, con cientos de locales sin terminar. Pero el edificio no está tan vacío como parece, y lo que vive en sus estacionamientos llegó antes. La pandilla se muda el sábado.],
+    [La Flaca quiere un lugar propio para los suyos, y ya lo escogió: el Sambil de La Candelaria, vacío desde que el gobierno lo mandó a parar en 2008, con cientos de locales sin terminar. Pero el edificio no está tan vacío como parece, y lo que vive en sus estacionamientos llegó antes. La pandilla se muda el sábado.],
   ),
   examples: (
     (name: [La iglesia de San José de Chacao], coords: (10.4955, -66.8533), pin: "church", body: [
@@ -227,11 +236,11 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
     ]),
   ),
 )[
-  El valle de Chacao lleva el nombre de un cacique que, según la tradición, murió defendiéndolo de los españoles en 1567. Después del terremoto de 1641, muchos sobrevivientes de Caracas se refugiaron aquí, y un gobernador llegó a proponer que la ciudad se reconstruyera en Chacao. En 1764, el gobernador José Solano y Bote empezó a sacar gente de la Caracas golpeada por las epidemias, y en 1768 se trazó el pueblo, que al año siguiente tuvo parroquia propia. En sus haciendas, dice la tradición, el párroco José Antonio García Mohedano y los hacendados Bartolomé Blandín y Pedro Palacios y Sojo sembraron en 1784 miles de matas de café y sirvieron en una fiesta las primeras tazas cosechadas en el valle, aunque desde 1755 ya salía café venezolano por La Guaira. En 1880, Guzmán Blanco le pasó Chacao al estado Miranda, y en 1992 se convirtió en municipio propio, con una sola parroquia que abarca El Rosal, Altamira, La Castellana, Los Palos Grandes y el Country Club.
+  El valle de Chacao lleva el nombre de un cacique que, según la tradición, murió defendiéndolo de los españoles en 1567. Después del terremoto de 1641, muchos sobrevivientes de Caracas se refugiaron aquí, y el Ayuntamiento llegó a proponer que la ciudad se reconstruyera en Chacao, pero el gobernador, Ruy Fernández de Fuenmayor, se opuso. En 1764, el gobernador José Solano y Bote empezó a sacar gente de la Caracas golpeada por las epidemias, y en 1768 se trazó el pueblo, que al año siguiente tuvo parroquia propia. En sus haciendas, dice la tradición, el párroco José Antonio García Mohedano y los hacendados Bartolomé Blandín y Pedro Palacios y Sojo sembraron en 1784 miles de matas de café y sirvieron en una fiesta las primeras tazas cosechadas en el valle, aunque desde 1755 ya salía café venezolano por La Guaira. En 1880, Guzmán Blanco le pasó Chacao al estado Miranda, y en 1992 se convirtió en municipio propio, con una sola parroquia que abarca El Rosal, Altamira, La Castellana, Los Palos Grandes y el Country Club.
 
   El casco conserva su trazado de pueblo: unas nueve cuadras irregulares alrededor de la plaza Bolívar y de la iglesia de San José. En 2010, la plaza tiene todavía en el centro su Bolívar a caballo. A pocos pasos, entre 2006 y 2008, el municipio levantó un mercado nuevo que ocupa una cuadra entera: un edificio de ladrillo con una pirámide de vidrio sobre el patio central, los puestos ordenados por lo que venden y una terraza en el techo con vista al Ávila. Al sur, al otro lado de la avenida Libertador, está el Sambil.
 
-  En 2010, Chacao es uno de los bastiones de la oposición en la capital. Su alcalde, elegido en 2008, tiene su propia policía, Polichacao, sus propios servicios de salud y su fundación cultural, y está en la orilla política contraria a la del gobierno nacional y a la de la alcaldía del Libertador, al otro lado de la quebrada. El Sambil es la vitrina del este, aunque en los primeros meses del año sus cines cierran temprano para ahorrar luz. El Domingo de Ramos, el 28 de marzo, los palmeros bajan del Ávila como todos los años.
+  En 2010, Chacao es uno de los bastiones de la oposición en la capital. Su alcalde, elegido en 2008, tiene su propia policía, Polichacao, sus propios servicios de salud y su fundación cultural, y está en la orilla política contraria a la del gobierno nacional y a la de la alcaldía del Libertador, al otro lado de la quebrada. El Sambil es la vitrina del este, aunque en los primeros meses del año sus cines cierran temprano para ahorrar luz. En marzo, la sequía y los incendios dejan a los palmeros sin montaña: por primera vez en doscientos cuarenta años, dicen ellos, las palmas no salen del Ávila. El 24 y el 25 de marzo, más de doscientos palmeros salen a cortarlas en Barlovento, en Salmerón, Cúpira y San José, y el sábado 27 los reciben al pie de Sabas Nieves, en una bajada que esta vez es solo simbólica. El Domingo de Ramos, el 28, se bendicen en la plaza menos palmas que nunca.
 ]
 
 #site(
@@ -333,7 +342,7 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
   accursed: [
     En una quinta del Country Club tiene su corte Madre Camila Hadrid, la matriarca de la Casa Báthory en Caracas. Es la corte más vieja y más cruel del este: títulos, hermanos que se disputan su favor, invitaciones que no se pueden rechazar y castigos de los que no se habla. Madre es socia del club desde hace más años de los que el club reconoce, y no piensa dejar que nadie le quite el campo: el golf es lo de menos; lo que importa es que el valle entero vea que hay cosas que no se tocan. Sus hermanos lo saben, y compiten por ser el que se lo demuestre.
 
-    Al otro lado de la quebrada, en una capilla de bloques de un barrio de donde bajan cada mañana mesoneros, jardineros y caddies del club, dice misa el padre Baltasar Itriago. Es un Iscariote, y tiene hambre de justicia. Para él, el campo de golf es un pecado de dieciocho hoyos en una ciudad donde la gente duerme en refugios, y quiere verlo lleno de casas. Sus feligreses trabajan en el club, y por ellos sabe todo lo que se dice en el bar El Pingüino. Quiere el campo para los damnificados, y quiere a Madre Camila de rodillas.
+    Al otro lado de la quebrada Chacaíto, en una capilla de bloques de un barrio de donde bajan cada mañana mesoneros, jardineros y caddies del club, dice misa el padre Baltasar Itriago. Es un Iscariote, y tiene hambre de justicia. Para él, el campo de golf es un pecado de dieciocho hoyos en una ciudad donde la gente duerme en refugios, y quiere verlo lleno de casas. Sus feligreses trabajan en el club, y por ellos sabe todo lo que se dice en el bar El Pingüino. Quiere el campo para los damnificados, y quiere a Madre Camila de rodillas.
   ],
   threats: ([Delincuentes de Cuello Blanco], [Casa Embrujada], [Monturas], [Hambriento Parásito], [Venadores], [Policías]),
   curses: [No juegues golf el Viernes Santo: la pelota no vuelve. Si una guacamaya te grita en el campo, cambia de hoyo. A una quinta del Country Club no se llega con las manos vacías, ni se sale sin despedirse de la señora de la casa.],
@@ -401,6 +410,8 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
 )[
   El Parque del Este se sembró sobre parte de la hacienda San José, un bosque de bucares viejos y matas de café. En 1956, la dictadura reservó estas tierras para una Exposición Internacional de Caracas que debía abrirse en 1960 y llegar hasta La Carlota; la caída de Pérez Jiménez, en 1958, acabó con ella. El paisajista brasileño Roberto Burle Marx diseñó el parque con un equipo de paisajistas, botánicos y arquitectos entre 1956 y 1961: reformó el terreno para que el parque pareciera subir hasta el Ávila, puso jardines tapiados que recuerdan los patios de las casas de hacienda, una cadena de lagos en medio de un bosque, un jardín de plantas del desierto, un umbráculo y una concha acústica. Se abrió el 19 de enero de 1961.
 
+  #art-bottom("parque-del-este-isla-palmas", height: 366pt, focus: (0.5, 0.55))
+
   La gente lo llamó siempre Parque del Este, aunque ha tenido otros nombres: en 1983 se llamó Rómulo Betancourt y en 2002 el presidente lo rebautizó Generalísimo Francisco de Miranda. Tiene un pequeño zoológico, con jaguares, cunaguaros, chigüires, monos, babas, anacondas y un aviario de aves venezolanas, y el Planetario Humboldt, abierto en 1961 y manejado por la Armada. En el lago grande del sur flotó durante casi cuarenta años una réplica de la nao Santa María, la de Colón, que se fue pudriendo hasta que la desarmaron en 2008. La estación de Metro, abierta en 1988 como Parque del Este, se llama Miranda desde 2008. El 11 de abril de 2002, la marcha de la oposición que terminó en los disparos de Puente Llaguno salió de aquí a las nueve de la mañana.
 
   En 2008, el gobierno decidió poner en lugar de la Santa María una réplica del Leander, el barco con el que Miranda llegó a Venezuela en 1806, y un museo bajo la laguna. En 2010, el parque está en la lista de monumentos en peligro del World Monuments Fund, y en octubre la obra vuelve a arrancar después de dos años parada, contra la opinión de los defensores del parque de Burle Marx. Para 2008, pasaban por el parque unas doscientas setenta mil personas al mes, cuando se había diseñado para seis mil.
@@ -450,6 +461,50 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
 ]
 
 #site(
+  name: [La Urbina, El Marqués y Macaracuay],
+  slug: "la-urbina",
+  zone: "este",
+  parish: [Parroquia Petare, municipio Sucre; Macaracuay, en el límite con Baruta],
+  kind: [Urbanizaciones de torres y quintas al oeste de Petare],
+  coords: (10.48796, -66.80726),
+  pin: "generic",
+  hope: ([La Silla desde La Urbina], [Desde La Urbina, la Silla de Caracas se ve entera, con sus dos picos, por encima de las torres. Manuel Cabré, el pintor del Ávila, empezó en 1955 a pintarla desde aquí, una y otra vez. Por la mañana, cuando el sol le pega de frente, los vecinos se asoman al balcón a mirarla aunque la vean todos los días.]),
+  wound: ([El secuestro exprés], [Un viernes de noviembre de 2010, cerca de la medianoche, a la salida de un centro comercial de Macaracuay, seis hombres armados encerraron con dos camionetas el carro de cinco muchachos, y los pasearon por Caracas hasta las cuatro de la mañana mientras negociaban con sus familias: los pagos se hicieron en la autopista y cerca de Puente Hierro, junto a La Planta, a un hombre vestido de militar, y cuando se acabó el efectivo aceptaron joyas y computadoras. Los soltaron en la autopista, a la altura de El Paraíso. La policía dice que en Caracas hay unos dos secuestros así cada día (ver «El secuestro exprés»).]),
+  accursed: [
+    El licenciado William Perozo es negociador: cuando una familia del este recibe la llamada, alguien le pasa su número, y él se sienta con ella junto al teléfono, toda la noche, a regatear con los secuestradores la vida de un hijo. Casi siempre los recupera, y nunca cobra mucho. Es un Corazón Negro, de los Hambrientos que se alimentan de lo que sienten los demás, y no hay comida como la de una madre que espera que suene el teléfono a las tres de la mañana. Vive solo en un apartamento de La Urbina con vista a la Silla, y la pandilla de la Flaca (ver «Chacao») lo desprecia por viejo, por solo y por cobarde; él dice que ellos cazan, y que él solo pone la mesa. Los secuestradores de la zona saben quién es, y algunos lo llaman antes de llamar a la familia.
+  ],
+  threats: ([Delincuentes Callejeros], [Policías], [Delincuentes de Cuello Blanco], [Espectros], [Muerto Soplón]),
+  curses: [No salgas de un centro comercial de noche sin mirar quién sale detrás de ti. Si suena el teléfono a las tres de la mañana y nadie habla, no digas tu nombre. No le ganes una mano de póker a un viejo de barba en el camino del Ávila.],
+  complications: (
+    [La autopista y la Cota Mil se trancan mañana y tarde; quien necesita salir rápido de La Urbina sabe que no puede.],
+    [Vigilantes, rejas, alarmas y conserjes en cada edificio: en estas urbanizaciones todo el mundo tiene miedo, y el que tiene miedo mira mucho.],
+  ),
+  boons: (
+    [La línea 1 del Metro tiene estaciones en los dos extremos: Petare, al sur de la avenida principal de La Urbina, y La California, junto al Unicentro El Marqués.],
+    [En la zona industrial de La Urbina está la rotativa de _Últimas Noticias_, que imprime de madrugada lo que Caracas va a leer en la mañana: el que conoce a alguien en las prensas sabe antes que nadie qué va a salir.],
+  ),
+  hooks: (
+    [Esta noche se llevaron a una muchacha de Macaracuay, y la familia llama al licenciado. Pero los secuestradores no piden dinero: piden que Perozo vaya en persona a Puente Hierro, solo, antes de las cuatro de la mañana. Perozo no sabe quién lo conoce tan bien, y no quiere ir solo; la madre de la muchacha, sentada junto al teléfono, todavía no sabe lo que es el licenciado.],
+    [En el camino de la quebrada Galindo, encima de Terrazas del Ávila, están las ruinas de la casa del conde Mestiatis, un italiano que decían primo del rey de Italia, que llegó huyendo de sus deudas de juego, sembró papas en el Ávila y se lo jugó todo en la plaza de Petare. Murió en 1935. Unos excursionistas cuentan que en las ruinas un viejo alto y flaco, de barba gris, los invitó a jugar póker, y que uno de ellos ganó y no ha vuelto a dormir. Perozo sabe de qué se trata: le debe al conde una mano desde 1988, y el conde acaba de mandar a cobrarla.],
+    [Con las lluvias de diciembre, el Hospital Domingo Luciani se llena de heridos de los barrios de Petare. Las enfermeras suben a los que no caben a un piso que nunca se terminó de equipar, y en la mañana los encuentran a todos dormidos, tranquilos, con las vías puestas por una mano que nadie conoce. El director quiere saber quién trabaja de noche en ese piso; un Gaki (ver «La Candelaria») quiere saberlo antes que él; la lluvia no para.],
+  ),
+  examples: (
+    (name: [Las ruinas del trapiche de La Urbina], coords: (10.4943, -66.8021), pin: "archive", body: [
+      Frente a la sede del Colegio de Arquitectos, al norte de la redoma de Petare, quedan las ruinas del trapiche de la hacienda La Urbina, una de las plantaciones de caña más grandes del valle: una torre, un patio empedrado, la casa vieja, la «puerta del golpe» de hierro y un acueducto que traía el agua del río Caurimare por túneles con arcos de medio punto. Allí se hacía papelón, guarapo y aguardiente. Son patrimonio histórico nacional desde 1972, y el Colegio de Arquitectos compró en 1977 el terreno donde estuvo el ingenio. Los vigilantes del colegio dicen que, algunas noches de zafra, por los túneles del acueducto baja agua aunque el río esté seco, y que huele a melaza.
+    ]),
+    (name: [El Hospital Domingo Luciani], coords: (10.47129, -66.81042), pin: "danger", body: [
+      En El Llanito, a menos de un kilómetro de Macaracuay, el antiguo Hospital General del Este, al que todos llaman el Domingo Luciani, por el cirujano, es un bloque brutalista del Seguro Social: cuatro torres unidas por un cuerpo central, pensado para seiscientas camas. Dicen que abrió en 1987, dieciocho años después de aprobado. Atiende a todo el este de Caracas y a los barrios de Petare, y su emergencia nunca está vacía. Las enfermeras del turno de noche dicen que en el cuerpo central hay un ascensor que a veces sube solo hasta un piso que no aparece en los botones.
+    ]),
+  ),
+)[
+  Al oeste de Petare, entre la autopista y el Ávila, el valle se llena de urbanizaciones. La Urbina es una cuadrícula de torres de apartamentos sobre el fondo plano del valle, con quintas en su lado oeste y una zona industrial y comercial, La Urbina Norte y Sur; su avenida principal sube desde la estación Petare del Metro hasta la Cota Mil. La autopista es su frontera dura: del otro lado empiezan los cerros de Petare Norte, y de allí cruzan cada mañana los que limpian las casas y cuidan los jardines de La Urbina (ver «Los barrios de Petare»). Al oeste está El Marqués, de casas y edificios, con unos cincuenta mil habitantes, que empezó a principios de los años cuarenta como urbanización campestre y se fue llenando; dicen que su nombre viene de un marqués del Valle de Santiago que fue gobernador de Caracas a comienzos del siglo dieciocho y dueño de estas tierras. Por La Julia se sube al Ávila. Más al sur, al otro lado de la autopista, Macaracuay sube por las colinas hacia Baruta: urbanización de quintas y edificios que ya estaba poblada en 1970, con un noviciado de capuchinos.
+
+  Todo esto fue tierra de haciendas. En 1629 la Corona le dio a Juan Queipo del Llano las tierras que iban del pie del Ávila hasta Petare, y en 1678 las compró Manuel de Urbina, que les dejó su nombre; la hacienda fue cañaveral durante dos siglos. En 1922 la compró la familia Schlageter, que en 1973 donó el terreno donde se levantó, a partir de 1975, la Universidad Metropolitana. En 1961, una invasión de la parte baja de la hacienda dio origen al barrio José Félix Ribas, y después vinieron las torres. En septiembre de 1966, unos guerrilleros secuestraron dentro de la Ciudad Universitaria a un asesor de la policía política, lo trajeron a Macaracuay y lo mataron aquí.
+
+  En 2010, estas urbanizaciones de clase media viven entre rejas. En noviembre, el secuestro exprés de cinco muchachos de Macaracuay sale en los periódicos, y los padres dejan de dar permiso para salir de noche. El 30 de noviembre, con las lluvias, la alcaldía de Sucre suspende las clases en sus escuelas y se cierra la carretera Petare–Guarenas, y a principios de diciembre el gobierno declara la emergencia en Miranda, Vargas y el Distrito Capital. Desde los balcones de La Urbina, cuando escampa, se sigue viendo la Silla.
+]
+
+#site(
   name: [El casco de Petare],
   slug: "casco-petare",
   zone: "este",
@@ -489,6 +544,8 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
   ),
 )[
   Los mariches, un pueblo de lengua caribe, dominaron estas tierras hasta 1573, cuando murió su cacique Tamanaco. El 17 de febrero de 1621, el capitán Pedro Gutiérrez de Lugo y el padre Gabriel de Mendoza fundaron aquí el pueblo de doctrina del Dulce Nombre de Jesús de Petare, en una colina entre la quebrada El Oro y los ríos Caurimare y Guaire, al final del valle de Caracas: veintiséis cuadras alrededor de una plaza. El nombre viene, dicen, de dos palabras caribes que quieren decir «frente al río». Alrededor crecieron haciendas de cacao, caña, añil y tabaco, y en el siglo diecinueve, de café, que cubrieron los cerros donde hoy están los barrios. Sus nombres siguen en el mapa: La Bolea, Los Marrones, La Urbina, Los Ruices, El Marqués, Macaracuay. El terremoto de 1812 tumbó varios edificios, entre ellos la capilla del Calvario. Petare fue cabecera de cantón, de distrito y, en 1872, capital de un estado; desde 1911, capital del distrito Sucre, y desde 1989, del municipio.
+
+  #art-top("petare-iglesia-al-pie-del-cerro", height: 400pt, focus: (0.5, 0.5))
 
   El casco gira alrededor de la plaza Sucre, que antes llevó el nombre de Guzmán Blanco: frente a ella, la iglesia del Dulce Nombre de Jesús, la casa parroquial del siglo dieciocho, la casa de los León, el Concejo Municipal y la casa que restauró la Fundación Bigott en 2001. Cerca están la Fundación José Ángel Lamas, con su Centro de Historia Regional, el museo de arte popular y la capilla de Santa María Magdalena, el Calvario, que guarda imágenes de Dimas y Gestas, los dos ladrones crucificados con Cristo, una devoción que, según sus cofrades, no tiene igual en el país. Desde 1964 es centro histórico protegido. Abajo está la redoma, donde termina la avenida Francisco de Miranda: la estación de Metro, abierta en 1989, el hospital Pérez de León, de 1938, el mercado, el terminal de los autobuses a Guarenas y Guatire y los buhoneros, que llevan allí más de cincuenta años. Los autobuses al oriente del país salen desde 1993 del Terminal de Oriente, a la salida de Petare por la autopista a Guarenas.
 
