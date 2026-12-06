@@ -61,6 +61,18 @@
   - The Litoral and Centro fiction got line breaks to fit the narrower box; no words changed.
 - El Oeste: the Muerta who leads the dead of the 23 de Enero is now «la señora Petra», not «la señora Chela»: the
   Personajes book already has a Doña Chela, the Muerta of the Corte Malandra altars at the Cementerio General del Sur.
+- Place subtitles (Jose): no more Core place types. Forced onto Caracas they misled: El Paraíso as «Villas de Lujo»,
+  the Torre de David as «Distrito Corporativo», Parque Central as «Suburbios». Each entry's `kind` is now a few words
+  of our own on what the place is in 2010, such as «Rascacielos inconcluso e invadido». `kind-ref` is gone from the
+  template and the entries.
+- El Sur (2026-12-06): `book/chapters/04-sur.typ`, nine places walked from the Ciudad Universitaria south through Los
+  Chaguaramos and Santa Mónica, east to the Bello Monte morgue, west to the Cementerio General del Sur and down the
+  valley of the río El Valle: La Ciudad Universitaria, Los Chaguaramos y Santa Mónica, La morgue de Bello Monte, El
+  Cementerio General del Sur, La Bandera, El Valle, Los Próceres y Fuerte Tiuna, Coche y La Rinconada, La Mariposa.
+  Purple theme. Facts checked in `notes/research/sur-facts.md`. The book now runs El Centro, El Oeste, El Sur, El
+  Litoral (58 pages).
+  - Names changed while drafting to avoid canon: the Nefilim ticket seller is Rufino Quintero (the Personajes book has
+    Eleazar Guaita), and the Coche tipster is don Arsenio Sifontes (Pacheco and Ramiro are taken).
 
 ### Written by Claude (drafts, not approved)
 
@@ -196,5 +208,69 @@
   - Canon used: the La Yaguara galpón of December 2009 (only as hearsay; its plot is untouched); the Ros cousins and
     Eusebio Tovar, «baquiano de El Junquito»; the Archivistas' document boxes in El Paraíso; the PNB in Catia from
     December 2009. Mateo's La Vega boy, Thiago's Caricuao and the UCAB students of the stories are not used.
+- **El Sur** (`book/chapters/04-sur.typ`), all of its Spanish text, for Jose's review:
+  - the chapter introduction, «Los Malditos del Sur» with its three rules («al muerto se le deja pasar», «la
+    autonomía se respeta», «lo que se apuesta se paga»), the sidebars «El velorio» and «La peste de 1918», and the
+    opener fiction;
+  - the nine entries: descriptions, history summaries, «Carácter», «Los Malditos aquí», Complicaciones, Mejoras,
+    Ganchos and «Ejemplo:» sites. Amenazas Comunes are taken from the Core's adversaries and place-type lists.
+  - New canon: «la autonomía», the Malditos' pact that makes the UCV campus neutral ground; the Castillo Monte Líbano's
+    round table as a place for truces.
+  - Invented characters:
+    - the profesora Ruth Albornoz, «Palma» (Custodios), keeper of the Jardín Botánico's palmetum;
+    - the doctora Mireya Salcedo (Hydes), who studies the curse as a tropical disease at the Instituto de Medicina
+      Tropical;
+    - «la Monja», a Poltergeist who feeds the students' ghost story in Comunicación Social's darkroom;
+    - the Sin Rostro car thieves of «el triángulo» and their «tío», who runs a body shop by the Valle–Coche highway;
+    - a Furia of Colinas de Bello Monte who broke the Castillo's eagle of Peace (in a hook);
+    - the licenciado Abdón Peraza (Zeds), who waits for the newly risen dead in the morgue's corridor;
+    - the señora Gloria Benavides (Esfinge), who sits with the families outside the morgue and guards the souls;
+    - Rufino Quintero (Nefilim), who sells tickets for the 11:40 bus at La Bandera;
+    - la Negra Yolimar (Camada de Lyka), who runs a boxing gym in Cerro Grande;
+    - la Comadrona (Quimeras), who heals and delivers babies in El Valle's unfinished maternity hospital;
+    - the coronel Heriberto Lander (Ángeles del Campo de Batalla, son of Miguel), who recruits at the Academia
+      Militar;
+    - don Arsenio Sifontes (Munificentes), the tipster of La Rinconada who «cobra en suerte»;
+    - the señora Aracelis Mora (Ocho Manos) and the coffee women of the Coche market;
+    - doña Eloísa Requena (Guardianes de la Vid Rota), who keeps the water hyacinth of La Mariposa;
+    - the ingeniero Teodardo Rivas (Vorare), who decides the water-rationing turns at Las Mayas.
+  - Invented groups and situations:
+    - the hunt in Tierra de Nadie on the night of the 22 October concert; Villanueva's unbuilt building that is there
+      some nights (a liminality) and its plans stolen in the Rectorado fire; the Comadrona on the hospital's cameras;
+    - the Ros books in a stolen car; the broken eagle; the CICPC operation in «el triángulo»;
+    - the Zeds' recruiting office at the morgue; the girl who walked out; the hired sicario and the Sombras; the
+      foreign photographer;
+    - the black candles at Ismael's altar; Yorman's general's skull; the 1918 dead of La Peste waking with the
+      Caracazo's;
+    - the 11:40 bus and the girl from the 1950s; the ánima's curve and the expulsionistas; the Progenie de Vodník in
+      the water main under the terminal;
+    - the baby who never closes its eyes; the fumigation truck of Longaray; the first villagers under El Valle's
+      church floor;
+    - the Bicentennial parade cadet; the tank lost in 1988; the talking trunk among the damnificados; the Gilabert
+      (La Premiere) bringing aid to Fuerte Tiuna;
+    - the coffee woman's tip; the 1863 chest with a second treaty between the Families; the phantom station in the
+      Tuy train tunnel; the Corazones Negros at the Poliedro;
+    - the iron cross in the reservoir mud; the water turns favouring El Valle; the water hyacinth reaching the intake.
+  - The supernatural side of every real place is invented: the cloud that turns in the Aula Magna, the Grace who looks
+    away in the plaza Las Tres Gracias, the sixty-first drawer of the morgue, the dead of 1918 and 1989 arguing in La
+    Peste, the procession of old villagers from El Valle's church, the marching boots among the monolitos, the burning
+    floor of the Herradura Caliente, the voices in the empty Las Mayas pipes, the flu asleep in La Peste. The child on
+    the La Rinconada Metro platform comes from a 2017 blog story, used with Jose's OK.
+  - Used although not confirmed by the research, said as hearsay or kept from canon: the Monday body counts at the
+    morgue door (one 2010 opinion column, seen as a snippet); the Pampero club as the morgue's origin and the
+    immigrant settlers of Santa Mónica (both as «dicen»); «el triángulo» as the police name in 2010 (a 2013 article
+    says «before 2013»); families selling their quintas to emigrate (general, not checked for these streets); coffins
+    carried through the barrio at gang wakes (general; the motorcycle lap and the salvo are from 2007); concerts at the
+    Concha Acústica in 2010 (canon line; none found for 2009–2010); the hundred wakes a day of 1918 (one historian, as
+    «un historiador cuenta»). La morgue's «gaveta sesenta y uno» and El altar de Ismael have no map pin.
+  - Maldiciones Comunes: popular beliefs, adapted: the UCV students' Pastor de nubes and hospital-bridge superstition,
+    bread upside down, the owl that sings on the roof, washing your hands after a death, «di hasta luego, no adiós»;
+    every other line is invented.
+  - Canon used: doña Chela and Yorman «Calavera» Piñango at the cemetery; Z.E.D. & Colleagues at the morgue and «En
+    Bello Monte, siempre hay alguien con quien hablar»; the Ros of Santa Mónica, tía Ondina's death early in 2010 and
+    the prima Aurora's library (not the loupe or the Wyrm plot); the Gilabert. The player characters' places (Olivia's
+    lab, Rosa's and Sofía's rooms in Los Chaguaramos, the forensic doctor at the morgue) are not used.
+- **Place subtitles**: the short descriptions in every entry's `kind`, such as «Urbanización de quintas venida a
+  menos» or «Pueblo colonial tragado por la ciudad».
 - Field labels: «Carácter», with «Esperanza» and «Herida» (Claude proposed «Esperanza / Herida» as an option; Jose chose
   it, then shortened the bar to «Carácter»), «Ganchos», «Los Malditos aquí».

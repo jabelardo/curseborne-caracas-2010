@@ -32,7 +32,7 @@ module will be generated from the same files through Typst's HTML export.
 
 Built from the three sources (field names in Spanish in the book):
 
-1. **Name**, zone, municipality/parish, Core place type (with its page), pin coordinates.
+1. **Name**, zone, municipality/parish, what the place is (a few words of our own), pin coordinates.
 2. **Descripción**: what you see, hear and smell walking in (Damnation City's Description and its "walk the city").
 3. **Historia**: the real history in a few lines, then what the curse made of it.
 4. **Carácter**: Damnation City's Virtue-and-Vice pair, rebuilt as a hopepunk pair: what still holds the place
@@ -123,13 +123,14 @@ Amarillo**, **Carmen de Uria** (the erased town; a liminality), **La Guaira's ca
 **Naiguatá's Diablos Danzantes**, the **Panteón Nacional**, **Fuerte Tiuna**, **Petare's casco**, **Sorte** (outside
 the city, María Lionza), **Colonia Tovar** and **El Junquito** (periphery).
 
-Core place types → Caracas (to make sure every type has a home): Aeropuerto → Maiquetía; Distrito de las Artes →
-Bellas Artes; Hospital → Pérez Carreño; Distrito Corporativo → El Rosal; Muelles → La Guaira; Calle Principal →
-Sabana Grande; Áreas Verdes → the Ávila, Parque del Este; Zona Industrial → La Yaguara; Centro Urbano → Catia,
-Petare; La Ley y el Orden → El Helicoide / CICPC; Villas de Lujo → Country Club; Vida Nocturna → Las Mercedes;
-Rincones y Recovecos → La Pastora, the Hotel Humboldt; La Periferia → Valles del Tuy, El Junquito; Lugares de Culto →
-Santa Teresa, the cemetery's altars, Sorte; Suburbios → El Cafetal, Prados del Este; Lugares Turísticos → Teleférico,
-Macuto, Colonia Tovar; Centro de Transporte → the bus terminals, the Metro; La Universidad → UCV.
+Core place types → Caracas (an early check that every type had a home; the types are no longer printed, decision 8):
+Aeropuerto → Maiquetía; Distrito de las Artes → Bellas Artes; Hospital → Pérez Carreño; Distrito Corporativo → El
+Rosal; Muelles → La Guaira; Calle Principal → Sabana Grande; Áreas Verdes → the Ávila, Parque del Este; Zona
+Industrial → La Yaguara; Centro Urbano → Catia, Petare; La Ley y el Orden → El Helicoide / CICPC; Villas de Lujo →
+Country Club; Vida Nocturna → Las Mercedes; Rincones y Recovecos → La Pastora, the Hotel Humboldt; La Periferia →
+Valles del Tuy, El Junquito; Lugares de Culto → Santa Teresa, the cemetery's altars, Sorte; Suburbios → El Cafetal,
+Prados del Este; Lugares Turísticos → Teleférico, Macuto, Colonia Tovar; Centro de Transporte → the bus terminals, the
+Metro; La Universidad → UCV.
 
 ## 7. Conspiracies
 
@@ -145,9 +146,9 @@ Later. Their notes are kept outside the repository.
    de Uria, La Guaira's old town). It is untouched by canon and has Jose's port and airport.
 4. Then zone by zone, then the chapters, the NPCs, the folklore antagonists, the maps and the conspiracies.
 
-Status (2026-12-06): El Litoral drafted and fact-checked; **El Centro drafted** (12 places, `02-centro.typ`) and **El
-Oeste drafted** (11 places, `03-oeste.typ`), waiting for Jose's review. Next zones: El Sur, El Este, Los Cerros, El
-Ávila.
+Status (2026-12-06): El Litoral drafted and fact-checked; **El Centro drafted** (12 places, `02-centro.typ`), **El
+Oeste drafted** (11 places, `03-oeste.typ`) and **El Sur drafted** (9 places, `04-sur.typ`), waiting for Jose's
+review. Next zones: El Este, Los Cerros, El Ávila.
 
 ## 9. Decisions
 
@@ -171,8 +172,8 @@ Jose's answers (2026-12-06):
    fine** (Bolívar, Reverón, José Gregorio Hernández).
 7. **The Carácter pair** is **«Esperanza / Herida»** (example: Macuto, «la terquedad de quedarse» / «la espera»); the
    bar just says «Carácter» (Jose, 2026-12-06).
-8. **Place subtitles** give the Core place type and the parish, without the Core page (Jose, 2026-12-06); `kind-ref`
-   stays in the data. Page references in running text stay.
+8. **Place subtitles** give a few words of our own on what the place is in 2010, and the parish (Jose,
+   2026-12-06). The Core place types are dropped: forced onto Caracas they misled (El Paraíso as «Villas de Lujo»). Page references in running text stay.
 9. **Titles never split a word** across lines (Jose, 2026-12-06).
 10. **A chapter of folklore antagonists**, traditional and urban legends, comes later (Jose, 2026-12-06): §5,
     chapter 7.

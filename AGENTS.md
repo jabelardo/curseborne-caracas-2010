@@ -63,13 +63,13 @@ keys, these docs, commit messages) is **English**.
 - **Titles never split a word across lines** (Jose): `dfw()`, the field bars, sidebar titles and the chapter name
   set `hyphenate: false`; the body text is hyphenated.
 - **Every place of the gazetteer is a `#site(...)` call.** Its data are arguments:
-  - name, slug, zone, parish, Core place type and its label, coordinates, pin type;
+  - name, slug, zone, parish, `kind` (a few words of our own on what the place is in 2010), coordinates, pin type;
   - «Carácter» (Esperanza and Herida), «Los Malditos aquí»;
   - Amenazas Comunes, Maldiciones Comunes, Complicaciones, Mejoras, Ganchos;
   - «Ejemplo:» sites, each with an optional map pin.
 
-  The text is its body. Tools read the data with `typst eval`, so keep it valid. The subtitle shows the place type and
-  the parish, without a Core page (Jose).
+  The text is its body. Tools read the data with `typst eval`, so keep it valid. The subtitle shows `kind` and the parish.
+  No Core place type and no Core page there (Jose: the Core types fit Caracas badly).
 - **Page references:** the subtitles of places carry none. In running text, `#lr(<label>)` is fine.
 - **Page-only adjustments go inside `book-only()`**, such as breaks, sizes and placed art, so the HTML export (site,
   Foundry) skips them.

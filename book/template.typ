@@ -179,7 +179,8 @@
 // the text is the body. Field names follow the Core's «Preparar el Escenario».
 //
 //   name, zone, parish: the 2010 parish (and municipality where it matters), as text
-//   kind: the Core place type (e.g. "Muelles") with its label, kind-ref: <c7-ES-06112>
+//   kind: a few words of our own on what the place is in 2010 (e.g. "Puerto de carga"); not the Core place types,
+//     which fit Caracas badly (Jose, 2026-12-06)
 //   coords: (lat, lng) for the map pin; pin: osm-world-map pin type (port, airport, danger, church…)
 //   body: what you see there, then its history (plain paragraphs)
 //   hope, wound: the «Carácter» pair, Esperanza and Herida, each (title, text)
@@ -191,15 +192,15 @@
 //     (name: [..], body: [..], coords: (lat, lng) or none, pin: "..."); each with coords gets its own map pin
 
 #let site(
-  name: none, slug: none, zone: none, parish: none, kind: none, kind-ref: none, coords: none, pin: "generic",
+  name: none, slug: none, zone: none, parish: none, kind: none, coords: none, pin: "generic",
   hope: none, wound: none, accursed: none, threats: (), curses: none, complications: (), boons: (), hooks: (),
   examples: (),
   body,
 ) = {
-  [#metadata((name: name, slug: slug, zone: zone, parish: parish, kind: kind, kind-ref: kind-ref, coords: coords,
+  [#metadata((name: name, slug: slug, zone: zone, parish: parish, kind: kind, coords: coords,
     pin: pin)) <site>]
   heading(level: 2, name)
-  // subtitle: the Core place type and the parish (Jose, 2026-12-06: no Core page number here; kind-ref stays as data)
+  // subtitle: what the place is and its parish (Jose, 2026-12-06: no Core place type, no Core page)
   if kind != none or parish != none {
     par(first-line-indent: 0pt, emph({
       if kind != none [#kind]
