@@ -685,6 +685,22 @@
     photo fills it, as after chapter two: the Hotel Humboldt in fog (`hotel-humboldt-niebla`, Angel Castillo, July
     2010, CC BY-SA 3.0), facing the sidebar that asks who killed the Hyde there.
   - El Oeste: Caricuao's bottom photo moved from p. 63 to p. 62, where the place now starts.
+- The book builds without the kit (2026-12-07), so a review made elsewhere (a cloud session, a collaborator) can be
+  built and its layout checked:
+  - a proof, `dist/Caracas_2010_ES-prueba.pdf`, when `kit/` is missing (or with `--proof`): curseborne-es's open
+    fonts in place of the kit's (`fonts/`: Tinos for Times New Roman, with the same metrics; Oswald SemiBold for
+    CRUMPLED; Special Elite for Veteran Typewriter), plain stand-ins for the kit's art (`prepare_kit.py`), grey boxes
+    for the kit's illustrations, and, without network (or with `CARACAS_OFFLINE=1`), grey boxes for the photos and
+    blank maps with their pins. Tested in a clean copy with no kit, no Core PDF, no curseborne-es and no network:
+    the same lines on all 204 pages, the same index and page map as the real book (only the faint oversized names
+    on two openers differ). The real book is unchanged, pixel for pixel;
+  - `book/core-pages.json`, the Core's page table (labels and page numbers), is now in git; the build writes it
+    again when the Core PDF is newer;
+  - `book/layout.txt`, the page map (every heading's page and side, the pages without text, the template's
+    warnings), in git and written by every build, which reports what moved (`tools/layout.py`);
+  - `tools/setup.sh` installs Typst 0.15.1, the Python modules (`requirements.txt`, into `.venv`) and ImageMagick;
+    the build finds the right Python by itself;
+  - the index no longer counts a missing picture's label («falta la imagen …») as a mention.
 
 ### Written by Claude (drafts, not approved)
 

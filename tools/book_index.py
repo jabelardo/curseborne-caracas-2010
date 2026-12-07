@@ -17,9 +17,9 @@ Where the pages come from:
   read from the PDF with PyMuPDF. The markers (<site>, <toc-zone>, <index-start>…) and the headings' positions
   come from one `typst eval`.
 
-Needs PyMuPDF and PyYAML; curseborne-es's environment has both:
+Needs PyMuPDF and PyYAML (requirements.txt). The PDF (the book or the proof) and Typst's options are tools/build.py's:
 
-    ../curseborne-es/.venv/bin/python tools/book_index.py
+    python3 tools/book_index.py
 """
 import json
 import re
@@ -33,12 +33,9 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 BOOK = ROOT / 'book' / 'book.typ'
-PDF = ROOT / 'dist' / 'Caracas_2010_ES.pdf'
 TERMS = ROOT / 'book' / 'index.yaml'
 OUT = ROOT / 'build' / 'index.json'
-FONTS = ROOT / 'kit' / 'layout-templates' / 'interior' / 'Document fonts'
-TYPST_ARGS = ['--root', str(ROOT), '--font-path', str(FONTS), '--font-path', str(ROOT / 'site' / 'fonts'),
-              '--ignore-system-fonts']
+from build import PDF, TYPST_ARGS   # noqa: E402  (the book or the proof, as tools/build.py decided)
 
 # Words after a leading article that make a name a common noun with a capital: the article is dropped
 GENERIC = set('''Aula Camino Casa Castillete Castillo CCCT Centro Cementerio Ciudad Colonia Cota Country Cruz Cuartel
@@ -167,7 +164,8 @@ class Book:
             # upper-case lines are headings, field bars, sidebar titles, fichas and the running feet: left out of
             # the text, and kept in blocks of consecutive lines to find the sidebar titles
             body, blocks, run = [], [], []
-            for line in pdf[n - 1].get_text().splitlines():
+            # a missing picture's grey box («falta la imagen <id>», in a proof without the photos) is no mention
+            for line in re.sub(r'falta la imagen\s+\S+', '', pdf[n - 1].get_text()).splitlines():
                 if re.search(r'[A-ZÁÉÍÓÚÑ]', line) and not re.search(r'[a-záéíóúñü]', line):
                     run.append(line)
                     continue

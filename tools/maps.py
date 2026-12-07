@@ -11,6 +11,9 @@ Terrarium PNGs: build/dem/<z>/<x>/<y>.png), and writes to build/maps/:
                the tiles
 Typst sets the frame, the pins, the names, the scale and the keys over them. A map is drawn again when its files are
 older than book/maps.yaml, this script or its data; delete build/osm/<map>-*.json to download its data again.
+Without network (or with CARACAS_OFFLINE=1) a map whose data isn't downloaded yet gets blank layers (plain land, no
+sea or roads, marked by build/maps/<map>.blank) and its projection: the frame, pins and names stay where they belong,
+for a proof. The next build that can download draws it.
 Credits (book/chapters/97-mapas.typ): map data © OpenStreetMap contributors (ODbL); SRTM data courtesy of the U.S.
 Geological Survey. The sea is OpenStreetMap's, so no bathymetry (ETOPO1) shows.
 
@@ -383,24 +386,66 @@ def draw(name, m):
                            f'<path d="{d}" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2.5 2.5"/>')
     svg.append('</g></svg>')
     (OUT / f'{name}.svg').write_text('\n'.join(svg), encoding='utf-8')
+    write_projection(name, proj)
+    print(f'  {name}: {proj.width:.1f} × {proj.height:.1f} pt, {proj.pt_per_km():.1f} pt/km, '
+          f'south edge {proj.south:.4f}')
+
+
+def write_projection(name, proj):
+    """<map>.json: the projection the template places the frame, pins and names with."""
     (OUT / f'{name}.json').write_text(json.dumps({
         'west': proj.west, 'east': proj.east, 'north': proj.north, 'south': proj.south,
         'width': proj.width, 'height': proj.height, 'pt-per-km': proj.pt_per_km(),
     }, indent=1), encoding='utf-8')
-    print(f'  {name}: {proj.width:.1f} × {proj.height:.1f} pt, {proj.pt_per_km():.1f} pt/km, '
-          f'south edge {proj.south:.4f}')
+
+
+def draw_blank(name, m):
+    """Blank layers for a map whose data can't be downloaded: plain land, an empty SVG, the projection."""
+    proj = Projection(m)
+    w, h = proj.width, proj.height
+    OUT.mkdir(parents=True, exist_ok=True)
+    size = (round(w * DPI / 72), round(h * DPI / 72))
+    Image.new('RGB', size, tuple(int(c) for c in LAND)).save(OUT / f'{name}.jpg', quality=90, dpi=(DPI, DPI))
+    (OUT / f'{name}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w:.2f}pt" height="{h:.2f}pt" '
+                                     f'viewBox="0 0 {w:.2f} {h:.2f}"></svg>', encoding='utf-8')
+    write_projection(name, proj)
+    (OUT / f'{name}.blank').write_text('no OpenStreetMap data downloaded yet\n', encoding='utf-8')
+
+
+def reachable():
+    """Whether the Overpass API answers, asked once with a short timeout (no retries)."""
+    try:
+        req = urllib.request.Request('https://overpass-api.de/api/status', headers={'User-Agent': UA})
+        with urllib.request.urlopen(req, timeout=10):
+            return True
+    except (urllib.error.URLError, OSError):
+        return False
 
 
 def main():
     maps = yaml.safe_load(CONFIG.read_text(encoding='utf-8'))
     newest = max(CONFIG.stat().st_mtime, Path(__file__).stat().st_mtime)
+    online = None
     for name, m in maps.items():
         files = [OUT / f'{name}.{ext}' for ext in ('jpg', 'svg', 'json')]
         data = [OSM / f'{name}-{part}.json' for part in ('features', 'urban')]
-        if all(f.exists() for f in files + data) and \
+        blank = OUT / f'{name}.blank'
+        if all(f.exists() for f in files + data) and not blank.exists() and \
                 min(f.stat().st_mtime for f in files) > max(newest, *(d.stat().st_mtime for d in data)):
             continue
+        if not all(d.exists() for d in data):
+            if online is None:
+                online = os.environ.get('CARACAS_OFFLINE') != '1' and reachable()
+            if not online:
+                if not (blank.exists() and all(f.exists() for f in files)
+                        and min(f.stat().st_mtime for f in files) > newest):
+                    draw_blank(name, m)
+                continue
+        blank.unlink(missing_ok=True)
         draw(name, m)
+    blank = [name for name in maps if (OUT / f'{name}.blank').exists()]
+    if blank:
+        print(f'AVISO (maps): blank, no OpenStreetMap data yet: {", ".join(blank)}', file=sys.stderr)
 
 
 if __name__ == '__main__':

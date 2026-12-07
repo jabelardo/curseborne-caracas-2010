@@ -10,6 +10,10 @@ step needs PyMuPDF (tools/build.py runs this script with the curseborne-es venv'
 is derived from Onyx Path's kit, so it lives in build/ (git-ignored) like the kit itself. Run again after adding an
 asset; existing files newer than their source are kept.
 
+Without the kit it writes plain stand-ins instead (placeholders(): the same files, sizes and torn-edge depth, so the
+proof's pages break as the book's), listed in build/kit/placeholders.txt; the kit's own files replace them as soon
+as the kit is in place. The stand-ins need only Pillow.
+
     python3 tools/prepare_kit.py [--force]
 """
 import argparse
@@ -134,13 +138,95 @@ def page_layers():
     return made
 
 
+# The stand-ins without the kit: the files the template reads, at the kit files' pixel sizes (their shapes only matter
+# for the logos, placed by width), and the torn edges' depth across and down (tear.json), in pt
+STANDINS = {
+    'spread-purple.png': (1242, 810), 'spread-teal.png': (1242, 810), 'spread-blue.png': (1242, 810),
+    'spread-dark.png': (1242, 810), 'cover-frame.png': (2550, 3300), 'credits-bg.jpg': (1257, 1632),
+    'logo-curseborne.png': (756, 156), 'logo-storypath-nexus.png': (728, 419), 'logo-onyx-path.png': (292, 449),
+    'logo-storypath-ultra.png': (432, 612), 'core-cover.jpg': (612, 792),
+}
+TEAR_DEPTH = (5.76, 16.8)
+PAPER, DARK = (253, 252, 253), (34, 24, 38)
+EDGES = {'purple': (96, 38, 88), 'teal': (34, 98, 104), 'blue': (40, 62, 112)}
+
+
+def placeholders():
+    """Plain stand-ins for the kit's files (STANDINS, tear.json), for a proof without the kit: paper with a coloured
+    edge for the chapter spreads, dark grounds, grey boxes with their names for the logos and the Core's cover, dark
+    corners for the cover. Existing files are kept. Returns the names of the files made."""
+    import random
+    from PIL import Image, ImageDraw, ImageFont
+
+    def label(im, text, fill):
+        try:
+            font = ImageFont.load_default(size=max(12, im.width // 14))
+        except TypeError:   # Pillow before 10.1
+            font = ImageFont.load_default()
+        d = ImageDraw.Draw(im)
+        d.multiline_text((im.width / 2, im.height / 2), text, fill=fill, font=font, anchor='mm', align='center')
+
+    made = []
+    for name, (w, h) in STANDINS.items():
+        dst = OUT / name
+        if dst.exists():
+            continue
+        if name.startswith('spread-'):
+            theme = name[7:-4]
+            im = Image.new('RGB', (w, h), DARK if theme == 'dark' else PAPER)
+            if theme in EDGES:
+                d = ImageDraw.Draw(im)
+                for box in ((0, 0, w, 40), (0, h - 40, w, h), (0, 0, 40, h), (w - 40, 0, w, h)):
+                    d.rectangle(box, fill=EDGES[theme])
+        elif name == 'cover-frame.png':
+            im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+            d = ImageDraw.Draw(im)
+            d.polygon([(0, 0), (w * 0.55, 0), (0, h * 0.3)], fill=DARK + (255,))
+            d.polygon([(w, h), (w * 0.45, h), (w, h * 0.7)], fill=DARK + (255,))
+        elif name.startswith('logo-'):
+            im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+            ImageDraw.Draw(im).rectangle((1, 1, w - 2, h - 2), outline=(150, 150, 150, 255), width=3)
+            label(im, name[5:-4].replace('-', '\n').upper(), (150, 150, 150, 255))
+        else:
+            im = Image.new('RGB', (w, h), (70, 64, 72) if name == 'core-cover.jpg' else (30, 24, 32))
+            if name == 'core-cover.jpg':
+                label(im, 'LIBRO DE\nREGLAS', (220, 220, 220))
+        im.save(dst, quality=85) if name.endswith('.jpg') else im.save(dst, optimize=True)
+        made.append(name)
+    tear = OUT / 'tear.json'
+    if not tear.exists():
+        rnd = random.Random(2010)
+
+        def edge(n, depth):   # a random walk between 0 and the kit edge's depth
+            v, out = depth / 2, []
+            for _ in range(n):
+                v = min(depth, max(0.0, v + rnd.uniform(-0.6, 0.6)))
+                out.append(round(v, 2))
+            out[0] = depth    # the depth the template reads is the profile's maximum
+            return out
+        step = round(72 / TEAR_DPI, 4)
+        tear.write_text(json.dumps({'step': step, 'h': edge(1249, TEAR_DEPTH[0]), 'v': edge(1624, TEAR_DEPTH[1])}))
+        made.append(tear.name)
+    return made
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument('--force', action='store_true', help='convert even when the output is up to date')
     args = parser.parse_args()
-    if not LINKS.is_dir():
-        sys.exit(f'Missing {LINKS}: put the community kit in kit/ first (see README.md).')
     OUT.mkdir(parents=True, exist_ok=True)
+    marker = OUT / 'placeholders.txt'
+    if not LINKS.is_dir():
+        made = placeholders()
+        if made:
+            listed = set(marker.read_text().split()) if marker.exists() else set()
+            marker.write_text('\n'.join(sorted(listed | set(made))) + '\n')
+            print(f'No kit: {len(made)} stand-ins in build/kit (see build/kit/placeholders.txt)')
+        return
+    if marker.exists():   # the kit is back: its own files replace the stand-ins
+        for name in marker.read_text().split():
+            (OUT / name).unlink(missing_ok=True)
+        marker.unlink()
     made = 0
     for name, (source, options) in ASSETS.items():
         src, dst = LINKS / source, OUT / name

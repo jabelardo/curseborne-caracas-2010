@@ -8,10 +8,16 @@
 // ---------------------------------------------------------------------------------------------------------------
 // Fonts and colours
 
-#let body-font = "Times New Roman"
+// Without the kit, tools/build.py makes a proof (`--input proof=1`) with open fonts in their place (fonts/, the
+// stand-ins curseborne-es uses): Tinos has Times New Roman's metrics, so every line and page breaks as in the real
+// book (tested 2026-12-07: the same lines on all 204 pages); Oswald for CRUMPLED and Special Elite for Veteran
+// Typewriter only change the look of the openers and the feet.
+#let proof = "proof" in sys.inputs
+#let body-font = if proof { "Tinos" } else { "Times New Roman" }
 #let heading-font = "Londrina Solid"   // the website's (site/fonts, OFL): the kit's Dead Font Walking has no Á Ñ ¿
-#let title-font = "CRUMPLED"
-#let folio-font = ("Veteran Typewriter", "Times New Roman")   // Times supplies « » —, which Veteran Typewriter lacks
+#let title-font = if proof { "Oswald" } else { "CRUMPLED" }
+// Times supplies « » —, which Veteran Typewriter lacks
+#let folio-font = if proof { ("Special Elite", "Tinos") } else { ("Veteran Typewriter", "Times New Roman") }
 #let hand-font = "Bad Handwriting 7.2"
 
 #let blood = rgb(126, 15, 32)              // kit swatch «Blood»
@@ -51,8 +57,8 @@
 #let html-only(body) = context if target() == "html" { body }
 
 // Page reference to the Spanish Libro de Reglas: #lr(<c8-ES-06454>) → «LR pág. 361». The table comes from
-// tools/core_pages.py (build/core-pages.json).
-#let core-pages = json("/build/core-pages.json")
+// tools/core_pages.py (book/core-pages.json, in git so the book builds without the Core PDF).
+#let core-pages = json("/book/core-pages.json")
 #let lr(label, prefix: "LR pág. ") = {
   let key = str(label)
   if key in core-pages { prefix + str(core-pages.at(key)) } else { text(fill: red)[LR pág. ??] }

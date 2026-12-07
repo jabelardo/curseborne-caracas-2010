@@ -23,7 +23,8 @@ are read from art/bank.yaml itself. Needs ImageMagick (`magick`) and PyYAML; net
 Commons downloads: one API query asks for all the new files at once, and each file comes as its original from
 Wikimedia's CDN (a thumbnail of a standard width only for originals over 30 MB): the thumbnail renderer rate-limits
 much sooner. Wikimedia also limits clients that give no contact details: the User-Agent carries the project's site
-URL (WIKIMEDIA_CONTACT overrides it; empty sends none, with a longer pause between files).
+URL (WIKIMEDIA_CONTACT overrides it; empty sends none, with a longer pause between files). CARACAS_OFFLINE=1 skips
+every download: the photos not cached yet stay grey boxes in the book.
 
     python3 tools/art_bank.py [--force] [--all] [--only ID ...]
 """
@@ -51,6 +52,7 @@ OUT = ROOT / 'build' / 'art'
 CONTACT = os.environ.get('WIKIMEDIA_CONTACT', 'https://jabelardo.github.io/curseborne-caracas-2010').strip()
 UA = 'curseborne-caracas-art-bank/0.2 (book layout tool' + (f'; {CONTACT})' if CONTACT else ')')
 PAUSE = 2 if CONTACT else 6          # seconds between downloads (Wikimedia rate-limits bursts)
+OFFLINE = os.environ.get('CARACAS_OFFLINE') == '1'
 LONG_SIDE = 2200
 THUMB_WIDTH = 1920                   # a standard thumbnail width (cached), only for very large originals
 MAX_ORIGINAL = 30_000_000
@@ -183,7 +185,7 @@ def main():
     titles = [e['file'] for e in todo if e['source'] == 'commons' and not any(SRC.glob(e['id'] + '.*'))
               and (args.force or e['id'] not in index or not (OUT / f"{e['id']}.jpg").exists())]
     try:
-        urls = commons_urls(titles) if titles else {}
+        urls = commons_urls(titles) if titles and not OFFLINE else {}
     except Exception as err:   # no network: the cached photos are still prepared
         print(f'AVISO: Commons: {err}', file=sys.stderr)
         urls = {}
@@ -202,6 +204,8 @@ def main():
                 continue
             magick(f'{kind_of(src.read_bytes()[:8])}:{src}[0]', '-colorspace', 'sRGB',
                    '-resize', f'{LONG_SIDE}x{LONG_SIDE}>', '-strip', '-quality', '86', f'jpg:{dst}')
+        elif OFFLINE and not any(SRC.glob(e['id'] + '.*')):
+            continue   # not downloaded yet: listed once below
         else:
             try:
                 paint(fetch(e, urls), dst, e.get('paint', 5), e.get('long_side', LONG_SIDE))
@@ -225,7 +229,8 @@ def main():
     index_file.write_text(json.dumps(index, indent=1))
     missing = sorted(i for i in used & set(ids) if i not in index)
     if missing:
-        print('AVISO: used in the book but not prepared: ' + ', '.join(missing), file=sys.stderr)
+        print('AVISO: used in the book but not prepared' + (' (CARACAS_OFFLINE)' if OFFLINE else '') + ': '
+              + ', '.join(missing), file=sys.stderr)
     print(f'build/art: {made} prepared, {len(index)} ready, {len(used & set(ids))} used, {len(bank)} in the bank')
 
 

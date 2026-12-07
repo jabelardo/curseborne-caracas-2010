@@ -14,22 +14,31 @@ One source, three outputs:
 
 ## Setup
 
-Not in git, put in place by hand:
+On a fresh machine or in a cloud session:
+
+```sh
+tools/setup.sh                       # Typst 0.15.1 into ~/.local/bin, the Python modules into .venv, ImageMagick
+.venv/bin/python tools/build.py      # without kit/: the proof, dist/Caracas_2010_ES-prueba.pdf
+```
+
+Not in git, put in place by hand, for the real book:
 
 - `kit/`: Onyx Path's Storypath Nexus community content kit, arranged as `kit/Curseborne_CommunityContent_Interior.pdf`,
   `kit/layout-templates/{interior,cover}/` (the InDesign packages with `Document fonts/` and `Links/`) and
-  `kit/art-pack-1/`. The book's fonts and background art come from here.
-- `sources/`: the source books (`sources/pdf/`), their extracted text and our notes on them.
+  `kit/art-pack-1/`. The book's fonts and background art come from here. Everyone who builds the real book needs
+  their own copy: the kit may not be shared.
+- `sources/`: the source books (`sources/pdf/`), their extracted text and our notes on them (not needed to build).
+- `../curseborne-es/dist/Curseborne_Libro_de_Reglas_ES.pdf`, the Spanish Core the book cites: only to update
+  `book/core-pages.json`, its page table (labels and page numbers, kept in git), when the Core changes.
 
 Tools:
 
 - Typst 0.15.1 (the build warns on other versions);
 - ImageMagick (`magick`), to convert the kit's TIFF art and to give the photos their painterly filter;
-- PyYAML, for the image bank (`art/bank.yaml`); lxml, for the website;
-- Python 3; the Core page table, the alphabetical index and the kit's page layers (`prepare_kit.py`: the cover's
-  torn corners, the credits page's background) need PyMuPDF (and PyYAML), the maps numpy and Pillow, all taken from
-  `../curseborne-es/.venv`;
-- `../curseborne-es/dist/Curseborne_Libro_de_Reglas_ES.pdf`, the Spanish Core the book cites.
+- Python 3 with the modules in `requirements.txt`: PyMuPDF (the Core page table, the alphabetical index, the page map
+  and the kit's page layers), PyYAML, Pillow and numpy (the image bank, the maps), lxml (the website). The build
+  uses the Python it runs on if it has them, else `.venv`, else `../curseborne-es/.venv`;
+- poppler (`pdftoppm`), to measure the kit's torn edges.
 
 ## Build
 
@@ -43,8 +52,34 @@ cover template's dark torn corners and the credits page's background), prepares 
 (`tools/maps.py`: OpenStreetMap data through the Overpass API and SRTM terrain tiles, downloaded once into
 `build/osm/` and `build/dem/`), compiles the book to `dist/`, writes the alphabetical index's entries to
 `build/index.json` (`tools/book_index.py`, from `book/index.yaml` and the PDF) and compiles once more if they changed,
-and extracts every place's data to `build/places.json` and `build/osm-world-map-pins.json` (pins in the format
-osm-world-map imports).
+extracts every place's data to `build/places.json` and `build/osm-world-map-pins.json` (pins in the format
+osm-world-map imports), and writes the page map, `book/layout.txt` (`tools/layout.py`).
+
+### The page map
+
+`book/layout.txt` lists every chapter, zone, place, section and «Ejemplo» site with its page and side (L, a left page;
+R, a right page), the pages without text (full-page photos, any blank page) and the template's warnings (an
+`art-side` in an inner column, an «LR pág. ??»). It is in git, so a change that moves pages shows in the diff, and the
+build prints what moved since the last build (`AVISO (layout)`): runs of entries that moved, by how many pages, and
+whether they changed side.
+
+### The proof, without the kit
+
+Without `kit/` (or with `--proof`) the build makes `dist/Caracas_2010_ES-prueba.pdf` instead, so the book can be
+checked anywhere:
+
+- open fonts stand in for the kit's (`fonts/`, the stand-ins curseborne-es chose for the Spanish Core; see
+  `fonts/README.md`): Tinos, with Times New Roman's metrics, so every line and page breaks as in the real book (tested
+  2026-12-07: the same lines on all 204 pages, the same index and page map; only the faint oversized names on two
+  chapter openers, cut by the page edge, show more or less of themselves), Oswald SemiBold for CRUMPLED and Special
+  Elite for Veteran Typewriter. `--proof` uses them even with the kit, to check that both break the same;
+- `prepare_kit.py` writes plain stand-ins for the kit's art in `build/kit/` (listed in `placeholders.txt`; the kit's
+  own files replace them once the kit is there), and the kit's illustrations are grey boxes;
+- without network (or with `CARACAS_OFFLINE=1`) the photos not downloaded yet are grey boxes too and the maps are
+  blank, with their frames, pins and names in place.
+
+It has the same page map as the real book, so it is enough to check that a change keeps the zones' sides, the
+openers on left pages and no blank page. Only the real book is delivered.
 
 ## Art
 
@@ -147,17 +182,20 @@ python3 tools/publish_site.py      # after tools/website.py
 ```
 
 It commits `build/site/` to the `gh-pages` branch, which GitHub Pages serves, and pushes that branch; the main
-checkout isn't touched. The site can't be built on GitHub, because it needs `kit/`, the Spanish Core PDF and the
-photos' downloads. Commit the sources first, so that the `gh-pages` commit names the commit it was built from.
+checkout isn't touched. The site isn't built on GitHub, because it needs the photos' downloads. Commit the sources
+first, so that the `gh-pages` commit names the commit it was built from.
 
 ## Layout
 
 ```
 book/            template.typ (the kit look), book.typ (main file), chapters/*.typ (the text, in Spanish; portada.typ
                  the cover and the credits page),
-                 index.yaml (the alphabetical index's entries), maps.yaml and metro-2010.yaml (the maps)
-tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, maps.py, book_index.py, website.py,
-                 publish_site.py
+                 index.yaml (the alphabetical index's entries), maps.yaml and metro-2010.yaml (the maps),
+                 core-pages.json (the Core's page table), layout.txt (the page map, written by the build)
+tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, maps.py, book_index.py, layout.py, website.py,
+                 publish_site.py; setup.sh (the tools on a fresh machine)
+fonts/           the proof's open fonts: Tinos, Oswald, Special Elite (fonts/README.md)
+requirements.txt the tools' Python modules
 site/            the website's static files (style, map script, Leaflet, font)
 art/             bank.yaml (the image bank)
 notes/           plan and decisions, kit notes, existing canon, Caracas facts to verify

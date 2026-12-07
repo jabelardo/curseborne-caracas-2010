@@ -145,11 +145,21 @@ keys, these docs, commit messages) is **English**.
 ## 3. Build and check
 
 ```sh
-python3 tools/build.py      # kit art → build/kit, Core page table, maps, dist/Caracas_2010_ES.pdf, places + pins
+python3 tools/build.py      # kit art → build/kit, Core page table, maps, dist/Caracas_2010_ES.pdf, places + pins,
+                            # page map (book/layout.txt)
 ```
 
-Before saying "done": the build prints no Typst warnings and no «LR pág. ??»; render the changed pages to PNG and look
-at them next to the kit's sample pages; list new Claude-written Spanish text in `CHANGELOG.md`.
+Without `kit/` (a collaborator's machine, a cloud session) the same command makes a proof,
+`dist/Caracas_2010_ES-prueba.pdf` (run `tools/setup.sh` first; README, «The proof, without the kit»). Its open fonts
+are the ones curseborne-es uses (`fonts/README.md`): Tinos has Times New Roman's metrics, so every line and page
+breaks as in the real book, and the proof is enough to check a change's layout. The kit's art becomes plain
+stand-ins, and pictures without network or kit become grey boxes. Deliver and publish only the real build. Never
+make the kit, its fonts or anything converted from it available to a cloud session or a collaborator.
+
+Before saying "done": the build prints no Typst warnings and no «LR pág. ??»; read its `AVISO (layout)` lines (what
+moved since the last `book/layout.txt`, which is in git: an odd shift puts pages on the other side, and before a
+chapter opener it can leave a blank page); render the changed pages to PNG and look at them next to the kit's sample
+pages; list new Claude-written Spanish text in `CHANGELOG.md`.
 
 ## 4. Typst traps
 
@@ -171,5 +181,7 @@ at them next to the kit's sample pages; list new Claude-written Spanish text in 
 | Real 2010 places and facts to verify | `notes/caracas-2010-candidates.md` |
 | Source notes (git-ignored) | `sources/notes/` (Damnation City ch. 6, Covenant ch. 6, Core index, friend's post, Venezuela Nocturno) |
 | Template | `book/template.typ` |
+| Page map: every heading's page and side | `book/layout.txt` (written by the build) |
+| The proof's open fonts | `fonts/README.md` |
 | Map settings, Metro schematic | `book/maps.yaml`, `book/metro-2010.yaml`, `tools/maps.py` |
 | Chapters | `book/chapters/*.typ` |

@@ -1,0 +1,8 @@
+# Python modules for tools/ (tools/setup.sh installs them into .venv): PyMuPDF for the Core page table, the index,
+# the page map and the kit's layers; Pillow and numpy for the maps and the kit's stand-ins; PyYAML for the image
+# bank, the maps and the index; lxml for the website.
+pymupdf>=1.24.3
+PyYAML>=6.0
+Pillow>=10.1
+numpy>=1.26
+lxml>=5.0

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Write build/core-pages.json: the printed page of every label in the Spanish Libro de Reglas PDF.
+"""Write book/core-pages.json: the printed page of every label in the Spanish Libro de Reglas PDF.
 
 The book cites the Core with `#lr(<c8-ES-06454>)`; the template reads this table to print the page. The labels are
 the named destinations of curseborne-es's delivered Core PDF (the same ones curseborne-qrc uses), and the number is
-the PDF's page label, the printed page a reader sees.
+the PDF's page label, the printed page a reader sees. The table is in git (labels and numbers only), so the book
+builds without the Core PDF; tools/build.py writes it again when the PDF is newer.
 
 Needs PyMuPDF; curseborne-es's environment has it:
 
@@ -17,7 +18,7 @@ import pymupdf
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE = ROOT.parent / 'curseborne-es' / 'dist' / 'Curseborne_Libro_de_Reglas_ES.pdf'
-OUT = ROOT / 'build' / 'core-pages.json'
+OUT = ROOT / 'book' / 'core-pages.json'
 
 
 def main():
