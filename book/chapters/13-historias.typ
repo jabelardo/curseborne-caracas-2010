@@ -318,7 +318,7 @@ Muchos ganchos del Recorrido tienen fecha. Aquí están mes por mes, para el Gu�
 
 #calendar-month([Noviembre],
   ([8], [El inventario de los hornos. #see[La Yaguara]]),
-  ([11], [La libreta de la feria de San Martín. #see[La Colonia Tovar]]),
+  ([11], [La casa nueva de la Colonia. #see[La Colonia Tovar]]),
   ([27], [El aniversario del Retén. #see[Catia]]),
   ([Con las lluvias], [El agua en la Torre de David. #see[La Torre de David]]),
   ([], [Las casas de San Julián. #see[Macuto y Caraballeda]]),

@@ -313,7 +313,7 @@ En Caracas se le dice mayor al Maldito que lleva tanto tiempo en la ciudad que l
   [*Doña Chela*, Sombra. Lleva en el Cementerio General del Sur más años de los que confiesa (ver «El Cementerio General del Sur»).],
   [*Doña Nieves Brito*, de la Progenie de Vodník. Dirige a los Brito desde su casa frente al muelle de pescadores de La Guaira; su padre, el viejo Ramón, hace años que no sale del agua (ver «El puerto de La Guaira»).],
   [*Don Ceferino Ortega*, de los Guardianes de la Vid Rota. Escoge cada año a los muchachos que suben al Ávila a cortar las palmas (ver «Chacao»).],
-  [*La abuela Apolonia*, de la Camada de Lyka. Exige paz en su montaña de El Volcán, y los que la conocen la respetan (ver «El Volcán y los caseríos»).],
+  [*La abuela Apolonia*, de la Camada de Lyka. Exige paz en su montaña de El Volcán, aparenta muchos menos años de los que tiene y muchos le temen (ver «El Volcán y los caseríos»).],
 )
 
 Falta uno. Teodoro Volsce, de los Herederos, desapareció en 2009, y nadie sabe si está muerto, escondido o en otra parte. Los Herederos todavía cuentan lo que les quedó, y los demás cuentan lo que les toca ahora que él no está.

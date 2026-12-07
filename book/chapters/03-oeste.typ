@@ -263,7 +263,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
 
     En el kilómetro dieciocho, en una casa con un vivero de helechos y orquídeas, vive la señora Herminia, una Guardiana de la Vid Rota que cuida la montaña como quien cuida un jardín grande y peligroso. La neblina que baja casi todas las tardes es suya, o eso dicen en el pueblo: la llama para esconder a los animales, a los perdidos y a veces a quien le cae bien. Lo que la señora Herminia no perdona es que se cace por gusto, y los primos Ros lo saben.
 
-    Más allá, carretera arriba, está la Colonia Tovar, el pueblo que fundaron colonos alemanes en 1843. Los Malditos del valle no se meten con lo que vive allá, y lo que vive allá tampoco baja.
+    Más allá, carretera arriba, está la Colonia Tovar, el pueblo que fundaron colonos alemanes en 1843. Los Malditos del valle suben poco: dicen que la neblina de allá arriba no es como la de El Junquito.
   ],
   threats: ([Bestia Cazadora], [Barghests], [Guardianes del Cruce], [El Haint], [Venadores], [Caperucitas Rojas]),
   curses: [Al llegar al kilómetro cuatro, donde se juntan las dos carreteras, toca la corneta una vez: es el saludo. Si la neblina baja antes de las cuatro de la tarde, no sigas subiendo. Nunca le des la cola a nadie entre el kilómetro ocho y el doce después de que oscurece.],

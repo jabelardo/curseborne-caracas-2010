@@ -629,6 +629,25 @@
   y los caseríos, El Camino de los Españoles, El Teleférico (the upper station; nudge [4, -12], clear of the fold and
   of the Hotel Humboldt), the plaza of Macarao and the Curucay church, whose example pin is back.
 
+- Review, batch 5 (Jose, 2026-12-07): El Litoral and La periferia:
+  - rules and canon: new threat lists for the coast's places; ánimas; the Sombra seeks the guilty; the Custodia
+    keeps the balance; the Furia of Los Teques wants the policeman who killed her (Jose);
+  - Vargas 1999: the victims are no longer the danger (Carmen de Uria, the mountain that «dejó algo abierto»);
+    Naiguatá's evil stays outside the church;
+  - facts: the Los Teques hospital opened in 1988, without naming a president;
+  - La Colonia Tovar rewritten from scratch (Jose: the old entry stigmatised the town's real people): no Family lives
+    there; the fog is a border with the Afuera and Malditos flee up from Caracas; the abuela Apolonia lived above the
+    town until the road came, and her cabin is still there; new hooks (the 8 April parade; Jose's: a Caracas family
+    buys land next to the cabin, whose liminality changes everything around it), new «Ejemplo» closings; the eugenist
+    and the 1953 anecdote dropped; also in «El Junquito» and the calendar («La casa nueva de la Colonia»);
+  - the abuela Apolonia (Jose): what is known of her is her rosca, that she looks younger than she is and that many
+    fear her; her ritual stays out of the book so as not to give away «El lobo al que alimentas» (El Volcán, «Los
+    mayores», El Monte, El Ajuste);
+  - «Territorios de los Malditos»: a fifth weak rosca, «El Ajuste» (Jose: Malditos who take justice into their own
+    hands, not prettily), with the territory «La cabaña de la neblina»; «Las horas de luz» now agrees with Planta
+    Tacoa (the Liberados del Sheraton; the elders pay Carreño);
+  - style: repeated closings, hooks and phrases varied; Roman numerals.
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
@@ -1284,3 +1303,12 @@
   over a ransom, the second cross above the Cruz del Ávila, Doctor Báez and the cacique's spirit, the Gaki and the José
   Martí's ghosts), the new Mejoras, the Iscariote, the Munificente, sargento Salazar as Gabriel's devota, Celestino's
   sacrifice, and «Los vecinos dicen que la santa sale a cuidar el pueblo; doña Felipa sabe quién se pone su manto».
+- **Review, batch 5** (2026-12-07), for Jose's review: every rewritten sentence in `01-coast.typ` and
+  `08-periferia.typ` (`git show` of the batch's commit lists them), and:
+  - La Colonia Tovar's new «Los Malditos aquí», hooks and «Ejemplo» closings (the bell that rings once, the path
+    behind the cemetery), the closing «Los Malditos de Caracas suben poco, y casi siempre huyendo.» and El Junquito's
+    «Los Malditos del valle suben poco: dicen que la neblina de allá arriba no es como la de El Junquito.»;
+  - «El Ajuste»: its three paragraphs, «La cabaña de la neblina» with its ficha (Escondite •, Laberinto •, Ojos y
+    oídos •) and the hook «El nombre equivocado»; invented: El Muro's anonymous posts as the rosca's hand;
+  - Apolonia's new lines in «El Volcán y los caseríos», «Los mayores», El Monte's «Quiénes son» and El Ajuste;
+  - «Las horas de luz», reworded to match Planta Tacoa.

@@ -45,7 +45,7 @@ Las Familias y los Círculos tienen los barrios, las lomas y las cuadras, que es
 
 Una rosca no es una Familia. Junta a Malditos de Familias distintas que creen lo mismo sobre lo que la ciudad es y lo que debería ser, y que llevan tanto tiempo en ella que ya pueden cambiarla. Casi todos los mayores están en una, o tienen una en contra. Ninguna manda sola: cada una tiene enemigos que la vigilan, y las débiles sobreviven juntándose contra las fuertes.
 
-Este capítulo cuenta tres roscas fuertes, cuatro débiles y el pacto más viejo de la ciudad, que dice no ser una rosca. De cada una dice lo que cree, quiénes la forman, lo que tiene, la gente que da la cara por ella sin saber para quién trabaja, cómo se la descubre y con quién está peleada. Al final están los lugares que todas quieren y lo que cada una podría tener que ver con las treguas rotas de 2010.
+Este capítulo cuenta tres roscas fuertes, cinco débiles y el pacto más viejo de la ciudad, que dice no ser una rosca. De cada una dice lo que cree, quiénes la forman, lo que tiene, la gente que da la cara por ella sin saber para quién trabaja, cómo se la descubre y con quién está peleada. Al final están los lugares que todas quieren y lo que cada una podría tener que ver con las treguas rotas de 2010.
 
 #float-top(sidebar(title: [Cómo se descubre una rosca])[
   Una crónica de Malditos recién llegados no empieza con roscas. Empieza con un malandro, un funcionario, un pastor o una funeraria: enemigos del tamaño de los personajes. Algunos trabajan para una rosca y no lo saben, y eso no los hace menos peligrosos.
@@ -316,7 +316,7 @@ Lo forman los Primordiales de la Camada de Lyka, que cuidan sin cobrar sus cuadr
 
 En 2010 El Monte tiene más poder que nunca, y más miedo. Es el año más seco en más de un siglo: los embalses bajan, el agua llega por turnos y el que decide los turnos decide la vida de medio valle. Y el Ávila arde: setenta y cinco incendios de diciembre a abril, y por primera vez en doscientos cuarenta años los palmeros no cortaron en la montaña las palmas del Domingo de Ramos (ver «Chacao»).
 
-#field([Quiénes son], [La abuela Apolonia, que exige paz en su montaña de El Volcán (ver «El Volcán y los caseríos»), y la Negra Yolimar, que convirtió en familia a una docena de muchachos furiosos en un gimnasio de boxeo de El Valle (ver «El Valle»). Don Ceferino Ortega, que escoge cada año a los palmeros de Chacao (ver «Chacao»); doña Eloísa Requena, que vive sobre la cuenca de La Mariposa desde antes de la represa (ver «La Mariposa»); y la señora Herminia, que cuida la montaña de El Junquito (ver «El Junquito»). Y uno que no es de ninguna de las dos Familias: el ingeniero Édgar Álvarez, un Vorare que decide en la planta de Las Mayas qué sectores reciben agua primero, y al que protege la Camada de El Valle.])
+#field([Quiénes son], [La abuela Apolonia, que exige paz en su montaña de El Volcán y caza por su cuenta con El Ajuste (ver «El Volcán y los caseríos»), y la Negra Yolimar, que convirtió en familia a una docena de muchachos furiosos en un gimnasio de boxeo de El Valle (ver «El Valle»). Don Ceferino Ortega, que escoge cada año a los palmeros de Chacao (ver «Chacao»); doña Eloísa Requena, que vive sobre la cuenca de La Mariposa desde antes de la represa (ver «La Mariposa»); y la señora Herminia, que cuida la montaña de El Junquito (ver «El Junquito»). Y uno que no es de ninguna de las dos Familias: el ingeniero Édgar Álvarez, un Vorare que decide en la planta de Las Mayas qué sectores reciben agua primero, y al que protege la Camada de El Valle.])
 
 #field([Quién da la cara], [Los operadores de válvulas de la hidrológica; los bomberos forestales voluntarios del Ávila; los muchachos del gimnasio de Cerro Grande; los viveros de El Junquito; las señoras que cada Semana Santa les preparan la comida a los palmeros. Casi todos saben que trabajan para alguien que quiere a la montaña, y les basta.])
 
@@ -507,13 +507,47 @@ Lo que queda del laboratorio de Knoche, entre el monte: paredes sin techo y, deb
 
 #field([Gancho], [*Los mosquitos.* En el insectario del Instituto, un lote de mosquitos criados con sangre de Maldito se escapó una noche de agosto. Desde entonces, en Los Chaguaramos hay vecinos que sueñan lo mismo, y una muchacha que ya no proyecta sombra. La doctora Salcedo quiere recuperarlos antes de que alguien se entere, y El Sello ya se enteró.])
 
+=== El Ajuste
+
+En Caracas casi ningún crimen se paga, y entre los Malditos ninguno: no hay policía que los busque ni juez que los condene, y la regla de no calentar la zona protege tanto al que se porta bien como al que se come a un niño en un barrio. El Ajuste cree que alguien tiene que cobrar. Lleva una lista: el Maldito que caza sin respetar acuerdos, el que vende a otro a los venadores, la cosa del Afuera que se lleva a la gente de un caserío. No tiene juicio ni apelación, y el nombre no se lo pusieron ellos: se lo pusieron los demás, como se dice en los barrios ajuste de cuentas.
+
+Lo feo es lo que hacen con lo que cobran. Franklin Paredes, el vigilante Iscariote de Prados del Este, se come a los que condena (ver «Prados del Este y La Trinidad»). Eleuterio Cedeño, la Sombra del bar más viejo de La Guaira, vive de la miseria de los culpables que oyen terminar su canción (ver «La Guaira vieja»). Y la abuela Apolonia, que se sienta también a la mesa de El Monte, caza desde hace sesenta años a los Malditos que se portan como monstruos y a los seres del Afuera que se comen a la gente. Tiene ochenta años, aparenta muchos menos, y nadie le pregunta por qué (ver «El Volcán y los caseríos»). Su justicia también los alimenta, y un hambre que se alimenta de culpables siempre encuentra culpables. No siempre aciertan, y nunca se disculpan. A veces ni se ensucian las manos: en El Muro, el foro de los venadores, aparece de vez en cuando una foto y una dirección que nadie sabe quién subió.
+
+Las demás roscas los temen más de lo que admiten. Madre Camila sabe que está en la lista, y La Corte no da una recepción sin preguntar quién vino con quién. Los de Abajo cuentan los muertos de la ciudad, y los del Ajuste nunca llegan a la morgue. Y El Monte los tolera porque Apolonia es suya, aunque don Ceferino diga que cazar culpables no es lo mismo que respetar acuerdos.
+
+==== La cabaña de la neblina
+
+En el bosque nublado, encima de la Colonia Tovar, está la cabaña donde Apolonia vivió antes de mudarse a El Volcán (ver «La Colonia Tovar»). Solo se la encuentra con neblina, y alrededor de ella el bosque no es del todo de este mundo: los senderos cambian, los relojes se paran y se oyen voces donde no hay nadie. Allí lleva El Ajuste a los que juzga, y nadie sube sin que Apolonia lo sepa.
+
+#ficha[
+  *Territorio:* Liminal
+
+  *Reserva Principal:* 6
+
+  *Reserva de Desesperación:* 3
+
+  *Defensa:* 2
+
+  *Heridas:* 4
+
+  *Bazas:* Escondite •, Laberinto •, Ojos y oídos •
+
+  _Escondite._ Lo que se guarda en la cabaña solo lo encuentran sus dueños.
+
+  _Laberinto._ Mejora +1 para esconderse o escapar en el bosque de alrededor, donde un sendero nunca lleva dos veces al mismo sitio.
+
+  _Ojos y oídos._ Las investigaciones dentro del bosque de la cabaña necesitan una pista menos, y el Guía Narrativo les avisa a los dueños cuando entra, o intenta entrar, alguien que les importa.
+]
+
+#field([Gancho], [*El nombre equivocado.* Un muchacho de Catia lleva una semana desaparecido, y su madre jura que no era Maldito. En El Muro alguien subió su foto en septiembre, junto a la de un Hambriento del mismo bloque que se le parece mucho. Franklin Paredes empieza a dudar; Eleuterio ya escribió la canción; y la abuela Apolonia dice que la neblina no se equivoca.])
+
 == Lugares de poder
 
 Hay cosas en Caracas que ninguna rosca tiene y que todas quieren. Cualquiera de ellas puede cambiar el equilibrio de la ciudad para quien la tome primero.
 
 #bullets(
   [*El cofre de 1863.* Unos obreros lo encontraron junto a la autopista, en Coche, con papeles de la noche en que se firmó la paz de la guerra Federal (ver «Coche y La Rinconada»). Los Archivistas creen que esa noche las Familias de Caracas firmaron también otro tratado. La Camada de Lyka, que según dicen salió perdiendo, quiere quemarlo; El Sello lo quiere porque es un papel, y los papeles son suyos; La Aduana lo vendería al mejor postor. La constructora vuelve con las máquinas el lunes.],
-  [*Las horas de luz.* En la sala de control de Tacoa, la ingeniera Dilia Carreño sabe hacer que una turbina dé más de lo que puede, o menos, y les vende horas de luz a los mayores del valle (ver «Planta Tacoa»). En un año de racionamientos, quien tiene luz cuando los demás no la tienen tiene mucho. La Corte la quiere solo para ella; los Liberados de Catia quieren que reparta la luz como se debe.],
+  [*Las horas de luz.* En la sala de control de Tacoa, la ingeniera Dilia Carreño sabe hacer que una turbina dé más de lo que puede, o menos, y decide qué barrio se queda a oscuras para que otro tenga luz; los mayores del valle le pagan por caer del lado bueno de la balanza (ver «Planta Tacoa»). En un año de racionamientos, quien tiene luz cuando los demás no la tienen tiene mucho. La Corte la quiere solo para ella; los Liberados del Sheraton, a los que nunca les llega la luz, quieren que deje de aceptar pagos.],
   [*La gaveta sesenta y uno.* La gaveta que no está en ningún plano de la morgue, donde a veces aparece alguien que todavía no ha muerto (ver «La morgue de Bello Monte»). Está dentro de las mesas de acero de Los de Abajo, pero no es suya: la gaveta no obedece a nadie. El Sello daría mucho por ver los nombres antes que nadie.],
   [*La bóveda de la Torre de David.* En el último sótano quedó la bóveda de un banco, y un Heredero jura que adentro hay algo suyo. La Red sabe dónde está y ya le vendió el dato a otro comprador (ver «La Torre de David»).],
   [*La libreta del alemán.* La fórmula de Knoche, si lo es. Unos Hydes la encontraron en las ruinas del laboratorio, y desde la noche del Humboldt nadie sabe dónde está (ver «El cuaderno del alemán»). Don Severo la quiere; Los de la Central la quieren de vuelta.],

@@ -240,6 +240,9 @@ terms:
   - entry: Aduana, La
     find: '[Ll]a Aduana'
     main: La Aduana
+  - entry: Ajuste, El
+    find: '[Ee]l Ajuste'
+    main: El Ajuste
   - entry: Corte, La
     find: 'La Corte(?! Malandra| Interamericana| India)'
     main: La Corte
@@ -261,6 +264,9 @@ terms:
   - entry: Sello, El
     find: '[Ee]l Sello'
     main: El Sello
+  - entry: Cabaña de la neblina (territorio)
+    find: '[Cc]abaña de la neblina'
+    main: La cabaña de la neblina
   - entry: Claro de las palmas (territorio)
     main: El claro de las palmas
   - entry: Despacho de la plaza (territorio)
