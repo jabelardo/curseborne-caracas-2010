@@ -1506,3 +1506,7 @@
   habilitante: el baúl de Fuerte Tiuna»).
 - **«2010, mes a mes» moved** (2026-12-07), for Jose's review: in «El año 2010», «Las fechas del año están al final
   de este capítulo» now reads «al final de esta parte», since the sidebar now ends the part «Caracas, 2010».
+- **«Brujos»** (2026-12-07, Jose: «totalmente contradictorio»), for Jose's review: in `12-personas.typ`, «En Caracas
+  casi nadie las llama así: se les dice brujos, y se esconden…» now reads «En Caracas son los brujos, que se
+  esconden…»: «bruja» and «brujo» are the same word, so saying nobody calls them «brujas» made no sense; the
+  sentence only meant that the Core's Brujas are what Caracas calls brujos. The page map is unchanged.

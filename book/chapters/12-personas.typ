@@ -102,7 +102,7 @@ Su Motivación del Libro de Reglas sirve, pero en Caracas se dice con una sola p
 
 === Brujos
 
-Usa las Brujas (#lr(<c8-ES-06921>)). En Caracas casi nadie las llama así: se les dice brujos, y se esconden detrás de un consultorio con velas, collares y estampitas. Ninguno es palero, santero, espiritista ni marialioncero de verdad, aunque usen sus nombres, y los de verdad los desprecian. Lo que hacen las brujas del Libro de Reglas, beberse un poco del poder de los Malditos, ellos lo hacen con sangre comprada, con huesos de procedencia dudosa y, cuando pueden, con un Maldito amarrado en un sótano.
+Usa las Brujas (#lr(<c8-ES-06921>)). En Caracas son los brujos, que se esconden detrás de un consultorio con velas, collares y estampitas. Ninguno es palero, santero, espiritista ni marialioncero de verdad, aunque usen sus nombres, y los de verdad los desprecian. Lo que hacen las brujas del Libro de Reglas, beberse un poco del poder de los Malditos, ellos lo hacen con sangre comprada, con huesos de procedencia dudosa y, cuando pueden, con un Maldito amarrado en un sótano.
 
 === Secuestradores
 
