@@ -312,8 +312,6 @@ El Monte dice que no es una rosca, y tiene razón en una cosa: es más viejo que
 
 Lo forman los Primordiales de la Camada de Lyka, que cuidan sin cobrar sus cuadras y sus lomas, y los Guardianes de la Vid Rota, Proscritos que cuidan lo que crece. No tiene reuniones ni nombre propio: los demás le dicen El Monte, como dicen los caraqueños que todo lo que no es Caracas es monte y culebra. Pero cuando hay que decidir algo de verdad en la ciudad, la Camada y los Guardianes tienen la última palabra más a menudo de lo que nadie admite (ver «Las Familias en Caracas»), y no la tienen por casualidad.
 
-#art-bottom("avila-incendio-2010", height: 300pt, focus: (0.5, 0.5))
-
 En 2010 El Monte tiene más poder que nunca, y más miedo. Es el año más seco en más de un siglo: los embalses bajan, el agua llega por turnos y el que decide los turnos decide la vida de medio valle. Y el Ávila arde: setenta y cinco incendios de diciembre a abril, y por primera vez en doscientos cuarenta años los palmeros no cortaron en la montaña las palmas del Domingo de Ramos (ver «Chacao»).
 
 #field([Quiénes son], [La abuela Apolonia, que exige paz en su montaña de El Volcán y caza por su cuenta con El Ajuste (ver «El Volcán y los caseríos»), y la Negra Yolimar, que convirtió en familia a una docena de muchachos furiosos en un gimnasio de boxeo de El Valle (ver «El Valle»). Don Ceferino Ortega, que escoge cada año a los palmeros de Chacao (ver «Chacao»); doña Eloísa Requena, que vive sobre la cuenca de La Mariposa desde antes de la represa (ver «La Mariposa»); y la señora Herminia, que cuida la montaña de El Junquito (ver «El Junquito»). Y uno que no es de ninguna de las dos Familias: el ingeniero Édgar Álvarez, un Vorare que decide en la planta de Las Mayas qué sectores reciben agua primero, y al que protege la Camada de El Valle.])
@@ -587,9 +585,3 @@ Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapare
 
   *O ninguna.* Puede que las roscas se estén culpando unas a otras para no ver lo que de verdad pasa: que la ciudad está cambiando sus reglas, y que a ellas tampoco les pidió permiso.
 ]
-
-// The chapter ends on a left page (since «El Ajuste», 2026-12-07), and the next chapter opener needs one: a full-page
-// photo fills the right page between them, which would otherwise be blank. The Hotel Humboldt faces the sidebar that
-// asks who killed the Hyde there.
-#book-only(pagebreak(weak: true))
-#art-page("hotel-humboldt-niebla", focus: (0.5, 0.5))[]

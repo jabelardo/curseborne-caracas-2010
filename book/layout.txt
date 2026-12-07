@@ -1,7 +1,7 @@
 # Page map of the book (tools/layout.py, written by tools/build.py from the PDF; the proof gives the same map).
 # Page, side (L = left, even; R = right, odd) and the outline: chapters, zones, places, sections, «Ejemplo» sites.
 
-pages 204
+pages 202
    8 L Introducción
    8 L   Qué hay en este libro
    8 L   Una caja de herramientas
@@ -287,61 +287,61 @@ pages 204
  165 R   El Monte
  166 L     La sala de válvulas
  166 L     El claro de las palmas
- 167 R   Las roscas débiles
- 167 R     La Corte
- 167 R       La quinta de Madre Camila
+ 166 L   Las roscas débiles
+ 166 L     La Corte
+ 166 L       La quinta de Madre Camila
  167 R     Los hijos de la Madame
  167 R       Las terrazas del Este
  167 R     El Oído
- 168 L       El local trescientos uno
- 168 L     Los de la Central
+ 167 R       El local trescientos uno
+ 167 R     Los de la Central
  168 L       El laboratorio de Buena Vista
  168 L     El Ajuste
- 169 R       La cabaña de la neblina
- 169 R   Lugares de poder
- 174 L Personas y amenazas
- 174 L   La gente de la ciudad
- 174 L     Policías
- 174 L     Malandros
- 174 L     Los vivos
- 175 R     Brujos
- 175 R     Secuestradores
- 175 R     Escoltas
- 175 R     Profanadores
- 176 L   Los mayores de la ciudad
- 176 L     Don Severo Iturriza
- 176 L     Madre Camila Hadrid
- 176 L     Doña Clementina Mijares
- 177 R     Misia Eloína
- 177 R     Doña Leonor Brandt
- 177 R     Doña Chela
- 178 L     Doña Nieves Brito
- 178 L     Don Ceferino Ortega
- 178 L   Leyendas y espantos
- 178 L     El Carretón de la Trinidad
- 180 L     El Enano de la Catedral
- 180 L     La Mula Maniá
- 182 L     La Sayona
- 182 L     El Silbón
- 183 R     La Mancha Negra
- 184 L     Los fantasmas del Metro
- 188 L Historias
- 188 L   Semillas de historia
- 189 R   Historias largas
- 189 R     Las velas negras
- 189 R     El año sin palmas
- 190 L     El cuaderno del alemán
- 191 R     El contenedor
- 191 R     El velorio
- 192 L   Un año de historias
- 194 L Apéndice: Mapas
- 194 L   Caracas y sus alrededores
- 195 R   El Metro en 2010
- 196 L   El valle de Caracas
- 198 L   El Centro de Caracas
- 199 R Apéndice: Créditos de las imágenes
- 201 R Índice alfabético
+ 168 L       La cabaña de la neblina
+ 168 L   Lugares de poder
+ 172 L Personas y amenazas
+ 172 L   La gente de la ciudad
+ 172 L     Policías
+ 172 L     Malandros
+ 172 L     Los vivos
+ 173 R     Brujos
+ 173 R     Secuestradores
+ 173 R     Escoltas
+ 173 R     Profanadores
+ 174 L   Los mayores de la ciudad
+ 174 L     Don Severo Iturriza
+ 174 L     Madre Camila Hadrid
+ 174 L     Doña Clementina Mijares
+ 175 R     Misia Eloína
+ 175 R     Doña Leonor Brandt
+ 175 R     Doña Chela
+ 176 L     Doña Nieves Brito
+ 176 L     Don Ceferino Ortega
+ 176 L   Leyendas y espantos
+ 176 L     El Carretón de la Trinidad
+ 178 L     El Enano de la Catedral
+ 178 L     La Mula Maniá
+ 180 L     La Sayona
+ 180 L     El Silbón
+ 181 R     La Mancha Negra
+ 182 L     Los fantasmas del Metro
+ 186 L Historias
+ 186 L   Semillas de historia
+ 187 R   Historias largas
+ 187 R     Las velas negras
+ 187 R     El año sin palmas
+ 188 L     El cuaderno del alemán
+ 189 R     El contenedor
+ 189 R     El velorio
+ 190 L   Un año de historias
+ 192 L Apéndice: Mapas
+ 192 L   Caracas y sus alrededores
+ 193 R   El Metro en 2010
+ 194 L   El valle de Caracas
+ 196 L   El Centro de Caracas
+ 197 R Apéndice: Créditos de las imágenes
+ 199 R Índice alfabético
 
-without text: 23, 171, 185
+without text: 23, 183
 art-side en columna interior: -
 LR pág. ??: -

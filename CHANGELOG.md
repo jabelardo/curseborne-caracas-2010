@@ -677,13 +677,14 @@
   - `book/index.yaml`: every term checked against the book; new entries for Franklin Paredes, César Peraza, Daniel
     Molina, Rigoberto Yánez, el Cirineo, Yorman «Calavera» Piñango and El Muro.
 
-- Layout check after the review (2026-12-07): the book went from 202 to 204 pages, all of it in «Territorios de los
-  Malditos» («El Ajuste» and «La cabaña de la neblina»). Every zone and place starts on the page it had, the later
-  chapters move by two pages and keep their sides, the zones' side art stays on outer columns, and no «LR pág. ??».
-  - The chapter now ends on a left page (p. 170, the sidebar «Las roscas y las treguas rotas» alone: it no longer fits
-    under the text of p. 169), so «Personas y amenazas» needed a blank right page before its opener. A full-page
-    photo fills it, as after chapter two: the Hotel Humboldt in fog (`hotel-humboldt-niebla`, Angel Castillo, July
-    2010, CC BY-SA 3.0), facing the sidebar that asks who killed the Hyde there.
+- Layout check after the review (2026-12-07): «El Ajuste» and «La cabaña de la neblina» made «Territorios de los
+  Malditos» two pages longer (202 → 204 pages). Every zone and place kept its page, the later chapters kept their
+  sides, the zones' side art stayed on outer columns, and no «LR pág. ??».
+  - The chapter then ended on a left page (p. 170, its last sidebar «Las roscas y las treguas rotas» alone: it no
+    longer fitted under the text of p. 169), so «Personas y amenazas» needed a blank right page before its opener.
+    A full-page photo filled it at first (the Hotel Humboldt in fog). Instead (Jose), that page and El Monte's bottom
+    photo (`avila-incendio-2010`, p. 166) are gone: the chapter ends on p. 169 with the sidebar under the text, and
+    the book is back to 202 pages, every page from «Personas y amenazas» on where it was before the review.
   - El Oeste: Caricuao's bottom photo moved from p. 63 to p. 62, where the place now starts.
 - The book builds without the kit (2026-12-07), so a review made elsewhere (a cloud session, a collaborator) can be
   built and its layout checked:
