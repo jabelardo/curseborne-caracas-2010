@@ -648,6 +648,16 @@
     Tacoa (the Liberados del Sheraton; the elders pay Carreño);
   - style: repeated closings, hooks and phrases varied; Roman numerals.
 
+- Review, batch 6 (Jose, 2026-12-07): «Territorios de los Malditos»:
+  - rules: every territory block checked against the territory rules the chapter follows (privately, notes in
+    `sources/`): the mechanics hold; the water valve's cut is temporary, the claro's recharge goes to its owners, and
+    «A la ofensiva» is now «Mano dura»; the opening of «Los territorios» reworded in our own images;
+  - coherence: the abuela Apolonia's phrase only in the introduction; the introduction tells what strong and weak
+    roscas bring; El Oído works for no rosca; don Lisandro is the one who does not age; Carmen de Uria and the Gaki;
+    El Ajuste among the suspects of the Ciudad Universitaria; El Ajuste's hook moved to La Vega;
+  - style: five hooks varied (no weekday deadlines), repeated phrases and the closing aphorism of Carmen de Uria
+    rewritten; «siglo XX», «Guerra Federal»; the Gobernación is the building on the plaza.
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
@@ -1312,3 +1322,8 @@
     oídos •) and the hook «El nombre equivocado»; invented: El Muro's anonymous posts as the rosca's hand;
   - Apolonia's new lines in «El Volcán y los caseríos», «Los mayores», El Monte's «Quiénes son» and El Ajuste;
   - «Las horas de luz», reworded to match Planta Tacoa.
+- **Review, batch 6** (2026-12-07), for Jose's review: every rewritten sentence in `15-territorios.typ` (`git show` of
+  the batch's commit lists them), among them the new opening of «Los territorios» («Quien lo tiene cobra, se esconde y
+  hace sus ritos allí, y los demás mayores lo saludan…», the port authority and the container corridor, «lo que queda
+  es un sitio cualquiera»), the Baza name «Mano dura», the new endings of «Las huellas de la orilla» («Anoche, por
+  primera vez, una de las huellas salió del agua.») and «El cofre de 1863» (the foreman who wants to sell it).

@@ -41,11 +41,11 @@
 
 Nadie manda en la Caracas de los Malditos, y es verdad: no hay príncipe ni consejo (ver «La Caracas de los Malditos»). Pero la abuela Apolonia habla a veces de «los monstruos que gobiernan el valle», y no se refiere a nadie que tenga una loma. Se refiere a los que tienen la ciudad por debajo: el puerto, la morgue, los registros, el agua. En Caracas se le dice rosca a cualquier grupito que se reparte lo que es de todos, y los Malditos que saben de estos lo dicen igual: las roscas.
 
-Las Familias y los Círculos tienen los barrios, las lomas y las cuadras, que es lo que cuenta el Recorrido. Las roscas no se pelean por cuadras. Se pelean por lo que hace funcionar la ciudad: el muelle por donde entra todo, la oficina donde se firma un papel, la morgue adonde llegan los muertos del fin de semana, la llave que decide qué barrio tiene agua. Un Maldito puede pasar años en Caracas sin oír hablar de ellas, y casi todos los Círculos de la ciudad han trabajado alguna vez para una sin saberlo.
+Las Familias y los Círculos tienen los barrios, las lomas y las cuadras, que es lo que cuenta el Recorrido. Las roscas no se pelean por cuadras. Se pelean por lo que hace funcionar la ciudad: el muelle por donde entra todo, la oficina donde se firma un papel, la morgue donde se cuentan los muertos, la llave que decide qué barrio tiene agua. Un Maldito puede pasar años en Caracas sin oír hablar de ellas, y casi todos los Círculos de la ciudad han trabajado alguna vez para una sin saberlo.
 
 Una rosca no es una Familia. Junta a Malditos de Familias distintas que creen lo mismo sobre lo que la ciudad es y lo que debería ser, y que llevan tanto tiempo en ella que ya pueden cambiarla. Casi todos los mayores están en una, o tienen una en contra. Ninguna manda sola: cada una tiene enemigos que la vigilan, y las débiles sobreviven juntándose contra las fuertes.
 
-Este capítulo cuenta tres roscas fuertes, cinco débiles y el pacto más viejo de la ciudad, que dice no ser una rosca. De cada una dice lo que cree, quiénes la forman, lo que tiene, la gente que da la cara por ella sin saber para quién trabaja, cómo se la descubre y con quién está peleada. Al final están los lugares que todas quieren y lo que cada una podría tener que ver con las treguas rotas de 2010.
+Este capítulo cuenta tres roscas fuertes, cinco débiles y el pacto más viejo de la ciudad, que dice no ser una rosca. De las fuertes dice lo que cree, quiénes la forman, lo que tiene, la gente que da la cara por ella, cómo se la descubre y con quién está peleada; de las débiles, lo que cree, quiénes son, su territorio y un gancho. Al final están los lugares que todas quieren y lo que cada una podría tener que ver con las treguas rotas de 2010.
 
 #float-top(sidebar(title: [Cómo se descubre una rosca])[
   Una crónica de Malditos recién llegados no empieza con roscas. Empieza con un malandro, un funcionario, un pastor o una funeraria: enemigos del tamaño de los personajes. Algunos trabajan para una rosca y no lo saben, y eso no los hace menos peligrosos.
@@ -57,21 +57,21 @@ Este capítulo cuenta tres roscas fuertes, cinco débiles y el pacto más viejo 
 
 == Los territorios
 
-Un territorio es un lugar que le importa a una rosca y que se puede nombrar en pocas palabras: un puerto, una morgue, un piso de una torre, un pasillo que no debería existir. Da dinero, refugio, un sitio para los rituales y, sobre todo, prestigio: el que tiene territorio tiene derecho a sentarse a la mesa. Hay territorios en el mundo de todos los días y territorios en las liminalidades, y muchas veces uno está metido dentro del otro sin que el dueño de afuera lo sepa.
+Un territorio es un lugar que le importa a una rosca: un puerto, una morgue, un piso de una torre, un pasillo que no debería existir. Quien lo tiene cobra, se esconde y hace sus ritos allí, y los demás mayores lo saludan. Hay territorios en la Caracas de todos los días y territorios en las liminalidades, y a veces el segundo está dentro del primero y el portero no lo sabe.
 
 Las roscas casi nunca pelean a tiros, porque una guerra abierta calienta la zona para todos. Se quitan territorios con una demanda, una auditoría, un incendio que nadie investiga, un portero que deja de avisar o un periodista que publica lo que no debía; en las liminalidades, con cualquier cosa. Los mundanos también pelean por ellos sin saber lo que pelean: un ministerio, una constructora, un sindicato, una junta de condominio.
 
 Cada territorio de este capítulo trae una ficha para las crónicas en que los personajes ya juegan a ese nivel: si es real o liminal, sus reservas, su Defensa, sus Heridas y sus Bazas, que son lo que el lugar le da a quien lo tiene. La mayoría de las crónicas no las va a necesitar. Para un Círculo que empieza, un territorio es un sitio adonde no conviene entrar sin permiso.
 
-Las fichas ya suman lo que dan las Bazas. Las dos reservas sirven cuando un territorio le pelea a otro: la Principal, contra los de su mismo mundo; la de Desesperación, contra los del otro, como una morgue que quiere cerrar el pasillo embrujado de su sótano. La Defensa y las Heridas dicen cuánto aguanta antes de cambiar de manos. Un territorio que se queda sin Bazas deja de ser un territorio: se vacía, se olvida o se derrumba. Las Bazas nuevas se ganan como se ganan las ciudades, peleando.
+Las fichas ya suman lo que dan las Bazas. Las dos reservas sirven cuando un territorio le pelea a otro: la Principal, contra los de su mismo mundo; la de Desesperación, contra los del otro, como la autoridad portuaria, si un día quisiera cerrar el pasillo de los contenedores. La Defensa y las Heridas dicen cuánto aguanta antes de cambiar de manos. Un territorio que se queda sin Bazas deja de ser un territorio: lo que queda es un sitio cualquiera. Las Bazas nuevas se ganan como se ganan las ciudades, peleando.
 
 == El Sello
 
 Los caraqueños dicen «papelito habla», y El Sello vive de que sea verdad. Para esta rosca, a la ciudad no la sostienen los muros ni la gente, sino los papeles: un título de propiedad, una partida de nacimiento, un acta, una sentencia, un nombramiento. Lo que está escrito y sellado existe; lo demás es chisme. El Sello cree que quien lleva los registros decide qué es verdad en Caracas, y que una ciudad sin registros es una ciudad donde cualquier cosa puede reclamar lo que quiera, venga de donde venga. Por eso no lo llama ambición, sino servicio: alguien tiene que llevar las cuentas, y mejor alguien que sepa leerlas.
 
-Nació en el cabildo colonial, cuando los Herederos entendieron que en el centro el poder era de papel (ver «Los Malditos del Centro»), y creció con cada gobierno que necesitó sellos. Los Ascetas llegaron después: si los Herederos guardan los papeles, ellos saben lo que dicen, y sobre todo lo que callan. En el siglo veinte la rosca tenía gente en cada ministerio, en cada registro y en cada notaría del centro, y no había expediente en Caracas que no pudiera perderse una semana si hacía falta.
+Nació en el cabildo colonial, cuando los Herederos entendieron que en el centro el poder era de papel (ver «Los Malditos del Centro»), y creció con cada gobierno que necesitó sellos. Los Ascetas llegaron después: si los Herederos guardan los papeles, ellos saben lo que dicen, y sobre todo lo que callan. En el siglo XX la rosca tenía gente en cada ministerio, en cada registro y en cada notaría del centro, y no había expediente en Caracas que no pudiera perderse una semana si hacía falta.
 
-En 2010 a El Sello le va mal, y lo sabe. Los decretos le cambian el dueño a un edificio de un mes al otro, las leyes crean oficinas que no estaban en ningún organigrama y los ministerios se mudan sin avisar. Los Herederos perdieron la Gobernación, y en 2009 perdieron a Teodoro Volsce (ver «Los mayores»). Don Severo dice que la rosca no se está muriendo, sino cambiando de papel: todo lo que se decreta este año, alguien lo tiene que archivar.
+En 2010 a El Sello le va mal, y lo sabe. Los decretos le cambian el dueño a un edificio de un mes al otro, las leyes crean oficinas que no estaban en ningún organigrama y los ministerios se mudan sin avisar. Los Herederos perdieron el edificio de la Gobernación, frente a la plaza, y en 2009 perdieron a Teodoro Volsce (ver «Los mayores»). Don Severo dice que la rosca no se está muriendo, sino cambiando de papel: todo lo que se decreta este año, alguien lo tiene que archivar.
 
 #field([Quiénes son], [Doña Leonor Brandt, Heredera, es la cara que la rosca les muestra a los demás mayores: en su mesa del Tamanaco se ofrecen los tratos que después se firman en el centro (ver «El Tamanaco y Valle Arriba»). Don Severo Iturriza, Asceta, es su memoria: desde el piso cuarenta sabe qué papel le falta a cada expediente y a quién le conviene que falte (ver «Parque Central»). Con ellos están una docena de Herederos con oficina frente a la plaza Bolívar y en las torres del Centro Simón Bolívar, y dos Ascetas que entran donde los demás no pueden: la licenciada Marisela Bracho, inspectora de la Superintendencia de Bancos (ver «El Rosal»), y la licenciada Milagros Díaz, técnica del Instituto del Patrimonio Cultural (ver «El Calvario»).])
 
@@ -134,8 +134,8 @@ Los pisos de la Torre Este de Parque Central que el incendio de 2004 dejó negro
 Dos ganchos para empezar:
 
 #bullets(
-  [*Las cajas de la esquina.* Un decreto expropia el edificio de la esquina donde El Sello guarda la mitad de su archivo, y los funcionarios llegan a hacer el inventario el jueves. La rosca necesita sacar las cajas sin que se note; los Sin Rostro, que perdieron su oficina de la misma manera (ver «El edificio La Francia»), ofrecen ayuda a cambio de una sola caja, y los Archivistas quieren estar ahí cuando se abran.],
-  [*Cédulas de muertos.* Un gestor que hace colas frente al SAIME empieza a sacar cédulas a nombre de gente que murió hace años, con fotos de gente viva. Trabaja para El Sello sin saberlo: los de las fotos son Malditos que ya no pueden seguir llamándose como se llamaban, porque no envejecen. Los de Abajo encontraron al gestor primero, y quieren saber por qué hay Malditos que necesitan el nombre de un muerto.],
+  [*Las cajas de la esquina.* Un decreto expropia el edificio de la esquina donde El Sello guarda la mitad de su archivo, y los funcionarios ya están haciendo el inventario, piso por piso. La rosca necesita sacar las cajas sin que se note; los Sin Rostro, que perdieron su oficina de la misma manera (ver «El edificio La Francia»), ofrecen ayuda a cambio de una sola caja, y los Archivistas quieren estar ahí cuando se abran.],
+  [*Cédulas de muertos.* Un gestor que hace colas frente al SAIME empieza a sacar cédulas a nombre de gente que murió hace años, con fotos de gente viva. Trabaja para El Sello sin saberlo: los de las fotos son Malditos que no envejecen y ya no pueden seguir llamándose como se llamaban. Los de Abajo encontraron al gestor primero, y quieren saber por qué hay Malditos que necesitan el nombre de un muerto.],
 )
 
 == Los de Abajo
@@ -195,9 +195,9 @@ Los sectores más pobres del Cementerio General del Sur, donde casi todas las tu
 
   *Heridas:* 4
 
-  *Bazas:* A la ofensiva •, Ojos y oídos •, Laberinto •
+  *Bazas:* Mano dura •, Ojos y oídos •, Laberinto •
 
-  _A la ofensiva._ Doña Chela cobra antes de que le deban: Mejora +1 en las acciones del territorio cuando ataca.
+  _Mano dura._ Doña Chela cobra antes de que le deban: Mejora +1 en las acciones del territorio cuando ataca.
 
   _Ojos y oídos._ Las investigaciones dentro de los sectores necesitan una pista menos, y el Guía Narrativo les avisa a los dueños cuando entra, o intenta entrar, alguien que les importa.
 
@@ -219,13 +219,13 @@ Todo lo que Caracas come, bebe, viste y gasta entra por alguna puerta: el puerto
 
 Es la más joven de las roscas fuertes, y la que más crece. Empezó como un acuerdo entre la Progenie de Vodník, dueña de la orilla, y la Red, que tiene a los maleteros y a los taxistas de Maiquetía; los Munificentes, que le ponen precio a todo, pusieron el dinero, y la Liga de la Encrucijada Oculta, los tratos que no se pueden firmar. En 2010, con el control de cambio, la devaluación de enero y medio país comprando y vendiendo dólares a escondidas, La Aduana gana más que nunca, y los demás mayores la miran como se mira a un nuevo rico: con desprecio, y haciendo cuentas.
 
-#field([Quiénes son], [Doña Nieves Brito dirige a los Brito desde su casa frente al muelle de pescadores, y nada sale del puerto sin que ella lo sepa (ver «El puerto de La Guaira»). El Catire Zambrano despacha taxis en Maiquetía y vende quién llegó en qué vuelo (ver «El aeropuerto de Maiquetía»). Los Munificentes ponen el dinero: don Arsenio Sifontes, que firma una columna de datos fijos en un periódico hípico (ver «Coche y La Rinconada»); don Lisandro Peñaloza, el dueño de un hotel de Las Acacias que no envejece (ver «Plaza Venezuela y Sabana Grande»); y don Evaristo Sanoja, en su quinta de La Trinidad (ver «Prados del Este y La Trinidad»). Daniel Molina, de la Liga, cambia los dólares de la rosca desde un apartamento sin muebles (ver «El Rosal»).])
+#field([Quiénes son], [Doña Nieves Brito dirige a los Brito desde su casa frente al muelle de pescadores, y nada sale del puerto sin que ella lo sepa (ver «El puerto de La Guaira»). El Catire Zambrano despacha taxis en Maiquetía y vende quién llegó en qué vuelo (ver «El aeropuerto de Maiquetía»). Los Munificentes ponen el dinero: don Arsenio Sifontes, que firma una columna de datos fijos en un periódico hípico (ver «Coche y La Rinconada»); don Lisandro Peñaloza, que no envejece y es dueño de un hotel de Las Acacias (ver «Plaza Venezuela y Sabana Grande»); y don Evaristo Sanoja, en su quinta de La Trinidad (ver «Prados del Este y La Trinidad»). Daniel Molina, de la Liga, cambia los dólares de la rosca desde un apartamento sin muebles (ver «El Rosal»).])
 
 #field([Quién da la cara], [Los «compro oro» del centro, que la Red tiene en nómina; una agencia aduanal de La Guaira que despacha en un día lo que a las demás les cuesta un mes; los maleteros de Maiquetía; los buhoneros del bulevar de Sabana Grande que venden lo que llegó en el último contenedor.])
 
 #field([Cómo se la descubre], [Un contenedor que sale del puerto sin pasar por la báscula. Un taxista que sabe a qué hotel va un personaje antes de que se lo diga. Un dólar que se vende en el este a un precio que nadie ha publicado todavía, y que mañana será el de todos.])
 
-#field([Con quién pelea], [Con El Sello, que necesita papeles para todo y no le perdona que la mitad de lo que entra no los tenga, aunque le compre lo que trae. Con El Monte, porque la Progenie se cree dueña del agua y los Guardianes de la Vid Rota no están de acuerdo. Y por dentro: la Progenie y la Red no se ponen de acuerdo sobre el viaducto (ver «El viaducto»). Los Brito quieren que se cierre y que el Litoral quede aislado unas semanas; la Red necesita que siga abierto, porque por ahí sube todo lo que llega a Maiquetía.])
+#field([Con quién pelea], [Con El Sello, que necesita papeles para todo y no le perdona que la mitad de lo que entra no los tenga, aunque le compre lo que trae. Con El Monte, porque la Progenie se cree dueña del agua y los Guardianes de la Vid Rota no están de acuerdo. Y por dentro: la Progenie y la Red tienen planes opuestos para el viaducto (ver «El viaducto»). Los Brito quieren que se cierre y que el Litoral quede aislado unas semanas; la Red necesita que siga abierto, porque por ahí sube todo lo que llega a Maiquetía.])
 
 === El muelle de los Brito
 
@@ -266,9 +266,9 @@ La fila de taxis del aeropuerto, los maleteros con su carrito y la oficina sin l
 
   *Heridas:* 4
 
-  *Bazas:* A la ofensiva •, Ojos y oídos •, Llave de paso ••
+  *Bazas:* Mano dura •, Ojos y oídos •, Llave de paso ••
 
-  _A la ofensiva._ Mejora +1 en las acciones del territorio cuando ataca.
+  _Mano dura._ Mejora +1 en las acciones del territorio cuando ataca.
 
   _Ojos y oídos._ Las investigaciones dentro del aeropuerto necesitan una pista menos, y el Guía Narrativo les avisa a los dueños cuando entra, o intenta entrar, alguien que les importa.
 
@@ -310,7 +310,7 @@ Dos ganchos para empezar:
 
 El Monte dice que no es una rosca, y tiene razón en una cosa: es más viejo que todas. Antes de que hubiera ciudad había un valle, un río, una montaña y unos que los cuidaban, y El Monte cree que todavía es así: que Caracas es una invitada en el valle, y que una invitada que se porta mal se puede ir. No quiere los papeles, ni los muertos, ni las puertas. Quiere que el agua siga bajando, que la montaña siga en pie y que nadie cace sin respetar acuerdos.
 
-Lo forman los Primordiales de la Camada de Lyka, que cuidan sin cobrar sus cuadras y sus lomas, y los Guardianes de la Vid Rota, Proscritos que cuidan lo que crece. No tiene reuniones ni nombre propio: los demás le dicen El Monte, como dicen los caraqueños que todo lo que no es Caracas es monte y culebra. Pero cuando hay que decidir algo de verdad en la ciudad, la Camada y los Guardianes tienen la última palabra más a menudo de lo que nadie admite (ver «Las Familias en Caracas»), y no la tienen por casualidad. La abuela Apolonia habla a veces de «los monstruos que gobiernan el valle». Nadie le ha preguntado si se cuenta entre ellos.
+Lo forman los Primordiales de la Camada de Lyka, que cuidan sin cobrar sus cuadras y sus lomas, y los Guardianes de la Vid Rota, Proscritos que cuidan lo que crece. No tiene reuniones ni nombre propio: los demás le dicen El Monte, como dicen los caraqueños que todo lo que no es Caracas es monte y culebra. Pero cuando hay que decidir algo de verdad en la ciudad, la Camada y los Guardianes tienen la última palabra más a menudo de lo que nadie admite (ver «Las Familias en Caracas»), y no la tienen por casualidad.
 
 #art-bottom("avila-incendio-2010", height: 300pt, focus: (0.5, 0.5))
 
@@ -343,7 +343,7 @@ En la planta de Las Mayas, donde el agua de La Mariposa se trata antes de bajar 
 
   _Arraigo._ Mejora +2 en las acciones del territorio cuando se defiende.
 
-  _Llave de paso._ Una vez por historia, los dueños dejan sin agua a una persona, a un grupo o a un sector entero, por el tiempo que haga falta.
+  _Llave de paso._ Una vez por historia, los dueños dejan sin agua a una persona, a un grupo o a un sector entero, por un tiempo.
 
   _Respaldo._ La sala le suma un dado a la acción de otro territorio de El Monte en su pelea. Un territorio recibe un solo respaldo a la vez, y si pierde, el ganador sabe quién lo ayudó.
 ]
@@ -369,13 +369,13 @@ Arriba, en el Ávila, donde los palmeros de Chacao duermen las noches que pasan 
 
   _Umbral._ Los dueños lo encienden o lo apagan desde adentro. Encendido, quien entre sin ser dueño ni ir con uno recibe 2 daño: al Ávila se le pide permiso.
 
-  _Grieta._ Una vez por historia, una escena en el claro les recarga del todo los dados de maldición a todos los miembros del Círculo que lo use.
+  _Grieta._ Una vez por historia, una escena en el claro les recarga del todo los dados de maldición a todos los dueños que estén en la escena.
 ]
 
 Dos ganchos para empezar:
 
 #bullets(
-  [*Las huellas de la orilla.* La Mariposa está más baja que nunca, y en el barro de la orilla aparecen cada mañana huellas de pies descalzos que bajan al agua y no salen. Doña Eloísa dice que es el río, que quiere salir; el ingeniero Álvarez necesita que el embalse aguante hasta las lluvias; y el viernes llegan los auditores de Hidrocapital.],
+  [*Las huellas de la orilla.* La Mariposa está más baja que nunca, y en el barro de la orilla aparecen cada mañana huellas de pies descalzos que bajan al agua y no salen. Doña Eloísa dice que es el río, que quiere salir, y el ingeniero Álvarez necesita que el embalse aguante hasta las lluvias. Anoche, por primera vez, una de las huellas salió del agua.],
   [*Candela.* Tres incendios en una semana en el Ávila, siempre de noche, siempre cerca del camino de los palmeros. Don Ceferino sospecha de La Aduana, que quiere el claro; la abuela Apolonia sospecha de todos; y los venadores de Galipán (ver «Galipán») dicen que vieron bajar a alguien con un bidón y los ojos amarillos.],
 )
 
@@ -443,11 +443,11 @@ Las terrazas del Cementerio del Este, con sus tumbas de grama, sus flores y su v
   _Archivo._ Una vez por historia, los dueños le preguntan algo a uno de sus fantasmas, y el Guía Narrativo responde con detalle lo que el muerto sabía.
 ]
 
-#field([Gancho], [*El del maletín.* Un fantasma nuevo da vueltas por las terrazas con un maletín y repite las cifras de un banco intervenido. El doctor Báez lo quiere para su colección; la licenciada Bracho, de El Sello, quiere saber qué cifras son; y la viuda visita la tumba todos los jueves.])
+#field([Gancho], [*El del maletín.* Un fantasma nuevo da vueltas por las terrazas con un maletín y repite las cifras de un banco intervenido. El doctor Báez lo quiere para su colección, y la licenciada Bracho, de El Sello, quiere saber qué cifras son antes de que él se lo lleve.])
 
 === El Oído
 
-Las Ocho Manos viven de lo que oyen, y El Oído es lo que pasa cuando unos cuantos de ellos se ponen de acuerdo para oír la ciudad entera. No cree en nada más que en saber: quien sabe dónde está cada quien, dicen, mantiene la paz, porque nadie se atreve a nada cuando lo están oyendo. Les vende lo que oye a todas las roscas y no es de ninguna, y por eso todas la toleran y ninguna la protege.
+Las Ocho Manos viven de lo que oyen, y El Oído es lo que pasa cuando unos cuantos de ellos se ponen de acuerdo para oír la ciudad entera. No cree en nada más que en saber: quien sabe dónde está cada quien, dicen, mantiene la paz, porque nadie se atreve a nada cuando lo están oyendo. Les vende lo que oye a todas las roscas y no trabaja para ninguna, y por eso todas la toleran y ninguna la protege.
 
 Sus oídos están en el Helicoide (ver «El Helicoide»); en el Mercado Mayor de Coche, donde la señora Aracelis Mora vende café desde 1971 (ver «Coche y La Rinconada»); en unas residencias de Los Palos Grandes, donde el señor Teófilo Antequera es conserje desde 1981 (ver «Los Palos Grandes»); y en la sala de máquinas del Teleférico, donde Rigoberto Yánez siente cada cabina que cuelga del cable (ver «El Teleférico»). Con ellos están algunos corredores de la Liga de la Encrucijada Oculta, que cierran sus tratos donde nadie más los oye.
 
@@ -513,7 +513,7 @@ En Caracas casi ningún crimen se paga, y entre los Malditos ninguno: no hay pol
 
 Lo feo es lo que hacen con lo que cobran. Franklin Paredes, el vigilante Iscariote de Prados del Este, se come a los que condena (ver «Prados del Este y La Trinidad»). Eleuterio Cedeño, la Sombra del bar más viejo de La Guaira, vive de la miseria de los culpables que oyen terminar su canción (ver «La Guaira vieja»). Y la abuela Apolonia, que se sienta también a la mesa de El Monte, caza desde hace sesenta años a los Malditos que se portan como monstruos y a los seres del Afuera que se comen a la gente. Tiene ochenta años, aparenta muchos menos, y nadie le pregunta por qué (ver «El Volcán y los caseríos»). Su justicia también los alimenta, y un hambre que se alimenta de culpables siempre encuentra culpables. No siempre aciertan, y nunca se disculpan. A veces ni se ensucian las manos: en El Muro, el foro de los venadores, aparece de vez en cuando una foto y una dirección que nadie sabe quién subió.
 
-Las demás roscas los temen más de lo que admiten. Madre Camila sabe que está en la lista, y La Corte no da una recepción sin preguntar quién vino con quién. Los de Abajo cuentan los muertos de la ciudad, y los del Ajuste nunca llegan a la morgue. Y El Monte los tolera porque Apolonia es suya, aunque don Ceferino diga que cazar culpables no es lo mismo que respetar acuerdos.
+Las demás roscas les tienen miedo, y lo disimulan. Madre Camila sabe que está en la lista, y La Corte no da una recepción sin preguntar quién vino con quién. Los de Abajo cuentan los muertos de la ciudad, y los del Ajuste nunca llegan a la morgue. Y El Monte los tolera porque Apolonia es suya, aunque don Ceferino diga que cazar culpables no es lo mismo que respetar acuerdos.
 
 ==== La cabaña de la neblina
 
@@ -539,14 +539,14 @@ En el bosque nublado, encima de la Colonia Tovar, está la cabaña donde Apoloni
   _Ojos y oídos._ Las investigaciones dentro del bosque de la cabaña necesitan una pista menos, y el Guía Narrativo les avisa a los dueños cuando entra, o intenta entrar, alguien que les importa.
 ]
 
-#field([Gancho], [*El nombre equivocado.* Un muchacho de Catia lleva una semana desaparecido, y su madre jura que no era Maldito. En El Muro alguien subió su foto en septiembre, junto a la de un Hambriento del mismo bloque que se le parece mucho. Franklin Paredes empieza a dudar; Eleuterio ya escribió la canción; y la abuela Apolonia dice que la neblina no se equivoca.])
+#field([Gancho], [*El nombre equivocado.* Un muchacho de La Vega lleva una semana desaparecido, y su madre jura que no era Maldito. En El Muro alguien subió su foto en septiembre, junto a la de un Hambriento del mismo barrio que se le parece mucho. Franklin Paredes empieza a dudar; Eleuterio ya escribió la canción; y la abuela Apolonia dice que la neblina no se equivoca.])
 
 == Lugares de poder
 
 Hay cosas en Caracas que ninguna rosca tiene y que todas quieren. Cualquiera de ellas puede cambiar el equilibrio de la ciudad para quien la tome primero.
 
 #bullets(
-  [*El cofre de 1863.* Unos obreros lo encontraron junto a la autopista, en Coche, con papeles de la noche en que se firmó la paz de la guerra Federal (ver «Coche y La Rinconada»). Los Archivistas creen que esa noche las Familias de Caracas firmaron también otro tratado. La Camada de Lyka, que según dicen salió perdiendo, quiere quemarlo; El Sello lo quiere porque es un papel, y los papeles son suyos; La Aduana lo vendería al mejor postor. La constructora vuelve con las máquinas el lunes.],
+  [*El cofre de 1863.* Unos obreros lo encontraron junto a la autopista, en Coche, con papeles de la noche en que se firmó la paz de la Guerra Federal (ver «Coche y La Rinconada»). Los Archivistas creen que esa noche las Familias de Caracas firmaron también otro tratado. La Camada de Lyka, que según dicen salió perdiendo, quiere quemarlo; El Sello lo quiere porque es un papel, y los papeles son suyos; La Aduana lo vendería al mejor postor. Mientras tanto, el cofre está en la caseta del capataz, y el capataz lo quiere vender.],
   [*Las horas de luz.* En la sala de control de Tacoa, la ingeniera Dilia Carreño sabe hacer que una turbina dé más de lo que puede, o menos, y decide qué barrio se queda a oscuras para que otro tenga luz; los mayores del valle le pagan por caer del lado bueno de la balanza (ver «Planta Tacoa»). En un año de racionamientos, quien tiene luz cuando los demás no la tienen tiene mucho. La Corte la quiere solo para ella; los Liberados del Sheraton, a los que nunca les llega la luz, quieren que deje de aceptar pagos.],
   [*La gaveta sesenta y uno.* La gaveta que no está en ningún plano de la morgue, donde a veces aparece alguien que todavía no ha muerto (ver «La morgue de Bello Monte»). Está dentro de las mesas de acero de Los de Abajo, pero no es suya: la gaveta no obedece a nadie. El Sello daría mucho por ver los nombres antes que nadie.],
   [*La bóveda de la Torre de David.* En el último sótano quedó la bóveda de un banco, y un Heredero jura que adentro hay algo suyo. La Red sabe dónde está y ya le vendió el dato a otro comprador (ver «La Torre de David»).],
@@ -574,16 +574,16 @@ De todos estos lugares, la gaveta es el único que ya es un territorio, aunque n
   _Archivo._ Una vez por historia, los dueños abren la gaveta y le hacen al Guía Narrativo una pregunta sobre un muerto de la ciudad, y él la responde con detalle.
 ]
 
-Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapareció bajo el deslave de diciembre de 1999 (ver «Carmen de Uria»). Los Archivistas llevan allí su lista de los desaparecidos, y todas las roscas, hasta las que no respetan nada, dejan el pueblo en paz. Nadie lo acordó nunca. No hizo falta.
+Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapareció bajo el deslave de diciembre de 1999 (ver «Carmen de Uria»). Los Archivistas llevan allí su lista de los desaparecidos, y todas las roscas, hasta las que no respetan nada, dejan el pueblo en paz, aunque no todos los Malditos hagan lo mismo (ver «Carmen de Uria»).
 
 #sidebar(title: [Las roscas y las treguas rotas])[
   Si una mano rompió las tres treguas de 2010 (ver «Las treguas rotas»), puede ser la de una rosca. Cada una sospecha de las demás, y cada una tiene algo que esconder.
 
   *La plaza Bolívar.* El Hambriento destruido frente a la Catedral tenía las manos llenas de oro, y en el centro el oro lo compran los «compro oro» de La Aduana. El Sello saldría ganando si la plaza dejara de valer: su despacho sería la única mesa que queda frente a ella.
 
-  *El Hotel Humboldt.* El Hyde muerto subía a Buena Vista con Los de la Central, e iba a venderle la libreta de Knoche a don Severo. El Sello jura que no lo mandó a matar; Los de la Central no se ponen de acuerdo entre ellos; y La Aduana gana si los Malditos de la costa dejan de subir a la cumbre y tienen que hablar en el puerto.
+  *El Hotel Humboldt.* El Hyde muerto subía a Buena Vista con Los de la Central, e iba a venderle la libreta de Knoche a don Severo. El Sello jura que no lo mandó a matar; Los de la Central están divididos; y La Aduana gana si los Malditos de la costa dejan de subir a la cumbre y tienen que hablar en el puerto.
 
-  *La Ciudad Universitaria.* Alguien cazó dentro del campus, el único lugar donde trabajan Los de la Central. La Corte caza con ceremonia y no soporta que le digan dónde no; los hijos de la Madame comen fantasmas, y un fantasma nuevo es comida fresca.
+  *La Ciudad Universitaria.* Alguien cazó dentro del campus, el único lugar donde trabajan Los de la Central. La Corte caza con ceremonia y no soporta que le digan dónde no; los hijos de la Madame comen fantasmas, y un fantasma nuevo es comida fresca; y para El Ajuste no hay terreno neutral cuando el culpable está adentro.
 
   *O ninguna.* Puede que las roscas se estén culpando unas a otras para no ver lo que de verdad pasa: que la ciudad está cambiando sus reglas, y que a ellas tampoco les pidió permiso.
 ]
