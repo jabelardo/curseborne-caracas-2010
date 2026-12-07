@@ -702,6 +702,10 @@
   - `tools/setup.sh` installs Typst 0.15.1, the Python modules (`requirements.txt`, into `.venv`) and ImageMagick;
     the build finds the right Python by itself;
   - the index no longer counts a missing picture's label («falta la imagen …») as a mention.
+- «Lo que no es un espanto» (Jose, 2026-12-07): the ánimas are off its list of living devotions kept out of the
+  monster list. They are the dead, ghosts in the literal sense, and ghosts are part of this game; the book already
+  uses them so (Tacoa, La Bandera, Valle Arriba, «Otros que se cuentan»). Rule 7 of `notes/style-guide.md` says so
+  now. No page moved.
 
 ### Written by Claude (drafts, not approved)
 
