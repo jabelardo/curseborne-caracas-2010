@@ -161,7 +161,7 @@ Quien tiene algo que perder en Caracas anda con escoltas: banqueros, empresarios
 
   *Heridas:* 1 / 4
 
-  *Armadura:* 1 / 1 (Ocultable)
+  *Armadura:* 0 / 1 (Ocultable)
 
   *Iniciativa:* 3 / 4
 
@@ -428,7 +428,7 @@ En 2010 aparecen velas negras en un altar del cementerio, cada una con un nombre
 
 === Doña Nieves Brito
 
-Doña Nieves es de la Progenie de Vodník, y dirige a los Brito de La Guaira desde su casa frente al muelle de pescadores. Los Brito son lancheros, buzos y estibadores desde que el puerto existe, y por el puerto mueven las curiosidades prohibidas de los Malditos de medio Caribe: reliquias, huesos, objetos malditos y cosas vivas en cajas que respiran (ver «El puerto de La Guaira»). Su padre, el viejo Ramón, hace años que no sale del agua.
+Doña Nieves es de la Progenie de Vodník, y dirige a los Brito de La Guaira desde su casa frente al muelle de pescadores. Los Brito son lancheros, buzos y estibadores desde que el puerto existe, y por el puerto mueven lo que los Malditos de medio Caribe no pueden mandar por correo: reliquias, huesos, objetos malditos y cosas vivas en cajas que respiran (ver «El puerto de La Guaira»). Su padre, el viejo Ramón, hace años que no sale del agua.
 
 En 2010 doña Nieves tiene en un contenedor algo que la Progenie trajo desde muy lejos. Los Herederos lo encargaron y lo quieren ya; los Guardianes juran que lo que viene adentro es una persona.
 
@@ -464,7 +464,7 @@ En 2010 doña Nieves tiene en un contenedor algo que la Progenie trajo desde muy
 
 === Don Ceferino Ortega
 
-Don Ceferino es un Guardián de la Vid Rota, y sube al Ávila con los palmeros de Chacao desde hace más Semanas Santas de las que puede contar (ver «Chacao»). Cada año escoge a los muchachos que suben a cortar las palmas. Para él, la promesa del siglo dieciocho no es una costumbre, sino un pacto: las palmas que bajan cada Domingo de Ramos mantienen arriba lo que trajo la epidemia.
+Don Ceferino es un Guardián de la Vid Rota, y sube al Ávila con los palmeros de Chacao desde hace más Semanas Santas de las que puede contar (ver «Chacao»). Cada año escoge a los muchachos que suben a cortar las palmas. Para él, la promesa del siglo XVIII no es una costumbre, sino un pacto: las palmas que bajan cada Domingo de Ramos mantienen arriba lo que trajo la epidemia.
 
 En 2010 el parque está cerrado, el monte arde y las palmas no bajaron. Don Ceferino encontró restos de velas negras junto a los focos del incendio, y sospecha de Abdón Rondón, el Custodio de Los Venados (ver «Los Venados»). Quiere a los venadores fuera de la montaña, y a quien le pegue fuego, enterrado en ella.
 
@@ -520,11 +520,11 @@ Los viejos del centro cuentan que los viernes, de madrugada, sale de la Trinidad
 
 #field([Dónde se cuenta], [De la vieja iglesia de la Trinidad, que hoy es el Panteón Nacional (ver «El Panteón Nacional»), hacia abajo, por Altagracia y La Pastora. En Catuche hay quien dice que lo ha oído cruzar la quebrada por donde estaba el puente de la Trinidad.])
 
-Durante más de un siglo el Carretón fue un cuento de abuelas, y los Muertos más viejos de la ciudad dicen que la última vez que lo oyeron fue en tiempos de Gómez. La madrugada del 16 de julio de 2010, mientras el país veía por televisión cómo abrían el ataúd de Bolívar, unos vecinos de la avenida Norte oyeron hierros sobre el asfalto, y dos guardias de honor del Panteón cuentan, a quien les crea, que vieron salir algo que no habían visto entrar. Los Malditos no se ponen de acuerdo sobre lo que es:
+Durante más de un siglo el Carretón fue un cuento de abuelas, y los Muertos más viejos de la ciudad dicen que la última vez que lo oyeron fue en tiempos de Gómez. La madrugada del 16 de julio de 2010, mientras el país veía por televisión cómo abrían el ataúd de Bolívar, unos vecinos de la avenida Norte oyeron hierros sobre el asfalto, y dos guardias de honor del Panteón cuentan, a quien les crea, que vieron salir algo que no habían visto entrar. Los Malditos discuten lo que es:
 
 #bullets(
   [*Un heraldo.* El Carretón no mata: avisa, y recoge a los que ya iban a morir. Las Sombras lo respetan, y alguna dice que lleva una lista.],
-  [*Un cobrador.* Se lleva a los que le deben algo a la ciudad y nunca pagaron. Los Iscariotes, que tienen hambre de justicia, dicen que este año salió porque la deuda es grande.],
+  [*Un cobrador.* Se lleva a los que le deben algo a la ciudad y nunca pagaron. Los Iscariotes, que juzgan y se comen a los que condenan, dicen que este año salió porque la deuda es grande.],
   [*Algo que salió del ataúd.* Ni heraldo ni cobrador: lo que la exhumación dejó suelto (ver «El Panteón Nacional»), que se puso la forma de la leyenda más vieja que encontró a mano.],
 )
 
@@ -573,7 +573,7 @@ Dicen que en la esquina de la Torre, al pie del campanario de la Catedral, un ho
 
 #field([Dónde se cuenta], [La esquina de la Torre, en la plaza Bolívar (ver «La plaza Bolívar»).])
 
-Los Poltergeists, que viven del miedo y de noche son los dueños de la plaza, adoran al enano: es la leyenda perfecta, la que todo el mundo cuenta y nadie ha visto. No lo inventaron ellos (ver «La plaza Bolívar»), y no les gusta hablar de quién fue. Hay tres respuestas:
+Los Poltergeists, cuya pulsión es el terror y que de noche son los dueños de la plaza, adoran al enano: es la leyenda perfecta, la que todo el mundo cuenta y nadie ha visto. No lo inventaron ellos, y no les gusta hablar de quién fue. Hay tres respuestas:
 
 #bullets(
   [*Un Forastero con modales.* Algo del Afuera que aprendió que en Caracas la candela se pide y se da, y que el que da algo abre una puerta. Lo que se lleva no es el cigarro.],
@@ -622,7 +622,7 @@ Los Poltergeists, que viven del miedo y de noche son los dueños de la plaza, ad
 
 === La Mula Maniá
 
-A la una de la mañana, «la hora de los espantos, de ánimas en pena y espíritus burlones», baja de La Sabana del Blanco una mula gris, enorme, con las patas de adelante amarradas. Echa espuma por la boca, tiene los ojos malos, patea y huele a azufre. Viene envuelta en un remolino de polvo y chispas, y no se para hasta la fuente de Dos Pilitas, donde trata de beber y no puede, y eso la pone más brava. A las tres, cuando suenan las campanas de la Catedral, se va. El nombre se lo pusieron los arrieros, que de noche amarraban así a sus mulas, maniadas, para que no se fueran; y en la Burriquita se canta todavía: «No le tengas ningún miedo, que no es la mula maniá». Otros cuentan otra historia: que era la mula de una mujer cruel, que se quemó en un incendio en la guerra de Independencia, y que desde entonces anda echando candela por los campos.
+A la una de la mañana, la hora en que salen los espantos, las ánimas en pena y los espíritus burlones, baja de La Sabana del Blanco una mula gris, enorme, con las patas de adelante amarradas. Echa espuma por la boca, tiene los ojos malos, patea y huele a azufre. Viene envuelta en un remolino de polvo y chispas, y no se para hasta la fuente de Dos Pilitas, donde trata de beber y no puede, y eso la pone más brava. A las tres, cuando suenan las campanas de la Catedral, se va. El nombre se lo pusieron los arrieros, que de noche amarraban así a sus mulas, maniadas, para que no se fueran; y en la Burriquita se canta todavía: «No le tengas ningún miedo, que no es la mula maniá». Otros cuentan otra historia: que era la mula de una mujer cruel, que se quemó en un incendio en la Guerra de Independencia, y que desde entonces anda echando candela por los campos.
 
 #art-top("la-pastora-calle", height: 250pt, focus: (0.5, 0.5))
 
@@ -678,7 +678,7 @@ Las Esfinges, que tienen La Pastora por suya, la ven bajar desde los tejados, y 
 #float-top(sidebar(title: [Las esquinas que cuentan])[
   Muchas esquinas del centro guardan un cuento en el nombre. Estas cuatro las conocen bien los Malditos.
 
-  *Ánimas.* En la esquina de Ánimas, en La Candelaria, a altas horas se oía un coro que rezaba el rosario: eran las ánimas del purgatorio, que salían a hacer penitencia con túnicas blancas y hachas encendidas. Las ánimas no le hacen daño a nadie. El que se cruza con ellas se quita el sombrero y reza un misterio, o se aparta. Los Gaki, que comen fantasmas, no las tocan: dicen que rezan también por ellos.
+  *Ánimas.* En la esquina de Ánimas, en La Candelaria, a altas horas se oía un coro que rezaba el rosario: eran las ánimas del purgatorio, que salían a hacer penitencia con túnicas blancas y hachas encendidas. Las ánimas no le hacen daño a nadie. El que se cruza con ellas se quita el sombrero y reza un misterio, o se aparta. Los Gaki, que comen fantasmas, no tocan a estas: dicen que rezan también por ellos.
 
   *El Muerto.* En la Guerra Federal, cuando había cadáveres en las calles, uno que llevaban en carreta al cementerio se sentó y dijo: «No me lleven, que no estoy muerto». La esquina se quedó con el nombre. Los Muertos de Caracas dicen que fue uno de los primeros de ellos en la ciudad, y que todavía no está seguro.
 
@@ -744,7 +744,7 @@ Las mujeres cuentan la Sayona con una sonrisa, y los hombres, sin ella. Entre lo
 
 === El Silbón
 
-La versión de los viejos: a mediados del siglo diecinueve, en un hato de Portuguesa, un muchacho mató a su padre por un venado. El abuelo lo amarró, lo azotó, le echó ají en las heridas, le soltó los perros y lo maldijo a cargar para siempre los huesos de su padre en un saco. Desde entonces anda por los caminos silbando una tonada que sube y baja. Cuando el silbido se oye cerca, está lejos; cuando se oye lejos, está cerca. A veces se sienta junto a una casa a contar los huesos: si alguien lo oye contar, no pasa nada; si nadie lo oye, al amanecer se muere alguien de la casa. Le tiene miedo a lo que le dio su abuelo: al látigo, al ají y a los perros.
+La versión de los viejos: a mediados del siglo XIX, en un hato de Portuguesa, un muchacho mató a su padre por un venado. El abuelo lo amarró, lo azotó, le echó ají en las heridas, le soltó los perros y lo maldijo a cargar para siempre los huesos de su padre en un saco. Desde entonces anda por los caminos silbando una tonada que sube y baja. Cuando el silbido se oye cerca, está lejos; cuando se oye lejos, está cerca. A veces se sienta junto a una casa a contar los huesos: si alguien lo oye contar, no pasa nada; si nadie lo oye, al amanecer se muere alguien de la casa. Le tiene miedo a lo que le dio su abuelo: al látigo, al ají y a los perros.
 
 #field([Dónde se cuenta], [En los cerros que llenaron los llaneros, en Petare (ver «Los barrios de Petare») y en el oeste. En La Pastora le dicen el Silbador (ver «La Pastora»).])
 

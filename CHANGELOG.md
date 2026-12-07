@@ -658,6 +658,15 @@
   - style: five hooks varied (no weekday deadlines), repeated phrases and the closing aphorism of Carmen de Uria
     rewritten; «siglo XX», «Guerra Federal»; the Gobernación is the building on the plaza.
 
+- Review, batch 7 (Jose, 2026-12-07): «Personas y amenazas»:
+  - rules: every block checked against the Core's templates, qualities, dread powers, tags and contact rules; the
+    bodyguards' Chill column has Armadura 0, as the template;
+  - Families and canon: the Iscariotes judge and eat the condemned (no «hambre de justicia»); the Poltergeists'
+    drive is terror; the Gaki leave the corner's ánimas alone; doña Nieves without the Core's phrase (as on the
+    coast); «el Sombra» for Eleuterio in El Ajuste;
+  - sources: the Mula Maniá's hour in our own words, without the thesis's quotation;
+  - style: Roman numerals for centuries, «Guerra de Independencia», a repeated phrase and a repeated cross-reference.
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
@@ -1327,3 +1336,7 @@
   hace sus ritos allí, y los demás mayores lo saludan…», the port authority and the container corridor, «lo que queda
   es un sitio cualquiera»), the Baza name «Mano dura», the new endings of «Las huellas de la orilla» («Anoche, por
   primera vez, una de las huellas salió del agua.») and «El cofre de 1863» (the foreman who wants to sell it).
+- **Review, batch 7** (2026-12-07), for Jose's review: the rewritten phrases in `12-personas.typ` («que juzgan y se
+  comen a los que condenan», «cuya pulsión es el terror», «no tocan a estas», «lo que los Malditos de medio Caribe no
+  pueden mandar por correo», «la hora en que salen los espantos, las ánimas en pena y los espíritus burlones», «Los
+  Malditos discuten lo que es»).
