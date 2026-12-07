@@ -107,6 +107,12 @@ h2.bar, aside.sidebar h3 {
   margin: 1.6rem 0 .6rem;
 }
 h2.example-title { font-size: 1.35rem; border-bottom: 2px solid var(--accent); padding-bottom: .15rem; }
+/* a «#» after every title, a link to it to copy and share (Jose, 2026-12-07): shown on hover or focus, and faint
+   on screens without hover */
+.anchor { margin-left: .3em; font-size: .75em; color: inherit; text-decoration: none; opacity: 0;
+  transition: opacity .15s; }
+:is(h1, h2, h3, h4):hover > .anchor, .anchor:focus-visible { opacity: .55; }
+@media (hover: none) { .anchor { opacity: .3; } }
 
 /* page body */
 main { max-width: 72rem; margin: 0 auto; padding: 0 1.2rem 3rem; }
