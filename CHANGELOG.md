@@ -821,6 +821,10 @@
   stays at the foot of p. 182, whose right column now has only the last ganchos of «Los fantasmas del Metro» above
   it. The contents and the alphabetical index list the new title (`book/index.yaml`: «Leyendas de ahora, Las»); the
   rest of the page map is unchanged.
+- Website: the home page keeps its photo, the Ávila storm (`avila-tormenta-rayos-2010`), now that the book no longer
+  uses it (2026-12-07; it left p. 137). The site only copied the book's photos, so the home page lost its background
+  and the build warned of a broken link; `website.py` now always copies its home photo (HOME_ART) and lists it in the
+  credits, and `art_bank.py` prepares it as if the book used it.
 
 ### Written by Claude (drafts, not approved)
 

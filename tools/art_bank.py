@@ -14,8 +14,9 @@ CC BY-SA, licences that allow commercial use and changes) or an illustration fro
 - Entries marked `opener: true` also get a darkened version, <id>-dark.jpg, for the pages that set white text over
   the whole picture: the zone openers and the full-page art pages (kit page 5).
 
-Only the entries the book uses are prepared (their id appears in quotes in book/*.typ or book/chapters/*.typ):
-the bank also keeps vetted alternates. --all prepares every entry.
+Only the entries the book uses are prepared (their id appears in quotes in book/*.typ or book/chapters/*.typ), and
+the website's home photo (HOME_ART in tools/website.py): the bank also keeps vetted alternates. --all prepares every
+entry.
 
 build/art/index.json gives each prepared image's pixel size, for the template's crops. The book's image credits
 are read from art/bank.yaml itself. Needs ImageMagick (`magick`) and PyYAML; network only for new photos.
@@ -110,9 +111,11 @@ def licence_ok(licence):
 
 
 def used_ids():
-    """Ids of the bank entries the book uses: every quoted id in book/*.typ and book/chapters/*.typ."""
+    """Ids of the bank entries the book uses: every quoted id in book/*.typ and book/chapters/*.typ, and the website's
+    home photo (HOME_ART in tools/website.py), which the book may not use (2026-12-07: the Ávila storm)."""
     text = ''.join(f.read_text(encoding='utf-8') for f in [*BOOK.glob('*.typ'), *BOOK.glob('chapters/*.typ')])
-    return set(re.findall(r'"([a-z0-9][a-z0-9-]*)"', text))
+    home = re.search(r"^HOME_ART = '([a-z0-9-]+)'", (ROOT / 'tools' / 'website.py').read_text(encoding='utf-8'), re.M)
+    return set(re.findall(r'"([a-z0-9][a-z0-9-]*)"', text)) | ({home[1]} if home else set())
 
 
 def kind_of(data):

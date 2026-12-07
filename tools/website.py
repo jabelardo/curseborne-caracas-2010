@@ -133,10 +133,11 @@ def load_places():
 
 
 def load_photos():
-    """Bank photos the book uses (not the kit's art), by id, with the place or zone each is for."""
+    """Bank photos the book uses (not the kit's art), by id, with the place or zone each is for, and the home page's
+    photo (HOME_ART), which the book may not use (2026-12-07: the Ávila storm left the book)."""
     bank = {e['id']: e for e in (yaml.safe_load((ROOT / 'art' / 'bank.yaml').read_text(encoding='utf-8')) or [])}
     used = []
-    for art_id in query('art-use'):
+    for art_id in [*query('art-use'), HOME_ART]:
         if art_id not in used:
             used.append(art_id)
     return {i: bank[i] for i in used if i in bank and bank[i].get('source') != 'kit' and (ART / f'{i}.jpg').exists()}
