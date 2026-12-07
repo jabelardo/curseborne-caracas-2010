@@ -118,7 +118,7 @@ Las velas que don Ceferino encontró junto a los incendios del 3 de marzo son de
 
 === El año sin palmas
 
-Desde hace más de dos siglos, los palmeros de Chacao suben al Ávila antes del Domingo de Ramos y bajan con las palmas que se bendicen en la iglesia de San José. Don Ceferino Ortega, de la Vid Rota, dice que esas palmas mantienen arriba lo que la epidemia del siglo dieciocho dejó en la montaña (ver «Los Malditos del Ávila»). En 2010 el Ávila arde como nunca, el parque se cierra, y las palmas no bajan.
+Desde hace más de dos siglos, los palmeros de Chacao suben al Ávila antes del Domingo de Ramos y bajan con las palmas que se bendicen en la iglesia de San José. Don Ceferino Ortega, de la Vid Rota, dice que esas palmas mantienen arriba lo que la epidemia del siglo XVIII dejó en la montaña (ver «Los Malditos del Ávila»). En 2010 el Ávila arde como nunca, el parque se cierra, y las palmas no bajan.
 
 #field([Cuándo], [Del 3 de marzo al 4 de abril, Domingo de Resurrección. Lo que no se resuelva entonces vuelve con las lluvias de noviembre.])
 
@@ -138,7 +138,7 @@ Desde hace más de dos siglos, los palmeros de Chacao suben al Ávila antes del 
 
 === El cuaderno del alemán
 
-Gottfried Knoche, el médico alemán que embalsamaba a los muertos en su hacienda sobre La Guaira, se llevó su fórmula a la tumba en 1901. En 2010, unos Hydes encuentran en las ruinas del laboratorio una libreta con anotaciones en alemán que podría ser esa fórmula. Don Severo Iturriza la quiere y ofrece una fortuna, y los Hydes no se ponen de acuerdo en si venderla o probarla en alguien. Uno de ellos decide venderla, y sube con ella a una reunión en el Hotel Humboldt. A la mañana siguiente está en el fondo de la piscina vacía, muerto y cubierto de escarcha, y la libreta no aparece.
+Gottfried Knoche, el médico alemán que embalsamaba a los muertos en su hacienda sobre La Guaira, se llevó su fórmula a la tumba en 1901. En 2010, unos Hydes encuentran en las ruinas del laboratorio una libreta con anotaciones en alemán que podría ser esa fórmula. Don Severo Iturriza la quiere y ofrece una fortuna, y los Hydes discuten si venderla o probarla en alguien. Uno de ellos decide venderla, y sube con ella a una reunión en el Hotel Humboldt. A la mañana siguiente está en el fondo de la piscina vacía, muerto y cubierto de escarcha, y la libreta no aparece.
 
 #field([Cuándo], [En cualquier momento del año. Los Hydes dan treinta días de plazo para que les entreguen un culpable, y en un mes empiezan a «restaurar» las ruinas de la hacienda.])
 
@@ -204,9 +204,9 @@ En noviembre se disolvió don Eleazar Tovar, un Sombra que llevaba en Caracas de
 #field([Las tres versiones], [Cada una la cuenta alguien que la cree.])
 
 #bullets(
-  [*Los Iscariotes.* El Coronel buscaba para las Sombras la tristeza más vieja del país, la que se escapó del Panteón la noche de la exhumación (ver «El Panteón Nacional»). Los Iscariotes creen que lo que salió es el espíritu de la revolución, y no iban a dejar que nadie lo volviera a encerrar.],
+  [*Los Iscariotes.* El Coronel buscaba para las Sombras la tristeza más vieja del país, la que se escapó del Panteón la noche de la exhumación (ver «El Panteón Nacional»). Los Iscariotes creen que lo que salió es el espíritu de la Independencia, y no iban a dejar que nadie lo volviera a encerrar.],
   [*Los Gaki.* El Coronel sabía demasiado, y los Gaki recogen a los muertos que saben cosas para sumarlos a su cosecha. Esa semana, alguien vio a uno de ellos salir de la casa del Coronel.],
-  [*Los Guardianes.* El Coronel estaba cansado, y les pidió a los Guardianes que lo ayudaran a irse, como ayudan a los muertos que ya no quieren quedarse. Para las Sombras, que viven de lo que no sueltan, eso es un crimen.],
+  [*Los Guardianes.* El Coronel estaba cansado, y les pidió a los Guardianes que lo ayudaran a irse, como ayudan a los muertos que ya no quieren quedarse. Para las Sombras, que viven de la culpa, irse sin pagarla es un crimen.],
 )
 
 #field([Lo que pasó de verdad], [Lo decide el Guía Narrativo. Puede que las tres versiones sean ciertas a medias: el Coronel encontró la tristeza que buscaba y le pesó demasiado; los Iscariotes lo amenazaron por eso; les pidió a los Guardianes que lo ayudaran a irse, y los Gaki se llevaron lo que quedó.])
@@ -272,9 +272,9 @@ Muchos ganchos del Recorrido tienen fecha. Aquí están mes por mes, para el Gu�
 )
 
 #calendar-month([Junio],
-  ([2], [Los Diablos de Yare. #see[Los Valles del Tuy]]),
-  ([Semana del 23], [Los tambores de San Juan. #see[Naiguatá]]),
-  ([28], [El cementerio de la zanja. #see[Guarenas y Guatire]]),
+  ([2–3], [Los Diablos de Yare. #see[Los Valles del Tuy]]),
+  ([Del 16 al 23], [Los tambores de San Juan. #see[Naiguatá]]),
+  ([29], [San Pedro: la parranda que se detiene frente a la zanja. #see[Guarenas y Guatire]]),
   ([En el mes], [La luz sobre la Silla. #see[La Silla de Caracas]]),
   ([], [El nido de la Torre Polar. #see[Plaza Venezuela y Sabana Grande]]),
   ([], [Los dólares que se vuelven periódico. #see[El Rosal]]),
@@ -290,8 +290,9 @@ Muchos ganchos del Recorrido tienen fecha. Aquí están mes por mes, para el Gu�
 )
 
 #calendar-month([Agosto],
-  ([13], [La foto de la morgue. #see[La morgue de Bello Monte]]),
-  ([En el mes], [La neblina que no se levanta. #see[El Junquito]]),
+  ([13], [La foto de la morgue en el periódico.]),
+  ([En el mes], [La fotógrafa en la cámara fría. #see[La morgue de Bello Monte]]),
+  ([], [La neblina que no se levanta. #see[El Junquito]]),
   ([], [La estrella del Planetario. #see[El Parque del Este y La Carlota]]),
   ([], [Lo que se agacha en el obelisco. #see[Altamira y La Castellana]]),
   ([], [El muchacho de los tres tiros. #see[El Pérez Carreño]]),
@@ -320,13 +321,13 @@ Muchos ganchos del Recorrido tienen fecha. Aquí están mes por mes, para el Gu�
   ([8], [El inventario de los hornos. #see[La Yaguara]]),
   ([11], [La casa nueva de la Colonia. #see[La Colonia Tovar]]),
   ([27], [El aniversario del Retén. #see[Catia]]),
+  ([28], [Se anuncia que veinticinco familias vivirán en Miraflores. #see[Altagracia]]),
+  ([30], [La puerta de Ruiz Pineda. #see[Caricuao]]),
   ([Con las lluvias], [El agua en la Torre de David. #see[La Torre de David]]),
   ([], [Las casas de San Julián. #see[Macuto y Caraballeda]]),
   ([], [La turbina de El Encantado. #see[El Volcán y los caseríos]]),
   ([], [Galipán, cortado. #see[Galipán]]),
   ([], [Pacheco baja un mes antes de tiempo. #see[La Pastora]]),
-  ([28], [Las familias que se mudan a Miraflores. #see[Altagracia]]),
-  ([30], [La puerta de Ruiz Pineda. #see[Caricuao]]),
   ([Un sábado], [El velorio del Coronel. #see[El velorio]]),
 )
 
@@ -334,12 +335,12 @@ Muchos ganchos del Recorrido tienen fecha. Aquí están mes por mes, para el Gu�
   ([1], [De noche, la otra cruz. #see[El pico Naiguatá]]),
   ([2], [El Sambil y el hotel de don Lisandro reciben a los damnificados. #see[La Candelaria], #see[Plaza Venezuela y Sabana Grande]]),
   ([15], [El acto en las ruinas. #see[Carmen de Uria]]),
+  ([17], [La ley habilitante: el baúl de Fuerte Tiuna. #see[Los Próceres y Fuerte Tiuna]]),
   ([20], [La última cita en el mirador. #see[El Tamanaco y Valle Arriba]]),
   ([21], [El eclipse. #see[El Cafetal y Chuao]]),
   ([25], [Muere en Miami Carlos Andrés Pérez. #see[El Cementerio del Este]]),
   ([31], [Las salvas que nadie ha previsto. #see[El 23 de Enero]]),
-  ([En el mes], [El baúl de Fuerte Tiuna. #see[Los Próceres y Fuerte Tiuna]]),
-  ([], [El piso sin equipar del hospital. #see[La Urbina, El Marqués y Macaracuay]]),
+  ([En el mes], [El piso sin equipar del hospital. #see[La Urbina, El Marqués y Macaracuay]]),
   ([], [La lista de la señora Rosalba. #see[La UCAB y La Vega]]),
   ([], [La curva de los autobuses. #see[La Bandera]]),
   ([], [La crecida del Anauco. #see[San Bernardino]]),

@@ -146,6 +146,8 @@ terms:
     main: Cómo leer un lugar
 
   # --- Lineages and Families ---
+  - entry: Muro, El
+    find: 'El Muro'
   - entry: Muertos
     find: 'Muertos(?!, fantasmas y héroes)|Muertas?|(?<=un )Muerto'
     main: Los Muertos
@@ -435,6 +437,8 @@ terms:
     find: 'Eleuterio'
   - entry: Celestino, el primo
     find: 'Celestino'
+  - entry: Cirineo, el
+    find: '[Ee]l Cirineo'
   - entry: Comadrona, la
     find: 'Comadrona'
   - entry: Coriano, El
@@ -481,6 +485,8 @@ terms:
     find: 'Fermín Mendible|[Vv]iejo Mendible'
   - entry: Mendoza, doña Altagracia
     find: '[Dd]oña Altagracia|Altagracia Mendoza'
+  - entry: Molina, Daniel
+    find: 'Daniel Molina'
   - entry: Montes de Oca, Ulises
     find: 'Ulises Montes de Oca|[Dd]octor Montes de Oca'
   - entry: Mora, Aracelis
@@ -497,10 +503,16 @@ terms:
     find: 'Beatriz Olavarría|[Ss]eñora Olavarría'
   - entry: Ondina, tía
     find: '[Tt]ía Ondina'
+  - entry: Paredes, Franklin
+    find: 'Franklin Paredes'
   - entry: Paz, Humberto
     find: 'Humberto Paz'
   - entry: Peñaloza, don Lisandro
     find: '[Dd]on Lisandro|Lisandro Peñaloza'
+  - entry: Peraza, César
+    find: 'Peraza'
+  - entry: Piñango, Yorman «Calavera»
+    find: 'Yorman'
   - entry: Petra, señora
     find: '[Ss]eñora Petra'
   - entry: Profesor, el
@@ -545,6 +557,8 @@ terms:
     find: 'Eusebio Tovar'
   - entry: Uzcátegui, Rosalba
     find: 'Rosalba'
+  - entry: Yánez, Rigoberto
+    find: 'Rigoberto Yánez'
   - entry: Yolimar, la Negra
     find: 'Negra Yolimar|Yolimar'
   - entry: Zambrano, el Catire

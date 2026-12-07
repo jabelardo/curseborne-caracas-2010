@@ -667,6 +667,16 @@
   - sources: the Mula Maniá's hour in our own words, without the thesis's quotation;
   - style: Roman numerals for centuries, «Guerra de Independencia», a repeated phrase and a repeated cross-reference.
 
+- Review, batch 8 (Jose, 2026-12-07): «Historias», the maps, the credits, the cover and the index:
+  - «El velorio»: the Iscariotes' spirit is the Independencia's, not «la revolución» (rule 5); the Sombras live on
+    guilt; «discuten» for the Hydes; «siglo XVIII»;
+  - the calendar checked line by line against its hooks: San Juan from the 16th to the 23rd of June, the newspaper's
+    morgue photo apart from the photographer's hook, San Pedro on the 29th, Yare on the 2nd and 3rd, the Miraflores
+    families announced on 28 November, November in order, the ley habilitante (17 December) for Fuerte Tiuna;
+  - the maps' Metro text and the credits checked, unchanged; version 0.2 (7 December 2026);
+  - `book/index.yaml`: every term checked against the book; new entries for Franklin Paredes, César Peraza, Daniel
+    Molina, Rigoberto Yánez, el Cirineo, Yorman «Calavera» Piñango and El Muro.
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
@@ -1340,3 +1350,8 @@
   comen a los que condenan», «cuya pulsión es el terror», «no tocan a estas», «lo que los Malditos de medio Caribe no
   pueden mandar por correo», «la hora en que salen los espantos, las ánimas en pena y los espíritus burlones», «Los
   Malditos discuten lo que es»).
+- **Review, batch 8** (2026-12-07), for Jose's review: in `13-historias.typ`, «el espíritu de la Independencia», «Para
+  las Sombras, que viven de la culpa, irse sin pagarla es un crimen», «los Hydes discuten si venderla», and the
+  rewritten calendar lines («La foto de la morgue en el periódico», «La fotógrafa en la cámara fría», «San Pedro: la
+  parranda que se detiene frente a la zanja», «Se anuncia que veinticinco familias vivirán en Miraflores», «La ley
+  habilitante: el baúl de Fuerte Tiuna»).
