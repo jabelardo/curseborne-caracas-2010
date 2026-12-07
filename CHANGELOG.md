@@ -706,6 +706,12 @@
   monster list. They are the dead, ghosts in the literal sense, and ghosts are part of this game; the book already
   uses them so (Tacoa, La Bandera, Valle Arriba, «Otros que se cuentan»). Rule 7 of `notes/style-guide.md` says so
   now. No page moved.
+- Website (Jose, 2026-12-07): the top menu follows the book's order, with the zones after «El Recorrido» and before
+  «Territorios de los Malditos» (before, all the chapters came first and then the zones); «Mapa» stays last.
+- Website (Jose, 2026-12-07): every title has an anchor for linking from outside. The 769 titles (page titles, field
+  bars, sections, sidebars, «Ejemplo» sites) keep the ids they had or get one from their text (the field bars, such
+  as `#complicaciones`, and the page titles had none), and each has a «#» link to itself after its text, shown on hover
+  (faint on touch screens). No page lost an id, so the links already out there keep working.
 
 ### Written by Claude (drafts, not approved)
 

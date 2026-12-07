@@ -98,7 +98,7 @@ def split_zones(doc):
         if el.tag == 'blockquote' and 'fiction' in classes:
             current = {'fiction': el, 'art': el.get('data-art') or None, 'theme': el.get('data-theme') or 'purple',
                        'focus': el.get('data-focus') or '', 'title': None, 'intro': [], 'sites': [],
-                       'chapter': 'chapter' in classes}
+                       'chapter': 'chapter' in classes, 'order': len(chapters) + len(zones)}
             (chapters if current['chapter'] else zones).append(current)
         elif el.tag == 'h2' and (current is None or current['title'] is not None):
             # the book's appendix «Apéndice: Créditos de las imágenes» (any appendix label before the name)
@@ -250,8 +250,40 @@ def credit(e, short=False):
 # ---------------------------------------------------------------------------------------------------------------
 # Page frame
 
+def anchor_titles(body):
+    """Every title of a page (h1 to h4) can be linked from outside (Jose, 2026-12-07): it gets an id, its own if it
+    has one, else that of the section or sidebar it opens, else its text's slug made unique on the page, and a «#»
+    link to itself after its text (style.css: .anchor, shown on hover). The ids already there stay, so the links to
+    them and the «ver …» links keep working."""
+    parts = lxml.html.fragments_fromstring(body)
+    elements = [x for x in parts if not isinstance(x, str)]
+    ids = {el.get('id') for top in elements for el in top.iter() if el.get('id')}
+    for top in elements:
+        for h in list(top.iter('h1', 'h2', 'h3', 'h4')):
+            if h.find("a[@class='anchor']") is not None or any(a.tag == 'a' for a in h.iterancestors()):
+                continue
+            text = ' '.join(h.text_content().split())
+            target = h.get('id')
+            parent = h.getparent()
+            if not target and parent is not None and parent.tag in ('section', 'aside') and parent.get('id') \
+                    and next(c for c in parent if isinstance(c.tag, str)) is h:
+                target = parent.get('id')
+            if not target:
+                base = slugify(text) or 'titulo'
+                target, n = base, 2
+                while target in ids:
+                    target, n = f'{base}-{n}', n + 1
+                h.set('id', target)
+                ids.add(target)
+            link = lxml.html.Element('a', {'class': 'anchor', 'href': f'#{target}', 'aria-label': f'Enlace a «{text}»'})
+            link.text = '#'
+            h.append(link)
+    return ''.join(x if isinstance(x, str) else fragment(x) for x in parts)
+
+
 def page(title, body, root, nav_items, current=None, theme='purple', extra_head='', body_class='', scripts=''):
     """A page of the site; nav_items are the chapters and the zones, in book order."""
+    body = anchor_titles(body)
     here = ' aria-current="page"'
     nav = ' '.join(f'<a href="{root}{z["url"]}"{here if z["key"] == current else ""}>{esc(z["title"])}</a>'
                    for z in nav_items)
@@ -319,7 +351,8 @@ def main():
         sys.exit('build/places.json is missing: run tools/build.py first')
     doc = export_html()
     zones, chapters, credits_paras = split_zones(doc)
-    nav = chapters + zones
+    # the menu in book order: the zones after «El Recorrido», where the book has them
+    nav = sorted(chapters + zones, key=lambda item: item['order'])
     places = load_places()
     photos = load_photos()
 
