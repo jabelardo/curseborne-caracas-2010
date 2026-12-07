@@ -23,9 +23,12 @@
   ],
 )
 
-#art-top("plaza-bolivar-catedral", focus: (0.5, 0.3))
+// Out for now (Jose, 2026-12-07: «temp remove»); put it back by removing the «// ».
+// #art-top("plaza-bolivar-catedral", focus: (0.5, 0.3))
 
 = El Centro
+
+#art-bottom("teatro-municipal-sala", height: 250pt, focus: (0.5, 0.5))
 
 El centro de Caracas cabe en una caminata, y en esa caminata cabe el país entero. Empieza en la plaza Bolívar, la cuadra donde los conquistadores trazaron la ciudad en 1567, y se extiende en cuadras iguales hacia los cuatro lados: al oeste, los bloques de El Silencio y la avenida Baralt; al norte, el Panteón y las cuestas de La Pastora; al este, la avenida Urdaneta con sus bancos y, más allá, las torres de Parque Central y los teatros de Bellas Artes; al sur, el Nuevo Circo, los cerros de San Agustín y la espiral del Helicoide. Ministerios, tribunales, iglesias coloniales, joyerías, areperas, vendedores de lotería, colas en todas partes y, encima de todo, el Ávila.
 
@@ -41,6 +44,12 @@ En 2010 el centro es, además, el escenario del poder. Aquí se celebra el Bicen
   Para los Malditos, los nombres de las esquinas no son folclor. Una esquina con nombre es un lugar que la ciudad recuerda, y lo que la ciudad recuerda tiene poder. Hay Malditos que no pasan por El Muerto después de medianoche, y Hechiceros que solo cierran tratos en esquinas cuyo nombre les conviene.
 ]
 
+#sidebar(title: [El terremoto de 1812])[
+  El Jueves Santo 26 de marzo de 1812, a las cuatro y cinco de la tarde, con las iglesias llenas de fieles, la tierra tumbó Caracas en menos de un minuto. Quedaron en ruinas la iglesia de la Trinidad, que después sería el Panteón, el cuartel San Carlos con sus soldados adentro, la torre de la Catedral y casi todas las casas del centro. Murieron entre seis mil y doce mil personas. No había manera de enterrar a tantos, y por miedo a las pestes los muertos se quemaron durante días en piras levantadas entre los escombros, mientras los sobrevivientes confesaban sus pecados a gritos en la calle.
+
+  Dos años antes, otro Jueves Santo, el 19 de abril de 1810, Caracas había desconocido al gobierno español, y los curas realistas predicaron desde las ruinas que aquello era castigo de Dios. Entre los escombros de San Jacinto, cuentan, un joven coronel llamado Simón Bolívar gritó: «Si se opone la naturaleza, lucharemos contra ella y haremos que nos obedezca». La república cayó pocos meses después. Para los Malditos, 1812 es el año en que la ciudad estuvo a punto de no levantarse, y el de la tregua de la plaza. Los más viejos dicen que el humo de las piras atrajo cosas del Afuera que todavía no se han ido, y que debajo del centro quedan muertos que nadie quemó.
+]
+
 == Los Malditos del Centro
 
 El centro es el único lugar de Caracas donde todas las Familias tienen algo que perder. Aquí están los papeles que dicen de quién es la ciudad, los muertos más viejos del valle y los mayores que llevan siglos en las mismas cuadras. Nadie lo gobierna entero, y por eso mismo hay reglas.
@@ -50,12 +59,6 @@ La primera es la tregua: *en la plaza no se caza*. Dentro de la plaza Bolívar, 
 La segunda es más vieja que la tregua: *el que tiene el sello manda*. En el centro el poder siempre fue de papel: títulos de propiedad, actas, nombramientos, sellos. Los Herederos lo entendieron antes que nadie, y desde los tiempos del cabildo colonial tienen gente en cada oficina que importa. Pero en 2010 los papeles cambian de dueño de un mes al otro: un decreto expropia un edificio, una ley crea un cargo nuevo, un ministerio se muda y otro aparece. Los Herederos ya no saben con certeza a quién comprar, y Malditos que nunca tuvieron despacho en el centro han olido la oportunidad.
 
 La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Caracas enterró a sus muertos en las iglesias y los conventos del centro. Bajo las plazas y los teatros quedan los apestados de la colonia, los que ardieron en las piras entre los escombros de 1812, los ejecutados de 1814 y los presos de La Rotunda. Los Muertos son más numerosos aquí que en cualquier otro sitio, salvo el Cementerio General del Sur, y la noche de julio en que abrieron el ataúd del Libertador ante las cámaras, todos se despertaron a la vez.
-
-#sidebar(title: [El terremoto de 1812])[
-  El Jueves Santo 26 de marzo de 1812, a las cuatro y cinco de la tarde, con las iglesias llenas de fieles, la tierra tumbó Caracas en menos de un minuto. Quedaron en ruinas la iglesia de la Trinidad, que después sería el Panteón, el cuartel San Carlos con sus soldados adentro, la torre de la Catedral y casi todas las casas del centro. Murieron entre seis mil y doce mil personas. No había manera de enterrar a tantos, y por miedo a las pestes los muertos se quemaron durante días en piras levantadas entre los escombros, mientras los sobrevivientes confesaban sus pecados a gritos en la calle.
-
-  Dos años antes, otro Jueves Santo, el 19 de abril de 1810, Caracas había desconocido al gobierno español, y los curas realistas predicaron desde las ruinas que aquello era castigo de Dios. Entre los escombros de San Jacinto, cuentan, un joven coronel llamado Simón Bolívar gritó: «Si se opone la naturaleza, lucharemos contra ella y haremos que nos obedezca». La república cayó pocos meses después. Para los Malditos, 1812 es el año en que la ciudad estuvo a punto de no levantarse, y el de la tregua de la plaza. Los más viejos dicen que el humo de las piras atrajo cosas del Afuera que todavía no se han ido, y que debajo del centro quedan muertos que nadie quemó.
-]
 
 #site(
   name: [La plaza Bolívar],
@@ -691,7 +694,10 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
 
   La dictadura de Pérez Jiménez cayó en 1958, se cortaron los créditos y la obra se paró en 1961, casi terminada; ese mismo año se expuso en el Museo de Arte Moderno de Nueva York. Después de las inundaciones de diciembre de 1979 lo ocuparon unas diez mil personas, que vivieron en él hasta que las desalojaron en 1982. Desde mediados de los años ochenta, la policía política ocupa sus niveles bajos, donde están los calabozos. El 2 de junio de 2010 la DISIP pasa a llamarse SEBIN; para los caraqueños sigue siendo «el Helicoide».
 
-  #art-side("el-helicoide-atardecer", focus: (0.55, 0.5))
-
   De lo que pasa en sus sótanos se habla poco y en voz baja.
 ]
+
+// El Centro ends on p. 45 (Jose, 2026-12-07: the Helicoide's photo, a side panel before, takes the whole page after
+// it, and the entry's text runs on in p. 45's right column). The break first, or the float lands on p. 45.
+#book-only(pagebreak(weak: true))
+#art-page("el-helicoide-atardecer", focus: (0.55, 0.5))[]

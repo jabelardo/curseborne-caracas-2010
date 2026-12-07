@@ -257,8 +257,8 @@ def anchor_titles(body):
     «Amenazas Comunes:») or the words a colon defines (the slang), the place pages' fields or the stat blocks' lines:
     they repeat on every entry. Each title gets an id (its own, else that of the section or sidebar it opens or the
     table it names, else its text's slug made unique on the page) and an empty link to it, drawn by style.css as a
-    link icon (.anchor): after the title, or in the left margin on wide screens for the smaller ones (.margin, on an
-    .anchored block). The ids already there stay, so the links to them and the «ver …» links keep working."""
+    link icon (.anchor) before the title's text (Jose, 2026-12-07: on the left), hanging in the left margin on wide
+    screens for the titles in the text's column (.margin, on an .anchored block). The ids already there stay, so the links to them and the «ver …» links keep working."""
     parts = lxml.html.fragments_fromstring(body)
     elements = [x for x in parts if not isinstance(x, str)]
     ids = {el.get('id') for top in elements for el in top.iter() if el.get('id')}
@@ -313,9 +313,7 @@ def anchor_titles(body):
                     continue
                 target = el.get('id') or new_id(text.rstrip('.'))
                 el.set('id', target)
-                a = link(target, text.rstrip('.'), margin='sidebar' not in cls)
-                a.tail, head.tail = head.tail, None
-                head.addnext(a)
+                el.insert(0, link(target, text.rstrip('.'), margin='sidebar' not in cls))
                 if 'sidebar' not in cls:
                     mark(el)
                 continue
@@ -333,8 +331,11 @@ def anchor_titles(body):
             if not target:
                 target = new_id(text)
                 el.set('id', target)
-            margin = el.tag in ('h3', 'h4') and 'prose' in cls and 'sidebar' not in cls
-            el.append(link(target, text, margin))
+            margin = 'prose' in cls and 'sidebar' not in cls and (
+                el.tag in ('h3', 'h4') or el.tag == 'h2' and 'bar' not in (el.get('class') or '').split())
+            a = link(target, text, margin)
+            a.tail, el.text = el.text, None
+            el.insert(0, a)
             if margin:
                 mark(el)
     return ''.join(x if isinstance(x, str) else fragment(x) for x in parts)

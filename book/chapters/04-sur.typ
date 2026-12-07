@@ -24,7 +24,7 @@
   ],
 )
 
-#art-top("ucv-aula-magna-avila", focus: (0.5, 0.45))
+#art-top("ucv-aula-magna-avila", height: 350pt, focus: (0.5, 0.45))
 
 = El Sur
 
@@ -366,7 +366,7 @@ La tercera la sabe cualquier apostador del Hipódromo: *lo que se apuesta se pag
 )[
   Desde la plaza de Los Símbolos, con su grupo de bronce de 1957 junto a un estanque, el paseo de Los Ilustres baja hacia el sur junto al Círculo Militar y sigue por Los Precursores hasta los monolitos de Los Próceres. Pérez Jiménez lo inauguró en 1956 como «Sistema de la Nacionalidad»: un paseo largo y recto, con tribunas a los lados, pensado para los desfiles de la Semana de la Patria, que cada julio celebraba al régimen. Es monumento histórico nacional desde 1993. Los domingos se llena de ciclistas, de gente que corre y de familias, y en 2010 tiene un desfile más de lo normal: el 19 de abril, para el Bicentenario, desfilan las Fuerzas Armadas, las nuevas milicias y contingentes de Rusia, China, Cuba y otros países, mientras aviones militares rusos y chinos sobrevuelan el paseo.
 
-  #art-top("proceres-corredor-crepusculo", focus: (0.5, 0.55))
+  #art-top("proceres-corredor-crepusculo", height: 270pt, focus: (0.5, 0.55))
 
   Detrás de los monolitos empieza Fuerte Tiuna: unas cuatro mil quinientas hectáreas de llanos y colinas entre El Valle, Coche y los cerros de Baruta. La Academia Militar se terminó en 1949 y el Círculo Militar, en 1953; la Comandancia del Ejército se empezó en 1968 y el Ministerio de la Defensa se mudó aquí en 1981 desde el Cuartel de la Montaña, en La Planicie (ver «El 23 de Enero»). Adentro hay cuarteles, campos de tiro, la residencia del vicepresidente, viviendas de oficiales y hasta un banco. En octubre de 1988, en la llamada noche de los tanques, unos blindados salieron del fuerte hacia Miraflores, en lo que después se leyó como un intento de golpe. Desde 2002 todo el fuerte es zona de seguridad.
 
@@ -463,3 +463,7 @@ La tercera la sabe cualquier apostador del Hipódromo: *lo que se apuesta se pag
 
   En 2009 llegó la sequía de El Niño, la peor en cuarenta años. El 2 de noviembre, Hidrocapital empezó un plan de racionamiento: cada sector de la ciudad pasaría unos dos días a la semana sin agua, a veces más. En febrero de 2010, Camatagua tiene menos de la mitad de lo normal, y el presidente pide duchas de tres minutos. El racionamiento se va levantando poco a poco a medida que vuelven las lluvias, y termina hacia agosto. A fin de año, el problema es el contrario.
 ]
+
+// El Sur's last page (p. 81, a right page) had text only in its left column: a full-height photo fills the outer
+// column (Jose, 2026-12-07). Called here, at the end of the text in that left column, so it floats to the right one.
+#art-side("ucv-reloj-contrapicado", focus: (0.5, 0.5))

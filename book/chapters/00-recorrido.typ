@@ -32,6 +32,8 @@
 
 = El Recorrido
 
+#art-bottom("parque-central-desde-arriba", height: 285pt, focus: (0.5, 0))
+
 El Recorrido es el corazón de este libro: más de ochenta lugares de Caracas, del litoral y de los pueblos de alrededor, repartidos en ocho zonas. Se puede leer de corrido, como un paseo por la ciudad, o abrir en el lugar donde va a pasar la próxima escena.
 
 Cada zona empieza con sus Malditos y con las tres reglas que todos conocen allí (ver «Las reglas de cada zona»). Después vienen sus lugares, en el orden en que los recorrería alguien a pie o en carro, y cada uno trae lo que hace falta para una escena.

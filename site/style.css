@@ -108,17 +108,17 @@ h2.bar, aside.sidebar h3 {
 }
 h2.example-title { font-size: 1.35rem; border-bottom: 2px solid var(--accent); padding-bottom: .15rem; }
 /* title links (Jose, 2026-12-07, after drsc-es): a chain-link icon on every title, a link to it to copy and share.
-   Always there in a quiet tone, in the chapter's colour when the title is under the pointer. After the large titles;
-   the smaller ones (.margin: h3 and h4 in the text, the run-in heads of paragraphs and lists) have it in the left
-   margin, in one column, when the window leaves room for it, and after the text when it doesn't. Drawn as a mask in
-   the text's colour (--icon; white on the dark bars and sidebars) */
+   Always there in a quiet tone, in the chapter's colour when the title is under the pointer. On the left of the
+   title (Jose): before its text; the titles in the text's column (.margin: h2, h3 and h4 in the text, the run-in
+   heads of paragraphs and lists) have it hanging in the left margin, in one column, when the window leaves room for
+   it. Drawn as a mask in the text's colour (--icon; white on the dark bars and sidebars) */
 .anchor {
   --size: 1rem;
   --icon: var(--ink);
   display: inline-block;
   width: var(--size);
   height: var(--size);
-  margin-left: .4em;
+  margin-right: .4em;
   vertical-align: calc(.36em - var(--size) / 2);   /* centred on the capitals */
   background-color: var(--icon);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23000' stroke-width='2.6' transform='rotate(-45 12 12)'%3E%3Crect x='1.5' y='8' width='12' height='8' rx='4'/%3E%3Crect x='10.5' y='8' width='12' height='8' rx='4'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
@@ -130,7 +130,7 @@ h2.example-title { font-size: 1.35rem; border-bottom: 2px solid var(--accent); p
 h1 > .anchor { --size: 1.45rem; }
 h2 > .anchor { --size: 1.15rem; }
 h2.bar > .anchor, aside.sidebar h3 > .anchor, caption > .anchor { --size: .9rem; }
-:is(p, li) > .anchor { --size: .85rem; margin-left: .2em; }   /* after a run-in head, before its text */
+:is(p, li) > .anchor { --size: .85rem; margin-right: .3em; }   /* before a run-in head */
 :hover > .anchor { opacity: .85; background-color: var(--accent); }
 .anchor:hover, .anchor:focus-visible { opacity: 1; background-color: var(--blood); }
 :is(h2.bar, aside.sidebar, caption) .anchor { --icon: #fff; }
@@ -141,12 +141,12 @@ h2.bar > .anchor, aside.sidebar h3 > .anchor, caption > .anchor { --size: .9rem;
   .anchored { position: relative; }
   .anchor.margin {
     position: absolute;
-    left: -1.6rem;
+    left: calc(-.6rem - var(--size));   /* their right edges in one column, .6rem left of the text */
     top: calc((1lh - var(--size)) / 2);
     margin: 0;
     vertical-align: 0;
   }
-  li.anchored > .anchor.margin { left: -2.8rem; }   /* the same column: the list is indented 1.2rem */
+  li.anchored > .anchor.margin { left: calc(-1.8rem - var(--size)); }   /* the same column: the list is indented 1.2rem */
 }
 
 /* page body */

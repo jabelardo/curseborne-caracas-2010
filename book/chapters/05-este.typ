@@ -26,7 +26,8 @@
   ],
 )
 
-#art-top("plaza-venezuela-2007", focus: (0.5, 0.4))
+// 260 pt, not the default 386 (Jose, 2026-12-07): «El centro comercial» fits on the zone's first page.
+#art-top("plaza-venezuela-2007", height: 260pt, focus: (0.5, 0.4))
 
 = El Este
 
@@ -44,6 +45,14 @@ En 2010, el este es donde la ciudad guarda su dinero y su miedo. En El Rosal, el
   Para los Malditos, el centro comercial es un coto de caza con vigilantes. Hay Familias que se reparten los niveles como otras se reparten los barrios, y no hay mejor lugar para encontrarse con alguien en público que una mesa de la feria a la hora del almuerzo. Pero cuando cierran las santamarías y se apagan las vitrinas, los pasillos siguen ahí, y los vigilantes del turno de noche no bajan solos a los estacionamientos. Y en La Candelaria hay cientos de locales vacíos que nadie vigila.
 ]
 
+#sidebar(title: [El terremoto de 1967])[
+  El sábado 29 de julio de 1967, poco después de las ocho de la noche, la tierra tembló en Caracas durante casi un minuto. El sismo, de magnitud cercana a 6,6, venía del mar, frente a la costa, y la ciudad celebraba ese año sus cuatrocientos años. Murieron unas doscientas cuarenta personas, según el registro oficial, y hasta trescientas según otros; hubo unos dos mil heridos y ochenta mil personas se quedaron sin casa. Lo peor ocurrió en el este: en Altamira se cayeron el Neverí y el Palace Corvin, y en Los Palos Grandes, el San José y el Mijagual, edificios de diez a doce pisos levantados sobre los sedimentos blandos del fondo del valle, que se mecieron hasta romperse. Chacao quedó envuelto en una nube de polvo gris.
+
+  En el centro, la cruz de la fachada de la Catedral se vino abajo y dejó su silueta marcada en el piso. La gente dijo que el temblor se detuvo cuando cayó la cruz, y durante días hizo cola para venerar la marca y echarle monedas, hasta que el 2 de agosto las autoridades se llevaron el concreto. Después del terremoto se endurecieron las normas para construir y en 1972 se creó Funvisis, la fundación que vigila los sismos; en la plaza Altamira hay una placa que lo recuerda. Pero muchos edificios del este son de antes, y cada 29 de julio la prensa vuelve a preguntar qué pasaría si temblara otra vez.
+
+  Los Malditos que vivían en Caracas en 1967 recuerdan otra cosa: que esa noche, en todo el valle, los perros callaron un minuto antes del temblor, y que los Muertos sintieron llegar a los nuevos como quien oye pasos en la escalera. Los escombros de los edificios caídos se llevaron a La Carlota para estudiarlos. Dicen que con ellos se fue también algo que estaba adentro, y que sigue en algún hangar de la base.
+]
+
 == Los Malditos del Este
 
 En el este hay una corte que se cree la única: la de Madre Camila Hadrid, la matriarca de la Casa Báthory, en su quinta del Country Club. No es la única. Están los Herederos, que perdieron en 2009 a uno de sus grandes, Teodoro Volsce, y todavía cuentan lo que les quedó; los Gilabert, la rama caraqueña de La Premiere, con sus hoteles y sus salones; y en Petare, otros que no le piden permiso a nadie. Pero todos los Malditos del este respetan tres reglas.
@@ -53,14 +62,6 @@ La primera es tan vieja como las rejas: *se entra por invitación*. Nadie entra 
 La segunda la saben las grandes familias de Caracas: *el escándalo no sale de la casa*. Lo que pasa entre Malditos del este no llega a los periódicos, ni a la policía, ni a los vecinos. Las Familias del este viven de su nombre, y los Gilabert han pagado más de una vez para que un apellido no salga en la prensa. El Maldito que expone a otro delante de la gente queda fuera de todos los salones del este, y nadie le abre la puerta otra vez.
 
 La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan de los cerros miles de personas a trabajar en el este: señoras de servicio, vigilantes, choferes, mesoneros. De noche suben. En los barrios mandan los Malditos del barrio, y el que sube a cazar sin pedirles permiso no baja, o baja de otra manera. Ellos, a su vez, no cazan en las urbanizaciones sin que los inviten, y por la primera regla nadie los invita. Entre esas dos reglas se sostiene el este.
-
-#sidebar(title: [El terremoto de 1967])[
-  El sábado 29 de julio de 1967, poco después de las ocho de la noche, la tierra tembló en Caracas durante casi un minuto. El sismo, de magnitud cercana a 6,6, venía del mar, frente a la costa, y la ciudad celebraba ese año sus cuatrocientos años. Murieron unas doscientas cuarenta personas, según el registro oficial, y hasta trescientas según otros; hubo unos dos mil heridos y ochenta mil personas se quedaron sin casa. Lo peor ocurrió en el este: en Altamira se cayeron el Neverí y el Palace Corvin, y en Los Palos Grandes, el San José y el Mijagual, edificios de diez a doce pisos levantados sobre los sedimentos blandos del fondo del valle, que se mecieron hasta romperse. Chacao quedó envuelto en una nube de polvo gris.
-
-  En el centro, la cruz de la fachada de la Catedral se vino abajo y dejó su silueta marcada en el piso. La gente dijo que el temblor se detuvo cuando cayó la cruz, y durante días hizo cola para venerar la marca y echarle monedas, hasta que el 2 de agosto las autoridades se llevaron el concreto. Después del terremoto se endurecieron las normas para construir y en 1972 se creó Funvisis, la fundación que vigila los sismos; en la plaza Altamira hay una placa que lo recuerda. Pero muchos edificios del este son de antes, y cada 29 de julio la prensa vuelve a preguntar qué pasaría si temblara otra vez.
-
-  Los Malditos que vivían en Caracas en 1967 recuerdan otra cosa: que esa noche, en todo el valle, los perros callaron un minuto antes del temblor, y que los Muertos sintieron llegar a los nuevos como quien oye pasos en la escalera. Los escombros de los edificios caídos se llevaron a La Carlota para estudiarlos. Dicen que con ellos se fue también algo que estaba adentro, y que sigue en algún hangar de la base.
-]
 
 #site(
   name: [Plaza Venezuela y Sabana Grande],
@@ -597,3 +598,7 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
 
   En 2008, el municipio Sucre llegó a setecientos veintidós homicidios en un año. La alcaldía elegida a finales de 2008, de la oposición, hizo de la seguridad su prioridad, y Polisucre es una de las policías municipales más grandes del país. En 2010, como el resto de Caracas, los barrios pasan la primera mitad del año con el agua racionada, y desde el 26 de octubre vuelve a llegar menos. El 13 de octubre, Protección Civil cuenta en el municipio cuatrocientas ochenta y siete casas en alto riesgo, veintiuna derrumbadas y ochenta y dos afectadas por deslizamientos, en Valle Alto, Carpintero, Campo Rico, La Pradera, Guaicoco y otros sectores, y les pide a las familias que se vayan. A fin de año llegan las lluvias que dejan a más de cien mil damnificados en todo el país.
 ]
+
+// A half-page photo at the foot of El Este's last page, p. 102 (Jose, 2026-12-07; the kit's 332 pt): its three last
+// lines, alone in the right column, spread over both columns above it. Called at the end, so it lands on that page.
+#art-bottom("barrio-petare-bn-2010", height: 332pt, focus: (0.5, 0.5))

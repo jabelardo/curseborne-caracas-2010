@@ -725,6 +725,68 @@
   «La Caracas de los Malditos» to «La maldición de la ciudad» move one page (pp. 18–22, each on the other side).
   The chapter still ends on p. 22, which keeps only its left column of text; the book stays at 202 pages and
   nothing after the chapter moved.
+- p. 22 (Jose, 2026-12-07): a full-height photo in its outer column (`art-side`, the kit's page 12), the Hotel
+  Humboldt tower in the fog (`hotel-humboldt-niebla`, July 2010, a vetted alternate of the bank that the book didn't
+  use yet); the chapter's last text moves to the right column. No page moved; the credits list the photo.
+- p. 26 (Jose, 2026-12-07): a half-page photo at the foot of the Recorrido's introduction (`art-bottom`, the kit's
+  page 8): Parque Central's towers and the city toward the hills (`parque-central-desde-arriba`, 2009, unused until
+  now). 285 pt high, not the kit's 332: at 295 pt «Cómo leer un lugar» already spills onto a second page and every
+  zone page swaps sides. «Cómo leer un lugar» now opens the right column; no page moved.
+- El Centro's first page, p. 28 (Jose, 2026-12-07): the photo over the title (`plaza-bolivar-catedral`) is out for
+  now («temp remove»; commented out in `02-centro.typ`), and a strip at the foot of the page takes its place
+  (`art-bottom`): the Teatro Municipal's gilded auditorium (`teatro-municipal-sala`, a vetted alternate of the bank,
+  photographed in 2017), 250 pt high (Jose: about a sixth taller than the 215 pt that first sent «Los Malditos del
+  Centro» to p. 29); the introduction and «Las esquinas» stay on p. 28. «El terremoto de 1812» moves before «Los
+  Malditos del Centro» and opens p. 29 (Jose): after the section it no longer fitted under it and jumped to the
+  right column, leaving a third of the page blank. From «El patio del Museo Sacro» to «El Metrocable» every entry is
+  one page earlier than before; from «El Helicoide» on nothing moved.
+- El Helicoide's photo (`el-helicoide-atardecer`), the side panel of p. 45, becomes a full page of its own on p. 46
+  (Jose, 2026-12-07: `art-page`, empty text, before El Oeste's opener), and the entry's last page of text (p. 46)
+  runs on in p. 45's right column: El Centro ends on p. 45 with «Ejemplo: La cúpula». The bank entry gets `opener:
+  true` for the darkened copy full pages use. No page after El Centro moved.
+- The alphabetical index no longer runs a section onto a full-page photo after it (`tools/book_index.py`, `trim()`):
+  «Cúpula» and «El Helicoide» end on p. 45, not 46; «La maldición de la ciudad» on 22 and «Los Malditos de Caracas»
+  on 22, not 23; «Los Fantasmas del Metro» on 182 and «Leyendas y espantos» on 182, not 183; El Centro (zona) on 45.
+- El Oeste's photo over its title (`el-calvario-arco-capilla`, p. 48) is out for now (Jose, 2026-12-07: «temp
+  remove»; commented out in `03-oeste.typ`). El Oeste's entries move one page earlier and its text ends on p. 64;
+  Macarao's side photo (`art-side`) now falls in p. 65's inner column, a red box, with the rest of the page blank.
+  Nothing after El Oeste moved.
+- «Los Malditos del Oeste» now comes before «Subir al cerro» (Jose, 2026-12-07), and both fit on p. 48 without
+  changing the text; «El 27 de febrero» opens p. 49. The page map is unchanged.
+- A strip at the foot of p. 48 (Jose, 2026-12-07; `art-bottom`): the brick ranchos of Propatria, Catia, stacked up
+  the hill (`catia-propatria-cerro`, 2013, a vetted alternate of the bank), under «Subir al cerro». 155 pt high, the
+  most that keeps the whole sidebar on p. 48 without changing the text (at 160 pt it moves to p. 49). The page map is
+  unchanged.
+- Macarao's photo (`macarao-pinar`), the side panel at El Oeste's end that fell in an inner column after the
+  photo over El Oeste's title came out, becomes a full page on p. 65 (Jose, 2026-12-07: `art-page`, empty text,
+  before El Sur's opener); the bank entry gets `opener: true` for the darkened copy. No page moved.
+- El Sur's photo over its title (`ucv-aula-magna-avila`, p. 67) is lower, 350 pt instead of the kit's 386 (Jose,
+  2026-12-07), the most that lets «El velorio» fit on p. 67 (at 355 pt it stays on p. 68). «La gaveta sesenta y
+  uno», «La Bandera», «Los monolitos» and «Coche y La Rinconada» move one page earlier; nothing after them moved.
+- Los Próceres' photo (`proceres-corredor-crepusculo`, top of p. 77) is lower, 270 pt instead of the kit's 386
+  (Jose, 2026-12-07), the most that leaves El Sur's last page (p. 81) with text in one column only (at 275 pt two
+  lines stay in the second). «Ejemplo: El Mercado Mayor de Coche» moves from p. 80 to 79; El Sur still ends on p. 81
+  and nothing after it moved.
+- p. 81 (Jose, 2026-12-07): a full-height photo in the outer column of El Sur's last page (`art-side`), the UCV
+  clock tower from below against a stormy sky (`ucv-reloj-contrapicado`, a new bank photo from Wikimedia Commons:
+  «La hora restante», Marcela Martínez, 2014, CC BY-SA 3.0). Commons has no usable photo of La Mariposa (one, 640 ×
+  480 px). No page moved; the credits list the photo.
+- El Este's photo over its title (`plaza-venezuela-2007`, p. 83) is lower, 260 pt instead of the kit's 386 (Jose,
+  2026-12-07), so «El centro comercial» fits on p. 83 (it still does at 265 pt, not at 270). «El terremoto de 1967»
+  moves before «Los Malditos del Este» and opens p. 84 (Jose): after the section it no longer fitted under it and
+  jumped to the right column, leaving the left one half empty. From «Ejemplo: El piso de los lunes» to «Ejemplo: El
+  Museo de Arte Popular Bárbaro Rivas» entries move one page earlier; El Este still ends on p. 102, now with three
+  lines in its right column, and nothing after it moved.
+- A half-page photo at the foot of El Este's last page, p. 102 (Jose, 2026-12-07; `art-bottom`, the kit's 332 pt): a
+  Petare barrio covering the hills, in black and white (`barrio-petare-bn-2010`, 2010, a vetted alternate of the
+  bank). The page's text, which left three lines alone in the right column, now runs over both columns above it.
+  Petare's photo on p. 99 keeps its 400 pt (lowering it to 350 pt sent those three lines back to the left column, but
+  left «Los barrios de Petare» at the foot of p. 100; Jose chose the original), and «Los barrios de Petare» opens
+  p. 101. El Este still ends on p. 102 and nothing after it moved; the credits list the photo.
+- Website (Jose, 2026-12-07): the title links' icon is on the left of every title, before its text, no longer after
+  it. The h2 titles in the text now hang it in the left margin on wide screens, as h3, h4 and the run-in heads did
+  (their icons' right edges in one column); the bars, sidebar titles, captions and page titles have it inside, just
+  before the text. Still 951 links, the same on every page.
 
 ### Written by Claude (drafts, not approved)
 

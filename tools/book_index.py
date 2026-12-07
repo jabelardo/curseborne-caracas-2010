@@ -187,6 +187,13 @@ class Book:
     def order(page, x, y):
         return page, int(x >= COLUMN_SPLIT[page % 2 == 0]), y
 
+    def trim(self, first, last):
+        """A range without the pages at its end that have no text: a full-page photo before the next opener (2026-12-07:
+        «Ejemplo: La cúpula» ran to the Helicoide's photo page, «La maldición de la ciudad» to chapter two's)."""
+        while last > first and not self.text.get(last, '').strip():
+            last -= 1
+        return first, last
+
     def span(self, h):
         """First and last page of a heading's section."""
         here = self.order(h['page'], h['x'], h['y'] + 0.5)
@@ -194,8 +201,8 @@ class Book:
             if (bpage, bcol, by) <= here or blevel > h['level']:
                 continue
             starts_page = blevel == 0 or (bcol == 0 and by < PAGE_TOP + COLUMN_TOP_SLACK)
-            return h['page'], max(h['page'], bpage - 1 if starts_page else bpage)
-        return h['page'], self.last
+            return self.trim(h['page'], max(h['page'], bpage - 1 if starts_page else bpage))
+        return self.trim(h['page'], self.last)
 
     def headings_with(self, text, level=None, after=0):
         return [h for h in self.headings
@@ -234,7 +241,7 @@ def main():
     for z in book.zones:
         nxt = [p for p in openers if p > z['page']]
         rest = split_article(plain(text_of(z['name'])))[1]
-        add(f'{rest[0].upper()}{rest[1:]} (zona)', [(z['page'], (nxt[0] - 1) if nxt else book.last)])
+        add(f'{rest[0].upper()}{rest[1:]} (zona)', [book.trim(z['page'], (nxt[0] - 1) if nxt else book.last)])
 
     # places and their «Ejemplo» sites
     site_names = {}

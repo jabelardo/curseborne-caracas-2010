@@ -48,26 +48,26 @@ pages 202
   29 R   Los Malditos del Centro
   29 R   La plaza Bolívar
   30 L     Ejemplo: La torre de la Catedral
-  31 R     Ejemplo: El patio del Museo Sacro
-  31 R   El edificio La Francia
-  32 L     Ejemplo: El sexto piso
-  32 L   El Palacio de las Academias
-  33 R     Ejemplo: La iglesia de San Francisco
-  33 R   La basílica de Santa Teresa
-  34 L     Ejemplo: El Teatro Municipal
-  34 L   El Silencio y la avenida Baralt
+  30 L     Ejemplo: El patio del Museo Sacro
+  30 L   El edificio La Francia
+  31 R     Ejemplo: El sexto piso
+  31 R   El Palacio de las Academias
+  32 L     Ejemplo: La iglesia de San Francisco
+  32 L   La basílica de Santa Teresa
+  33 R     Ejemplo: El Teatro Municipal
+  33 R   El Silencio y la avenida Baralt
   35 R     Ejemplo: El mercado de Quinta Crespo
   35 R     Ejemplo: El palacio de Miraflores
   35 R   Altagracia
   36 L     Ejemplo: La iglesia de Altagracia
-  37 R     Ejemplo: El Palacio Blanco
-  37 R   El Panteón Nacional
-  38 L     Ejemplo: La quebrada de Catuche
-  38 L   La Pastora
-  39 R     Ejemplo: El Cuartel San Carlos
-  39 R     Ejemplo: La Puerta de Caracas
+  36 L     Ejemplo: El Palacio Blanco
+  36 L   El Panteón Nacional
+  37 R     Ejemplo: La quebrada de Catuche
+  37 R   La Pastora
+  38 L     Ejemplo: El Cuartel San Carlos
+  38 L     Ejemplo: La Puerta de Caracas
   39 R   La Torre de David
-  40 L     Ejemplo: La esquina de Carmelitas
+  39 R     Ejemplo: La esquina de Carmelitas
   40 L   La Candelaria
   41 R     Ejemplo: La iglesia de La Candelaria
   41 R     Ejemplo: El Parque Carabobo
@@ -75,25 +75,25 @@ pages 202
   42 L     Ejemplo: El Teatro Teresa Carreño
   42 L     Ejemplo: El parque Los Caobos
   42 L   Parque Central
-  44 L     Ejemplo: El piso cuarenta
+  43 R     Ejemplo: El piso cuarenta
   44 L   El Nuevo Circo y San Agustín
-  45 R     Ejemplo: El Metrocable
+  44 L     Ejemplo: El Metrocable
   45 R     Ejemplo: El Teatro Alameda
   45 R   El Helicoide
-  46 L     Ejemplo: La cúpula
+  45 R     Ejemplo: La cúpula
   48 L El Oeste
-  49 R   Los Malditos del Oeste
+  48 L   Los Malditos del Oeste
   49 R   El Calvario
   50 L     Ejemplo: La estación de Caño Amarillo
-  51 R     Ejemplo: El arco de Santa Inés
-  51 R   El 23 de Enero
+  50 L     Ejemplo: El arco de Santa Inés
+  50 L   El 23 de Enero
   52 L     Ejemplo: El Cuartel de la Montaña
   52 L     Ejemplo: El observatorio Cagigal
   52 L   Catia
-  54 L     Ejemplo: El mercado de Catia
-  54 L     Ejemplo: El parque del Oeste
-  54 L   El Manicomio
-  55 R     Ejemplo: El barrio El Manicomio
+  53 R     Ejemplo: El mercado de Catia
+  53 R     Ejemplo: El parque del Oeste
+  53 R   El Manicomio
+  54 L     Ejemplo: El barrio El Manicomio
   55 R   El Junquito
   56 L     Ejemplo: El kilómetro doce
   56 L   La Yaguara
@@ -101,18 +101,18 @@ pages 202
   58 L     Ejemplo: El Hospital General del Oeste
   58 L   El Paraíso
   59 R     Ejemplo: La Planta
-  60 L     Ejemplo: El viejo hipódromo
-  60 L   La UCAB y La Vega
-  61 R     Ejemplo: Las chimeneas de La Vega
-  61 R   Antímano
-  62 L     Ejemplo: El sanatorio de El Algodonal
+  59 R     Ejemplo: El viejo hipódromo
+  59 R   La UCAB y La Vega
+  60 L     Ejemplo: Las chimeneas de La Vega
+  60 L   Antímano
+  61 R     Ejemplo: El sanatorio de El Algodonal
   62 L     Ejemplo: La casa de Guzmán Blanco
   62 L   Caricuao
   63 R     Ejemplo: El zoológico de Caricuao
-  64 L     Ejemplo: Las Adjuntas
-  64 L   Macarao
-  65 R     Ejemplo: La iglesia de Curucay
-  65 R     Ejemplo: El Parque Nacional Macarao
+  63 R     Ejemplo: Las Adjuntas
+  63 R   Macarao
+  64 L     Ejemplo: La iglesia de Curucay
+  64 L     Ejemplo: El Parque Nacional Macarao
   67 R El Sur
   68 L   Los Malditos del Sur
   68 L   La Ciudad Universitaria
@@ -122,17 +122,17 @@ pages 202
   71 R     Ejemplo: La plaza Las Tres Gracias
   71 R     Ejemplo: El Castillo Monte Líbano
   71 R   La morgue de Bello Monte
-  73 R     Ejemplo: La gaveta sesenta y uno
+  72 L     Ejemplo: La gaveta sesenta y uno
   73 R   El Cementerio General del Sur
   74 L     Ejemplo: La Peste
   74 L     Ejemplo: El altar de Ismael
-  75 R   La Bandera
+  74 L   La Bandera
   76 L   El Valle
   77 R     Ejemplo: La iglesia de El Valle
   77 R   Los Próceres y Fuerte Tiuna
-  79 R     Ejemplo: Los monolitos
-  79 R   Coche y La Rinconada
-  80 L     Ejemplo: El Mercado Mayor de Coche
+  78 L     Ejemplo: Los monolitos
+  78 L   Coche y La Rinconada
+  79 R     Ejemplo: El Mercado Mayor de Coche
   80 L     Ejemplo: La estación del tren
   80 L   La Mariposa
   81 R     Ejemplo: La planta de Las Mayas
@@ -145,13 +145,13 @@ pages 202
   86 L   Chacaíto y La Florida
   87 R     Ejemplo: La plaza Brión
   87 R   El Rosal
-  89 R     Ejemplo: El piso de los lunes
+  88 L     Ejemplo: El piso de los lunes
   89 R   Chacao
   90 L     Ejemplo: La iglesia de San José de Chacao
   90 L     Ejemplo: El Sambil
   90 L   Altamira y La Castellana
-  92 L     Ejemplo: El obelisco
-  92 L   Los Palos Grandes
+  91 R     Ejemplo: El obelisco
+  91 R   Los Palos Grandes
   93 R     Ejemplo: La Cota Mil
   93 R   El Country Club
   94 L     Ejemplo: La casa club
@@ -161,10 +161,10 @@ pages 202
   97 R     Ejemplo: La estación Los Dos Caminos
   97 R   La Urbina, El Marqués y Macaracuay
   98 L     Ejemplo: Las ruinas del trapiche de La Urbina
-  99 R     Ejemplo: El Hospital Domingo Luciani
-  99 R   El casco de Petare
- 101 R     Ejemplo: La iglesia del Dulce Nombre de Jesús
- 101 R     Ejemplo: El Museo de Arte Popular Bárbaro Rivas
+  98 L     Ejemplo: El Hospital Domingo Luciani
+  98 L   El casco de Petare
+ 100 L     Ejemplo: La iglesia del Dulce Nombre de Jesús
+ 100 L     Ejemplo: El Museo de Arte Popular Bárbaro Rivas
  101 R   Los barrios de Petare
  102 L     Ejemplo: José Félix Ribas
  102 L     Ejemplo: La cruz de El Morro
@@ -342,6 +342,6 @@ pages 202
  197 R Apéndice: Créditos de las imágenes
  199 R Índice alfabético
 
-without text: 23, 183
+without text: 23, 46, 65, 183
 art-side en columna interior: -
 LR pág. ??: -

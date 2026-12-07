@@ -343,6 +343,10 @@ Falta uno. Teodoro Volsce, de los Herederos, desapareció en 2009, y nadie sabe 
 
 Los mayores no se reúnen. Se mandan recados, se deben favores y se vigilan. La última vez que se vio a varios en el mismo salón fue en un velorio de Misia Eloína, y los que estaban no se ponen de acuerdo sobre a quién velaban.
 
+// The chapter's last page (p. 22, a left page) had only half a column of text: a full-height photo fills its outer
+// column (Jose, 2026-12-07). Called here, in p. 21's right column, so it lands on p. 22.
+#art-side("hotel-humboldt-niebla", focus: (0.6, 0.5))
+
 === Los que cazan a los Malditos
 
 Los Malditos de Caracas no son los únicos que andan de noche, y no todos los que andan de noche les tienen miedo.

@@ -23,23 +23,18 @@
   ],
 )
 
-#art-top("el-calvario-arco-capilla", height: 362pt, focus: (0.45, 0.45))
+// Out for now (Jose, 2026-12-07: «temp remove»); put it back by removing the «// ».
+// #art-top("el-calvario-arco-capilla", height: 362pt, focus: (0.45, 0.45))
 
 = El Oeste
+
+#art-bottom("catia-propatria-cerro", height: 155pt, focus: (0.5, 0.4))
 
 En Caracas, el oeste es más que un punto cardinal. Empieza donde termina el centro, en la colina del Calvario, y sigue el valle del Guaire río arriba hasta donde nace, en Las Adjuntas: Catia y sus cerros al norte, contra el Ávila; los bloques del 23 de Enero en las colinas; El Paraíso y La Vega al otro lado del río; La Yaguara, Antímano y Carapita, donde el valle se estrecha tanto que apenas caben el río, la autopista y el Metro; Caricuao al fondo, entre montañas; y arriba, la carretera que sube a El Junquito entre la neblina. Es la Caracas de los barrios, de los bloques, de los mercados y de las fábricas; la de la gente que se levanta a las cuatro de la mañana para llegar a tiempo a trabajar en el este.
 
 Durante la colonia, el oeste eran pueblos de indios, como Antímano y La Vega, y haciendas de caña y café a lo largo del río. Por el oeste salían los caminos y, después, los trenes: el de La Guaira desde Caño Amarillo, el de los alemanes hacia los valles de Aragua por Antímano. En el siglo XX la ciudad mandó hacia acá todo lo que no quería ver en el centro: el manicomio, los tuberculosos, la cárcel de Catia, las fábricas, los barrios que desalojaba. Los que llegaban del interior y de Europa encontraron aquí su primera casa, y los cerros se llenaron de ranchos que, con los años, se volvieron casas de bloque de tres y cuatro pisos.
 
 En 2010, en las conversaciones de la ciudad, «el oeste» y «el este» son también dos bandos: para muchos, el oeste es el país del gobierno y el este, el de la oposición. Como todos los mapas, ese miente bastante. Lo que sí es cierto es que el oeste es donde el Estado ensaya: la Policía Nacional Bolivariana patrulló por primera vez en Catia, las expropiaciones del año llegan a las fábricas de La Yaguara, y los hospitales del oeste reciben a los heridos de media ciudad con la mitad de los quirófanos cerrados. Y a fin de año, cuando llegan las lluvias, los cerros de La Vega, Carapita y Caricuao se vienen abajo.
-
-#sidebar(title: [Subir al cerro])[
-  En el oeste, buena parte de la gente vive en el cerro: en barrios que empezaron como ranchos de tablas y zinc y que hoy son casas de bloque rojo que crecen piso a piso, pegadas unas a otras, sin frisar, con platabandas donde se tiende la ropa y se vuela papagayo. No hay calles sino escaleras, callejones y veredas; a los sectores altos se sube en los jeeps por puesto, que arrancan cuando se llenan, o a pie, contando escalones. Las direcciones no tienen número: «subiendo por la escalera de la bodega, la casa azul después del poste».
-
-  El barrio tiene su propio gobierno, aunque no salga en ningún mapa: el consejo comunal, la junta de vecinos, el pastor evangélico, la señora de la bodega que fía, los malandros que cuidan la entrada y, en algunos sectores, el colectivo. Cuando dos bandas tienen una culebra, una enemistad que se paga con muertos, hay escaleras que no se pueden cruzar, y todo el mundo sabe cuáles.
-
-  Para los Malditos, el barrio es un laberinto con dueño. Un forastero no da dos pasos sin que alguien lo vea, y lo que se ve en el barrio se sabe en todo el barrio antes de que uno llegue arriba. Por eso los Malditos del oeste casi nunca cazan en su propio barrio: allí todos los conocen, y allí están los suyos.
-]
 
 == Los Malditos del Oeste
 
@@ -50,6 +45,14 @@ La primera regla es la del cerro: *primero se pide permiso*. El Maldito que vien
 La segunda la aprendieron de la ciudad: *lo que el centro bota, el oeste lo recoge*. Caracas siempre echó hacia el oeste a los locos, los presos, los tísicos, las fábricas, los pobres que desalojaba. Los Malditos hicieron lo mismo. Al oeste llegan los exiliados de las cortes del este, los que rompieron un trato, los que perdieron a su Familia, los que no tienen dónde caerse muertos. Aquí nadie pregunta de dónde viene uno, pero todos se acuerdan de lo que hace.
 
 La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los últimos ranchos de Catia, de La Vega o de Caricuao empieza el monte, y del monte baja de todo: el frío, la neblina, los animales y lo que viene del Afuera. Los barrios del oeste son la primera línea. Cuando algo baja del cerro, primero se lo encuentran ellos, y en el este nadie se entera hasta que ya no tiene remedio.
+
+#sidebar(title: [Subir al cerro])[
+  En el oeste, buena parte de la gente vive en el cerro: en barrios que empezaron como ranchos de tablas y zinc y que hoy son casas de bloque rojo que crecen piso a piso, pegadas unas a otras, sin frisar, con platabandas donde se tiende la ropa y se vuela papagayo. No hay calles sino escaleras, callejones y veredas; a los sectores altos se sube en los jeeps por puesto, que arrancan cuando se llenan, o a pie, contando escalones. Las direcciones no tienen número: «subiendo por la escalera de la bodega, la casa azul después del poste».
+
+  El barrio tiene su propio gobierno, aunque no salga en ningún mapa: el consejo comunal, la junta de vecinos, el pastor evangélico, la señora de la bodega que fía, los malandros que cuidan la entrada y, en algunos sectores, el colectivo. Cuando dos bandas tienen una culebra, una enemistad que se paga con muertos, hay escaleras que no se pueden cruzar, y todo el mundo sabe cuáles.
+
+  Para los Malditos, el barrio es un laberinto con dueño. Un forastero no da dos pasos sin que alguien lo vea, y lo que se ve en el barrio se sabe en todo el barrio antes de que uno llegue arriba. Por eso los Malditos del oeste casi nunca cazan en su propio barrio: allí todos los conocen, y allí están los suyos.
+]
 
 #sidebar(title: [El 27 de febrero])[
   La mañana del lunes 27 de febrero de 1989, los pasajes amanecieron más caros por el alza de la gasolina que el gobierno acababa de decretar, y en Guarenas y en el terminal del Nuevo Circo la gente se negó a pagar. En pocas horas los saqueos se extendieron por toda Caracas, y el 23 de Enero fue de los primeros barrios en estallar. Con las garantías suspendidas y el toque de queda, el ejército salió a la calle. En el 23 de Enero y en Catia, los soldados dispararon contra los bloques y las casas porque creían que había francotiradores adentro. Las cifras oficiales hablaron de doscientos setenta y seis muertos; las organizaciones de derechos humanos, de muchos más, quizá miles. Muchos terminaron en una fosa del Cementerio General del Sur, en el sector que llaman La Peste.
@@ -609,4 +612,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
   En 2010, Macarao es Caracas y no lo parece: la gente baja cada mañana en metro o en autobús al centro y vuelve de noche, y arriba, a pocos minutos, empieza un bosque donde no hay nadie. La iglesia sigue esperando, y el parque sigue dándole agua a una ciudad que no sabe de dónde le llega.
 ]
 
-#art-side("macarao-pinar")
+// El Oeste's text ends on p. 64 (Jose, 2026-12-07): Macarao's photo, a side panel before, takes the whole page after
+// it, before El Sur's opener. The break first, or the float lands on p. 64.
+#book-only(pagebreak(weak: true))
+#art-page("macarao-pinar")[]
