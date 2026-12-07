@@ -18,7 +18,7 @@ Estos fragmentos ilustran los recursos de voz y construcción que busca *Caracas
 
 - **La impunidad cotidiana y la oscuridad ordinaria** — Mariana Enríquez, «Bajo el agua negra» (*Las cosas que perdimos en el fuego*, 2016):
   > «El policía entró con la mirada alta y arrogancia, las muñecas sin esposar, la sonrisa irónica que ella conocía tan bien: toda la actitud de la impunidad y el desprecio. Había visto a muchos así. Había logrado que condenaran a demasiado pocos.
-  > —Súntese, oficial —le dijo. La oficina de la fiscal quedaba en un primer piso y la ventana daba a la nada, a un hueco entre edificios.»
+  > —Siéntese, oficial —le dijo. La oficina de la fiscal quedaba en un primer piso y la ventana daba a la nada, a un hueco entre edificios.»
   *Para el libro:* empezar siempre por la oficina, el funcionario, el desgaste y el delito real antes de que entre lo extraño.
 
 - **El rumor de la nota roja y la obsesión urbana** — Mariana Enríquez, «El chico sucio» (*Las cosas que perdimos en el fuego*, 2016):
@@ -104,8 +104,10 @@ Criterios basados en la *Ortografía de la lengua española* (2010), la *Nueva g
 
 ---
 
-## 6. Verificaciones bibliográficas abiertas (para «Fuentes de inspiración» en el cap. 1)
+## 6. Verificaciones bibliográficas (para «Fuentes de inspiración» en el cap. 1)
 
-Las entradas de «Fuentes de inspiración» ya están integradas en `book/chapters/11-introduccion.typ`. Quedan por confirmar antes de imprenta los años de primera edición de:
-- Mercedes Franco, *Diccionario de fantasmas, misterios y leyendas de Venezuela* (¿2001 o 2002?).
-- Aquiles Nazoa, *Caracas física y espiritual* (¿1966 o 1967?).
+Revisadas en la web el 2026-12-07 (fuentes secundarias, sin ver las primeras ediciones):
+- Corregidos: Pollak-Eltz, *Las ánimas milagrosas en Venezuela* (Fundación Bigott, 1989); *Por estas calles*: el que mata a los «irrecuperables» es un expolicía (Natalio Vega), no un comisario; Méndez Guédez, *La ola detenida*: la búsqueda empieza en Madrid y lleva a Caracas.
+- Confirmados: Centeno, *Criaturas de la noche* (Alfaguara, 2000; cuentos góticos en el Ávila); Valle, *Bajo tierra* (Norma, 2009; un hijo busca en el subsuelo de Caracas, en diciembre de 1999, al padre que desapareció en un túnel del Metro: no hay cloacas); Francisco Franco Graterol, *Muertos, fantasmas y héroes: el culto a los muertos milagrosos en Venezuela* (Universidad de Los Andes, 2009); Garrido, *Caracas sangrante* (1996).
+- Probables, sin registro de catálogo: Mercedes Franco, *Diccionario de fantasmas, misterios y leyendas* (2002, Editora El Nacional; el título quizá sin «de Venezuela»); Nazoa, *Caracas física y espiritual* (1967).
+- Abierto: la cita de Enríquez en §2 («Siéntese, oficial») hay que cotejarla con el libro.

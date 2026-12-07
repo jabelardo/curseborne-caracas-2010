@@ -17,7 +17,7 @@
   fiction: [
     Mija, aquí todo bien. \
     Anoche se quemó el Ávila otra vez: \
-    desde el balcón se veían las candelas \
+    desde el balcón se veía la candela \
     bajando por el cerro como una procesión. \
     Se fue la luz a las ocho \
     y volvió a las once. \
@@ -48,7 +48,7 @@ Este libro no es una guía de turismo ni un libro de historia, aunque tiene un p
   [*Capítulo cuatro, «Territorios de los Malditos».* Lo que el Recorrido no cuenta: las roscas, los grupos secretos que juntan a los mayores de distintas Familias para repartirse lo que hace funcionar la ciudad, con sus territorios y sus fichas, y los lugares que todas quieren.],
   [*Capítulo cinco, «Personas y amenazas».* La gente de la ciudad que se cruza con los Malditos, ocho de los mayores y los espantos que cuenta la ciudad, de la vieja Caracas, del llano y de ahora, con sus fichas.],
   [*Capítulo seis, «Historias».* Tablas para sacar una semilla de historia en un minuto, cinco historias largas que enlazan lugares del Recorrido y un calendario del año con los ganchos que tienen fecha.],
-  [*Apéndice.* Los créditos de las imágenes.],
+  [*Apéndices.* Los mapas (la región, el valle, El Centro y el Metro de 2010) y los créditos de las imágenes. Al final, el índice alfabético.],
 )
 
 == Una caja de herramientas
@@ -57,7 +57,7 @@ Cada lugar del Recorrido se sostiene solo. Se lee en cinco minutos, antes de la 
 
 Nada de lo que dice este libro es obligatorio. Si una Familia no le sirve a tu historia, sácala de la ciudad; si un mayor te estorba, que se muera; si una tregua funciona mejor rota, rómpela. Cambia nombres, cambia lugares de dueño, adelanta o atrasa lo que pasa durante el año. La Caracas de cada mesa es distinta, y debe serlo: el libro solo pone el punto de partida.
 
-No hace falta preparar la ciudad entera. Basta con la zona más cercana a la vida de los personajes, donde viven, trabajan o estudian: las demás pueden esperar a que la historia las pida. También se puede abrir el libro en un gancho que te guste y dejar que la historia te lleve hasta su lugar.
+No hace falta preparar la ciudad entera. Basta con la zona más cercana a la vida de los personajes, donde viven, trabajan o estudian: las demás pueden esperar a que la historia las pida. También puedes abrir el libro en un gancho que te guste y dejar que la historia te lleve hasta su lugar.
 
 #sidebar(title: [Cuatro maneras de empezar])[
   #set par(first-line-indent: 0pt, spacing: 7pt)
@@ -76,7 +76,7 @@ Los personajes de los jugadores no están en este libro. La ciudad está llena d
 
 == El tono
 
-Este libro cuenta el miedo a la manera de lo que los críticos han llamado nuevo gótico latinoamericano (ver «Fuentes de inspiración»): un miedo que no viene de castillos ni de condes extranjeros, sino de la vida de todos los días. En esta Caracas el horror empieza en lo real, en la cola, el apagón, la reja, el portón con cadena y la noticia del lunes, y lo extraño llega tarde, de lado y sin anunciarse. Unas pocas ideas lo sostienen:
+Este libro cuenta el miedo a la manera de lo que los críticos han llamado «nuevo gótico latinoamericano» (ver «Fuentes de inspiración»): un miedo que no viene de castillos ni de condes extranjeros, sino de la vida de todos los días. En esta Caracas el horror empieza en lo real, en la cola, el apagón, la reja, el portón con cadena y la noticia del lunes, y lo extraño llega tarde, de lado y sin anunciarse. Unas pocas ideas lo sostienen:
 
 #bullets(
   [*Lo real primero.* Cada lugar empieza por su vida de 2010, y la maldición entra por los bordes. Muchas veces no inventa nada: solo hace visible lo que ya estaba ahí.],
@@ -101,11 +101,11 @@ Las leyendas, en cambio, no tienen fecha. Algunas vienen de la colonia, otras se
 
 Los lugares, las calles, los edificios, las instituciones y la historia de este libro son reales, y se han revisado. Donde un lugar cambió o desapareció después, el libro lo cuenta como era en 2010.
 
-La gente es otra cosa. Las figuras históricas aparecen con su nombre: Losada, Bolívar, Guzmán Blanco, Gómez, José Gregorio Hernández, Reverón. Quienes tienen un cargo público en 2010 aparecen solo por ese cargo: el presidente, el alcalde, el gobernador. Todos los demás, los Malditos, sus mayores, los vecinos, los policías, los brujos y los muertos, son inventados. Si alguno se parece a alguien, es porque Caracas está llena de gente así.
+La gente es otra cosa. Las figuras históricas aparecen con su nombre: Losada, Bolívar, Guzmán Blanco, Gómez, José Gregorio Hernández, Reverón y, en el calendario, Carlos Andrés Pérez, que muere en diciembre de 2010. Quienes tienen un cargo público en 2010 aparecen solo por ese cargo: el presidente, el alcalde, el gobernador. Todos los demás —los Malditos, sus mayores, los vecinos, los policías, los brujos y los muertos— son inventados. Si alguno se parece a alguien, es porque Caracas está llena de gente así.
 
 En 2010 Caracas está partida en dos por la política, y en cualquier mesa de juego puede haber gente de los dos lados. Este libro no escoge bando. La política aparece como aparece en la vida de la gente, en las colas, en las marchas y en las discusiones de sobremesa, y los Malditos, que tienen sus propios problemas, la aprovechan o la sufren como todo el mundo.
 
-Lo que viene de _Curseborne_, los Malditos, sus Familias y Linajes, las maldiciones y el Afuera, funciona aquí como en el Libro de Reglas. Lo que es nuevo, los mayores de Caracas, sus treguas y sus espantos, es de este libro, y se puede cambiar como todo lo demás.
+Lo que viene de _Curseborne_ —los Malditos, sus Familias y Linajes, las maldiciones y el Afuera— funciona aquí como en el Libro de Reglas. Lo que es nuevo —los mayores de Caracas, sus treguas y sus espantos— es de este libro, y se puede cambiar como todo lo demás.
 
 == Con cuidado
 
@@ -113,7 +113,7 @@ Este libro toca heridas reales. La tragedia de Vargas en 1999, el Caracazo de 19
 
 Los barrios tampoco son decorado de miedo. Allí vive buena parte de la ciudad, allí está buena parte de su música y de sus santos, y en este libro tienen tantas esperanzas como heridas.
 
-Antes de empezar, habla con tus jugadores de lo que no quieren ver en la mesa, y tengan a mano la Tarjeta X, como recomienda el Libro de Reglas (#lr(<c7-ES-05794>)). Una historia de terror en una ciudad real funciona mejor cuando todos saben que pueden pararla.
+Antes de empezar, habla con tus jugadores de lo que no quieren ver en la mesa, y tengan todos a mano la Tarjeta X, como recomienda el Libro de Reglas (#lr(<c7-ES-05794>)). Una historia de terror en una ciudad real funciona mejor cuando todos saben que pueden pararla.
 
 == Fuentes de inspiración
 
@@ -141,8 +141,8 @@ Este libro le debe su tono a los escritores y cineastas que contaron el miedo de
   [Alberto Barrera Tyszka, _Patria o muerte_ (2015): un edificio de Caracas a la espera de noticias de un enfermo.],
   [Israel Centeno, _Criaturas de la noche_ (2000): cuentos de terror en el Ávila.],
   [Ana Teresa Torres, _Doña Inés contra el olvido_ (1992): una mantuana muerta que pleitea por sus tierras durante tres siglos.],
-  [Juan Carlos Méndez Guédez, _La ola detenida_ (2017): una detective y bruja marialioncera busca a una desaparecida en Caracas.],
-  [Gustavo Valle, _Bajo tierra_ (2009): un viaje por las cloacas de Caracas a finales de 1999.],
+  [Juan Carlos Méndez Guédez, _La ola detenida_ (2017): una detective venezolana y marialioncera busca en Madrid a una desaparecida, y el rastro la lleva de vuelta a Caracas.],
+  [Gustavo Valle, _Bajo tierra_ (2009): un viaje por el subsuelo de Caracas a finales de 1999.],
   [Julio Garmendia, _La tienda de muñecos_ (1927), y José Antonio Ramos Sucre, _La torre de Timón_ (1925): lo extraño y lo fúnebre en las letras venezolanas.],
 )
 
@@ -154,7 +154,7 @@ Este libro le debe su tono a los escritores y cineastas que contaron el miedo de
   [_La casa del fin de los tiempos_ (Alejandro Hidalgo, 2013): la casa embrujada del cine venezolano.],
   [_El chico que miente_ (Marité Ugás, 2011): un muchacho busca en la costa a la madre que perdió en la tragedia de Vargas.],
   [_Pelo malo_ (Mariana Rondón, 2013) y _La soledad_ (Jorge Thielen Armand, 2016): el bloque y la casa que se cae.],
-  [_Por estas calles_ (RCTV, 1992–1994): la impunidad del barrio y el comisario que mata a los que llama «irrecuperables».],
+  [_Por estas calles_ (RCTV, 1992–1994): la impunidad del barrio y el expolicía que mata a los que llama «irrecuperables».],
   [_Vuelven_ (Issa López, 2017) y _La Llorona_ (Jayro Bustamante, 2019): fantasmas que piden justicia.],
   [_Pura sangre_ (Luis Ospina, 1982): el gótico tropical de Cali, donde el vampiro es el dueño del ingenio.],
 )
@@ -162,13 +162,13 @@ Este libro le debe su tono a los escritores y cineastas que contaron el miedo de
 === Folclore y crónica
 
 #bullets(
-  [Mercedes Franco, _Diccionario de fantasmas, misterios y leyendas de Venezuela_ (2001).],
+  [Mercedes Franco, _Diccionario de fantasmas, misterios y leyendas de Venezuela_ (2002).],
   [Carmen Clemente Travieso, _Las esquinas de Caracas_ (1956) y _Anécdotas y leyendas de la vieja Caracas_ (1971).],
   [Arístides Rojas, _Crónica de Caracas_ (1946), y Enrique Bernardo Núñez, _La ciudad de los techos rojos_ (1947).],
   [Rafael Strauss, _Diccionario de cultura popular_ (1999) y _El diablo en Venezuela_ (2004).],
-  [Francisco Franco, _Muertos, fantasmas y héroes_ (2009), y Angelina Pollak-Eltz, _Las ánimas milagrosas_ (1987): las ánimas, las promesas y los muertos que ayudan o cobran.],
+  [Francisco Franco Graterol, _Muertos, fantasmas y héroes_ (2009), y Angelina Pollak-Eltz, _Las ánimas milagrosas en Venezuela_ (1989): las ánimas, las promesas y los muertos que ayudan o cobran.],
   [Francisco Ferrándiz, _Escenarios del cuerpo_ (2004): María Lionza y la Corte Malandra en los barrios.],
-  [Aquiles Nazoa, _Caracas física y espiritual_ (1966).],
+  [Aquiles Nazoa, _Caracas física y espiritual_ (1967).],
 )
 
 === Una imagen

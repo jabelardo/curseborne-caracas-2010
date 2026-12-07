@@ -557,6 +557,21 @@
   - Amenazas Comunes say «Diablillos» everywhere, as the Core's own lists do (two said «Diablillo»); «Paznic» stays,
     as in the Core's lists;
   - «Gente de confianza» says «redondeando hacia abajo» (Jose).
+- Review, batch 1 (Jose, 2026-12-07): «Introducción», «Bienvenidos a Caracas» and the Recorrido's introduction:
+  - fixed cross-references: the appendices (maps, image credits, alphabetical index), «La Caracas de los Malditos»
+    as the chapter's second part, «2010, mes a mes» at the end of this chapter;
+  - the Caperucitas Rojas as the Core has them (they wear the skin); the Corte India and the Corte Negra named as
+    such; Ganchos are two in La periferia; Naiguatá in the Litoral's list;
+  - style: «nuevo gótico latinoamericano» in quotes, «la candela», rayas for the long asides, tú throughout the
+    reader's address, less «amanecieron rotas», «casi no llueve»;
+  - «secuestro exprés», «jefe de Gobierno», _ticket_ in italics;
+  - «2010, mes a mes» gains August (the morgue photo and the court's ban).
+  - «Fuentes de inspiración» checked on the web: Pollak-Eltz's title and year (1989), Nazoa 1967, Franco 2002, the
+    «irrecuperables» killer of _Por estas calles_ is an ex-policeman, _La ola detenida_ starts in Madrid, _Bajo tierra_ goes
+    under Caracas but not through its sewers, the author of _Muertos, fantasmas y héroes_ is Francisco Franco
+    Graterol; still open
+    are listed in `notes/style-guide.md` §6;
+  - the January power cuts: that night the president asks the minister to resign.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1191,3 +1206,9 @@
   Resistencia Mágica; doña Leonor Ocultable, Material Exquisito; doña Nieves Impenetrable, Resistencia Elemental
   (Agua); don Ceferino Ajustada, Material Exquisito); la Mula Maniá as a Terror (+2 Patear, +2 Perseguir; Armadura 1,
   Impenetrable, Resistencia Elemental (Fuego)); Atento for the Secuestradores and the Profanadores.
+- **Review, batch 1** (2026-12-07), for Jose's review: «*Apéndices.* Los mapas (la región, el valle, El Centro y el
+  Metro de 2010) y los créditos de las imágenes. Al final, el índice alfabético.»; «y, en el calendario, Carlos Andrés
+  Pérez, que muere en diciembre de 2010»; «le quitó la piel y se la puso» (Caperucitas Rojas); «La de la plaza ha
+  aguantado guerras, dictaduras y terremotos, y las otras dos, medio siglo»; «Y las tres treguas de la ciudad están
+  rotas.»; «*Agosto.* El 13, un periódico publica la foto de la morgue de Bello Monte; días después, un tribunal
+  prohíbe las imágenes violentas.»; «(dos en La periferia)».

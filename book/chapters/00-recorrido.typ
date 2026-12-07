@@ -43,7 +43,7 @@ Cada zona empieza con sus Malditos y con las tres reglas que todos conocen allí
   [*El Este.* De Plaza Venezuela a Petare: Sabana Grande, Chacao, Altamira, la Cota Mil, el Parque del Este y los barrios que cierran el valle.],
   [*Los Cerros.* Baruta y El Hatillo: Las Mercedes, el Tamanaco, El Cafetal, los cascos viejos y las montañas donde se acaba la ciudad.],
   [*El Ávila.* La montaña: San Bernardino a sus pies, los caminos viejos, el Teleférico, el Hotel Humboldt, Galipán y la Silla.],
-  [*El Litoral.* Del otro lado del Ávila: la autopista, Tacoa, el aeropuerto, el puerto, La Guaira vieja, la hacienda de Knoche, Macuto y Carmen de Uria.],
+  [*El Litoral.* Del otro lado del Ávila: la autopista, Tacoa, el aeropuerto, el puerto, La Guaira vieja, la hacienda de Knoche, Macuto, Carmen de Uria y Naiguatá.],
   [*La periferia.* Lo que la ciudad tiene alrededor: Los Teques, Guarenas y Guatire, los Valles del Tuy y la Colonia Tovar.],
 )
 
@@ -57,6 +57,6 @@ Todos los lugares del Recorrido siguen el mismo orden (ver «La plaza Bolívar»
   [*Amenazas Comunes.* Los adversarios que se encuentran aquí, con los nombres que les da el Libro de Reglas, donde están sus reglas (#lr(<c8-ES-06800>)).],
   [*Maldiciones Comunes.* Lo que cree la gente del lugar: las supersticiones, los agüeros y las advertencias que pasan de boca en boca. Algunas son ciertas.],
   [*Complicaciones* y *Mejoras.* Lo que el lugar pone en contra y a favor de quien actúa en él, y se usan como en «Preparar el Escenario» del Libro de Reglas (#lr(<c7-ES-06019>)).],
-  [*Ganchos.* Tres comienzos de historia: dos enfrentan a grupos de Malditos que quieren cosas opuestas, y el tercero es un problema de todos los días con fecha límite.],
+  [*Ganchos.* Tres comienzos de historia (dos en La periferia): dos enfrentan a grupos de Malditos que quieren cosas opuestas, y el tercero es un problema de todos los días con fecha límite.],
   [*Ejemplo.* Uno o dos sitios concretos dentro del lugar, como una torre, un patio o un bar, con su propia historia y listos para una escena.],
 )
