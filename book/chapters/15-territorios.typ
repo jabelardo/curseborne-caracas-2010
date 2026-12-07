@@ -587,3 +587,9 @@ Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapare
 
   *O ninguna.* Puede que las roscas se estén culpando unas a otras para no ver lo que de verdad pasa: que la ciudad está cambiando sus reglas, y que a ellas tampoco les pidió permiso.
 ]
+
+// The chapter ends on a left page (since «El Ajuste», 2026-12-07), and the next chapter opener needs one: a full-page
+// photo fills the right page between them, which would otherwise be blank. The Hotel Humboldt faces the sidebar that
+// asks who killed the Hyde there.
+#book-only(pagebreak(weak: true))
+#art-page("hotel-humboldt-niebla", focus: (0.5, 0.5))[]

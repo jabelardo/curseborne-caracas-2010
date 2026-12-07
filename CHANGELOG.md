@@ -677,6 +677,15 @@
   - `book/index.yaml`: every term checked against the book; new entries for Franklin Paredes, César Peraza, Daniel
     Molina, Rigoberto Yánez, el Cirineo, Yorman «Calavera» Piñango and El Muro.
 
+- Layout check after the review (2026-12-07): the book went from 202 to 204 pages, all of it in «Territorios de los
+  Malditos» («El Ajuste» and «La cabaña de la neblina»). Every zone and place starts on the page it had, the later
+  chapters move by two pages and keep their sides, the zones' side art stays on outer columns, and no «LR pág. ??».
+  - The chapter now ends on a left page (p. 170, the sidebar «Las roscas y las treguas rotas» alone: it no longer fits
+    under the text of p. 169), so «Personas y amenazas» needed a blank right page before its opener. A full-page
+    photo fills it, as after chapter two: the Hotel Humboldt in fog (`hotel-humboldt-niebla`, Angel Castillo, July
+    2010, CC BY-SA 3.0), facing the sidebar that asks who killed the Hyde there.
+  - El Oeste: Caricuao's bottom photo moved from p. 63 to p. 62, where the place now starts.
+
 ### Written by Claude (drafts, not approved)
 
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
