@@ -251,33 +251,92 @@ def credit(e, short=False):
 # Page frame
 
 def anchor_titles(body):
-    """Every title of a page (h1 to h4) can be linked from outside (Jose, 2026-12-07): it gets an id, its own if it
-    has one, else that of the section or sidebar it opens, else its text's slug made unique on the page, and a «#»
-    link to itself after its text (style.css: .anchor, shown on hover). The ids already there stay, so the links to
-    them and the «ver …» links keep working."""
+    """Every title of a page can be linked from outside (Jose, 2026-12-07; the look follows drsc-es): the headings
+    (h1 to h4), the tables' captions, and the run-in heads that open a paragraph or a list item in a chapter's text
+    or a sidebar («La plaza Bolívar.», «Teléfonos.», an elder's name). Not the labels that end in a colon («Cuándo:»,
+    «Amenazas Comunes:») or the words a colon defines (the slang), the place pages' fields or the stat blocks' lines:
+    they repeat on every entry. Each title gets an id (its own, else that of the section or sidebar it opens or the
+    table it names, else its text's slug made unique on the page) and an empty link to it, drawn by style.css as a
+    link icon (.anchor): after the title, or in the left margin on wide screens for the smaller ones (.margin, on an
+    .anchored block). The ids already there stay, so the links to them and the «ver …» links keep working."""
     parts = lxml.html.fragments_fromstring(body)
     elements = [x for x in parts if not isinstance(x, str)]
     ids = {el.get('id') for top in elements for el in top.iter() if el.get('id')}
+
+    def new_id(text):
+        base = slugify(text) or 'titulo'
+        target, n = base, 2
+        while target in ids:
+            target, n = f'{base}-{n}', n + 1
+        ids.add(target)
+        return target
+
+    def link(target, text, margin):
+        return lxml.html.Element('a', {'class': 'anchor margin' if margin else 'anchor', 'href': f'#{target}',
+                                       'title': 'Enlace a este título', 'aria-label': f'Enlace a «{text}»'})
+
+    def first_child(el):
+        return next((c for c in el if isinstance(c.tag, str)), None)
+
+    def container(el):
+        """The nearest block that says what kind of text this is."""
+        for a in el.iterancestors():
+            cls = (a.get('class') or '').split()
+            if a.tag == 'table' or 'ficha' in cls or 'place-side' in cls or 'sidebar' in cls or 'prose' in cls:
+                return a.tag, cls
+        return None, []
+
+    def defined(head):
+        """A word and its meaning («Arrecho: furioso», «Chévere, fino: bueno»): a colon after the bold words."""
+        tail, nxt = head.tail or '', head.getnext()
+        while tail.strip() in ('', ',') and nxt is not None and nxt.tag in ('strong', 'b'):
+            tail, nxt = nxt.tail or '', nxt.getnext()
+        return tail.lstrip().startswith(':')
+
+    def mark(el):
+        el.set('class', ' '.join([*(el.get('class') or '').split(), 'anchored']))
+
     for top in elements:
-        for h in list(top.iter('h1', 'h2', 'h3', 'h4')):
-            if h.find("a[@class='anchor']") is not None or any(a.tag == 'a' for a in h.iterancestors()):
+        if any('anchor' in (a.get('class') or '').split() for a in top.iter('a')):
+            continue                                        # done already
+        for el in list(top.iter('h1', 'h2', 'h3', 'h4', 'caption', 'p', 'li')):
+            if any(a.tag == 'a' for a in el.iterancestors()):
                 continue
-            text = ' '.join(h.text_content().split())
-            target = h.get('id')
-            parent = h.getparent()
-            if not target and parent is not None and parent.tag in ('section', 'aside') and parent.get('id') \
-                    and next(c for c in parent if isinstance(c.tag, str)) is h:
+            tag, cls = container(el)
+            if el.tag in ('p', 'li'):
+                head = first_child(el)
+                if head is None or head.tag not in ('strong', 'b') or (el.text or '').strip():
+                    continue
+                text = ' '.join(head.text_content().split())
+                if not text or text.endswith(':') or len(text) > 80 or 'prose' not in cls and 'sidebar' not in cls \
+                        or tag == 'article' or tag == 'table' or defined(head):
+                    continue
+                target = el.get('id') or new_id(text.rstrip('.'))
+                el.set('id', target)
+                a = link(target, text.rstrip('.'), margin='sidebar' not in cls)
+                a.tail, head.tail = head.tail, None
+                head.addnext(a)
+                if 'sidebar' not in cls:
+                    mark(el)
+                continue
+            text = ' '.join(el.text_content().split())
+            target = el.get('id')
+            parent = el.getparent()
+            if el.tag == 'caption':
+                target = target or parent.get('id')
+                if not target:
+                    target = new_id(text)
+                    parent.set('id', target)
+            elif not target and parent is not None and parent.tag in ('section', 'aside') and parent.get('id') \
+                    and first_child(parent) is el:
                 target = parent.get('id')
             if not target:
-                base = slugify(text) or 'titulo'
-                target, n = base, 2
-                while target in ids:
-                    target, n = f'{base}-{n}', n + 1
-                h.set('id', target)
-                ids.add(target)
-            link = lxml.html.Element('a', {'class': 'anchor', 'href': f'#{target}', 'aria-label': f'Enlace a «{text}»'})
-            link.text = '#'
-            h.append(link)
+                target = new_id(text)
+                el.set('id', target)
+            margin = el.tag in ('h3', 'h4') and 'prose' in cls and 'sidebar' not in cls
+            el.append(link(target, text, margin))
+            if margin:
+                mark(el)
     return ''.join(x if isinstance(x, str) else fragment(x) for x in parts)
 
 

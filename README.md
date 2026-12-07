@@ -158,10 +158,14 @@ static site in `build/site/`:
   the font.
 
 «ver «X»» in the text becomes a link when X is a place, an «Ejemplo:» site, a sidebar, a zone section or a chapter
-section; the script warns (AVISO) about names it can't find, and about broken links or anchors. Every title (h1 to
-h4) has an anchor for linking from outside: an id (its own, the one of the section or sidebar it opens, or its text's
-slug, such as `lugares/el-helicoide.html#complicaciones`) and a «#» link to itself, shown on hover. The top menu
-follows the book's order.
+section; the script warns (AVISO) about names it can't find, and about broken links or anchors. Every title has an
+anchor for linking from outside (`anchor_titles()`, after drsc-es): the headings (h1 to h4), the tables' captions and
+the bold run-in heads that open a paragraph or a list item in a chapter or a sidebar («La plaza Bolívar.», an elder's
+name), but not the labels with a colon, the place pages' fields or the stat blocks. Each gets an id (its own, the one
+of the section, sidebar or table it opens, or its text's slug, such as `lugares/el-helicoide.html#complicaciones`) and
+a chain-link icon linking to it (`.anchor` in `site/style.css`): quiet until the title is under the pointer, after the
+large titles, and in the left margin for the small ones when the window is wide enough. The top menu follows the
+book's order.
 
 In the HTML export the template marks what the site needs: `<blockquote class="fiction chapter">` (chapter
 openers), `<blockquote class="fiction">` (zone openers),

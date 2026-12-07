@@ -712,6 +712,14 @@
   bars, sections, sidebars, «Ejemplo» sites) keep the ids they had or get one from their text (the field bars, such
   as `#complicaciones`, and the page titles had none), and each has a «#» link to itself after its text, shown on hover
   (faint on touch screens). No page lost an id, so the links already out there keep working.
+- Website (Jose, 2026-12-07): the title links redone after drsc-es. The «#», hidden until hover, is now a chain-link
+  icon, always there in a quiet tone and in the chapter's colour under the pointer (white on the dark bars and
+  sidebars). Large titles have it after their text; h3 and h4 in the text and the run-in heads have it in the left
+  margin, in one column, when the window is wide enough (after the text otherwise). More titles have one: the tables'
+  captions (the story-seed tables, the calendar's months) and the bold run-in heads of chapters and sidebars («La plaza
+  Bolívar.», «Teléfonos.», the elders' names, the ganchos of «Historias»), 951 links in all. Left out: the labels
+  with a colon («Cuándo:», «Amenazas Comunes:»), the slang glossary's words, the place pages' fields and the stat
+  blocks. No page lost an id and the text is unchanged.
 
 ### Written by Claude (drafts, not approved)
 
