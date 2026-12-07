@@ -603,12 +603,29 @@
     elected in late 2008;
   - style: about half of the repeated closings, weekday-deadline and symmetric hooks, aphorisms and repeated phrases
     rewritten; 2010 events in the present tense; Roman numerals for centuries; grammar.
+- Review, batch 4 (Jose, 2026-12-07): Los Cerros and El Ávila:
+  - rules and canon: the census of Families in the cerros; the Sin Rostro burn what they take (the risk gives it
+    value); the Iscariote eats flesh; the Munificentes give and collect in vices, without the Core's motto; a Lykana;
+    new threat lists for the Cementerio del Este, the Hotel Humboldt and Galipán, and swaps elsewhere (El Champagne
+    Room in Las Mercedes, Hobgobs at the Tamanaco, Trampas para Monstruos at El Volcán, Barghests, Cuco); the Las
+    Mercedes casino's curse is now one machine; no night hunts on the Ávila (Mateo's); the dead palmeros are ánimas,
+    and Z.E.D. wants to talk to them, not hire them (also in «El año sin palmas»); the Silla's watcher is a devota de
+    Gabriel; the Hydes give a month, not «until the full moon» (also in «El cuaderno del alemán»);
+  - living faith: Santa Rosalía stays the saint; the Forastero only wears her manto;
+  - coherence: don Ceferino as in his story, the dry season, Galipán's chronology, the golf club's hacienda, «el sur»
+    vs El Sur, subtitles for the Humboldt and the Camino, cross-references to the stories;
+  - facts: the Eurobuilding, ransoms under the 2009 law, El Encantado as the first hydroelectric plant, Otero's
+    sculpture unnamed, the 2010 curfew eased for cinemas, the Castillo Negro fire of 3 March 2010;
+  - style: about half of the repeated closings, hooks, aphorisms, copied Mejoras and repeated phrases rewritten;
+    repeated plots (kidnappings, lost hikers, antique dealer, Z.E.D. and the Archivistas as third party) varied; 2010
+    in the present tense; Roman numerals.
+- AGENTS.md: former presidents who had died by the end of 2010 may be named (Jose, 2026-12-07).
 - AGENTS.md: well-known people who have since died may be named unless tied to polarising subjects such as the
   country's politics (Jose, 2026-12-07); so Graziano Gasparini is named again at Macarao.
 - Pins: five places sat on the exact point of one of their «Ejemplo» sites and now have a point of their own,
   from OpenStreetMap (research notes): Los Próceres y Fuerte Tiuna (the paseo), Plaza Venezuela y Sabana Grande
   (the plaza; its nudge now [-6, 0], clear of the valley map's fold), the casco de Baruta (the plaza Bolívar), Los
-  Venados (the Galipán road) and La Silla de Caracas (the Pico Oriental); from Jose's points (Google Maps): El Volcán
+  Venados (the Galipán road) and La Silla de Caracas (the Pico Occidental); from Jose's points (Google Maps): El Volcán
   y los caseríos, El Camino de los Españoles, El Teleférico (the upper station; nudge [4, -12], clear of the fold and
   of the Hotel Humboldt), the plaza of Macarao and the Curucay church, whose example pin is back.
 
@@ -1261,3 +1278,9 @@
   the stool nobody serves at the Country Club, the molasses smell at La Urbina), the reworked hooks, the Vorare's
   souls, the new threat lists, «El piso de los lunes», the La Dolorita hook and Los Palos Grandes' new boon («Los
   conserjes saben qué apartamentos están vacíos…»).
+- **Review, batch 4** (2026-12-07), for Jose's review: every rewritten sentence in `06-cerros.typ` and `07-avila.typ`
+  and the three changed phrases of `13-historias.typ` (`git show` of the batch's commit lists them), among them the
+  varied «Ejemplo» closings, the reworked hooks (the empty car in the La Trinidad tunnel, two Sin Rostro firms fighting
+  over a ransom, the second cross above the Cruz del Ávila, Doctor Báez and the cacique's spirit, the Gaki and the José
+  Martí's ghosts), the new Mejoras, the Iscariote, the Munificente, sargento Salazar as Gabriel's devota, Celestino's
+  sacrifice, and «Los vecinos dicen que la santa sale a cuidar el pueblo; doña Felipa sabe quién se pone su manto».

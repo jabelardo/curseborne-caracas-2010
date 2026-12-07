@@ -128,7 +128,7 @@ Desde hace más de dos siglos, los palmeros de Chacao suben al Ávila antes del 
   [*Los cuatro fuegos.* El 3 de marzo arden a la vez cuatro puntos de la montaña, y junto a cada uno hay una vela negra y un cogollo de palma quemado. Don Ceferino sospecha de Abdón Rondón, el Custodio de Los Venados, y Abdón dice que el que deja velas quiere que lo vean. Los dos tienen razón en algo.],
   [*Los muchachos de la Silla.* El sábado 20, un grupo de muchachos sube a acampar en la Silla, y el domingo el incendio de Sebucán les corta la bajada. Nadie más va a subir por ellos. Cuando los encuentran, cuentan que en la noche vieron bajar por la ladera, entre el humo, una fila de gente descalza.],
   [*El parque cerrado.* El 25 el gobierno cierra el parque, y desde entonces la Guardia detiene a cualquiera que esté adentro. Subir ahora es volverse sospechoso de todo.],
-  [*Domingo de Ramos.* El 28, en la iglesia de San José, aparecen cientos de cogollos del Ávila que nadie trajo: los palmeros muertos bajaron solos. Esa misma semana hay dengue en cada cuadra del casco, y las huellas de pies descalzos que suben de la quebrada entran en la iglesia. Z.E.D. & Colleagues quiere saber cómo bajaron unos muertos sin pasar por su morgue, y les ofrece trabajo.],
+  [*Domingo de Ramos.* El 28, en la iglesia de San José, aparecen cientos de cogollos del Ávila que nadie trajo: los palmeros muertos bajaron solos. Esa misma semana hay dengue en cada cuadra del casco, y las huellas de pies descalzos que suben de la quebrada entran en la iglesia. Z.E.D. & Colleagues quiere saber cómo bajaron unos muertos sin pasar por su morgue, y quiere hablar con ellos antes que nadie.],
   [*La subida.* Don Ceferino quiere subir a cortar las palmas de verdad antes del Domingo de Resurrección, con el parque cerrado y la montaña ardiendo, y el fuego es lo único que de verdad le puede hacer daño (ver «Don Ceferino Ortega»). No puede subir solo. Arriba, junto a la Cruz de los Palmeros, se ve la ciudad entera, y lo que espera en la montaña también la ve.],
 )
 
@@ -140,7 +140,7 @@ Desde hace más de dos siglos, los palmeros de Chacao suben al Ávila antes del 
 
 Gottfried Knoche, el médico alemán que embalsamaba a los muertos en su hacienda sobre La Guaira, se llevó su fórmula a la tumba en 1901. En 2010, unos Hydes encuentran en las ruinas del laboratorio una libreta con anotaciones en alemán que podría ser esa fórmula. Don Severo Iturriza la quiere y ofrece una fortuna, y los Hydes no se ponen de acuerdo en si venderla o probarla en alguien. Uno de ellos decide venderla, y sube con ella a una reunión en el Hotel Humboldt. A la mañana siguiente está en el fondo de la piscina vacía, muerto y cubierto de escarcha, y la libreta no aparece.
 
-#field([Cuándo], [En cualquier momento del año. Los Hydes dan plazo hasta la luna llena para que les entreguen un culpable, y en un mes empiezan a «restaurar» las ruinas de la hacienda.])
+#field([Cuándo], [En cualquier momento del año. Los Hydes dan treinta días de plazo para que les entreguen un culpable, y en un mes empiezan a «restaurar» las ruinas de la hacienda.])
 
 #field([Dónde], [El Hotel Humboldt (ver «El Hotel Humboldt»), la hacienda y su mausoleo (ver «La Hacienda Buena Vista»), Galipán (ver «Galipán») y el piso cuarenta de Parque Central (ver «Parque Central»).])
 
@@ -159,7 +159,7 @@ Gottfried Knoche, el médico alemán que embalsamaba a los muertos en su haciend
   [*Lo que dejó Knoche.* Los cuerpos del mausoleo caminan por dentro de la montaña, como cree Víctor, y vinieron por lo que es suyo. Alguien los está preparando para algo, y no es Knoche: es el que roba los muertos de La Guaira.],
 )
 
-#field([Cómo puede terminar], [Si los Hydes reciben un culpable antes de la luna llena, los del Litoral vuelven a subir a la cumbre y la tregua del Humboldt se remienda. Si no, dejan de subir, y la cumbre deja de ser de todos (ver «Las treguas rotas»). La libreta puede terminar en manos de don Severo, quemada o de vuelta en el laboratorio antes de que lleguen los restauradores.])
+#field([Cómo puede terminar], [Si los Hydes reciben un culpable antes de que se cumpla el plazo, los del Litoral vuelven a subir a la cumbre y la tregua del Humboldt se remienda. Si no, dejan de subir, y la cumbre deja de ser de todos (ver «Las treguas rotas»). La libreta puede terminar en manos de don Severo, quemada o de vuelta en el laboratorio antes de que lleguen los restauradores.])
 
 === El contenedor
 
