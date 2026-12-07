@@ -220,7 +220,7 @@ La tercera la saben los viejos de las haciendas: *lo enterrado no se desentierra
 
     Ese niño se hace llamar el Monaguillo. Es de los Corazones Negros: tiene cara de diez años y lleva así más de cincuenta, desde que una Báthory lo maldijo y lo dejó a su suerte. Vive en las iglesias de los cerros, escondido en coros, campanarios y criptas, y sale de noche a robar lo que brilla y a beberse el fervor de los que se quedan rezando solos. Odia a los adultos que lo rechazaron, sobre todo a los Báthory, y le gusta que lo que roba haga llorar a alguien.
   ],
-  threats: ([Delincuentes Callejeros], [Hermanas de la Cruz], [Policías], [Diablillo], [Espectros], [Juguete Maldito]),
+  threats: ([Delincuentes Callejeros], [Hermanas de la Cruz], [Policías], [Diablillos], [Espectros], [Juguete Maldito]),
   curses: [No te recuestes de un jabillo: el tronco tiene espinas y el árbol tiene memoria. Cuando revienta de noche un fruto del jabillo, alguien del pueblo se va a morir. Lo que se le cae a la Virgen no se recoge con la mano.],
   complications: (
     [La carretera de Caracas a El Hatillo y a Hoyo de la Puerta atraviesa el pueblo, y en la entrada norte los rústicos, los microbuses y los buhoneros se amontonan desde temprano: no hay por dónde pasar en carro, ni por dónde escapar.],
@@ -401,7 +401,7 @@ La tercera la saben los viejos de las haciendas: *lo enterrado no se desentierra
 
     Montserrat Gilabert, de los Gilabert que llegaron de Barcelona en la posguerra, la rama caraqueña de la Premiere, es la madrina del festival de jazz y de media vida cultural del pueblo: el ateneo, los conciertos, las becas para los muchachos de los caseríos. Para la Premiere, la caridad y el arte son la cara amable del poder, y en El Hatillo esa cara es la de Montserrat. Cada músico que toca en el festival le debe algo, y algunos no vuelven a tocar igual.
   ],
-  threats: ([Delincuentes Callejeros], [Cultistas], [Hermanas de la Cruz], [Diablillo], [Juguete Maldito], [Guardianes del Cruce]),
+  threats: ([Delincuentes Callejeros], [Cultistas], [Hermanas de la Cruz], [Diablillos], [Juguete Maldito], [Guardianes del Cruce]),
   curses: [No mires el último globo de la fiesta de Santa Rosalía hasta que desaparezca: lo que se lleva no vuelve. Si la ceiba de la plaza Sucre bota las hojas fuera de tiempo, viene una enfermedad. Nunca le des las gracias a doña Felipa por un dulce regalado.],
   complications: (
     [La avenida Principal de El Hatillo es la única entrada desde Caracas: los fines de semana y a la hora pico, entrar o salir del pueblo puede tardar horas.],

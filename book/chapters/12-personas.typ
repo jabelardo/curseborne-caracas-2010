@@ -131,7 +131,7 @@ En 2010 el secuestro en Caracas tiene muchas formas, y la más común dura una n
 
   *Iniciativa:* 3 / 4
 
-  *Cualidades:* Ninguna
+  *Cualidades:* Atento
 
   *Poderes Temibles:* Aumento Desesperado x1/x1, Generar (Secuestradores) x0/x1
 
@@ -155,7 +155,7 @@ Quien tiene algo que perder en Caracas anda con escoltas: banqueros, empresarios
 
   *Mejoras:* +0 / +1 Interponerse
 
-  *Defensa:* 2 / 2
+  *Defensa:* 1 / 2
 
   *Integridad:* 1 / 1
 
@@ -199,7 +199,7 @@ En los sectores más pobres del Cementerio General del Sur, casi todas las tumba
 
   *Iniciativa:* 3 / 4
 
-  *Cualidades:* Ninguna
+  *Cualidades:* Atento
 
   *Poderes Temibles:* Aumento Desesperado x1/x1
 
@@ -231,11 +231,11 @@ En 2010 don Severo busca el secreto del alemán de Buena Vista, y paga por cada 
 
   *Defensa:* 2
 
-  *Integridad:* 3
+  *Integridad:* 2
 
   *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Ocultable, Ajustada)
 
   *Iniciativa:* 5
 
@@ -303,11 +303,11 @@ En 2010 la tregua de la plaza amaneció rota (ver «Terreno neutral»), y doña 
 
   *Defensa:* 2
 
-  *Integridad:* 3
+  *Integridad:* 2
 
   *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Ocultable, Resistencia Mágica)
 
   *Iniciativa:* 5
 
@@ -343,7 +343,7 @@ En noviembre de 2010 se disolvió un Sombra viejo que llevaba en Caracas desde l
 
   *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Ajustada, Resistencia Mágica)
 
   *Iniciativa:* 5
 
@@ -375,11 +375,11 @@ En 2010 doña Leonor tiene dos asuntos pendientes. Uno es algo que escondió en 
 
   *Defensa:* 2
 
-  *Integridad:* 3
+  *Integridad:* 2
 
   *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Ocultable, Material Exquisito)
 
   *Iniciativa:* 5
 
@@ -415,7 +415,7 @@ En 2010 aparecen velas negras en un altar del cementerio, cada una con un nombre
 
   *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Ajustada, Resistencia Mágica)
 
   *Iniciativa:* 5
 
@@ -451,7 +451,7 @@ En 2010 doña Nieves tiene en un contenedor algo que la Progenie trajo desde muy
 
   *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Impenetrable, Resistencia Elemental (Agua))
 
   *Iniciativa:* 5
 
@@ -483,11 +483,11 @@ En 2010 el parque está cerrado, el monte arde y las palmas no bajaron. Don Cefe
 
   *Defensa:* 2
 
-  *Integridad:* 3
+  *Integridad:* 2
 
   *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Ajustada, Material Exquisito)
 
   *Iniciativa:* 5
 
@@ -495,7 +495,7 @@ En 2010 el parque está cerrado, el monte arde y las palmas no bajaron. Don Cefe
 
   *Poderes Temibles:* Enredar x1, Golpe Devastador x1, Adicto a las Pociones x2
 
-  *Especial:* Una vez por escena, como acción refleja, don Ceferino puede untar un arma con uno de sus brebajes: el siguiente ataque con ella gana una Mejora +3 acumulable y la etiqueta Venenoso.
+  *Especial:* Una vez por escena, como acción refleja, don Ceferino puede untar un arma con uno de sus brebajes: el siguiente ataque con ella gana una Mejora +3 acumulable y la etiqueta Venenosa.
 ]
 
 == Leyendas y espantos
@@ -639,27 +639,27 @@ Las Esfinges, que tienen La Pastora por suya, la ven bajar desde los tejados, y 
 #field([Cómo se espanta], [Darle la espalda y rezar la Magnífica al revés. Y esperar a que den las tres.])
 
 #ficha[
-  *Plantilla:* Espanto
+  *Plantilla:* Terror
 
   *Motivación:* Beber. No la dejan.
 
-  *Reserva Principal:* 8 (Patear, embestir, perseguir)
+  *Reserva Principal:* 10 (Patear, embestir, perseguir)
 
-  *Reserva Secundaria:* 6 (Aparecer en un remolino, asustar)
+  *Reserva Secundaria:* 8 (Aparecer en un remolino, asustar)
 
-  *Reserva de Desesperación:* 4
+  *Reserva de Desesperación:* 5
 
-  *Mejoras:* +1 Patear
+  *Mejoras:* +2 Patear, +2 Perseguir
 
-  *Defensa:* 1
+  *Defensa:* 2
 
-  *Integridad:* 1
+  *Integridad:* 2
 
-  *Heridas:* 4
+  *Heridas:* 7
 
-  *Armadura:* 0
+  *Armadura:* 1 (Impenetrable, Resistencia Elemental (Fuego))
 
-  *Iniciativa:* 4
+  *Iniciativa:* 5
 
   *Cualidades:* Arma Natural (Cascos: Brutal), Aura Mortal (Chispas), Feral, Velocidad Extraordinaria, Vulnerabilidad (Campanas de iglesia)
 

@@ -22,7 +22,8 @@ keys, these docs, commit messages) is **English**.
 5. **Real world, 2010:** the setting covers the **whole year 2010**. Use real places and institutions (El Helicoide,
    SEBIN, the Metro, colectivos, the government), but **never the name of a real, known living or recent person**
    («el presidente», «el alcalde metropolitano»). Historical figures are fine (Bolívar, Reverón, José Gregorio
-   Hernández). Check every fact marked *(verify)* in `notes/caracas-2010-candidates.md` before it goes into the book,
+   Hernández). One exception (Jose, 2026-12-07): the calendar in «Historias» records the death of Carlos Andrés
+   Pérez (25 December 2010). Check every fact marked *(verify)* in `notes/caracas-2010-candidates.md` before it goes into the book,
    and tell Jose what is invented.
 6. **Sources are inspiration, not text:**
    - *Damnation City* (Vampire: The Requiem) ch. 6: its district structure, themes and hooks only. No Vampire

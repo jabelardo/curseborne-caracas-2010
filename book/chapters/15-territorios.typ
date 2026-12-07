@@ -175,7 +175,7 @@ La morgue de Bello Monte por dentro: el pasillo donde esperan las familias, las 
 
   _Nunca cierra._ La morgue no duerme: en una pelea entre territorios actúa siempre primero, salvo contra otro que tampoco cierre.
 
-  _Gente de confianza._ Cada miembro de la rosca que use la morgue tiene allí un contacto, un camillero, un forense o una secretaria, con una etiqueta por cada dos puntos de Bazas del territorio (dos, con estas Bazas).
+  _Gente de confianza._ Cada miembro de la rosca que use la morgue tiene allí un contacto, un camillero, un forense o una secretaria, con una etiqueta por cada dos puntos de Bazas del territorio, redondeando hacia abajo (dos, con estas Bazas).
 
   _Escoltas propias._ Una vez por historia, tres recién muertos con contrato pelean por los dueños como criaturas de plantilla Escalofrío; no salen de la morgue.
 ]
@@ -248,7 +248,7 @@ El muelle de pescadores de La Guaira, frente a las casas de los Brito: peñeros 
 
   _Arraigo._ Los Brito no se van a ir del muelle: Mejora +1 en las acciones del territorio cuando se defiende.
 
-  _Gente de confianza._ Cada miembro de la rosca que use el muelle tiene allí un contacto, un pescador o un estibador, con una etiqueta por cada dos puntos de Bazas del territorio (dos, con estas Bazas).
+  _Gente de confianza._ Cada miembro de la rosca que use el muelle tiene allí un contacto, un pescador o un estibador, con una etiqueta por cada dos puntos de Bazas del territorio, redondeando hacia abajo (dos, con estas Bazas).
 ]
 
 === Las taquillas de Maiquetía

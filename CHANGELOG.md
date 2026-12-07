@@ -546,6 +546,17 @@
   opener's fiction beside it, each on a translucent dark panel over the photo, with the right of the photo left clear
   and the credit at the bottom right. The fiction no longer has a dark band of its own under the photo. On phones the
   fiction goes under the title. The home page keeps its header.
+- Review, rules pass (Jose, 2026-12-07): the stat blocks of «Personas y amenazas» now follow the Core's adversary
+  templates:
+  - the eight elders (Terrors) have Integridad 2 (four had 3) and Armadura 1 with two tags (seven had 0);
+  - la Mula Maniá is a Terror (as an Espanto she had five Cualidades, one over the template);
+  - the Escoltas have Defensa 1 / 2 (the Escalofrío template's 1), and the Secuestradores and Profanadores gain a
+    Cualidad (the Espanto template asks for one to four);
+  - don Ceferino's brew gives the tag Venenosa, the Core's name;
+  - «solo» without accent in «Caracas, 2010» (Ortografía de 2010, `notes/style-guide.md`).
+  - Amenazas Comunes say «Diablillos» everywhere, as the Core's own lists do (two said «Diablillo»); «Paznic» stays,
+    as in the Core's lists;
+  - «Gente de confianza» says «redondeando hacia abajo» (Jose).
 
 ### Written by Claude (drafts, not approved)
 
@@ -1175,3 +1186,8 @@
   Publishing») and «Requiere el uso del Libro de Reglas de Curseborne», our wording of the kit's «Requires the use of
   the Curseborne Core Rulebook». The legal text is the kit's English, not translated. The cover's title is the
   book's, «Caracas 2010».
+- **Rules pass on the stat blocks** (2026-12-07), for Jose's review: the armour tags of the seven elders (don Severo
+  Ocultable, Ajustada; doña Clementina Ocultable, Resistencia Mágica; Misia Eloína and doña Chela Ajustada,
+  Resistencia Mágica; doña Leonor Ocultable, Material Exquisito; doña Nieves Impenetrable, Resistencia Elemental
+  (Agua); don Ceferino Ajustada, Material Exquisito); la Mula Maniá as a Terror (+2 Patear, +2 Perseguir; Armadura 1,
+  Impenetrable, Resistencia Elemental (Fuego)); Atento for the Secuestradores and the Profanadores.
