@@ -25,7 +25,8 @@
   ],
 )
 
-#art-top("las-mercedes-desde-arriba-2008", focus: (0.5, 0.4))
+// 280 pt, not the default 386 (Jose, 2026-12-07): the most that lets «El cerro y los cerros» fit on the zone's first page.
+#art-top("las-mercedes-desde-arriba-2008", height: 280pt, focus: (0.5, 0.4))
 
 = Los Cerros
 
@@ -571,3 +572,8 @@ La tercera la saben los viejos de las haciendas: *lo enterrado no se desentierra
 
   En 2010, a los caseríos el agua les llega bombeada desde el sistema Tuy, cuando llega, y en los sectores altos se compra a los camiones cisterna. A finales de noviembre, las lluvias ponen en emergencia a Miranda, a Vargas, a Falcón y al Distrito Capital: el gobernador de Miranda declara el estado de alarma, con más de tres mil viviendas afectadas y carreteras cortadas por derrumbes y ríos desbordados. En los caseríos, después de cada aguacero, la pregunta es si la carretera sigue en pie.
 ]
+
+// A photo at the foot of Los Cerros' last page, p. 121 (Jose, 2026-12-07: «a half page»): 220 pt, not the kit's
+// 332, the most that keeps the page's text on it (at 225 pt the photo floats to a page of its own and every later
+// page moves). Called at the end, so it lands on that page.
+#art-bottom("cerro-el-volcan-antenas", height: 220pt, focus: (0.5, 0.5))

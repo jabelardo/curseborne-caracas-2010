@@ -144,7 +144,8 @@ En Caracas se muere mucho, y se muere mal, y Los de Abajo sacaron la cuenta: en 
 
 El nombre se lo pusieron los demás, por la morgue, los sótanos y los cementerios, y Los de Abajo lo aceptaron con gusto. Es una rosca de Muertos: la firma de los Zeds, que recluta a los recién muertos con un café y un contrato, y las Sombras, que viven de la pena de los vivos. No se quieren, pero se necesitan. Los Zeds tienen los papeles y el método; las Sombras tienen la paciencia, los velorios y la memoria de lo que cada muerto le debe a cada quien.
 
-#art-bottom("cementerio-sur-calle-solitaria", height: 300pt, focus: (0.5, 0.5))
+// Out (Jose, 2026-12-07: «remove»); put it back by removing the «// ».
+// #art-bottom("cementerio-sur-calle-solitaria", height: 300pt, focus: (0.5, 0.5))
 
 En 2010 a Los de Abajo les sobra trabajo. Cada lunes la morgue de Bello Monte recibe a los muertos del fin de semana, y muchos llegan de los barrios donde las Sombras tienen sus altares. Nunca habían sido tantos, y nunca habían tenido tanto que cobrar.
 
@@ -213,7 +214,8 @@ Dos ganchos para empezar:
 
 == La Aduana
 
-#art-top("litoral-lanchas-al-anochecer", height: 330pt, focus: (0.5, 0.5))
+// Out (Jose, 2026-12-07: «remove»); put it back by removing the «// ».
+// #art-top("litoral-lanchas-al-anochecer", height: 330pt, focus: (0.5, 0.5))
 
 Todo lo que Caracas come, bebe, viste y gasta entra por alguna puerta: el puerto de La Guaira, el aeropuerto de Maiquetía, la autopista que baja al mar y, desde hace unos años, el dólar, que no entra por ninguna parte y está en todas. La Aduana cree que la ciudad es de quien cobra en la puerta, y que en un país que lo importa todo la puerta vale más que la casa. No le interesan los papeles ni los muertos; le interesa lo que pasa, por dónde pasa y cuánto deja.
 
@@ -585,3 +587,9 @@ Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapare
 
   *O ninguna.* Puede que las roscas se estén culpando unas a otras para no ver lo que de verdad pasa: que la ciudad está cambiando sus reglas, y que a ellas tampoco les pidió permiso.
 ]
+
+// With the photos of pp. 163 and 164 out (Jose, 2026-12-07), the chapter's text ends on p. 168, a left page: the right
+// one, before chapter five's opener, is a full-page photo, the Knoche mausoleum («La libreta del alemán», «El
+// laboratorio de Buena Vista»). The break first, or the float lands on p. 168.
+#book-only(pagebreak(weak: true))
+#art-page("knoche-mausoleo")[]

@@ -787,6 +787,40 @@
   it. The h2 titles in the text now hang it in the left margin on wide screens, as h3, h4 and the run-in heads did
   (their icons' right edges in one column); the bars, sidebar titles, captions and page titles have it inside, just
   before the text. Still 951 links, the same on every page.
+- Los Cerros' photo over its title (`las-mercedes-desde-arriba-2008`, p. 104) is lower, 280 pt instead of the kit's
+  386 (Jose, 2026-12-07), the most that lets «El cerro y los cerros» fit on p. 104 (at 282 pt it stays on p. 105).
+  «El secuestro exprés» now opens p. 105; from «Las Mercedes» to «Ejemplo: La plaza Sucre» five entries move one page
+  earlier. Los Cerros still ends on p. 121, whose right column now stops about halfway down, and nothing after it
+  moved.
+- A photo at the foot of Los Cerros' last page, p. 121 (Jose, 2026-12-07: «a half page»; `art-bottom`): the forested
+  ridge of El Volcán with its antennas (`cerro-el-volcan-antenas`, 2013, a vetted alternate of the bank), under «El
+  Volcán y los caseríos». 220 pt, not the kit's 332: at 225 pt the page's text no longer fits above it, the photo
+  floats to a page of its own and every later page moves (a half page would also need El Hatillo's photo on p. 116
+  below 240 pt). The text now runs over both columns above it; the page map is unchanged; the credits list the photo.
+- El Ávila (Jose, 2026-12-07): the strip at the foot of p. 133 (`avila-en-llamas-2010`, in Sabas Nieves) is out
+  (commented out in `07-avila.typ`), and so is the storm side panel of p. 135 (`avila-tormenta-rayos-2010`, in La
+  Silla de Caracas). The zone's text now ends on p. 136, and p. 137, before El Litoral's opener, is a full page
+  (`art-page`, empty text, as Macarao's on p. 65): Pico Naiguatá, the place the zone ends with, in silhouette under a
+  burning dawn sky (`avila-amanecer-silueta-naiguata`, 2012, a vetted alternate of the bank; it gets `opener: true`).
+  The storm went there first, but it is a mood photo of no place (Jose: a mood photo only when the page's places
+  have none). From «Ejemplo: El pico Oriental» to «Ejemplo: El topo Goering y el Anfiteatro» five entries move one
+  page earlier; nothing after El Ávila moved.
+- Territorios de los Malditos (Jose, 2026-12-07): the strip at the foot of p. 163 (`cementerio-sur-calle-solitaria`,
+  in «Los de Abajo») and the photo over «La Aduana» on p. 164 (`litoral-lanchas-al-anochecer`) are out (commented out
+  in `15-territorios.typ`). The text closes up: from «Las taquillas de Maiquetía» to «La cabaña de la neblina»
+  fourteen entries move one page earlier, and the chapter ends on p. 168, a left page. The right one, p. 169, before
+  chapter five's opener, is now a full-page photo (`art-page`, empty text): the Knoche mausoleum in the banana leaves
+  (`knoche-mausoleo`, 2012, a vetted photo of the bank; it gets `opener: true`), for «La libreta del alemán» in
+  «Lugares de poder» and «El laboratorio de Buena Vista». Nothing after the chapter moved.
+- «Leyendas y espantos» ends with a section of its own (Jose, 2026-12-07): «Las leyendas de ahora», until now the bold
+  head of a paragraph after «Otros que se cuentan», is a section title at the level of «Leyendas y espantos»; its
+  paragraph opens the section, and La Mancha Negra and «Los fantasmas del Metro» are its two entries (the text is
+  unchanged). «Otros que se cuentan», after El Silbón, now fits in p. 181's left column instead of jumping to the top
+  of the right one and leaving half the left one empty: La Mula Maniá's photo (`la-pastora-calle`, p. 179) is 245 pt
+  instead of 250 (at 248 pt the sidebar jumps). The new section opens p. 181's right column; La Mancha Negra's photo
+  stays at the foot of p. 182, whose right column now has only the last ganchos of «Los fantasmas del Metro» above
+  it. The contents and the alphabetical index list the new title (`book/index.yaml`: «Leyendas de ahora, Las»); the
+  rest of the page map is unchanged.
 
 ### Written by Claude (drafts, not approved)
 

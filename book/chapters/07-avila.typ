@@ -368,7 +368,8 @@ Qué es lo que duerme allá arriba, cada uno lo cuenta a su manera. Los Ángeles
 )[
   Sabas Nieves es la puerta del Ávila para el este de Caracas. Se entra por encima de Altamira, al final de la décima transversal, y en media hora de cuesta se llega a los dos puestos de guardaparques, a unos mil trescientos metros. El nombre es el de un guardaparques que, según cuentan, murió en su puesto de trabajo en 1974. Desde aquí suben los senderos hacia El Banquito, la Silla de Caracas y sus dos picos, y por la derecha hacia la quebrada Quintero y la cueva de los Palmeros.
 
-  #art-bottom("avila-en-llamas-2010", height: 253pt, focus: (0.5, 0.5))
+  // Out (Jose, 2026-12-07: «try to remove»); put it back by removing the «// ».
+  // #art-bottom("avila-en-llamas-2010", height: 253pt, focus: (0.5, 0.5))
 
   Es la entrada más concurrida de la montaña. El municipio de Chacao puso barras y aparatos de ejercicio junto al puesto; hay un chorro de agua y una gruta con una Virgen Milagrosa. Los guardaparques, que en 2002 eran poco más de cuarenta para todo el parque, llevan un registro voluntario de quién sube, y el reglamento del parque, de 1993, prohíbe las fogatas, el alcohol, las armas, las bicicletas, la música alta y los sacrificios de animales. Más abajo corre el cortafuegos, y más al este, en Pajaritos, está el campamento de los bomberos forestales de Inparques, el más grande del país.
 
@@ -416,8 +417,6 @@ Qué es lo que duerme allá arriba, cada uno lo cuenta a su manera. Los Ángeles
 
   Antes de 1800, dicen los cronistas, ningún caraqueño se había atrevido a subir. Humboldt preguntó en vano en la ciudad por alguien que hubiera estado arriba, y el 2 de enero de 1800 subió él, con Bonpland y unos pocos acompañantes. En 1812, después del terremoto, se dijo que la Silla se había hundido casi cien metros. En 1843 un gran fuego en la Silla asustó a la ciudad, y el 8 de abril de 1872 los excursionistas del británico James Mudie Spence hicieron una fogata y lanzaron cohetes desde arriba (ver «El volcán»). El 27 de noviembre de 1956 se estrelló en la ladera el José Martí; en 1960 un incendio de once días quemó mil cuatrocientas hectáreas, desde el pie de la ladera hasta la cima de la Silla, y en 1962 los palmeros de Chacao pusieron una cruz junto al pico Oriental.
 
-  #art-side("avila-tormenta-rayos-2010", focus: (0.5, 0.5))
-
   En 2010 la Silla pasa la primera mitad del año casi sola, con las rutas altas restringidas por la sequía y el parque cerrado unas semanas. En marzo, el fuego de Sebucán sube por la ladera debajo de la Silla, y desde las urbanizaciones se ve la montaña encendida de noche. Cuando vuelven las lluvias, vuelven los que acampan en los picos con permiso de Inparques y los que suben un domingo para ver el valle desde arriba.
 ]
 
@@ -464,3 +463,10 @@ Qué es lo que duerme allá arriba, cada uno lo cuenta a su manera. Los Ángeles
 
   En 2010, el este de la montaña es el que más arde. Entre febrero y abril, el fuego quema más de cuatrocientas hectáreas en Curupao e Izcaragua, en el extremo de Guarenas y Guatire, y en la ladera sureste se cuentan ciento catorce incendios en seis días de abril. El 24 de marzo se apaga el foco más alto, en la Cabeza de Elefante, y a finales de mes arden todavía el estribo de La Julia, Dos Banderas y la quebrada Galindo. Cuando se reabren las rutas del este, los excursionistas que vuelven a la fila dicen que la montaña huele a quemado hasta que llegan las lluvias.
 ]
+
+// El Ávila's text ends on p. 136 (Jose, 2026-12-07: the photo at the foot of p. 133 is out, and the storm photo, a
+// side panel in La Silla de Caracas before, is out too): a full page on p. 137, before El Litoral's opener, shows
+// the place the zone ends with, Pico Naiguatá in silhouette at dawn (Jose: a mood photo only when the page's places
+// have none). The break first, or the float lands on p. 136.
+#book-only(pagebreak(weak: true))
+#art-page("avila-amanecer-silueta-naiguata", focus: (0.62, 0.5))[]

@@ -624,7 +624,9 @@ Los Poltergeists, cuya pulsión es el terror y que de noche son los dueños de l
 
 A la una de la mañana, la hora en que salen los espantos, las ánimas en pena y los espíritus burlones, baja de La Sabana del Blanco una mula gris, enorme, con las patas de adelante amarradas. Echa espuma por la boca, tiene los ojos malos, patea y huele a azufre. Viene envuelta en un remolino de polvo y chispas, y no se para hasta la fuente de Dos Pilitas, donde trata de beber y no puede, y eso la pone más brava. A las tres, cuando suenan las campanas de la Catedral, se va. El nombre se lo pusieron los arrieros, que de noche amarraban así a sus mulas, maniadas, para que no se fueran; y en la Burriquita se canta todavía: «No le tengas ningún miedo, que no es la mula maniá». Otros cuentan otra historia: que era la mula de una mujer cruel, que se quemó en un incendio en la Guerra de Independencia, y que desde entonces anda echando candela por los campos.
 
-#art-top("la-pastora-calle", height: 250pt, focus: (0.5, 0.5))
+// 245 pt, not 250 (Jose, 2026-12-07): with it «Otros que se cuentan», after El Silbón, fits in p. 181's left column
+// (at 248 pt it jumps to the right one).
+#art-top("la-pastora-calle", height: 245pt, focus: (0.5, 0.5))
 
 #field([Dónde se cuenta], [De La Sabana del Blanco a las esquinas de Dos Pilitas, en La Pastora (ver «La Pastora»). La fuente ya no existe; la esquina se quedó con el nombre.])
 
@@ -805,7 +807,9 @@ El Libro de Reglas habla del Silbador Nocturno (#lr(<c8-ES-06887>)), una plaga q
   *El Hachador.* Un leñador que trabajó un Viernes Santo y se quedó cortando para siempre: en el monte se oyen sus hachazos. En 2010 el parque del Ávila estuvo cerrado del 25 de marzo al 12 de abril, y el Viernes Santo, 2 de abril, no había nadie arriba; los guardaparques lo oyeron igual. Usa la ficha del Silbador Nocturno, con «hachar» en lugar de «tocar música».
 ]
 
-*Las leyendas de ahora.* Caracas sigue inventando espantos. Los de ahora no salen de las esquinas sino de las autopistas y del Metro, y van de boca en boca y de teléfono en teléfono.
+== Las leyendas de ahora
+
+Caracas sigue inventando espantos. Los de ahora no salen de las esquinas sino de las autopistas y del Metro, y van de boca en boca y de teléfono en teléfono.
 
 === La Mancha Negra
 

@@ -2791,6 +2791,7 @@
   date: '2012-08-31'
   subject: 'Dawn from Pico Oriental: the black silhouette of Pico Naiguatá under a burning sky'
   note: Dark lower half for white text; crop around the peak.
+  opener: true
 
 - id: avila-neblina-pinos
   for: mood:avila
@@ -3034,6 +3035,7 @@
   subject: The stained, roofless Knoche mausoleum half swallowed by banana leaves on the Ávila north slope
   note: Portrait, 2012. No photo of the hacienda house or the laboratory found; other "Knoche" files on Commons are unrelated
     people.
+  opener: true
 
 - id: macuto-caraballeda-playas
   for: macuto-caraballeda

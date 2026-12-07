@@ -170,29 +170,29 @@ pages 202
  102 L     Ejemplo: La cruz de El Morro
  104 L Los Cerros
  105 R   Los Malditos de los Cerros
- 106 L   Las Mercedes
- 107 R     Ejemplo: La plaza Alfredo Sadel
+ 105 R   Las Mercedes
+ 106 L     Ejemplo: La plaza Alfredo Sadel
  107 R     Ejemplo: El Paseo Las Mercedes y el Trasnocho
  107 R   El Tamanaco y Valle Arriba
- 109 R     Ejemplo: El campo de golf de Valle Arriba
+ 108 L     Ejemplo: El campo de golf de Valle Arriba
  109 R     Ejemplo: La Villa Planchart
  109 R   El Cafetal y Chuao
  110 L     Ejemplo: El CCCT
  110 L     Ejemplo: El Centro Comercial Plaza Las Américas
  110 L   El casco de Baruta
  111 R     Ejemplo: La iglesia de Nuestra Señora del Rosario
- 112 L   Las Minas de Baruta
+ 111 R   Las Minas de Baruta
  113 R     Ejemplo: La Laguna Negra de La Bonita
  113 R     Ejemplo: El ambulatorio José María Vargas
  113 R   Prados del Este y La Trinidad
  114 L     Ejemplo: La hacienda La Trinidad
  114 L     Ejemplo: El Jardín Lumínico
  114 L   La Universidad Simón Bolívar
- 116 L     Ejemplo: La Casa del Rectorado
+ 115 R     Ejemplo: La Casa del Rectorado
  116 L     Ejemplo: La lucha del hombre por la cima
  116 L   El casco de El Hatillo
  117 R     Ejemplo: La iglesia de Santa Rosalía de Palermo
- 118 L     Ejemplo: La plaza Sucre
+ 117 R     Ejemplo: La plaza Sucre
  118 L   La Lagunita y Alto Hatillo
  119 R     Ejemplo: El Lagunita Country Club
  119 R     Ejemplo: La iglesia rumana de San Constantino y Santa Elena
@@ -226,11 +226,11 @@ pages 202
  134 L     Ejemplo: La quebrada Quintero y la cueva de los Palmeros
  134 L     Ejemplo: El cortafuegos
  134 L   La Silla de Caracas
- 136 L     Ejemplo: El pico Oriental
- 136 L     Ejemplo: La hondonada
- 136 L   El pico Naiguatá
- 137 R     Ejemplo: Las ruinas de Mesteatti
- 137 R     Ejemplo: El topo Goering y el Anfiteatro
+ 135 R     Ejemplo: El pico Oriental
+ 135 R     Ejemplo: La hondonada
+ 135 R   El pico Naiguatá
+ 136 L     Ejemplo: Las ruinas de Mesteatti
+ 136 L     Ejemplo: El topo Goering y el Anfiteatro
  139 R El Litoral
  139 R   Los Malditos del Litoral
  140 L   La autopista y la carretera vieja
@@ -282,22 +282,22 @@ pages 202
  163 R     Los sectores de doña Chela
  163 R   La Aduana
  164 L     El muelle de los Brito
- 165 R     Las taquillas de Maiquetía
- 165 R     El pasillo de los contenedores
- 165 R   El Monte
- 166 L     La sala de válvulas
- 166 L     El claro de las palmas
- 166 L   Las roscas débiles
- 166 L     La Corte
+ 164 L     Las taquillas de Maiquetía
+ 164 L     El pasillo de los contenedores
+ 164 L   El Monte
+ 165 R     La sala de válvulas
+ 165 R     El claro de las palmas
+ 165 R   Las roscas débiles
+ 165 R     La Corte
  166 L       La quinta de Madre Camila
- 167 R     Los hijos de la Madame
- 167 R       Las terrazas del Este
- 167 R     El Oído
- 167 R       El local trescientos uno
+ 166 L     Los hijos de la Madame
+ 166 L       Las terrazas del Este
+ 166 L     El Oído
+ 166 L       El local trescientos uno
  167 R     Los de la Central
- 168 L       El laboratorio de Buena Vista
- 168 L     El Ajuste
- 168 L       La cabaña de la neblina
+ 167 R       El laboratorio de Buena Vista
+ 167 R     El Ajuste
+ 167 R       La cabaña de la neblina
  168 L   Lugares de poder
  172 L Personas y amenazas
  172 L   La gente de la ciudad
@@ -323,6 +323,7 @@ pages 202
  178 L     La Mula Maniá
  180 L     La Sayona
  180 L     El Silbón
+ 181 R   Las leyendas de ahora
  181 R     La Mancha Negra
  182 L     Los fantasmas del Metro
  186 L Historias
@@ -342,6 +343,6 @@ pages 202
  197 R Apéndice: Créditos de las imágenes
  199 R Índice alfabético
 
-without text: 23, 46, 65, 183
+without text: 23, 46, 65, 137, 169, 183
 art-side en columna interior: -
 LR pág. ??: -
