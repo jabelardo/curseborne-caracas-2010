@@ -23,8 +23,10 @@ keys, these docs, commit messages) is **English**.
    SEBIN, the Metro, colectivos, the government), but **never the name of a real, known living or recent person**
    («el presidente», «el alcalde metropolitano»). Historical figures are fine (Bolívar, Reverón, José Gregorio
    Hernández). One exception (Jose, 2026-12-07): the calendar in «Historias» records the death of Carlos Andrés
-   Pérez (25 December 2010). Check every fact marked *(verify)* in `notes/caracas-2010-candidates.md` before it goes into the book,
-   and tell Jose what is invented.
+   Pérez (25 December 2010). Well-known people who have since died may be named when they are not tied to
+   polarising subjects such as the country's politics (Jose, 2026-12-07): artists, writers, scientists, sportsmen
+   (Cruz-Diez, García Márquez, Tobías Lasser, Foreman). Check every fact marked *(verify)* in
+   `notes/caracas-2010-candidates.md` before it goes into the book, and tell Jose what is invented.
 6. **Sources are inspiration, not text:**
    - *Damnation City* (Vampire: The Requiem) ch. 6: its district structure, themes and hooks only. No Vampire
      terms, no Newcastle names, no copied text.

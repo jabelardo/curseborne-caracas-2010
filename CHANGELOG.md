@@ -582,10 +582,35 @@
     («La Yaguara»), Macarao's pin moved to its plaza (Jose's point) and the Curucay church's example pin removed (it sat on the old one);
   - facts checked on the web: the Helicoide has two ramps and its dome was for visitors, not parking; in July 2010 the
     Supreme Court annuls the prescription granted to the 1989 defence minister (Caracazo); no comparison with «los dos
-    partidos grandes»; «el primer acueducto moderno»; the toromayma's etymology as hearsay; no Gasparini by name;
+    partidos grandes»; «el primer acueducto moderno»; the toromayma's etymology as hearsay;
   - style: about half of the repeated closings, symmetric hooks, end-of-paragraph aphorisms and repeated phrases
     rewritten; three anecdotes told twice now told once; 2010 events in the present tense; grammar and orthotypography
     («siglo XVIII», «Plaza Mayor», «Metro de Los Teques», «una jefa de Gobierno», here and in chapter two).
+- Review, batch 3 (Jose, 2026-12-07): El Sur and El Este:
+  - rules and canon: the Vorare engineer eats the souls of those who hoard water; the Sombras no longer pity (the
+    Guardianes protect the girl; an old Sombra blames the bus owner); a Corazón Negro feeds on emotions, not blood; the
+    Sombras «viven de la pena»; Muertos vs muertos in La Peste; El Rosal, Sabana Grande, Los Ruices and the morgue no
+    longer copy the Core's sample threat lists, and «El piso de los lunes» no longer copies the Core's Los Lunes;
+    Expulsionistas instead of Cultistas in the casco de Petare; Pantaleón Sotillo is «el Zurdo» (the canon already has
+    a «Gato» in Sabana Grande; index updated);
+  - living faith: the Corte Malandra is promised to, not bet on; the Virgen de los Dolores of La Dolorita is no longer
+    the monster's mask (the Liga exploits the devotion);
+  - coherence: the Furias in La Peste died in the Caracazo; hectares, dates (plaza Brión, the Gran Café's pergola,
+    La Carlota, Sabana Grande's heyday), parishes in subtitles, the 1967 collapse, the velorio hook now points to
+    «El velorio», La Urbina's Herida retitled «La salida del centro comercial»;
+  - facts: the Metro reached La Rinconada in 2006, not 2010; an embassy is inviolable, not foreign soil; the Banco
+    Federal falls three days later; the 25th edition, not 25 years; the Calvario chapel was rebuilt; the Sucre mayor
+    elected in late 2008;
+  - style: about half of the repeated closings, weekday-deadline and symmetric hooks, aphorisms and repeated phrases
+    rewritten; 2010 events in the present tense; Roman numerals for centuries; grammar.
+- AGENTS.md: well-known people who have since died may be named unless tied to polarising subjects such as the
+  country's politics (Jose, 2026-12-07); so Graziano Gasparini is named again at Macarao.
+- Pins: five places sat on the exact point of one of their «Ejemplo» sites and now have a point of their own,
+  from OpenStreetMap (research notes): Los Próceres y Fuerte Tiuna (the paseo), Plaza Venezuela y Sabana Grande
+  (the plaza; its nudge now [-6, 0], clear of the valley map's fold), the casco de Baruta (the plaza Bolívar), Los
+  Venados (the Galipán road) and La Silla de Caracas (the Pico Oriental); from Jose's points (Google Maps): El Volcán
+  y los caseríos, El Camino de los Españoles, El Teleférico (the upper station; nudge [4, -12], clear of the fold and
+  of the Hotel Humboldt), the plaza of Macarao and the Curucay church, whose example pin is back.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1230,3 +1255,9 @@
   (`git show` of the batch's commit lists them), among them the new Bellas Artes curse («No silbes de noche en la plaza
   de los Museos: los vigilantes dicen que alguien contesta desde adentro»), the señora Ramona as «yerbatera y
   despojadora», the varied «Ejemplo» closings and hooks, and the facts above.
+- **Review, batch 3** (2026-12-07), for Jose's review: every rewritten sentence in `04-sur.typ` and `05-este.typ`
+  (`git show` of the batch's commit lists them), among them the varied «Ejemplo» closings (the Calder cloud that turns
+  by itself, the bench that dawns empty, the car that starts its engine in the Sambil, the waterfall falling upwards,
+  the stool nobody serves at the Country Club, the molasses smell at La Urbina), the reworked hooks, the Vorare's
+  souls, the new threat lists, «El piso de los lunes», the La Dolorita hook and Los Palos Grandes' new boon («Los
+  conserjes saben qué apartamentos están vacíos…»).

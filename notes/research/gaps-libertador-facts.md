@@ -314,7 +314,7 @@ Legends from any period or source may be used as 2010 folklore (Jose, 2026-12-06
   - The visible remains (tunnels, viaducts, about 30 wagons overgrown on a viaduct) are on the stretch Los Teques–El Encanto, in Miranda, outside the parish (Diario La Región 2016, checked).
 
 **Named sub-sites** (parish from OSM).
-- **Iglesia de Nuestra Señora del Rosario de Curucay** and Plaza Bolívar de Macarao. The church stands on the west side of an almost square, unusually small plaza; a few mud houses remain nearby, and one of the houses of Bolívar's sister María Antonia stands on the outskirts (guiaccs, checked). OSM has no church or plaza object; the place Macarao now sits on the plaza, 10.426187, -67.035372 (Jose, from Google Maps, 2026-12-07).
+- **Iglesia de Nuestra Señora del Rosario de Curucay** and Plaza Bolívar de Macarao. The church stands on the west side of an almost square, unusually small plaza; a few mud houses remain nearby, and one of the houses of Bolívar's sister María Antonia stands on the outskirts (guiaccs, checked). OSM has no church or plaza object; the place Macarao sits on the plaza, 10.42629, -67.03518, and the church example at 10.42624, -67.03564 (Jose, from Google Maps, 2026-12-07).
 - **Las Adjuntas** station 10.42556, -67.01292 (Macarao; matches Wikipedia's 10.42556, -67.01292). Redoma de Las Adjuntas 10.42463, -67.01277.
 - **Barrio Kennedy** 10.41792, -67.02053. Av. Principal de Kennedy about 10.42143, -67.01875.
 - **Parque Nacional Macarao:** OSM relation centre 10.40523, -67.13223.

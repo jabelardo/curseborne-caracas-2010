@@ -571,10 +571,10 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
   zone: "oeste",
   parish: [Parroquia Macarao],
   kind: [Pueblo colonial, barrios y montaña en el extremo oeste],
-  coords: (10.426187, -67.035372),
+  coords: (10.42629, -67.03518),
   pin: "church",
   hope: ([El parque], [Detrás del pueblo empieza el Parque Nacional Macarao: unas quince mil hectáreas de montaña y bosque que se protegen desde 1973 porque de ellas baja el agua de los ríos Macarao, San Pedro y Jarillo, hasta el Alto de Ño León. Es la montaña que la mayoría de los caraqueños no conoce, y la que le da agua a la ciudad desde que Guzmán Blanco hizo aquí, en 1874, el primer acueducto moderno de Caracas.]),
-  wound: ([La iglesia cerrada], [La iglesia de Nuestra Señora del Rosario de Curucay tiene, según los historiadores de la arquitectura colonial, el interior más bello de Caracas. En 1996, cuando la parroquia cumplía doscientos cincuenta años, la cerraron porque sus muros ya no aguantaban, dos años después de que un cardenal coronara su imagen. Desde entonces el pueblo vive pendiente de su iglesia, y cada temporada de lluvias mira las grietas.]),
+  wound: ([La iglesia cerrada], [La iglesia de Nuestra Señora del Rosario de Curucay tiene, según el historiador de la arquitectura Graziano Gasparini, el interior más bello de Caracas. En 1996, cuando la parroquia cumplía doscientos cincuenta años, la cerraron porque sus muros ya no aguantaban, dos años después de que un cardenal coronara su imagen. Desde entonces el pueblo vive pendiente de su iglesia, y cada temporada de lluvias mira las grietas.]),
   accursed: [
     Fidelina Aular fue guardaparques de Inparques durante treinta años, y cuando se jubiló no bajó: vive en una casa de bloque a la entrada del parque, encima del pueblo, con dos perros y un conuco. Es una Custodia, de la Familia que cuida el equilibrio entre la vida y la muerte, y lo que ella vigila es la cuenca entera. Sabe quién corta árboles, quién bota basura en las quebradas, quién levanta un rancho más arriba de lo que debe, y se encarga de cada uno a su manera: a veces con una conversación, a veces con una creciente. Los comandos de la Guardia Nacional que entrenan en el parque la saludan cuando bajan; ninguno se acuerda de haberla visto subir.
   ],
@@ -594,7 +594,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
     [En los talleres del Metro en Las Adjuntas, donde duermen los trenes de la línea 2, los mecánicos encuentran cada lunes barro rojo del monte en las ruedas de un mismo vagón, que no ha salido del patio. Los Vodník de La Yaguara (ver «La Yaguara») dicen que ese barro no es del Guaire; Fidelina dice que es de muy arriba, de donde nacen los ríos; el lunes que viene, los mecánicos piensan quedarse a ver.],
   ),
   examples: (
-    (name: [La iglesia de Curucay], body: [
+    (name: [La iglesia de Curucay], coords: (10.42624, -67.03564), pin: "church", body: [
       La iglesia de Nuestra Señora del Rosario de Curucay está en el lado oeste de una plaza Bolívar casi cuadrada y muy pequeña, rodeada de algunas casas de barro; en las afueras queda una de las casas de María Antonia Bolívar, la hermana del Libertador. En un testamento de 1737 ya se habla de la «iglesia de Curucay», todavía sin terminar. Cuenta la leyenda que un indio vio a la Virgen entre las ramas de un árbol de curucay, y que la gente juntó madera al pie del árbol para hacerle allí una iglesia; pero cada noche la madera aparecía junto a la iglesita de Macarao, y el pueblo entendió que la Virgen la quería allí. Es monumento histórico nacional desde 1960, y en 1996 la cerraron porque no aguantaba.
     ]),
     (name: [El Parque Nacional Macarao], coords: (10.40523, -67.13223), pin: "generic", body: [

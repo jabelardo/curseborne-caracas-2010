@@ -62,7 +62,8 @@ valle:
   nudge:
     fuerte-tiuna: [6, 5]
     morgue-bello-monte: [6, 0]
-    sabana-grande: [3, -2]
+    sabana-grande: [-6, 0]
+    teleferico: [4, -12]
     prados-del-este: [-7, 0]
     usb: [-5, 0]
 

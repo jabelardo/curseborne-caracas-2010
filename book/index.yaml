@@ -437,8 +437,6 @@ terms:
     find: 'Milagros Díaz'
   - entry: Figuera, doña Cruz
     find: '[Dd]oña Cruz|Cruz Figuera'
-  - entry: Gato, el
-    see: Sotillo, Pantaleón
   - entry: Gilabert, los
     find: 'Gilabert'
   - entry: Gómez, Juan Crisóstomo (Juancho)
@@ -529,8 +527,8 @@ terms:
     find: 'Xiomara Silva'
   - entry: Sosa, doña Felipa
     find: '[Dd]oña Felipa|Felipa Sosa'
-  - entry: Sotillo, Pantaleón (el Gato)
-    find: 'Pantaleón Sotillo|[Ee]l Gato(?! Negro)'
+  - entry: Sotillo, Pantaleón (el Zurdo)
+    find: 'Pantaleón Sotillo|[Ee]l Zurdo'
   - entry: Tirado, Nicanor
     find: 'Nicanor'
   - entry: Torres, Luisa
@@ -547,3 +545,5 @@ terms:
     find: 'Catire Zambrano'
   - entry: Zulay, señora
     find: '[Ss]eñora Zulay'
+  - entry: Zurdo, el
+    see: Sotillo, Pantaleón
