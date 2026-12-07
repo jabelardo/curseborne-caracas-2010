@@ -572,6 +572,20 @@
     Graterol; still open
     are listed in `notes/style-guide.md` §6;
   - the January power cuts: that night the president asks the minister to resign.
+- Review, batch 2 (Jose, 2026-12-07): El Centro and El Oeste:
+  - rules and canon: the thief of the petitions is a Corazón Negro (emotions), not an Asceta; the Archivistas'
+    «el conocimiento es sacrificio»; «muertos» in lower case for the 1952 victims; una Custodia; the Guardiana de la
+    Vid Rota; the Ros as Rapaces; the señora Ramona is a yerbatera, not a bruja; Bellas Artes has a curse of its own
+    instead of the Core's museum one;
+  - coherence: dates (Cuartel de la Montaña 1941–1981, the end-of-year rains), places (Carmelitas, the UCAB,
+    Bellas Artes' parishes, Miraflores west of the Baralt), Guzmán Blanco's wife by name, a cross-reference
+    («La Yaguara»), Macarao's pin moved to its plaza (Jose's point) and the Curucay church's example pin removed (it sat on the old one);
+  - facts checked on the web: the Helicoide has two ramps and its dome was for visitors, not parking; in July 2010 the
+    Supreme Court annuls the prescription granted to the 1989 defence minister (Caracazo); no comparison with «los dos
+    partidos grandes»; «el primer acueducto moderno»; the toromayma's etymology as hearsay; no Gasparini by name;
+  - style: about half of the repeated closings, symmetric hooks, end-of-paragraph aphorisms and repeated phrases
+    rewritten; three anecdotes told twice now told once; 2010 events in the present tense; grammar and orthotypography
+    («siglo XVIII», «Plaza Mayor», «Metro de Los Teques», «una jefa de Gobierno», here and in chapter two).
 
 ### Written by Claude (drafts, not approved)
 
@@ -1212,3 +1226,7 @@
   aguantado guerras, dictaduras y terremotos, y las otras dos, medio siglo»; «Y las tres treguas de la ciudad están
   rotas.»; «*Agosto.* El 13, un periódico publica la foto de la morgue de Bello Monte; días después, un tribunal
   prohíbe las imágenes violentas.»; «(dos en La periferia)».
+- **Review, batch 2** (2026-12-07), for Jose's review: every rewritten sentence in `02-centro.typ` and `03-oeste.typ`
+  (`git show` of the batch's commit lists them), among them the new Bellas Artes curse («No silbes de noche en la plaza
+  de los Museos: los vigilantes dicen que alguien contesta desde adentro»), the señora Ramona as «yerbatera y
+  despojadora», the varied «Ejemplo» closings and hooks, and the facts above.
