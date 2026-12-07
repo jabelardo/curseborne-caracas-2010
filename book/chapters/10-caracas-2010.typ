@@ -81,7 +81,7 @@ Los Malditos más viejos recuerdan parte de todo eso. Don Severo Iturriza recuer
 
 === El año 2010
 
-Para los que lo viven, 2010 es el año del Bicentenario, de los apagones, del agua por turnos, de las expropiaciones y de las lluvias. Para los que juegan en él, es un año en que todo parece a punto de romperse y nada termina de romperse: la ciudad aguanta, como aguanta siempre, a fuerza de colas, de matar tigres y de chistes. Las fechas del año están al final de este capítulo (ver «2010, mes a mes»).
+Para los que lo viven, 2010 es el año del Bicentenario, de los apagones, del agua por turnos, de las expropiaciones y de las lluvias. Para los que juegan en él, es un año en que todo parece a punto de romperse y nada termina de romperse: la ciudad aguanta, como aguanta siempre, a fuerza de colas, de matar tigres y de chistes. Las fechas del año están al final de esta parte (ver «2010, mes a mes»).
 
 ==== La luz y el agua
 
@@ -191,6 +191,29 @@ El año tiene sus fechas. En Carnaval la ciudad se vacía hacia la playa. En Sem
 En octubre empieza el béisbol, y la ciudad se divide de verdad: Leones del Caracas o Navegantes del Magallanes. En una familia puede haber de las dos cosas, como puede haber gente de los dos lados de la política, pero nadie ha visto nunca a un magallanero celebrar en el Estadio Universitario sin que lo miren feo.
 
 A pesar de todo, o por todo eso, Caracas es una ciudad que se quiere. Los domingos el Ávila se llena de gente que sube a pie; en los bloques los vecinos se turnan para el agua, en los barrios se hacen fiestas de cuadra, y en cualquier cola alguien termina contándole su vida a un desconocido. Los caraqueños no esperan que la ciudad los salve. Se salvan entre ellos, un favor a la vez.
+
+#sidebar(title: [2010, mes a mes])[
+  #set par(first-line-indent: 0pt, hanging-indent: 9pt)
+  *Enero.* Se devalúa el bolívar. El plan de cortes de luz para Caracas dura un par de días y se suspende. Empiezan a cruzar el cielo de San Agustín las cabinas del Metrocable.
+
+  *Febrero.* El gobierno decreta la emergencia eléctrica, y el interior pasa horas a oscuras. En la plaza Bolívar, ante las cámaras, se ordena expropiar los edificios de las esquinas.
+
+  *Marzo.* Arde el Ávila. Llega la Semana Santa con el parque cerrado, y las palmas no bajan.
+
+  *Abril.* El 19, el Bicentenario: presidentes extranjeros en el Panteón y un gran desfile en Los Próceres.
+
+  *Junio.* La DISIP pasa a llamarse SEBIN.
+
+  *Julio.* En la noche del 15 al 16, en el Panteón Nacional, se abre ante las cámaras el ataúd del Libertador. El 29, la prensa recuerda el terremoto de 1967.
+
+  *Agosto.* El 13, un periódico publica la foto de la morgue de Bello Monte; días después, un tribunal prohíbe las imágenes violentas.
+
+  *Septiembre.* Elecciones parlamentarias.
+
+  *Noviembre y diciembre.* Las lluvias. Crecen los ríos, se desmoronan los cerros y miles de familias se quedan sin casa; las alojan en hoteles, en ministerios y hasta en el palacio de gobierno.
+
+  *Todo el año.* El agua por turnos, desde noviembre de 2009; los apagones sin aviso; los muertos del fin de semana; las colas; los que se van.
+]
 
 == La Caracas de los Malditos
 
@@ -339,29 +362,6 @@ Los Malditos de Caracas no son los únicos que andan de noche, y no todos los qu
 === La maldición de la ciudad
 
 Toda ciudad tiene sus maldiciones, y Caracas las lleva en la cara. Los Malditos que vienen de afuera dicen que se nota al entrar al valle: una presión en los oídos, como al bajar de la montaña, que nunca se quita del todo. Los de aquí dicen que no sienten nada, y que precisamente eso es lo grave: que la ciudad ya los tiene. Unos creen que Caracas es un nudo atado por cuatro siglos de terremotos, pestes, guerras y deslaves; otros, que la ciudad tiene una voluntad propia, y que no siempre es mala. Todos coinciden en que la ciudad se mueve, y en que en 2010 se está moviendo mucho.
-
-#sidebar(title: [2010, mes a mes])[
-  #set par(first-line-indent: 0pt, hanging-indent: 9pt)
-  *Enero.* Se devalúa el bolívar. El plan de cortes de luz para Caracas dura un par de días y se suspende. Empiezan a cruzar el cielo de San Agustín las cabinas del Metrocable.
-
-  *Febrero.* El gobierno decreta la emergencia eléctrica, y el interior pasa horas a oscuras. En la plaza Bolívar, ante las cámaras, se ordena expropiar los edificios de las esquinas.
-
-  *Marzo.* Arde el Ávila. Llega la Semana Santa con el parque cerrado, y las palmas no bajan.
-
-  *Abril.* El 19, el Bicentenario: presidentes extranjeros en el Panteón y un gran desfile en Los Próceres.
-
-  *Junio.* La DISIP pasa a llamarse SEBIN.
-
-  *Julio.* En la noche del 15 al 16, en el Panteón Nacional, se abre ante las cámaras el ataúd del Libertador. El 29, la prensa recuerda el terremoto de 1967.
-
-  *Agosto.* El 13, un periódico publica la foto de la morgue de Bello Monte; días después, un tribunal prohíbe las imágenes violentas.
-
-  *Septiembre.* Elecciones parlamentarias.
-
-  *Noviembre y diciembre.* Las lluvias. Crecen los ríos, se desmoronan los cerros y miles de familias se quedan sin casa; las alojan en hoteles, en ministerios y hasta en el palacio de gobierno.
-
-  *Todo el año.* El agua por turnos, desde noviembre de 2009; los apagones sin aviso; los muertos del fin de semana; las colas; los que se van.
-]
 
 Para los mundanos, 2010 es el año de los apagones y del agua por turnos. Los Malditos lo viven de otra manera. Cuando se va la luz, en los edificios se oyen pasos que no son de nadie, y las liminalidades que dormían se despiertan. La noche en que abrieron el ataúd del Libertador, los Muertos de todo el valle se despertaron a la vez (ver «Los Malditos del Centro»). Las palmas no bajaron del Ávila, y don Ceferino dice que lo que mantenían arriba ya viene bajando (ver «Los Malditos del Ávila»). El Guaire y las quebradas arrastran hacia el mar cosas que no son piedras ni barro (ver «Los Malditos del Litoral»). Los papeles que decían de quién era cada cosa ya no valen, y los que vivían de ellos no saben a quién comprar. Y las tres treguas de la ciudad están rotas.
 

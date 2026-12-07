@@ -720,6 +720,11 @@
   Bolívar.», «Teléfonos.», the elders' names, the ganchos of «Historias»), 951 links in all. Left out: the labels
   with a colon («Cuándo:», «Amenazas Comunes:»), the slang glossary's words, the place pages' fields and the stat
   blocks. No page lost an id and the text is unchanged.
+- «2010, mes a mes» (Jose, 2026-12-07): the sidebar moves from the end of chapter two (p. 22) to the end of its first
+  part, just before «La Caracas de los Malditos», at the foot of p. 17. The part now opens p. 18 at the top, and
+  «La Caracas de los Malditos» to «La maldición de la ciudad» move one page (pp. 18–22, each on the other side).
+  The chapter still ends on p. 22, which keeps only its left column of text; the book stays at 202 pages and
+  nothing after the chapter moved.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1399,3 +1404,5 @@
   rewritten calendar lines («La foto de la morgue en el periódico», «La fotógrafa en la cámara fría», «San Pedro: la
   parranda que se detiene frente a la zanja», «Se anuncia que veinticinco familias vivirán en Miraflores», «La ley
   habilitante: el baúl de Fuerte Tiuna»).
+- **«2010, mes a mes» moved** (2026-12-07), for Jose's review: in «El año 2010», «Las fechas del año están al final
+  de este capítulo» now reads «al final de esta parte», since the sidebar now ends the part «Caracas, 2010».
