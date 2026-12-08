@@ -1,18 +1,3 @@
-// Capítulo dos: Bienvenidos a Caracas. Written by Claude for Jose's review (2026-12-06); not approved yet.
-// The city twice (Jose, 2026-12-06: chapters two and three became the two parts of one chapter):
-// - «Caracas, 2010»: the mundane city the players live in: the valley and the coast, four centuries in a few
-//   paragraphs, the year 2010 (light and water, the dollar, the Bicentenario, fear, the ones who leave), getting
-//   around and how caraqueños talk. The Malditos come in only at the edges.
-// - «La Caracas de los Malditos»: what the Recorrido says about the Malditos (the zones' rules, the truces, the
-//   Families, the elders and the hunters), with no new place: each «ver …» points to the zone entry that tells the
-//   details. Kept from the canon (notes/existing-canon.md §5): no source names a ruler of Caracas; territorial
-//   accords exist; the Camada de Lyka and the Guardianes de la Vid Rota weigh in «la política oculta de Caracas». No
-//   number of Malditos (Jose's decision 14; the «¿Cuántos son?» text is the draft in
-//   notes/research/accursed-density.md §5).
-// 2010 facts are checked in notes/research/*-facts.md (dollar and banks: este-facts; water and power: sur-facts and
-// centro-facts; Metro: sur-facts and centro-facts; the morgue photo: gothic-venezuela; Vargas: litoral-facts); what
-// is invented is listed in CHANGELOG.md. Living people go by their office; the dead politicians named all died
-// before 2010. Four heading levels: the chapter, its two parts, their sections and the sections' subsections.
 #import "../template.typ": *
 
 #chapter-opener(
