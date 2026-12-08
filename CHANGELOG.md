@@ -307,9 +307,9 @@
     a growing Twitter; notes from 2 to 100 Bs.F and people still counting in old bolívares; the guacamayas at dusk;
     the Leones del Caracas at the Estadio Universitario; the words of the glossary.
 - Families, not Lineages (Jose, 2026-12-06): chapter three's list of elders gave doña Chela as «Muerta» and the abuela
-  Apolonia as «Primordial». Doña Chela is now a Sombra and Apolonia belongs to the Camada de Lyka, in the list, in the
+  Saturnina as «Primordial». Doña Chela is now a Sombra and Saturnina belongs to the Camada de Lyka, in the list, in the
   Families' paragraphs and in their zone entries (El Cementerio General del Sur, El Volcán y los caseríos). Canon names
-  neither Family: Apolonia's follows her werewolf stat block in «El lobo al que alimentas»; doña Chela's is a choice
+  neither Family: Saturnina's follows her werewolf stat block in «El lobo al que alimentas»; doña Chela's is a choice
   (see «Written by Claude»). Only the four pages with those sentences changed.
 - Introducción (2026-12-06, `book/chapters/11-introduccion.typ`): chapter one, first in the book, as in the plan's
   outline: what the book is and what is in it, «Una caja de herramientas» (with the sidebar «Cuatro maneras de
@@ -339,9 +339,9 @@
     as Jose asked, each also has its points and contact tags for when it is a character's contact (the Core's
     Contactos, one «LR pág.»), which not every helper is. Two tags are new, in italics: _Salud_ and _Transporte_.
     The sidebar floats to the top of the next column (template `#float-top`), so it no longer leaves a gap.
-  - «Los mayores de la ciudad»: eight of chapter three's elders as Terrors (don Severo, Madre Camila, doña
+  - «Los mayores de la ciudad»: eight of chapter three's elders as Terrors (don Severo, Madre Ilona, doña
     Clementina, Misia Eloína, doña Leonor, doña Chela, doña Nieves, don Ceferino), each from the closest Core Accursed
-    block and the Recorrido's facts. The abuela Apolonia has no block: her canon one would give away «El lobo al que
+    block and the Recorrido's facts. The abuela Saturnina has no block: her canon one would give away «El lobo al que
     alimentas».
   - Core references only to stat blocks, the adversary templates and the contacts rule (six «LR pág.»).
   - Template: `#ficha[…]`, a stat block in a light box (on the site, `<div class="ficha">` with the zone's accent).
@@ -441,7 +441,7 @@
   - Three strong roscas: El Sello (paper and records: Herederos and Ascetas), Los de Abajo (the dead: Zeds and
     Sombras), La Aduana (the gates and the dollar: the Progenie de Vodník, the Red, Munificentes, the Liga). El Monte,
     the oldest pact (the Camada de Lyka, the Guardianes de la Vid Rota and the Vorare of La Mariposa), says it is not
-    a rosca. Four weak ones: La Corte (Madre Camila), Los hijos de la Madame (Gaki), El Oído (Ocho Manos), Los de la
+    a rosca. Four weak ones: La Corte (Madre Ilona), Los hijos de la Madame (Gaki), El Oído (Ocho Manos), Los de la
     Central (Hydes and Archivistas). Each has what it believes, its members, «Quién da la cara», «Cómo se la
     descubre», «Con quién pelea», territories and hooks.
   - Fourteen territory blocks («Territorio: real/liminal», reserves, Defensa, Heridas, Bazas), all on one
@@ -636,11 +636,11 @@
     Naiguatá's evil stays outside the church;
   - facts: the Los Teques hospital opened in 1988, without naming a president;
   - La Colonia Tovar rewritten from scratch (Jose: the old entry stigmatised the town's real people): no Family lives
-    there; the fog is a border with the Afuera and Malditos flee up from Caracas; the abuela Apolonia lived above the
+    there; the fog is a border with the Afuera and Malditos flee up from Caracas; the abuela Saturnina lived above the
     town until the road came, and her cabin is still there; new hooks (the 8 April parade; Jose's: a Caracas family
     buys land next to the cabin, whose liminality changes everything around it), new «Ejemplo» closings; the eugenist
     and the 1953 anecdote dropped; also in «El Junquito» and the calendar («La casa nueva de la Colonia»);
-  - the abuela Apolonia (Jose): what is known of her is her rosca, that she looks younger than she is and that many
+  - the abuela Saturnina (Jose): what is known of her is her rosca, that she looks younger than she is and that many
     fear her; her ritual stays out of the book so as not to give away «El lobo al que alimentas» (El Volcán, «Los
     mayores», El Monte, El Ajuste);
   - «Territorios de los Malditos»: a fifth weak rosca, «El Ajuste» (Jose: Malditos who take justice into their own
@@ -652,7 +652,7 @@
   - rules: every territory block checked against the territory rules the chapter follows (privately, notes in
     `sources/`): the mechanics hold; the water valve's cut is temporary, the claro's recharge goes to its owners, and
     «A la ofensiva» is now «Mano dura»; the opening of «Los territorios» reworded in our own images;
-  - coherence: the abuela Apolonia's phrase only in the introduction; the introduction tells what strong and weak
+  - coherence: the abuela Saturnina's phrase only in the introduction; the introduction tells what strong and weak
     roscas bring; El Oído works for no rosca; don Lisandro is the one who does not age; Carmen de Uria and the Gaki;
     El Ajuste among the suspects of the Ciudad Universitaria; El Ajuste's hook moved to La Vega;
   - style: five hooks varied (no weekday deadlines), repeated phrases and the closing aphorism of Carmen de Uria
@@ -854,6 +854,11 @@
 - Version 0.3 (8 December 2026) on the credits page, for a delivery.
 - Chapter two's opening fiction: the macaw stands on a traffic light in Altamira, not on the Cota Mil, an expressway
   with no traffic lights (Jose, 2026-12-08).
+- Two elders renamed (Jose, 2026-12-08): Madre Camila Hadrid is now **Madre Ilona Varga**, because the Core's Báthory
+  matriarch, in its chapter 2 fiction, is «Madre» Camilla Hadrid, and the abuela Apolonia is now the **abuela
+  Saturnina**: every mention, Madre Ilona's section, the territory «La quinta de Madre Ilona», the index and
+  `notes/existing-canon.md`; the same names in the Personajes book (Evi) and the Foundry modules. The rest of the
+  book's people were checked against the Core: no other name is shared. Page map unchanged but for the two headings.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1102,7 +1107,7 @@
       a closed Boleíta Sur factory and the Sin Rostro;
     - the dengue and taking out the Cristo de la Salud, with the Hermanas de la Cruz; the man in the hat gone from
       Bárbaro Rivas's paintings; the old cemetery by Campo Rico opened by the October rains, and the Gaki;
-    - a Báthory hermano who went up without permission (Madre Camila's deadline is Saturday); a war between two
+    - a Báthory hermano who went up without permission (Madre Ilona's deadline is Saturday); a war between two
       sectors; the weeping stone of the Virgen at La Dolorita and the Liga.
   - The supernatural side of every real place is invented: the back table of the Gran Café, the dark fountain, the
     old corner behind the Cubo Virtual, the Monday floor in El Rosal (Los Lunes), the barefoot footprints at San José
@@ -1121,7 +1126,7 @@
     money at night; playing the number you dream; the blessed palm behind the door, and burning it if it falls;
     standing in a door frame (or opening the door) in an earthquake; asking the Ávila's permission; the candle where
     someone died in the street, kept until the novenario. Every other line is invented.
-  - Canon used: Madre Camila Hadrid and her Country Club court; Misia Eloína and the La Florida wakes; Norberto, «hermano
+  - Canon used: Madre Ilona Varga and her Country Club court; Misia Eloína and the La Florida wakes; Norberto, «hermano
     Maven»; don Severo (ver «Bellas Artes»); the Gilabert (La Premiere); Teodoro Volsce's death in 2009; the line on the
     two hungers of the east (Los Palos Grandes and Petare). Not used: the canon's places in Sabana Grande (the antique
     shop, the bookstall, the pawnshop, El Purgatorio, the café Artes Oscuras), the Galería Volsce, Alex Volkov's
@@ -1198,11 +1203,11 @@
     Carlos Andrés Pérez, who dies in Miami on 25 December 2010 (named after Jose's decision 15 of 2026-12-06).
   - Maldiciones Comunes: all invented. Some build on real things: the jabillo's spiny trunk and the fruit that
     bursts with a bang, the old taboo on toasting with an empty glass, the Santa Rosalía festival's paper balloons.
-  - Canon used: Madre Camila Hadrid and her Country Club court (only as a distant power, and her wish to catch the
-    Monaguillo); the abuela Apolonia (only her name, her wish for peace on her mountain and her chained dirt road;
+  - Canon used: Madre Ilona Varga and her Country Club court (only as a distant power, and her wish to catch the
+    Monaguillo); the abuela Saturnina (only her name, her wish for peace on her mountain and her chained dirt road;
     none of her secrets); Z.E.D. & Colleagues (ver «La morgue de Bello Monte»); the Gilabert (La Premiere), with
     Montserrat as a new relative. Not used: the Las Mercedes clubs of the canon (Aurora, the Champagne Room), Evi's
-    agency, the Tamanaco bar of the stories, tía Shiori's house, the Volsce mansion, Apolonia's finca as a place to
+    agency, the Tamanaco bar of the stories, tía Shiori's house, the Volsce mansion, Saturnina's finca as a place to
     visit, Ren's raves in the El Hatillo haciendas, and Colinas de Bello Monte.
 - **El Ávila** (`book/chapters/07-avila.typ`), all of its Spanish text, for Jose's review:
   - the zone introduction, the sidebars «Waraira Repano» and «El volcán», «Los Malditos del Ávila» with its three
@@ -1366,7 +1371,7 @@
     se debe se paga»); «palanca» as the Malditos' word for their web of favours; Amparo Núñez's quinta as an asylum,
     and Misia Eloína's wakes as a place where nobody fights (a custom, not a truce); one convent of five Hermanas de
     la Cruz for the whole valley, as far as Los Teques; the venadores meeting on El Muro (canon's anonymous forum);
-    the pressure in the ears that newcomers feel; the elders who can't agree whose wake they last met at; Apolonia
+    the pressure in the ears that newcomers feel; the elders who can't agree whose wake they last met at; Saturnina
     speaking of «los monstruos que gobiernan el valle» (LOBO's words) and the rumour that predatory Malditos don't
     come back from her finca (in canon she hunts them; here it is only hearsay, so as not to spoil the adventure).
   - It ties three hooks of the zones together as the three broken truces of 2010 (the plaza Bolívar in February, the
@@ -1382,7 +1387,7 @@
     Caracazo).
 - **Two Families**, new canon: doña Chela is a Sombra (the Core's Sombras seek «la caída de quienes lo merecen» and
   don't kill, which fits her favours, her price and the black-candle hook where she swears the deaths aren't hers;
-  Sam left her for the Mavens, and the Zeds are the morgue's); the abuela Apolonia is of the Camada de Lyka, the
+  Sam left her for the Mavens, and the Zeds are the morgue's); the abuela Saturnina is of the Camada de Lyka, the
   Core's werewolves, as her stat block in «El lobo al que alimentas» is a werewolf's.
 - **Appendix and chapter labels**: «Apéndice: Créditos de las imágenes», the running foot «Apéndice», and the website's
   «Capítulos».
@@ -1418,7 +1423,7 @@
   - small inventions that tie hooks together: the black candles of the cemetery and of the Ávila fires made from
     the same wax; the frozen Hyde of the Humboldt as the seller of Knoche's notebook; don Severo wanting the notebook
     to drink what its reader knows; the campers on the Silla seeing barefoot people come down; the other containers
-    (an empresa de maletín's dollars, something Madre Camila's court awaits from Hungary); the three Families of the
+    (an empresa de maletín's dollars, something Madre Ilona's court awaits from Hungary); the three Families of the
     wake's versions (Iscariotes, Gaki, Guardianes);
   - the Introducción's new contents line and its two small changes.
 - **Leyendas y espantos** (in `book/chapters/12-personas.typ`), all of its Spanish text, for Jose's review:
@@ -1517,7 +1522,7 @@
     «Los Malditos del valle suben poco: dicen que la neblina de allá arriba no es como la de El Junquito.»;
   - «El Ajuste»: its three paragraphs, «La cabaña de la neblina» with its ficha (Escondite •, Laberinto •, Ojos y
     oídos •) and the hook «El nombre equivocado»; invented: El Muro's anonymous posts as the rosca's hand;
-  - Apolonia's new lines in «El Volcán y los caseríos», «Los mayores», El Monte's «Quiénes son» and El Ajuste;
+  - Saturnina's new lines in «El Volcán y los caseríos», «Los mayores», El Monte's «Quiénes son» and El Ajuste;
   - «Las horas de luz», reworded to match Planta Tacoa.
 - **Review, batch 6** (2026-12-07), for Jose's review: every rewritten sentence in `15-territorios.typ` (`git show` of
   the batch's commit lists them), among them the new opening of «Los territorios» («Quien lo tiene cobra, se esconde y

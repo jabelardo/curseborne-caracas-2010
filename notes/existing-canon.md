@@ -23,6 +23,10 @@ Notes on the sources:
 - The `linajes/*.typ` files hold generic Core rules text; the only local touches are rules examples («menos en el
   Metro», «en lo alto del Ávila», `PJ/linajes/hambrientos.typ:155-156`).
 - The adventure drafts in `originals/` hold no place names that the modules dropped.
+- **Two NPCs renamed** (Jose, 2026-12-08), here and in the canon: Madre Camila Hadrid is now **Madre Ilona Varga**
+  (the Core's Báthory matriarch in its chapter 2 fiction is «Madre» Camilla Hadrid, of another city), and the abuela
+  Apolonia is now the **abuela Saturnina**. The adventure's `originals/` and its two diary images (`nov-8.jpeg`,
+  `nov-14.jpeg`, «la abuela Apolonia») keep the old name. This file uses the new names throughout.
 - `~/Projects/curseborne-fvtt-adventures/adventures/el-peligro-de-la-ausencia/` is the Old West version
   of «El peligro de perderse algo», and `characters/oeste/` holds the Old West versions of the characters. Neither is
   set in Caracas, so neither is inventoried here.
@@ -111,7 +115,7 @@ mine. Where I'm not sure, the row says so.
 | «Los Palos Grandes» | R | Evi's fame works at its parties; the intro page: «el hambre de los que tienen todo en Los Palos Grandes». | Evi | `PJ/evi.typ:90-91`; `PJ/inicio.typ:86` |
 | «El Artesano, primera avenida de Los Palos Grandes» | I (a real café of that name may exist; unsure) | Café with a tree-lined terrace and a view of the Ávila; the Círculo meets there (scene 1, Saturday 17:45); Olivia's tantrum; Ana the waitress. | Alex Castro (his usual spot), Ana, Olivia | `FOMO/journal/01-escena-1.md:11-63`; `FOMO/scenes/01-el-artesano.json` |
 | «la avenida Francisco de Miranda» | R | Jammed in the opening read-aloud. | — | `FOMO/journal/01-escena-1.md:17` |
-| «su quinta del Country Club» | R/I | Madre Camila Hadrid's house; the Casa Báthory's ruthless court. | Madre, Evi | `PJ/evi.typ:15-16` |
+| «su quinta del Country Club» | R/I | Madre Ilona Varga's house; the Casa Báthory's ruthless court. | Madre, Evi | `PJ/evi.typ:15-16` |
 | «una cafetería de Chacao» | R/I | Laura chain-smokes there when the Círculo finds her. | Laura | `LOBO/journal/02-investigacion.md:102-104`; `LOBO/actors/laura.yml:5` |
 
 ### 1.5 Baruta (Las Mercedes, Prados del Este, Sartenejas, Bello Monte)
@@ -144,13 +148,13 @@ mine. Where I'm not sure, the row says so.
 |---|---|---|---|---|
 | «La Lagunita» («una mansión en La Lagunita») | R/I | Teodoro Volsce's mansion; Ester inherited it in 2009. | Ester, Teodoro Volsce | `PJ/ester.typ:17,21` |
 | «haciendas de El Hatillo» | R/I | Ren's raves. | Ren | `PJ/ren.typ:26` |
-| Apolonia's finca («las montañas de El Hatillo (sector El Volcán)») | R/I (El Volcán is a real sector) | Isolated family farm past a chained dirt road; the whole property has Terror (Menor); a basement with cages, butchering tables, jars of supernatural organs and a grimoire bound in human skin; three fresh mounds in the yard. Rosa brings Alex's body there. | Apolonia, Rosa, Alex Volkov (dead) | `LOBO/journal/02-investigacion.md:95`; `LOBO/journal/03-climax.md:6-71`; `LOBO/actors/apolonia.yml:6` |
+| Saturnina's finca («las montañas de El Hatillo (sector El Volcán)») | R/I (El Volcán is a real sector) | Isolated family farm past a chained dirt road; the whole property has Terror (Menor); a basement with cages, butchering tables, jars of supernatural organs and a grimoire bound in human skin; three fresh mounds in the yard. Rosa brings Alex's body there. | Saturnina, Rosa, Alex Volkov (dead) | `LOBO/journal/02-investigacion.md:95`; `LOBO/journal/03-climax.md:6-71`; `LOBO/actors/apolonia.yml:6` |
 
 ### 1.8 The Ávila and the Vargas coast
 
 | Place (as written) | R/I | What happens there | Who | Refs |
 |---|---|---|---|---|
-| «el Ávila» | R | «El Ávila mira desde arriba y no dice nada». Mateo hunts on it at night («Cazador solitario al pie del Ávila»). Apolonia knows «cada sendero oculto del Ávila». Seen from El Artesano and over Las Mercedes. | Mateo, Apolonia, Thiago | `PJ/inicio.typ:86,118`; `PJ/mateo.typ:35-36`; `PJ/hojas/mateo.typ:56`; `LOBO/journal/04-resolucion.md:13`; `FOMO/journal/01-escena-1.md:15`; `FOMO/journal/21-caracas-2010.md:21` |
+| «el Ávila» | R | «El Ávila mira desde arriba y no dice nada». Mateo hunts on it at night («Cazador solitario al pie del Ávila»). Saturnina knows «cada sendero oculto del Ávila». Seen from El Artesano and over Las Mercedes. | Mateo, Saturnina, Thiago | `PJ/inicio.typ:86,118`; `PJ/mateo.typ:35-36`; `PJ/hojas/mateo.typ:56`; `LOBO/journal/04-resolucion.md:13`; `FOMO/journal/01-escena-1.md:15`; `FOMO/journal/21-caracas-2010.md:21` |
 | «el Hotel Humboldt en la cumbre del Ávila» | R | One of the dead places Thiago broke into at 18. | Thiago | `PJ/thiago.typ:18` |
 | «La Guaira» | R | Where Alicia's Navarrese grandparents (1950s) and Gasquet's Corsican father landed. Hook: «carreras ilegales en La Guaira». | Alicia, Gasquet | `PJ/alicia.typ:10`; `PJ/gasquet.typ:8`; `FOMO/journal/09-ganchos.md:31` |
 | «las quebradas que bajan del Ávila hacia Vargas» | R | They carry more and more impossible objects; Olivia suspects it isn't the floodwater. | Olivia | `PJ/olivia.typ:16` |
@@ -194,7 +198,7 @@ Girigorie, `PJ/sofia.typ:10`), «un apellido alemán» (the Walter, `PJ/olivia.t
 | Group | Caracas presence | Refs |
 |---|---|---|
 | Herederos | Teodoro Volsce (vanished 2009) made Ester his heir and consort; the Herederos suspect she inherited «algo más que no está en ningún testamento». FOMO's Champagne Room text says they lost members near the club. | `PJ/ester.typ:17-22`; `FOMO/actors/champagne-room.yml:29-31` |
-| Casa Báthory | Madre Camila Hadrid's court in a Country Club quinta; Evi handles its PR «tanto dentro de los espacios de los Malditos como fuera de ellos»; cousin Pierre; «hermanos» (Evi's goal: humiliate one of them). | `PJ/evi.typ:13-19`; `PJ/hojas/evi.typ:54,131` |
+| Casa Báthory | Madre Ilona Varga's court in a Country Club quinta; Evi handles its PR «tanto dentro de los espacios de los Malditos como fuera de ellos»; cousin Pierre; «hermanos» (Evi's goal: humiliate one of them). | `PJ/evi.typ:13-19`; `PJ/hojas/evi.typ:54,131` |
 | Ascetas | Don Severo Iturriza, «el mayor de los Ascetas de Caracas», collects a tithe of everything Thiago learns. | `PJ/thiago.typ:23-27` |
 | Sombras | «Mayores» such as Misia Eloína; great velatorios in a La Florida funeral home, where you must arrive with a story; they call Alicia «la Navaja de Terciopelo». | `PJ/alicia.typ:29-34` |
 | Zeds: «Z.E.D. & Colleagues» | A firm that recruits the newly dead at the Bello Monte morgue and hands out contracts. | `PJ/gasquet.typ:10-12,86` |
@@ -204,7 +208,7 @@ Girigorie, `PJ/sofia.typ:10`), «un apellido alemán» (the Walter, `PJ/olivia.t
 | Archivistas | The Girigorie (Coro vault; tío Isaac). | `PJ/sofia.typ:10-14` |
 | Nefilim | The Briceño of Mérida; Tía Pastora, a Proscrita mentor. | `PJ/casi.typ:13`; `PJ/hojas/casi.typ:129` |
 | Quimeras | Watched Luis's bloodline for generations; found him in Guanare; record his changes. | `PJ/luis.typ:12` |
-| Guardianes de la Vid Rota | Abuela Ninfa in Guatopo (a hermit). LOBO names them as a Caracas Family that would take custody of Rosa or Apolonia. | `PJ/mateo.typ:28-33`; `LOBO/journal/04-resolucion.md:14` |
+| Guardianes de la Vid Rota | Abuela Ninfa in Guatopo (a hermit). LOBO names them as a Caracas Family that would take custody of Rosa or Saturnina. | `PJ/mateo.typ:28-33`; `LOBO/journal/04-resolucion.md:14` |
 | Camada de Lyka | Isabel; LOBO names it as a local Family that could execute or cage Rosa. | `PJ/inicio.typ:113`; `LOBO/journal/04-resolucion.md:14` |
 | Progenie de Vodník | The Walter family of Patanemo; cousin Roberto in the Guaire tunnels; «La Progenie la reclama». | `PJ/olivia.typ:12,16` |
 | Rapaces | The Ros of Santa Mónica (surnames Arocha, Echenique before 1936); tía Ondina; cousin Aurora; the unnamed Wyrm. | `PJ/sacha.typ:17-43` |
@@ -265,7 +269,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 | Andrés Ibarra | Ester's brother, antiquarian (archivo, seguridad). | Sabana Grande shop | Ester | `PJ/ester.typ:25`; `PJ/hojas/ester.typ:124` |
 | Perú | «ladrón y perista» (comerciante ilícito, sigiloso); Ester's «brazo fuerte». | — | Ester | `PJ/ester.typ:25`; `PJ/hojas/ester.typ:128` |
 | Harry Cagigal | «amante y guardaespaldas» (peligroso). | — | Ester | `PJ/hojas/ester.typ:132` |
-| Madre Camila Hadrid | Báthory matriarch who cursed Evi (peligrosa, influyente). | Country Club quinta | Evi | `PJ/evi.typ:13-16,74`; `PJ/hojas/evi.typ:127` |
+| Madre Ilona Varga | Báthory matriarch who cursed Evi (peligrosa, influyente). | Country Club quinta | Evi | `PJ/evi.typ:13-16,74`; `PJ/hojas/evi.typ:127` |
 | Alejandro Griffin | «relacionista Hambriento» (investigador). | — | Evi | `PJ/hojas/evi.typ:124` |
 | Pierre | «primo y rival» (escurridizo), Báthory. | — | Evi | `PJ/hojas/evi.typ:131` |
 | Silvia Tovar | «amiga de mercadeo» (informante). | — | Evi | `PJ/hojas/evi.typ:133` |
@@ -321,8 +325,8 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 |---|---|---|---|
 | Rosa Ríos | 18, Medicine at the Razetti; awoke as a **Caperucita Roja** (Terror) on 18 Nov after killing Alex. | Los Chaguaramos room; now at the finca | `LOBO/actors/rosa-rios.yml:5-12`; `LOBO/journal/00-introduccion.md:23-24` |
 | Katerin Ríos Chang | Rosa's older half-sister (Chinese and Irish descent); a contact who knows the Malditos' codes; under a blood geas. | Café Artes Oscuras | `LOBO/actors/katerin-rios-chang.yml:5-8`; `LOBO/journal/01-prologo.md:37` |
-| Bambi | Rosa's mother, Apolonia's daughter; hates Katerin; keeps her mother's family secret. | Colinas de Bello Monte | `LOBO/actors/bambi.yml:4-6` |
-| Abuela Apolonia | 80-year-old ancestral Primordial, «inquisidora de los Malditos» (Terror); prolongs her life with blood rituals sacrificing supernatural predators. No Family named; her stat block is a werewolf's (Cambiaformas, teeth, frenzy, silver), so the setting puts her in the Camada de Lyka (2026-12-06). | Finca in El Hatillo (El Volcán) | `LOBO/actors/apolonia.yml:4-11`; `LOBO/journal/03-climax.md:79-82` |
+| Bambi | Rosa's mother, Saturnina's daughter; hates Katerin; keeps her mother's family secret. | Colinas de Bello Monte | `LOBO/actors/bambi.yml:4-6` |
+| Abuela Saturnina | 80-year-old ancestral Primordial, «inquisidora de los Malditos» (Terror); prolongs her life with blood rituals sacrificing supernatural predators. No Family named; her stat block is a werewolf's (Cambiaformas, teeth, frenzy, silver), so the setting puts her in the Camada de Lyka (2026-12-06). | Finca in El Hatillo (El Volcán) | `LOBO/actors/apolonia.yml:4-11`; `LOBO/journal/03-climax.md:79-82` |
 | Alejandro «Alex» Volkov | Elite heir, Primordial predator (Espanto in the alternative version); dead in the basement in the main version. | Altamira penthouse; Aurora VIP | `LOBO/actors/alex-volkov.yml:4-12`; `LOBO/journal/00-introduccion.md:18` |
 | Laura | Rosa's best friend. | Café in Chacao | `LOBO/actors/laura.yml:4-6` |
 | Ash | Friend; survived Alex on 5 Nov; hidden in Panamá. | Panamá | `LOBO/actors/ash.yml:4-6` |
@@ -353,7 +357,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 
 - **Characters:** «Ningún personaje lleva más de 3 años maldito (desde 2007), y los textos no citan nada posterior a
   mediados de 2010» (`PJ-README:59-60`). The rule binds the 15 PCs and the book's texts, not the NPCs: don Severo,
-  Apolonia, Teodoro Volsce, Madre, Misia Eloína, Doña Chela, tía Ondina, Abuela Ninfa and Mr. Earle are all older
+  Saturnina, Teodoro Volsce, Madre, Misia Eloína, Doña Chela, tía Ondina, Abuela Ninfa and Mr. Earle are all older
   Malditos.
 - **All PCs live in Caracas in 2010**, and nothing in their present keeps any group from forming a Círculo; the past
   may happen elsewhere (`PJ-README:75-77`). No preset bonds between PCs (`PJ/inicio.typ:90-92`).
@@ -418,11 +422,11 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 | Sat 6 Nov | Ash's voice note; her family flies her to Panamá. New moon. | `LOBO/journal/00-introduccion.md:67,100` |
 | Fri 12 Nov | Rosa spends the night in the Aurora VIP with Alex. | `LOBO/journal/00-introduccion.md:68` |
 | Sun 14 Nov | Last diary entry; Rosa skips the trip to her grandmother's. | `LOBO/journal/00-introduccion.md:69` |
-| Thu 18 Nov (night) | Rosa leaves Aurora with Alex, kills him in the penthouse, becomes a Caperucita Roja, drives his body to Apolonia's finca. | `LOBO/journal/00-introduccion.md:23-24,70` |
+| Thu 18 Nov (night) | Rosa leaves Aurora with Alex, kills him in the penthouse, becomes a Caperucita Roja, drives his body to Saturnina's finca. | `LOBO/journal/00-introduccion.md:23-24,70` |
 | Fri 19 Nov | Katerin is repelled from Aurora by an invisible wall. | `LOBO/journal/00-introduccion.md:71` |
 | Sat 20 Nov (afternoon) | «El lobo al que alimentas» starts at Artes Oscuras; it ends that night at the finca. | `LOBO/journal/00-introduccion.md:46,72` |
 | Sun 21 Nov | Full moon. | `LOBO/journal/00-introduccion.md:73` |
-| December 2010 (planned) | Luis wants to fill the Poliedro; Rosa's family normally visits Apolonia in December; next new moon on 5 Dec. | `PJ/hojas/luis.typ:53`; `LOBO/journal/10-diario-de-rosa.md:53`; `LOBO/journal/00-introduccion.md:100` |
+| December 2010 (planned) | Luis wants to fill the Poliedro; Rosa's family normally visits Saturnina in December; next new moon on 5 Dec. | `PJ/hojas/luis.typ:53`; `LOBO/journal/10-diario-de-rosa.md:53`; `LOBO/journal/00-introduccion.md:100` |
 
 ---
 
@@ -433,7 +437,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 - **No source names a ruler of Caracas** as a whole, or any city-wide council or treaty body.
 - **The eldest Asceta of Caracas** is don Severo Iturriza: floor 40 of the burned Torre Este, active since the
   Gómez era, takes a tithe of what his Asceta learns (`PJ/thiago.typ:23-27`).
-- **Casa Báthory** has a local court under Madre Camila Hadrid (Country Club), with titles, «hermanos» and a cousin
+- **Casa Báthory** has a local court under Madre Ilona Varga (Country Club), with titles, «hermanos» and a cousin
   rival, and an image it manages «dentro de los espacios de los Malditos» (`PJ/evi.typ:15-19`).
 - **The Herederos:** the line of Teodoro Volsce lives on in Ester, who may hold more than she was left
   (`PJ/ester.typ:20-22`).
@@ -443,7 +447,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
   hands out kill contracts (`PJ/gasquet.typ:10-12`).
 - **The Premiere's Caracas branch** is the Gilabert family (`PJ/ren.typ:12`).
 - **Primordial territory is a real convention.** Isabel holds the blocks between El Silencio and the avenida Baralt
-  (`PJ/isabel.typ:19`). Mateo holds the edge of Cotiza and hunts the Ávila (`PJ/mateo.typ:35`). Apolonia holds her
+  (`PJ/isabel.typ:19`). Mateo holds the edge of Cotiza and hunts the Ávila (`PJ/mateo.typ:35`). Saturnina holds her
   El Hatillo mountain and demands peace in it (`LOBO/journal/04-resolucion.md:13`). Alex Volkov's offence was hunting
   «sin respetar territorios ni acuerdos», so territorial accords exist (`LOBO/journal/00-introduccion.md:18`;
   `LOBO/journal/01-prologo.md:26`).
@@ -452,7 +456,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
 
 **Elders and threats at large**
 
-- **Apolonia**, an ancestral Primordial inquisitor, kills predatory Malditos and harvests their organs; she keeps a
+- **Saturnina**, an ancestral Primordial inquisitor, kills predatory Malditos and harvests their organs; she keeps a
   grimoire of life-draining rites written in Malditos' blood (`LOBO/journal/03-climax.md:41-45`;
   `LOBO/actors/apolonia.yml:4-9`). If the Círculo pacts with her she becomes a dangerous ally who knows «las
   debilidades de los monstruos que gobiernan el valle» (`LOBO/journal/04-resolucion.md:13`).
@@ -470,7 +474,7 @@ PC sheets list contacts with tags; the tags are given in brackets. «Book» NPCs
   (`FOMO/journal/07-escena-7.md:33-37,103`; `FOMO/journal/09-ganchos.md:35-37`).
 - **The La Yaguara warehouse**: something that wants another party; Ren may have to bargain with something from the
   Afuera to destroy it (`PJ/ren.typ:34-36`; goal «Destruir un Espacio Destrozado», `PJ/hojas/ren.typ:55`).
-- **Apolonia's finca**: Terror (Menor) over the whole property, Inquietante (Moderada) in the basement; phones die
+- **Saturnina's finca**: Terror (Menor) over the whole property, Inquietante (Moderada) in the basement; phones die
   past the chain (`LOBO/journal/00-introduccion.md:89-92`; `LOBO/journal/03-climax.md:14-16`).
 - **Liminalities:** «las escaleras del metro que bajan un piso de más», and the Boquerón tunnel when the lights go out
   (`PJ/kai.typ:17`). Ways «a los lugares que no salen en los mapas» are recorded in the Briceño notebooks
@@ -515,7 +519,7 @@ below says which facts must stay true and which plots not to copy, not which pla
 | Tía Shiori's house in Prados del Este; the San Agustín del Sur squat; the metro stairs and the Boquerón tunnel as liminalities | Kai |
 | Casi's office near the tribunals | Casi |
 | Sofía's Los Chaguaramos room | Sofía |
-| Aurora (Las Mercedes); the Altamira penthouse; Apolonia's finca in El Volcán; Bambi's flat in Colinas de Bello Monte; Rosa's quinta in Los Chaguaramos; Artes Oscuras | «El lobo al que alimentas» |
+| Aurora (Las Mercedes); the Altamira penthouse; Saturnina's finca in El Volcán; Bambi's flat in Colinas de Bello Monte; Rosa's quinta in Los Chaguaramos; Artes Oscuras | «El lobo al que alimentas» |
 | The Champagne Room (Las Mercedes funeral home); El Artesano; Doña Carmen's and Henry's flats in La Candelaria; Vicki's house in Pinto Salinas | «El peligro de perderse algo» |
 
 **Plot shapes already used, best not repeated:**
@@ -526,7 +530,7 @@ below says which facts must stay true and which plots not to copy, not which pla
   **Altamira** sits at the centre both times. A third club-in-Las-Mercedes or missing-socialite plot would be the
   third copy.
 - **A cursed party venue:** the Champagne Room, and Ren's warehouse.
-- **An elder who feeds on younger Malditos or kin:** Apolonia, the Ros Wyrm, and don Severo (secrets).
+- **An elder who feeds on younger Malditos or kin:** Saturnina, the Ros Wyrm, and don Severo (secrets).
 - **A mentor or sire who vanished:** Mr. Earle (2007), Teodoro Volsce (2009); tía Ondina killed.
 - **Antique dealers:** Ester's family shop, Andrés Ibarra, Ofelia Sarmiento, Salomón Toledano. Four already.
 - **A secret video or blackmail** (Thiago); **a reporter tracking money** (Luis); **a judge who owes a favour**
@@ -595,7 +599,7 @@ below says which facts must stay true and which plots not to copy, not which pla
    Guatopo. LOBO treats them as a Caracas Family that would take custody of two Primordial Terrors
    (`LOBO/journal/04-resolucion.md:14`). Not a contradiction, but the new setting needs a Caracas Guardianes presence
    if LOBO's line is to stand.
-8. **El Hatillo is used twice.** Ren throws raves in El Hatillo haciendas (`PJ/ren.typ:26`), and Apolonia, who
+8. **El Hatillo is used twice.** Ren throws raves in El Hatillo haciendas (`PJ/ren.typ:26`), and Saturnina, who
    demands peace in her territory, lives in the El Hatillo mountains. Not a contradiction; a possible friction.
 9. **Hospital Vargas** (FOMO) is in Caracas's San José parish, not in Vargas state: don't group it with the coast.
 10. **Small nit:** Kai's grandfather came «a mediados del siglo XX para las obras del Guri» (`PJ/kai.typ:11`); the

@@ -289,7 +289,7 @@ pages 202
  165 R     El claro de las palmas
  165 R   Las roscas débiles
  165 R     La Corte
- 166 L       La quinta de Madre Camila
+ 166 L       La quinta de Madre Ilona
  166 L     Los hijos de la Madame
  166 L       Las terrazas del Este
  166 L     El Oído
@@ -310,7 +310,7 @@ pages 202
  173 R     Profanadores
  174 L   Los mayores de la ciudad
  174 L     Don Severo Iturriza
- 174 L     Madre Camila Hadrid
+ 174 L     Madre Ilona Varga
  174 L     Doña Clementina Mijares
  175 R     Misia Eloína
  175 R     Doña Leonor Brandt

@@ -173,7 +173,7 @@ En el patio del puerto de La Guaira hay un contenedor que doña Nieves Brito, de
   [*El ahogado.* Un estibador aparece ahogado en el muelle con la boca llena de isópodos, unos bichos de las profundidades que parecen cochinillas del tamaño de una mano. Los Brito dicen que no fueron ellos. Los Zeds se llevaron el cuerpo antes de que lo viera la policía, y el que quiera hacerlo hablar tendrá que negociar con la firma.],
   [*El patio.* De noche, entre las pilas de contenedores, el número es lo de menos: el de doña Nieves está frío al tacto aunque el sol le haya dado todo el día, y por dentro, a veces, alguien canta.],
   [*Los compradores.* Los Herederos pagan en dólares y no hacen preguntas, pero tienen prisa. Los Guardianes no tienen dólares, pero creen tener la razón. Doña Nieves escucha a los dos y no le promete nada a nadie.],
-  [*Los otros.* Hay al menos tres contenedores en el patio que nadie puede permitir que se abran, y el de doña Nieves es solo uno. Otro guarda los dólares de una empresa de maletín, y otro, algo que la corte de Madre Camila espera desde Hungría. Si los funcionarios abren uno, abrirán los demás.],
+  [*Los otros.* Hay al menos tres contenedores en el patio que nadie puede permitir que se abran, y el de doña Nieves es solo uno. Otro guarda los dólares de una empresa de maletín, y otro, algo que la corte de Madre Ilona espera desde Hungría. Si los funcionarios abren uno, abrirán los demás.],
 )
 
 #field([Qué hay adentro], [Una de estas tres respuestas, o la que prefiera el Guía Narrativo.])

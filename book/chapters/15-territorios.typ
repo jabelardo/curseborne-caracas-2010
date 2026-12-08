@@ -39,7 +39,7 @@
 
 = Territorios de los Malditos
 
-Nadie manda en la Caracas de los Malditos, y es verdad: no hay príncipe ni consejo (ver «La Caracas de los Malditos»). Pero la abuela Apolonia habla a veces de «los monstruos que gobiernan el valle», y no se refiere a nadie que tenga una loma. Se refiere a los que tienen la ciudad por debajo: el puerto, la morgue, los registros, el agua. En Caracas se le dice rosca a cualquier grupito que se reparte lo que es de todos, y los Malditos que saben de estos lo dicen igual: las roscas.
+Nadie manda en la Caracas de los Malditos, y es verdad: no hay príncipe ni consejo (ver «La Caracas de los Malditos»). Pero la abuela Saturnina habla a veces de «los monstruos que gobiernan el valle», y no se refiere a nadie que tenga una loma. Se refiere a los que tienen la ciudad por debajo: el puerto, la morgue, los registros, el agua. En Caracas se le dice rosca a cualquier grupito que se reparte lo que es de todos, y los Malditos que saben de estos lo dicen igual: las roscas.
 
 Las Familias y los Círculos tienen los barrios, las lomas y las cuadras, que es lo que cuenta el Recorrido. Las roscas no se pelean por cuadras. Se pelean por lo que hace funcionar la ciudad: el muelle por donde entra todo, la oficina donde se firma un papel, la morgue donde se cuentan los muertos, la llave que decide qué barrio tiene agua. Un Maldito puede pasar años en Caracas sin oír hablar de ellas, y casi todos los Círculos de la ciudad han trabajado alguna vez para una sin saberlo.
 
@@ -316,13 +316,13 @@ Lo forman los Primordiales de la Camada de Lyka, que cuidan sin cobrar sus cuadr
 
 En 2010 El Monte tiene más poder que nunca, y más miedo. Es el año más seco en más de un siglo: los embalses bajan, el agua llega por turnos y el que decide los turnos decide la vida de medio valle. Y el Ávila arde: setenta y cinco incendios de diciembre a abril, y por primera vez en doscientos cuarenta años los palmeros no cortaron en la montaña las palmas del Domingo de Ramos (ver «Chacao»).
 
-#field([Quiénes son], [La abuela Apolonia, que exige paz en su montaña de El Volcán y caza por su cuenta con El Ajuste (ver «El Volcán y los caseríos»), y la Negra Yolimar, que convirtió en familia a una docena de muchachos furiosos en un gimnasio de boxeo de El Valle (ver «El Valle»). Don Ceferino Ortega, que escoge cada año a los palmeros de Chacao (ver «Chacao»); doña Eloísa Requena, que vive sobre la cuenca de La Mariposa desde antes de la represa (ver «La Mariposa»); y la señora Herminia, que cuida la montaña de El Junquito (ver «El Junquito»). Y uno que no es de ninguna de las dos Familias: el ingeniero Édgar Álvarez, un Vorare que decide en la planta de Las Mayas qué sectores reciben agua primero, y al que protege la Camada de El Valle.])
+#field([Quiénes son], [La abuela Saturnina, que exige paz en su montaña de El Volcán y caza por su cuenta con El Ajuste (ver «El Volcán y los caseríos»), y la Negra Yolimar, que convirtió en familia a una docena de muchachos furiosos en un gimnasio de boxeo de El Valle (ver «El Valle»). Don Ceferino Ortega, que escoge cada año a los palmeros de Chacao (ver «Chacao»); doña Eloísa Requena, que vive sobre la cuenca de La Mariposa desde antes de la represa (ver «La Mariposa»); y la señora Herminia, que cuida la montaña de El Junquito (ver «El Junquito»). Y uno que no es de ninguna de las dos Familias: el ingeniero Édgar Álvarez, un Vorare que decide en la planta de Las Mayas qué sectores reciben agua primero, y al que protege la Camada de El Valle.])
 
 #field([Quién da la cara], [Los operadores de válvulas de la hidrológica; los bomberos forestales voluntarios del Ávila; los muchachos del gimnasio de Cerro Grande; los viveros de El Junquito; las señoras que cada Semana Santa les preparan la comida a los palmeros. Casi todos saben que trabajan para alguien que quiere a la montaña, y les basta.])
 
 #field([Cómo se la descubre], [Un barrio que tiene agua cuando todos los de alrededor están secos. Un incendio que se apaga solo antes de que lleguen los helicópteros. Una ofrenda de frutas en una toma de agua, fresca todas las mañanas.])
 
-#field([Con quién pelea], [El Monte dice que no pelea con nadie, y casi todos pelean con él. La Aduana, porque la Progenie se cree dueña del agua; La Corte, porque Madre Camila no soporta que unos montañeros tengan la última palabra; El Sello, porque nada de lo que El Monte tiene está escrito. Y el cofre de 1863, en el que dicen que la Camada salió perdiendo (ver «Lugares de poder»).])
+#field([Con quién pelea], [El Monte dice que no pelea con nadie, y casi todos pelean con él. La Aduana, porque la Progenie se cree dueña del agua; La Corte, porque Madre Ilona no soporta que unos montañeros tengan la última palabra; El Sello, porque nada de lo que El Monte tiene está escrito. Y el cofre de 1863, en el que dicen que la Camada salió perdiendo (ver «Lugares de poder»).])
 
 === La sala de válvulas
 
@@ -376,7 +376,7 @@ Dos ganchos para empezar:
 
 #bullets(
   [*Las huellas de la orilla.* La Mariposa está más baja que nunca, y en el barro de la orilla aparecen cada mañana huellas de pies descalzos que bajan al agua y no salen. Doña Eloísa dice que es el río, que quiere salir, y el ingeniero Álvarez necesita que el embalse aguante hasta las lluvias. Anoche, por primera vez, una de las huellas salió del agua.],
-  [*Candela.* Tres incendios en una semana en el Ávila, siempre de noche, siempre cerca del camino de los palmeros. Don Ceferino sospecha de La Aduana, que quiere el claro; la abuela Apolonia sospecha de todos; y los venadores de Galipán (ver «Galipán») dicen que vieron bajar a alguien con un bidón y los ojos amarillos.],
+  [*Candela.* Tres incendios en una semana en el Ávila, siempre de noche, siempre cerca del camino de los palmeros. Don Ceferino sospecha de La Aduana, que quiere el claro; la abuela Saturnina sospecha de todos; y los venadores de Galipán (ver «Galipán») dicen que vieron bajar a alguien con un bidón y los ojos amarillos.],
 )
 
 == Las roscas débiles
@@ -385,11 +385,11 @@ Las roscas fuertes no son las únicas. Hay otras más pequeñas, con pocos miemb
 
 === La Corte
 
-Madre Camila Hadrid se cree la única corte de Caracas, y La Corte es su manera de demostrarlo (ver «El Country Club»). Cree que la ciudad necesita una nobleza: títulos, ceremonias, un orden de precedencia, alguien que diga quién se sienta dónde. Las demás roscas son, para ella, gremios de comerciantes y de funcionarios. Junta a la Casa Báthory con algunos Mavens de las fiestas del este y con un par de Herederos que se cansaron del centro.
+Madre Ilona Varga se cree la única corte de Caracas, y La Corte es su manera de demostrarlo (ver «El Country Club»). Cree que la ciudad necesita una nobleza: títulos, ceremonias, un orden de precedencia, alguien que diga quién se sienta dónde. Las demás roscas son, para ella, gremios de comerciantes y de funcionarios. Junta a la Casa Báthory con algunos Mavens de las fiestas del este y con un par de Herederos que se cansaron del centro.
 
 Su problema son los enemigos. La Corte les compra horas de luz a escondidas a los de Tacoa (ver «Planta Tacoa»); tiene una caja de seguridad en un banco intervenido, y la licenciada Bracho, de El Sello, ya tiene el inventario (ver «El Rosal»); espera algo desde Hungría en un contenedor del puerto (ver «El contenedor»); y sospecha que la señora Beatriz Olavarría, la Asceta del Lagunita, le cuenta a don Severo lo que oye en las entrevistas del club (ver «La Lagunita y Alto Hatillo»).
 
-==== La quinta de Madre Camila
+==== La quinta de Madre Ilona
 
 Una quinta del Country Club con muros altos, perros, una garita y un salón de baile que nadie ha visto vacío. Las noches de recepción la calle se llena de camionetas blindadas.
 
@@ -410,7 +410,7 @@ Una quinta del Country Club con muros altos, perros, una garita y un salón de b
 
   _Escoltas propias._ Una vez por historia, tres escoltas de plantilla Escalofrío pelean por los dueños (ver «Escoltas»); no salen de la quinta.
 
-  _Señuelo._ Mejora +2 para conseguir que alguien acepte una invitación a la quinta. Nadie le dice que no dos veces a Madre Camila.
+  _Señuelo._ Mejora +2 para conseguir que alguien acepte una invitación a la quinta. Nadie le dice que no dos veces a Madre Ilona.
 ]
 
 #field([Gancho], [*La casa iluminada.* Cuando se va la luz en el este, la quinta sigue iluminada. Los vecinos empiezan a preguntar, un periodista de un diario del este quiere saber por qué, y La Corte necesita que alguien lo convenza de olvidarse del asunto antes de que llegue a Tacoa.])
@@ -511,13 +511,13 @@ Lo que queda del laboratorio de Knoche, entre el monte: paredes sin techo y, deb
 
 En Caracas casi ningún crimen se paga, y entre los Malditos ninguno: no hay policía que los busque ni juez que los condene, y la regla de no calentar la zona protege tanto al que se porta bien como al que se come a un niño en un barrio. El Ajuste cree que alguien tiene que cobrar. Lleva una lista: el Maldito que caza sin respetar acuerdos, el que vende a otro a los venadores, la cosa del Afuera que se lleva a la gente de un caserío. No tiene juicio ni apelación, y el nombre no se lo pusieron ellos: se lo pusieron los demás, como se dice en los barrios ajuste de cuentas.
 
-Lo feo es lo que hacen con lo que cobran. Franklin Paredes, el vigilante Iscariote de Prados del Este, se come a los que condena (ver «Prados del Este y La Trinidad»). Eleuterio Cedeño, el Sombra del bar más viejo de La Guaira, vive de la miseria de los culpables que oyen terminar su canción (ver «La Guaira vieja»). Y la abuela Apolonia, que se sienta también a la mesa de El Monte, caza desde hace sesenta años a los Malditos que se portan como monstruos y a los seres del Afuera que se comen a la gente. Tiene ochenta años, aparenta muchos menos, y nadie le pregunta por qué (ver «El Volcán y los caseríos»). Su justicia también los alimenta, y un hambre que se alimenta de culpables siempre encuentra culpables. No siempre aciertan, y nunca se disculpan. A veces ni se ensucian las manos: en El Muro, el foro de los venadores, aparece de vez en cuando una foto y una dirección que nadie sabe quién subió.
+Lo feo es lo que hacen con lo que cobran. Franklin Paredes, el vigilante Iscariote de Prados del Este, se come a los que condena (ver «Prados del Este y La Trinidad»). Eleuterio Cedeño, el Sombra del bar más viejo de La Guaira, vive de la miseria de los culpables que oyen terminar su canción (ver «La Guaira vieja»). Y la abuela Saturnina, que se sienta también a la mesa de El Monte, caza desde hace sesenta años a los Malditos que se portan como monstruos y a los seres del Afuera que se comen a la gente. Tiene ochenta años, aparenta muchos menos, y nadie le pregunta por qué (ver «El Volcán y los caseríos»). Su justicia también los alimenta, y un hambre que se alimenta de culpables siempre encuentra culpables. No siempre aciertan, y nunca se disculpan. A veces ni se ensucian las manos: en El Muro, el foro de los venadores, aparece de vez en cuando una foto y una dirección que nadie sabe quién subió.
 
-Las demás roscas les tienen miedo, y lo disimulan. Madre Camila sabe que está en la lista, y La Corte no da una recepción sin preguntar quién vino con quién. Los de Abajo cuentan los muertos de la ciudad, y los del Ajuste nunca llegan a la morgue. Y El Monte los tolera porque Apolonia es suya, aunque don Ceferino diga que cazar culpables no es lo mismo que respetar acuerdos.
+Las demás roscas les tienen miedo, y lo disimulan. Madre Ilona sabe que está en la lista, y La Corte no da una recepción sin preguntar quién vino con quién. Los de Abajo cuentan los muertos de la ciudad, y los del Ajuste nunca llegan a la morgue. Y El Monte los tolera porque Saturnina es suya, aunque don Ceferino diga que cazar culpables no es lo mismo que respetar acuerdos.
 
 ==== La cabaña de la neblina
 
-En el bosque nublado, encima de la Colonia Tovar, está la cabaña donde Apolonia vivió antes de mudarse a El Volcán (ver «La Colonia Tovar»). Solo se la encuentra con neblina, y alrededor de ella el bosque no es del todo de este mundo: los senderos cambian, los relojes se paran y se oyen voces donde no hay nadie. Allí lleva El Ajuste a los que juzga, y nadie sube sin que Apolonia lo sepa.
+En el bosque nublado, encima de la Colonia Tovar, está la cabaña donde Saturnina vivió antes de mudarse a El Volcán (ver «La Colonia Tovar»). Solo se la encuentra con neblina, y alrededor de ella el bosque no es del todo de este mundo: los senderos cambian, los relojes se paran y se oyen voces donde no hay nadie. Allí lleva El Ajuste a los que juzga, y nadie sube sin que Saturnina lo sepa.
 
 #ficha[
   *Territorio:* Liminal
@@ -539,7 +539,7 @@ En el bosque nublado, encima de la Colonia Tovar, está la cabaña donde Apoloni
   _Ojos y oídos._ Las investigaciones dentro del bosque de la cabaña necesitan una pista menos, y el Guía Narrativo les avisa a los dueños cuando entra, o intenta entrar, alguien que les importa.
 ]
 
-#field([Gancho], [*El nombre equivocado.* Un muchacho de La Vega lleva una semana desaparecido, y su madre jura que no era Maldito. En El Muro alguien subió su foto en septiembre, junto a la de un Hambriento del mismo barrio que se le parece mucho. Franklin Paredes empieza a dudar; Eleuterio ya escribió la canción; y la abuela Apolonia dice que la neblina no se equivoca.])
+#field([Gancho], [*El nombre equivocado.* Un muchacho de La Vega lleva una semana desaparecido, y su madre jura que no era Maldito. En El Muro alguien subió su foto en septiembre, junto a la de un Hambriento del mismo barrio que se le parece mucho. Franklin Paredes empieza a dudar; Eleuterio ya escribió la canción; y la abuela Saturnina dice que la neblina no se equivoca.])
 
 == Lugares de poder
 

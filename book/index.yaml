@@ -298,8 +298,8 @@ terms:
     main: El pasillo de los contenedores
   - entry: Pisos quemados (territorio)
     main: Los pisos quemados
-  - entry: Quinta de Madre Camila (territorio)
-    main: La quinta de Madre Camila
+  - entry: Quinta de Madre Ilona (territorio)
+    main: La quinta de Madre Ilona
   - entry: Sala de válvulas (territorio)
     main: La sala de válvulas
   - entry: Sectores de doña Chela (territorio)
@@ -382,8 +382,6 @@ terms:
     sidebar: El velorio
 
   # --- the elders ---
-  - entry: Apolonia, abuela
-    find: 'Apolonia'
   - entry: Brandt, doña Leonor
     find: '[Dd]oña Leonor|Leonor Brandt'
     main: Doña Leonor Brandt
@@ -396,9 +394,6 @@ terms:
   - entry: Eloína, misia
     find: '[Mm]isia Eloína'
     main: Misia Eloína
-  - entry: Hadrid, Madre Camila
-    find: 'Madre Camila|Camila Hadrid'
-    main: Madre Camila Hadrid
   - entry: Iturriza, don Severo
     find: '[Dd]on Severo|Severo Iturriza'
     main: Don Severo Iturriza
@@ -408,6 +403,11 @@ terms:
   - entry: Ortega, don Ceferino
     find: '[Dd]on Ceferino|Ceferino Ortega'
     main: Don Ceferino Ortega
+  - entry: Saturnina, abuela
+    find: 'Saturnina'
+  - entry: Varga, Madre Ilona
+    find: 'Madre Ilona|Ilona Varga'
+    main: Madre Ilona Varga
   - entry: Volsce, Teodoro
     find: 'Volsce'
 

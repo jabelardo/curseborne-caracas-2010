@@ -6,7 +6,7 @@
 //   it is a character's contact.
 // - «Los mayores de la ciudad»: eight of chapter three's elders as Terrors, each built from the closest Core Accursed
 //   adversary (Hambriento Parásito, Proscrito Apóstata, Muerto Soplón, Primordial Depredador, Hechicero Tirano) and
-//   from what the Recorrido says of them. The abuela Apolonia has no block: her canon one (in «El lobo al que
+//   from what the Recorrido says of them. The abuela Saturnina has no block: her canon one (in «El lobo al que
 //   alimentas») would give away the adventure.
 // - «Leyendas y espantos»: the plan's folklore (§5 item 7), a part of this chapter and not one of its own (Jose,
 //   2026-12-06). Seven espantos Caracas tells, as antagonists: three of old Caracas (the Carretón de la Trinidad, the
@@ -142,7 +142,7 @@ En 2010 el secuestro en Caracas tiene muchas formas, y la más común dura una n
 
 === Escoltas
 
-Quien tiene algo que perder en Caracas anda con escoltas: banqueros, empresarios, funcionarios, cantantes, hijos de alguien. Unos son policías de permiso, otros vienen de empresas de seguridad y otros de nadie sabe dónde. Manejan camionetas blindadas de vidrios oscuros, abren paso a empujones y no preguntan. Un escolta no sabe nada de Malditos, pero sabe cuándo alguien mira demasiado a su jefe, y eso a veces basta. La corte de Madre Camila tiene los suyos (ver «Madre Camila Hadrid»).
+Quien tiene algo que perder en Caracas anda con escoltas: banqueros, empresarios, funcionarios, cantantes, hijos de alguien. Unos son policías de permiso, otros vienen de empresas de seguridad y otros de nadie sabe dónde. Manejan camionetas blindadas de vidrios oscuros, abren paso a empujones y no preguntan. Un escolta no sabe nada de Malditos, pero sabe cuándo alguien mira demasiado a su jefe, y eso a veces basta. La corte de Madre Ilona tiene los suyos (ver «Madre Ilona Varga»).
 
 #ficha[
   *Plantilla:* Escalofrío / Espanto
@@ -210,7 +210,7 @@ En los sectores más pobres del Cementerio General del Sur, casi todas las tumba
 
 == Los mayores de la ciudad
 
-Los mayores de Caracas (ver «Los mayores») casi nunca pelean, y casi nunca pierden. Sus fichas sirven para cuando una historia llega a eso, y sobre todo para las acciones de influencia, que es donde son más peligrosos: cada uno sabe algo de los personajes, o lo puede averiguar. Todos son Terrores. La abuela Apolonia no tiene ficha aquí: es mejor encontrársela sin saber de qué es capaz.
+Los mayores de Caracas (ver «Los mayores») casi nunca pelean, y casi nunca pierden. Sus fichas sirven para cuando una historia llega a eso, y sobre todo para las acciones de influencia, que es donde son más peligrosos: cada uno sabe algo de los personajes, o lo puede averiguar. Todos son Terrores. La abuela Saturnina no tiene ficha aquí: es mejor encontrársela sin saber de qué es capaz.
 
 === Don Severo Iturriza
 
@@ -248,11 +248,11 @@ En 2010 don Severo busca el secreto del alemán de Buena Vista, y paga por cada 
   *Especial:* Lo que don Severo descubre con Leer Mentes desaparece de la memoria de su víctima. Si usa todos sus Poderes Temibles en una sola escena, los mundanos presentes olvidan la escena entera, y cada Maldito debe pagar una Complicación Moderada para recordarla.
 ]
 
-=== Madre Camila Hadrid
+=== Madre Ilona Varga
 
-Madre Camila es la matriarca de la Casa Báthory en Caracas, y su corte, en una quinta del Country Club, es la más vieja y la más cruel del este (ver «El Country Club»). Tiene títulos, ceremonias, hermanos que se disputan su favor e invitaciones que no se pueden rechazar. Quien entra sin la suya no sale.
+Madre Ilona es la matriarca de la Casa Báthory en Caracas, y su corte, en una quinta del Country Club, es la más vieja y la más cruel del este (ver «El Country Club»). Tiene títulos, ceremonias, hermanos que se disputan su favor e invitaciones que no se pueden rechazar. Quien entra sin la suya no sale.
 
-En 2010, con las expropiaciones y las invasiones en boca de todos, Madre Camila ve un enemigo detrás de cada portón. Se cree la única corte de Caracas, y no lo es. Cuando algo suyo se pierde, manda a sus cazadores a buscarlo, y no siempre espera a saber quién lo tiene.
+En 2010, con las expropiaciones y las invasiones en boca de todos, Madre Ilona ve un enemigo detrás de cada portón. Se cree la única corte de Caracas, y no lo es. Cuando algo suyo se pierde, manda a sus cazadores a buscarlo, y no siempre espera a saber quién lo tiene.
 
 #ficha[
   *Plantilla:* Terror
@@ -281,7 +281,7 @@ En 2010, con las expropiaciones y las invasiones en boca de todos, Madre Camila 
 
   *Poderes Temibles:* Mirada Aterradora x1, Ajuste de Actitud x1, Consumir x1, Adicto a las Pociones x2, Generar (Escoltas) x1
 
-  *Especial:* Si Madre Camila usa todos sus Poderes Temibles en una sola escena, se baña en la sangre derramada: recupera la mitad de sus heridas y gana Ventaja de Poder +1 hasta el final de la escena.
+  *Especial:* Si Madre Ilona usa todos sus Poderes Temibles en una sola escena, se baña en la sangre derramada: recupera la mitad de sus heridas y gana Ventaja de Poder +1 hasta el final de la escena.
 ]
 
 === Doña Clementina Mijares
