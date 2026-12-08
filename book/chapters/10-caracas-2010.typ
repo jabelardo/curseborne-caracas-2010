@@ -32,7 +32,7 @@
     El Ávila amaneció despejado \
     y nadie sabe a cómo está el dólar. \
     Una guacamaya se paró en un semáforo \
-    de la Cota Mil, y no hay quien la quite. \
+    de Altamira, y no hay quien la quite. \
     Salga temprano. \
     De noche, no se pare en los semáforos. \
     Y si ve a alguien caminando \

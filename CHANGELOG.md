@@ -852,6 +852,8 @@
   (`centro-lluvia`, p. 183) is out too: «Historias» opens on its left page as before, the book keeps its 202 pages, and
   no page outside the section moved.
 - Version 0.3 (8 December 2026) on the credits page, for a delivery.
+- Chapter two's opening fiction: the macaw stands on a traffic light in Altamira, not on the Cota Mil, an expressway
+  with no traffic lights (Jose, 2026-12-08).
 
 ### Written by Claude (drafts, not approved)
 
