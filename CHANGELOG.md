@@ -1564,3 +1564,23 @@
   - El Este (`05-este.typ`): the whole fiction, now the night watchman in his garita;
   - La Periferia (`08-periferia.typ`): the ending, now the Maldito who gets off the 4:30 camioneta where there are no
     houses.
+- **El Centro, style pass E2** (2026-12-08, approved by Jose), new Spanish lines in `02-centro.typ`:
+  - «Las esquinas»: the Ánimas corner told as the old people tell it (a painting of the souls in purgatory; plausible
+    invention), in place of «Nadie recuerda qué pasó en Ánimas…»;
+  - Ejemplos: the Metrocable cabin with its glass fogged from inside; Joaquina Sánchez on the bench facing west and
+    the buhoneros' untouched coffee (Parque Carabobo); the security cameras in the bank's basements (Carmelitas);
+    the Helicoide's dome without witnesses; Miraflores ends on the Guardia de Honor;
+  - «Los Malditos del Centro»: the night of the exhumation, the paintings falling one by one in the old houses;
+  - Pacheco's hook: three children who will eat nothing but sweets, and grow thin;
+  - cuts: «Nadie se ha preguntado por qué» (Parque Central), the moral of the Torre de David's hope, the last
+    sentence of Bellas Artes; La Francia's repeated «Nadie pregunta de dónde viene».
+- **El Oeste and El Sur, style pass E3** (2026-12-08, approved by Jose), new Spanish lines:
+  - `03-oeste.typ`: the mother asking for her son in San Juan (El Calvario's hook); Telmo Romero's book with its
+    recipe pages sewn shut in black thread; the nurse who stays after her shift with the wounded who arrive alone
+    (Pérez Carreño's hope); the children calling each other with short growls (Caricuao's hook); the hacienda ruins
+    smelling of roasted coffee and Ruperta keeping away (Caricuao zoo); cuts of the moral endings of the Manicomio's
+    and Caricuao's hopes, of the Pérez Carreño's wound, and of «de noche nadie se acerca» (parque del Oeste);
+  - `04-sur.typ`: La Peste's dead «esperando a que alguien diga sus nombres» (in place of the joke about 1918 and
+    1989); the El Valle curse about the crying child (the children of the block are asleep at that hour); the
+    Poliedro's twenty thousand hangovers, worse than usual; cuts of the watchman's sighting (Comunicación Social) and of El Valle's
+    moral ending.

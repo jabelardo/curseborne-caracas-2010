@@ -106,7 +106,7 @@ pages 202
   60 L     Ejemplo: Las chimeneas de La Vega
   60 L   Antímano
   61 R     Ejemplo: El sanatorio de El Algodonal
-  62 L     Ejemplo: La casa de Guzmán Blanco
+  61 R     Ejemplo: La casa de Guzmán Blanco
   62 L   Caricuao
   63 R     Ejemplo: El zoológico de Caricuao
   63 R     Ejemplo: Las Adjuntas

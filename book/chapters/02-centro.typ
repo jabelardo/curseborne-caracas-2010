@@ -37,7 +37,7 @@ Cada gobierno ha querido dejar su marca en el centro, y casi siempre lo ha hecho
 En 2010 el centro es, además, el escenario del poder. Aquí se celebra el Bicentenario del 19 de abril, aquí se ordena en vivo la expropiación de los edificios que rodean la plaza Bolívar, aquí se abre ante las cámaras, en el Panteón Nacional, el ataúd del Libertador. Desde 2009, la vieja Gobernación frente a la plaza es la sede de una jefa de Gobierno nombrada por el presidente, y el alcalde metropolitano electo se quedó sin palacio. Las marchas llenan la avenida Bolívar, y junto a la plaza, en la «esquina caliente», los partidarios del gobierno se reúnen a diario desde finales de 2002. Y sin embargo el centro sigue siendo de todos: de la señora que viene a sacar la cédula, del muchacho que vende chupetas en el vagón del Metro, de quien viene a pagarle una promesa al Nazareno de San Pablo. Nadie en Caracas puede decir que no lo necesita.
 
 #sidebar(title: [Las esquinas])[
-  En el centro de Caracas nadie vive en la avenida Oeste 8 ni en la calle Sur 4, aunque así digan los planos: uno vive «de Gradillas a Sociedad», «de Ánimas a Platanal», de una esquina a otra. Más de cuatrocientas esquinas tienen nombre propio, y muchas cuentan una historia. La Torre se llama así por el campanario de la Catedral; Gradillas, por las escaleritas que subían a la Plaza Mayor; Las Monjas, por el convento de las concepcionistas que Guzmán Blanco tumbó para hacer el Capitolio. En Misericordia hubo, a finales del siglo XVIII, una casa donde se recogía a locos, huérfanos y enfermos, y donde también se encerraba a presos políticos. En Peligro asaltaban a los que salían de la ciudad, y un bodeguero de la cuadra de abajo bautizó su negocio «Pele el ojo al Peligro». En El Muerto, cuentan, un soldado al que recogían entre los cadáveres de la Guerra Federal se sentó en la camilla y pidió que no se lo llevaran, que no estaba muerto. Nadie recuerda qué pasó en Ánimas, y quizá es mejor así.
+  En el centro de Caracas nadie vive en la avenida Oeste 8 ni en la calle Sur 4, aunque así digan los planos: uno vive «de Gradillas a Sociedad», «de Ánimas a Platanal», de una esquina a otra. Más de cuatrocientas esquinas tienen nombre propio, y muchas cuentan una historia. La Torre se llama así por el campanario de la Catedral; Gradillas, por las escaleritas que subían a la Plaza Mayor; Las Monjas, por el convento de las concepcionistas que Guzmán Blanco tumbó para hacer el Capitolio. En Misericordia hubo, a finales del siglo XVIII, una casa donde se recogía a locos, huérfanos y enfermos, y donde también se encerraba a presos políticos. En Peligro asaltaban a los que salían de la ciudad, y un bodeguero de la cuadra de abajo bautizó su negocio «Pele el ojo al Peligro». En El Muerto, cuentan, un soldado al que recogían entre los cadáveres de la Guerra Federal se sentó en la camilla y pidió que no se lo llevaran, que no estaba muerto. De Ánimas, los viejos dicen que en una pared de la esquina había un cuadro de las ánimas del purgatorio entre llamas, y que la gente se persignaba al pasar. La pared ya no está, y todavía hay quien se persigna.
 
   Arístides Rojas contaba que la esquina del Cují debe su nombre al árbol enorme bajo el que vivía un zapatero obsesionado con los tesoros enterrados, y que el cabildo mandó quemar todos los cujíes de Caracas en 1626 y en 1686, convencido de que traían las pestes. Y en 1814, en plena guerra a muerte, a la esquina de Jesús la llamaron «de las Cabezas», porque allí colgaban en jaulas de hierro las de los patriotas ejecutados.
 
@@ -58,7 +58,7 @@ La primera es la tregua: *en la plaza no se caza*. Dentro de la plaza Bolívar, 
 
 La segunda es más vieja que la tregua: *el que tiene el sello manda*. En el centro el poder siempre fue de papel: títulos de propiedad, actas, nombramientos, sellos. Los Herederos lo entendieron antes que nadie, y desde los tiempos del cabildo colonial tienen gente en cada oficina que importa. Pero en 2010 los papeles cambian de dueño de un mes al otro: un decreto expropia un edificio, una ley crea un cargo nuevo, un ministerio se muda y otro aparece. Los Herederos ya no saben con certeza a quién comprar, y Malditos que nunca tuvieron despacho en el centro han olido la oportunidad.
 
-La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Caracas enterró a sus muertos en las iglesias y los conventos del centro. Bajo las plazas y los teatros quedan los apestados de la colonia, los que ardieron en las piras entre los escombros de 1812, los ejecutados de 1814 y los presos de La Rotunda. Los Muertos son más numerosos aquí que en cualquier otro sitio, salvo el Cementerio General del Sur, y la noche de julio en que abrieron el ataúd del Libertador ante las cámaras, todos se despertaron a la vez.
+La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Caracas enterró a sus muertos en las iglesias y los conventos del centro. Bajo las plazas y los teatros quedan los apestados de la colonia, los que ardieron en las piras entre los escombros de 1812, los ejecutados de 1814 y los presos de La Rotunda. Los Muertos son más numerosos aquí que en cualquier otro sitio, salvo el Cementerio General del Sur, y la noche de julio en que abrieron el ataúd del Libertador ante las cámaras, en las casas viejas del centro se cayeron los cuadros de las paredes, uno por uno, como si alguien los fuera descolgando.
 
 #site(
   name: [La plaza Bolívar],
@@ -148,7 +148,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
 
   El 7 de febrero de 2010, en un recorrido televisado por la plaza, el presidente pregunta qué es ese edificio. Le dicen que joyerías privadas. «¡Exprópiese!», ordena. Dos días después el Concejo Municipal aprueba la expropiación de La Francia y de otros tres edificios de los alrededores, y los joyeros sacan sus vitrinas y sus cajas fuertes a toda prisa. Desde entonces La Francia está vacía, con las santamarías abajo y un vigilante en la puerta; se habla de un café en la planta baja y de talleres de joyería artesanal en los pisos de arriba.
 
-  El oro no desapareció: se dispersó. Los joyeros siguen trabajando en locales de las calles laterales, en apartamentos, en trastiendas. Y con CADIVI racionando las divisas, el oro es el refugio de todo el que tiene algo que guardar. Nadie pregunta de dónde viene: de las minas del sur, de las gavetas de los muertos, del cuello de alguien a quien se lo arrancaron en el Metro.
+  El oro no desapareció: se dispersó. Los joyeros siguen trabajando en locales de las calles laterales, en apartamentos, en trastiendas. Y con CADIVI racionando las divisas, el oro es el refugio de todo el que tiene algo que guardar. De dónde viene no se pregunta: de las minas del sur, de las gavetas de los muertos, del cuello de alguien a quien se lo arrancaron en el Metro.
 ]
 
 #site(
@@ -274,7 +274,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
       Al final de la avenida Baralt, el mercado de Quinta Crespo vende frutas, verduras, carne y pescado a media Caracas, y surte a los buhoneros de toda la ciudad. Alrededor, entre ferreterías y ventas de plástico, hay perfumerías esotéricas con velones de colores, esencias para el amor y el trabajo, estatuas de María Lionza y del Negro Felipe y yerbas para baños de despojo. Los Malditos que saben lo que buscan encuentran aquí casi todo, y los que no saben suelen comprar lo que no deberían.
     ]),
     (name: [El palacio de Miraflores], coords: (10.5081, -66.9191), pin: "danger", body: [
-      Al oeste de la Baralt, pasando el puente Llaguno, en la esquina de Bolero, está el palacio de gobierno. Lo construyó Joaquín Crespo como casa de familia entre 1884 y 1897, y nunca llegó a vivir en él: lo mataron en 1898. Cipriano Castro lo alquiló después del terremoto de 1900, porque decían que aguantaba los temblores, y el Estado lo compró en 1911. En 1923, el vicepresidente Juan Crisóstomo Gómez, hermano del dictador, apareció muerto a puñaladas en su cuarto; nunca se supo del todo quién fue ni por qué, y los Muertos del centro dicen que Juancho no ha salido de ese cuarto y todavía pregunta quién lo mató. Gómez cerró el palacio, que no volvió a abrirse como despacho presidencial hasta 1935. Hoy lo custodia la Guardia de Honor, y nadie se acerca sin motivo.
+      Al oeste de la Baralt, pasando el puente Llaguno, en la esquina de Bolero, está el palacio de gobierno. Lo construyó Joaquín Crespo como casa de familia entre 1884 y 1897, y nunca llegó a vivir en él: lo mataron en 1898. Cipriano Castro lo alquiló después del terremoto de 1900, porque decían que aguantaba los temblores, y el Estado lo compró en 1911. En 1923, el vicepresidente Juan Crisóstomo Gómez, hermano del dictador, apareció muerto a puñaladas en su cuarto; nunca se supo del todo quién fue ni por qué, y los Muertos del centro dicen que Juancho no ha salido de ese cuarto y todavía pregunta quién lo mató. Gómez cerró el palacio, que no volvió a abrirse como despacho presidencial hasta 1935. Hoy lo custodia la Guardia de Honor.
     ]),
   ),
 )[
@@ -404,7 +404,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
     [Desde la Puerta de Caracas, el Camino de los Españoles sube al Ávila y baja al mar: una ruta a pie que no vigila nadie.],
   ),
   hooks: (
-    [Este año Pacheco bajó en noviembre, un mes antes de tiempo, en plena lluvia, y desde entonces tres niños de la cuadra hablan en una lengua que nadie entiende. Las Esfinges quieren echarlo para siempre; la Liga de la Encrucijada Oculta dice que Pacheco es su socio y que tiene derecho a cobrar lo que se le debe.],
+    [Este año Pacheco bajó en noviembre, un mes antes de tiempo, en plena lluvia, y desde entonces tres niños de la cuadra no quieren comer nada que no sea dulce, y adelgazan. Las Esfinges quieren echarlo para siempre; la Liga de la Encrucijada Oculta dice que Pacheco es su socio y que tiene derecho a cobrar lo que se le debe.],
     [Las obras de restauración del Cuartel San Carlos destaparon el túnel de la fuga de 1975 y, debajo, otro mucho más viejo que no sale en ningún plano. Los Iscariotes reclutaron en esa cárcel durante los años sesenta y dejaron abajo algo que nadie debe ver: quieren sellar el túnel antes de que alguien baje. Justo eso no les conviene a los Sin Rostro, que buscan un camino para mover lo que no puede ir por la calle.],
     [La alcaldía le dio plazo hasta fin de mes a una vecina de noventa años para desalojar su casa, que se está cayendo. Ella no se va: dice que en el patio hay algo enterrado que la casa cuida, y que si ella sale, eso sale también.],
   ),
@@ -432,7 +432,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   kind: [Rascacielos inconcluso e invadido],
   coords: (10.5057, -66.8990),
   pin: "tower",
-  hope: ([La comunidad], [Quinientas familias que no tenían dónde vivir convirtieron el esqueleto de un banco en un barrio vertical: levantaron paredes de bloque, abrieron bodegas, pusieron reglas, botaron a los que vendían droga. Suben veinte pisos a pie con las bolsas del mercado, y siguen subiendo. Pocos lugares de Caracas dicen tan claro que la gente sigue adelante con lo que tiene.]),
+  hope: ([La comunidad], [Quinientas familias que no tenían dónde vivir convirtieron el esqueleto de un banco en un barrio vertical: levantaron paredes de bloque, abrieron bodegas, pusieron reglas, botaron a los que vendían droga. Suben veinte pisos a pie con las bolsas del mercado, y siguen subiendo.]),
   wound: ([El vacío], [Arriba de los pisos habitados la torre es puro viento: losas sin barandas, huecos de ascensor sin ascensor, cuarenta pisos de caída. La torre no perdona un descuido. Y nadie sabe cuánto va a durar: la torre no es de quienes la habitan.]),
   accursed: [
     Z.E.D. & Colleagues, la firma de los Zeds que recluta a los recién muertos, reparte contratos desde un piso vacío que los invasores prefieren no subir a ver. Nadie de la cooperativa ha entrado nunca en ese piso, y la cooperativa tampoco pregunta: los que suben por la escalera de noche para firmar algo pasan sin mirar a nadie, y no molestan.
@@ -458,7 +458,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   ),
   examples: (
     (name: [La esquina de Carmelitas], coords: (10.5080, -66.9159), pin: "archive", body: [
-      En el otro extremo de la avenida Urdaneta, la esquina de Carmelitas reúne la sede del Banco Central de Venezuela, de 1965, su Torre Financiera, de 1973, y el Correo de Carmelitas, una casa de 1781 convertida en oficina de correos en 1932, con fachada gótica. El nombre viene del convento de las carmelitas descalzas, que estuvo aquí hasta 1874 y que, según parece, tenía su propio cementerio. El 8 de enero de 2010, cuando se anuncia la devaluación, toda Caracas mira hacia esta esquina. Del convento no queda ni una pared; el nombre se quedó, y de madrugada, en los sótanos del banco, los vigilantes oyen rezar a unas monjas.
+      En el otro extremo de la avenida Urdaneta, la esquina de Carmelitas reúne la sede del Banco Central de Venezuela, de 1965, su Torre Financiera, de 1973, y el Correo de Carmelitas, una casa de 1781 convertida en oficina de correos en 1932, con fachada gótica. El nombre viene del convento de las carmelitas descalzas, que estuvo aquí hasta 1874 y que, según parece, tenía su propio cementerio. El 8 de enero de 2010, cuando se anuncia la devaluación, toda Caracas mira hacia esta esquina. Del convento no queda ni una pared; el nombre se quedó. En los sótanos del banco, las cámaras de seguridad graban de madrugada una fila de figuras que cruza un pasillo sin puertas, y los vigilantes ya no rebobinan la cinta.
     ]),
   ),
 )[
@@ -502,7 +502,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
       La levantaron los inmigrantes canarios, y el 14 de diciembre de 1708 la inauguraron con una procesión de la imagen de la Candelaria que habían traído de las islas. Es monumento histórico nacional desde 1960. Desde el 23 de octubre de 1975 guarda en su baptisterio los restos de José Gregorio Hernández, el médico de los pobres, que se trajeron del Cementerio General del Sur después de que las velas de sus devotos incendiaran la tumba (ver «El Cementerio General del Sur»). En 2010 su causa está detenida: en 2009 un segundo milagro no pasó la primera revisión en Roma, y la parroquia sigue esperando. Los devotos no esperan: le dejan flores, placas y papelitos, y cuentan que el médico se les aparece en sueños y que despiertan curados.
     ]),
     (name: [El Parque Carabobo], coords: (10.50157, -66.90483), pin: "danger", body: [
-      Donde hoy está el parque, con su estación del Metro, estuvo a finales del siglo XVIII la Casa de Misericordia, que recogía a los pobres y encerraba para corregirlas a las «mujeres de mala vida». Allí estuvo presa de 1799 a 1807 Joaquina Sánchez, la viuda del conspirador José María España, al que habían ahorcado en la Plaza Mayor. De 1810 a 1812 la casa fue cuartel de caballería de los patriotas. Cuando el parque se vacía, los buhoneros que cierran tarde oyen a una mujer rezar en voz baja, siempre la misma oración. Nadie la ha visto.
+      Donde hoy está el parque, con su estación del Metro, estuvo a finales del siglo XVIII la Casa de Misericordia, que recogía a los pobres y encerraba para corregirlas a las «mujeres de mala vida». Allí estuvo presa de 1799 a 1807 Joaquina Sánchez, la viuda del conspirador José María España, al que habían ahorcado en la Plaza Mayor. De 1810 a 1812 la casa fue cuartel de caballería de los patriotas. Cuando el parque se vacía, una mujer se sienta en el banco que mira al oeste, hacia la plaza donde ahorcaron a su marido, y espera. Los buhoneros que cierran tarde le dejan un café. En la mañana el vaso está frío y lleno.
     ]),
   ),
 )[
@@ -558,7 +558,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
 
   En enero de 2009 el Ateneo de Caracas, que ocupaba su edificio desde 1983, recibió la orden de desalojarlo para dárselo a una universidad de las artes del Estado. En 2010 el mundo del arte también está partido en dos: hay quien expone en los museos nacionales y quien ya no es invitado, quien estrena en el Teresa Carreño y quien ensaya en un garaje.
 
-  Y sin embargo, cada noche de función, la gente hace cola para entrar. Hay ópera, ballet, orquestas juveniles, teatro de vanguardia y teatro de risa; hay estudiantes de arte dibujando en los jardines y parejas que se esconden en Los Caobos. Bellas Artes es el lugar donde Caracas se acuerda de que sabe ser bella.
+  Y sin embargo, cada noche de función, la gente hace cola para entrar. Hay ópera, ballet, orquestas juveniles, teatro de vanguardia y teatro de risa; hay estudiantes de arte dibujando en los jardines y parejas que se esconden en Los Caobos.
 ]
 
 #site(
@@ -572,7 +572,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   hope: ([La utopía vertical], [Parque Central se hizo para que la clase media viviera en el corazón de la ciudad, con colegio, comercios y museo sin salir del conjunto. Cuarenta años después, las juntas de condominio siguen peleando por los ascensores y los vecinos siguen organizando la fiesta de fin de año del edificio.]),
   wound: ([El incendio], [En 2004 la Torre Este ardió mientras el país lo veía por televisión, y nada funcionó: ni los rociadores, ni las mangueras, ni los planes. Desde entonces los vecinos miran la torre quemada desde sus balcones y se preguntan qué más estará fallando sin que nadie lo diga.]),
   accursed: [
-    En el piso cuarenta de la Torre Este, rodeado de plantas quemadas y vacías, vive don Severo Iturriza, el mayor de los Ascetas de Caracas. Lleva bebiendo secretos desde los tiempos de Gómez, y cobra a los suyos un diezmo de todo lo que aprenden. Los obreros de la reconstrucción trabajan de día y nunca en el piso cuarenta: siempre falta un papel, una orden que no llega, un ingeniero que se enferma. Nadie se ha preguntado por qué.
+    En el piso cuarenta de la Torre Este, rodeado de plantas quemadas y vacías, vive don Severo Iturriza, el mayor de los Ascetas de Caracas. Lleva bebiendo secretos desde los tiempos de Gómez, y cobra a los suyos un diezmo de todo lo que aprenden. Los obreros de la reconstrucción trabajan de día y nunca en el piso cuarenta: siempre falta un papel, una orden que no llega, un ingeniero que se enferma.
 
     Los Archivistas, que también viven de saber, consideran a don Severo un ladrón de bibliotecas: lo que él bebe desaparece de la persona que lo sabía. Hace décadas que lo vigilan, y él lo sabe.
 
@@ -640,7 +640,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   ),
   examples: (
     (name: [El Metrocable], coords: (10.4942, -66.9098), pin: "generic", body: [
-      Desde el 20 de enero de 2010, cabinas de ocho puestos suben desde Parque Central hasta lo más alto de San Agustín por un cable de 1,8 kilómetros, con cinco estaciones: Parque Central, Hornos de Cal, La Ceiba, El Manguito y San Agustín. Las primeras semanas, la gente se montaba solo para ver la ciudad desde arriba. Los operadores cuentan que, en las pruebas de madrugada, una cabina que salió vacía de Parque Central llegó arriba con una persona más, y que nadie la vio bajarse.
+      Desde el 20 de enero de 2010, cabinas de ocho puestos suben desde Parque Central hasta lo más alto de San Agustín por un cable de 1,8 kilómetros, con cinco estaciones: Parque Central, Hornos de Cal, La Ceiba, El Manguito y San Agustín. Las primeras semanas, la gente se montaba solo para ver la ciudad desde arriba. En las pruebas de madrugada, una cabina salió vacía de Parque Central y llegó arriba con el vidrio empañado por dentro, como si alguien hubiera respirado contra él todo el viaje.
     ]),
     (name: [El Teatro Alameda], coords: (10.4948, -66.9050), pin: "generic", body: [
       En el sector Marín, el Teatro Alameda abrió como cine en 1943 y dejó de serlo en 1967. En 2010 está cerrado, con la fachada art déco descascarada y las puertas encadenadas. Algunas noches se oye adentro la música de una película vieja, y quien se asoma por las rendijas ve la sala llena.
@@ -686,7 +686,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
   ),
   examples: (
     (name: [La cúpula], body: [
-      En lo más alto de la espiral, la cúpula geodésica que se terminó en 1982 cubre un espacio enorme que iba a recibir a los visitantes. Desde allí se ve el valle entero. Cuando sopla el viento del Ávila, la cúpula vibra, y el sonido baja por las rampas hasta los niveles de abajo. Los que han trabajado en el edificio dicen que lo que se habla en la cúpula se oye en los sótanos, y que lo que se grita en los sótanos se oye, a veces, en la cúpula.
+      En lo más alto de la espiral, la cúpula geodésica que se terminó en 1982 cubre un espacio enorme que iba a recibir a los visitantes. Desde allí se ve el valle entero. Cuando sopla el viento del Ávila, la cúpula vibra, y el sonido baja por las rampas hasta los niveles de abajo. Lo que se habla en la cúpula se oye en los sótanos. Lo que se grita en los sótanos se oye, a veces, en la cúpula.
     ]),
   ),
 )[
