@@ -138,6 +138,19 @@ terms:
     main: [Los mayores, Los mayores de la ciudad]
   - entry: Cazadores de Malditos
     main: Los que cazan a los Malditos
+  - entry: Venadores
+    find: '[Vv]enador(?:es)?'
+    main: Los Venadores
+  - entry: Árbitros, Los
+    find: 'Árbitros'
+  - entry: Última Legión, La
+    find: 'Última Legión'
+  - entry: Ministerio de la Retribución
+    find: 'Ministerio de la Retribución'
+  - entry: Némesis
+    find: 'Némesis'
+  - entry: Underground
+    find: 'Underground'
   - entry: Maldición de la ciudad
     main: La maldición de la ciudad
   - entry: Cómo leer un lugar
@@ -421,6 +434,8 @@ terms:
     find: 'Gloria Benavides|[Ss]eñora Benavides'
   - entry: Berti, Augusto
     find: 'Augusto Berti'
+  - entry: Bertolotti, Facundo
+    find: 'Facundo Bertolotti'
   - entry: Bracho, Marisela
     find: 'Marisela Bracho'
   - entry: Brito, los
@@ -447,6 +462,9 @@ terms:
     find: '[Ee]l Coriano'
   - entry: Díaz, Milagros
     find: 'Milagros Díaz'
+  - entry: Escolástica, la hermana
+    find: 'Escolástica'
+    main: La hermana Escolástica
   - entry: Figuera, doña Cruz
     find: '[Dd]oña Cruz|Cruz Figuera'
   - entry: Gilabert, los
@@ -473,6 +491,9 @@ terms:
     find: 'Ifigenia'
   - entry: Ledezma, Saúl
     find: 'Saúl Ledezma|[Ss]eñor Ledezma'
+  - entry: Lira, Darío
+    find: 'Darío'
+    main: Darío Lira
   - entry: Llavero, el
     see: Guanipa, Néstor
   - entry: Lovera, doña Aura
@@ -499,8 +520,13 @@ terms:
     find: 'Yajaira'
   - entry: Norberto
     find: 'Norberto'
+  - entry: Novak, Wade
+    find: 'Wade Novak'
   - entry: Núñez, Amparo
     find: 'Amparo Núñez|[Ss]eñora Núñez'
+  - entry: Ochoa, Belkis
+    find: 'Belkis'
+    main: Belkis Ochoa
   - entry: Olavarría, Beatriz
     find: 'Beatriz Olavarría|[Ss]eñora Olavarría'
   - entry: Ondina, tía
@@ -539,6 +565,8 @@ terms:
     find: 'Yelitza Salazar'
   - entry: Salcedo, Mireya
     find: 'Mireya Salcedo|[Dd]octora Salcedo'
+  - entry: Saldaña, Itzel
+    find: 'Itzel Saldaña'
   - entry: Sanoja, don Evaristo
     find: '[Dd]on Evaristo|Evaristo Sanoja'
   - entry: Sifontes, don Arsenio

@@ -326,6 +326,10 @@ pages 202
  181 R   Las leyendas de ahora
  181 R     La Mancha Negra
  182 L     Los fantasmas del Metro
+ 182 L   Los Venadores
+ 182 L     Belkis Ochoa
+ 183 R     La hermana Escolástica
+ 183 R     Darío Lira
  186 L Historias
  186 L   Semillas de historia
  187 R   Historias largas
@@ -343,6 +347,6 @@ pages 202
  197 R Apéndice: Créditos de las imágenes
  199 R Índice alfabético
 
-without text: 23, 46, 65, 137, 169, 183
+without text: 23, 46, 65, 137, 169
 art-side en columna interior: -
 LR pág. ??: -

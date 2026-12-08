@@ -18,6 +18,8 @@
 //   two hooks. Living religion stays out of the monster list (sidebar «Lo que no es un espanto»;
 //   notes/style-guide.md rule 7). Sources and their strength: notes/research/folklore.md and dark-histories.md; the
 //   Metro ghosts rest on one weak source.
+// - «Los Venadores» (2026-12-08): the capital-V Venadores as antagonists, three in the city and rumours of the five
+//   branches (see the comment over the section).
 // Only Core qualities and dread powers are used; the «Especial» lines are new. «LR pág.» only for blocks and rules to
 // look up. Chapter five since «Territorios» went in before it (Jose, 2026-12-06).
 #import "../template.typ": *
@@ -815,7 +817,8 @@ Caracas sigue inventando espantos. Los de ahora no salen de las esquinas sino de
 
 En 1986 apareció en la autopista Caracas–La Guaira una mancha negra, aceitosa, que hacía patinar a los carros. En cinco años le echaron la culpa de unas mil ochocientas muertes. La limpiaban y al día siguiente volvía. Se habló de aguas negras, de asfalto malo y de sabotaje, y cada quien culpó a sus enemigos. Volvió en 1996, y en 2001 apareció también en avenidas del centro. En 2010 nadie la ha visto: la autopista tiene viaducto nuevo desde 2007, y los choferes de por puesto que bajan a La Guaira dicen que la mancha se fue con el viejo. Los que manejan de madrugada no están tan seguros.
 
-#art-bottom("autopista-valle-coche-noche", height: 310pt, focus: (0.5, 0.45))
+// Out (Jose, 2026-12-08: «remove the image in 182»): the night autopista at the foot of p. 182.
+// #art-bottom("autopista-valle-coche-noche", height: 310pt, focus: (0.5, 0.45))
 
 #field([Dónde se cuenta], [La autopista Caracas–La Guaira, en las curvas de bajada hacia el mar (ver «La autopista y la carretera vieja»), y a veces en las avenidas del centro.])
 
@@ -881,6 +884,113 @@ Para los Malditos son Espectros (#lr(<c8-ES-07520>)), atados a su estación y a 
   [Los Zeds quieren al técnico de Gato Negro: un muerto que conoce cada cable del Metro vale mucho. Los Gaki, que comen fantasmas, también lo quieren. El técnico solo quiere terminar su turno.],
 )
 
-// The chapter ends on a left page, and the next chapter opener needs one: a full-page photo fills the right page
-// between them, which would otherwise be blank.
-#art-page("centro-lluvia", focus: (0.5, 0.5))[]
+// «Los Venadores» (Jose, 2026-12-07): the Venadores with a capital V as the Guía's antagonists only, never as
+// characters to play (that waits for the Spanish Player's Guide), and very few: three in the city, and at least one
+// rumour for each of their five branches, which stay rumours. The five names are Jose's. «El deber» is the bond in a
+// few lines for the fichas; the fichas are the Core's Venadores (Espanto, Terror) and Hermanas de la Cruz (Terror).
+// Written by Claude for Jose's review; names and people invented.
+== Los Venadores
+
+En Caracas, cualquiera que caza Malditos es un venador (ver «Los que cazan a los Malditos»). Los Venadores, con mayúscula, son otra cosa: una organización que nació en Europa en el siglo XVII, cuando cazadores de varios países decidieron compartir lo que sabían, y que hoy tiene gente en medio mundo y un dinero que nadie sabe de dónde sale. Tiene cinco ramas, que se llevan mal entre sí. Los Árbitros buscan una cura y prefieren un Maldito amigo a uno muerto. La Última Legión caza por contrato. El Ministerio de la Retribución sirve a Roma. Némesis mata todo lo que pueda ser un monstruo. Y el Underground observa, anota y se lleva lo que quiere estudiar. Lo que se sabe de ellos lo cuentan los Proscritos que llegan huyendo de otras ciudades, y los Nefilim lo apuntan en sus libros.
+
+Casi todos los Malditos de Caracas creen que son un cuento. No lo son, pero aquí casi no hay. Ninguna de las cinco tiene sede en la ciudad: la última, del Underground, cerró en diciembre de 1999, cuando el agua se llevó en Vargas al Círculo que trabajaba en la costa, y desde entonces lo más cerca que tienen es Bogotá. En 2010 hay en Caracas tres Venadores, y ninguno sabe de los otros dos: una periodista de sucesos, una de las Hermanas de la Cruz y un contratista que caza para quien le pague. Lo que los Malditos saben de ellos son rumores:
+
+#bullets(
+  [Que hay alguien en la ciudad, un médico según unos y un cura según otros, que les ofrece a los Malditos una cura, y que detrás están los Árbitros.],
+  [Que la Última Legión tiene a alguien en Caracas, y que cualquiera con dólares puede contratarlo.],
+  [Que las Hermanas de la Cruz no le rinden cuentas al arzobispo sino a Roma, al Ministerio de la Retribución, y que una de ellas esconde algo.],
+  [Que Némesis pasó por Caracas hace unos años, y que desde entonces hay liminalidades abiertas que nadie se atreve a cerrar. Otros dicen que se abrieron solas.],
+  [Que a algunos de los Malditos que desaparecen se los lleva el Underground para estudiarlos.],
+)
+
+*El deber.* Los Venadores no escogen a quién cazar. Una maldición amarra a cada uno a un Maldito, a veces porque ese Maldito le hizo algo y a veces solo porque estaba demasiado cerca cuando algo salió mal: ese es su deber. Cuando lo cumple, acabando con su Maldito o salvando a sus víctimas, el amarre se suelta, y sin este la maldición se lo va comiendo hasta que encuentra otro deber. Cada rama tiene su manera de buscarlo: los Árbitros se hacen amigos de un Maldito; la Última Legión ayuda a un Maldito a salirse con la suya; el Ministerio de la Retribución sangra en el ritual de un Maldito; Némesis abre a la fuerza, sin magia, una liminalidad cerrada; el Underground pasa una noche entera dentro de una liminalidad. Por eso un Venador sin deber es lo más peligroso que hay: hace lo que nadie espera.
+
+En la práctica un Venador amarrado tiene una Mejora +1 para rastrear, emboscar, tenderle una trampa o atacar a su Maldito, y una vez por escena, contra un hechizo de sintonía Emocional o Psíquica, 1 armadura con la etiqueta Resistencia Mágica. Sin amarre pierde las dos cosas, y su Reserva Principal baja 1 por cada mes que pase sin él; si llega a 0, muere. Se recupera completamente cuando se amarra a otro Maldito.
+
+=== Belkis Ochoa
+
+Belkis Ochoa lleva quince años en la acera de la morgue de Bello Monte. Es periodista de sucesos y cuenta los cuerpos que entran, porque el gobierno ya no da las cifras (ver «La morgue de Bello Monte»). Lleva además otra cuenta, que no publica: los muertos que no cuadran. El que llegó sin una gota de sangre, el que tenía mordiscos que no eran de perro, la muchacha que salió caminando. Cada mes manda esa cuenta por correo electrónico a una dirección de Bogotá, y hace años que nadie le contesta.
+
+Es del Underground, y caza sola desde diciembre de 1999, cuando el resto de su Círculo siguió algo extraño quebrada abajo hasta Carmen de Uria, y la crecida se los llevó a todos. Ella se había quedado en Caracas cerrando una nota. Los Venadores dicen que el que caza solo termina siendo lo que caza, y Belkis lleva once años sola. Cada vez que se queda sin deber baja a Carmen de Uria y pasa la noche entre las luces del pueblo que ya no existe, buscando a los suyos en la calle de 1999 (ver «Carmen de Uria»). La última vez, en una esquina, uno de ellos la saludó por su nombre y le pidió que se fuera antes de que lloviera.
+
+Belkis no dispara. Lo suyo es investigar y publicar, que es lo que más temen los Malditos de una ciudad donde no se calienta la zona. Les paga favores a los empleados de la morgue y a los choferes de las funerarias, y a dos o tres de los que escriben en El Muro les manda, en privado, una dirección y una hora. Ahora que le está siendo cada vez más difícil publicar en la prensa, empieza a pensar que tendrá que hacerlo ella misma de alguna manera.
+
+#ficha[
+  *Plantilla:* Espanto
+
+  *Motivación:* Ventilar crímenes misteriosos.
+
+  *Reserva Principal:* 8 (Investigar, hacer hablar a la gente, pasar inadvertida)
+
+  *Reserva Secundaria:* 6 (Fotografiar, conocer la morgue por dentro)
+
+  *Reserva de Desesperación:* 4
+
+  *Mejoras:* +1 Encontrar rastro de evidencia
+
+  *Defensa:* 2
+
+  *Integridad:* 1
+
+  *Heridas:* 4
+
+  *Armadura:* 0
+
+  *Iniciativa:* 4
+
+  *Cualidades:* Atento
+
+  *Poderes Temibles:* Aumento Desesperado x1, Generar (Venadores) x1
+
+  *Especial:* El deber (ver arriba). Los venadores que genera son muchachos de El Muro que llegan a la dirección que ella les mandó.
+
+  *Especial:* Si sale de una escena con una foto o una grabación de lo que vio, la publica. Hasta que la nota se olvide, los personajes que salen en ella sufren una Complicación Moderada en toda acción para pasar inadvertidos en Caracas.
+]
+
+=== La hermana Escolástica
+
+Las Hermanas de la Cruz de Caracas son cinco, y la hermana Escolástica es la única venezolana (ver «Los que cazan a los Malditos»). Nació en Carora, y tenía quince años cuando un ser extraño se llevó a su hermano bebé. Desde esa noche sintió hacia dónde estaba ese ser. Años después lo encontró en Barquisimeto, y unas monjas la ayudaron a rescatar a su hermano y a darle fin al secuestrador. Luego de eso la reclutaron y se la llevaron a Roma: eran del Ministerio de la Retribución. Ella cree que el deber es la mano de Dios, y el Ministerio nunca le ha dicho otra cosa.
+
+Años después volvió a sentir lo mismo que aquella noche en Carora, esta vez desde Roma y hacia Venezuela. Pidió regresar, y la asignaron al convento de Caracas.
+
+Usa las Hermanas de la Cruz (#lr(<c8-ES-07007>)), en la columna de Terror, con el deber. Si se queda sin él, tampoco puede usar Exorcismo ni La Marca del Diablo.
+
+=== Darío Lira
+
+Darío Lira se fue de Maracaibo en 1999 a trabajar de escolta en Houston, y desde 2004 es de la Última Legión: caza por contrato, cobra en dólares y no pregunta. En 2008 volvió, porque en Caracas, dice, nunca falta trabajo. Trajo a Itzel Saldaña, una panameña que es su mano derecha y su novia, y a dos pistoleros a sueldo: el argentino Facundo Bertolotti y Wade Novak, un gringo que no habla español.  Desde entonces viven en un aparthotel de Sabana Grande. De cara a la calle, Darío tiene una pequeña empresa de escoltas (ver «Escoltas») y los tres son sus empleados. 
+
+La Última Legión acepta trabajos de cualquiera que pague, Malditos incluidos, y no por el dinero: ayudar a un Maldito a salirse con la suya es su manera de encontrar el próximo deber, que casi siempre resulta ser alguien más grande que el cliente. 
+
+#ficha[
+  *Plantilla:* Terror
+
+  *Motivación:* Cumplir el contrato y cobrar.
+
+  *Reserva Principal:* 10 (Comandar, armas de fuego, emboscar)
+
+  *Reserva Secundaria:* 8 (Conseguir lo que haga falta, conocimiento de [Familia])
+
+  *Reserva de Desesperación:* 5
+
+  *Mejoras:* +1 Explosivos, +1 Emboscar
+
+  *Defensa:* 4 (de armadura)
+
+  *Integridad:* 2
+
+  *Heridas:* 7
+
+  *Armadura:* 1 (Ocultable, Ajustada)
+
+  *Iniciativa:* 5
+
+  *Cualidades:* Atento, Inmunidad (Miedo)
+
+  *Poderes Temibles:* Salto de Iniciativa x1, Habilidad Compartida x2, Generar (Venadores) x2
+
+  *Especial:* El deber (ver arriba).
+
+  *Especial:* Sus tres empleados son venadores del Libro de Reglas (#lr(<c8-ES-07061>)), sin deber: Itzel, en la columna de Espanto; Facundo y Wade, en la de Escalofrío. Ellos dos son los venadores que genera; si hacen falta más, son pistoleros que contrata para la noche.
+
+  *Especial:* Como los venadores del Libro de Reglas, sus armas tienen la etiqueta _Mortal_ contra la Familia de su objetivo, que el cliente le enseñó a conocer.
+]

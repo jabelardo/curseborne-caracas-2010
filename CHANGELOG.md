@@ -825,6 +825,32 @@
   uses it (2026-12-07; it left p. 137). The site only copied the book's photos, so the home page lost its background
   and the build warned of a broken link; `website.py` now always copies its home photo (HOME_ART) and lists it in the
   credits, and `art_bank.py` prepares it as if the book used it.
+- «Los Venadores» (Jose, 2026-12-08): the Venadores with a capital V, the organization the Core only names, as the
+  Guía's antagonists and not as characters to play, and very few. A new section at the end of «Personas y amenazas»
+  (after «Las leyendas de ahora»):
+  - what they are, their five branches with Jose's names (los Árbitros, la Última Legión, el Ministerio de la
+    Retribución, Némesis, el Underground), why there are almost none in Caracas, and what the Malditos know of them:
+    rumours, one for each branch;
+  - «El deber», the curse that binds a Venador to one Maldito, as the fichas use it: +1 against that Maldito and some
+    resistance to emotional and psychic spells while bound; without it, the Reserva Principal drops 1 a month until
+    the Venador finds another or dies;
+  - the three in the city, each with a «ver», all three there the whole year (Jose: Darío first came in September for
+    a job, which left him out of any game set earlier): Belkis Ochoa, a crime reporter at the Bello Monte morgue, of
+    the Underground (Espanto, on the Core's Venadores); la hermana Escolástica, one of the five Hermanas de la Cruz,
+    of the Ministerio, whom the Ministerio sends back to the Caracas convent when she feels a new bond (the Core's Hermanas de la Cruz, Terror); and Darío Lira, of the Última Legión, who has lived in
+    Sabana Grande since 2008 with Itzel Saldaña, his right hand and his girlfriend (Jose), and two hired guns, Facundo
+    Bertolotti and Wade Novak: the three are the employees of his bodyguard firm, not Venadores: his ficha makes
+    them the Core's venadores, without a deber, Itzel in the Espanto column and the other two in the Escalofrío one, the
+    venadores he generates (Jose: Itzel more dangerous than the other two), and hunts for
+    whoever pays (Terror, on the Core's Venadores). Their bonds and what they are doing now are left unstated on
+    purpose: Jose trimmed every line that fixed them.
+
+  Chapter two's venadores paragraph ends with two sentences on them (ver «Los Venadores»), without moving a page. The
+  calendar has no line for them. The index lists the Venadores, the five branches, the three people and Darío's employees
+  (`book/index.yaml`). La Mancha Negra's photo at the foot of p. 182 (`autopista-valle-coche-noche`) is out (Jose),
+  and the section fills pp. 182–183. The chapter now ends on a right page, so the full-page photo that closed it
+  (`centro-lluvia`, p. 183) is out too: «Historias» opens on its left page as before, the book keeps its 202 pages, and
+  no page outside the section moved.
 
 ### Written by Claude (drafts, not approved)
 
@@ -1510,3 +1536,13 @@
   casi nadie las llama así: se les dice brujos, y se esconden…» now reads «En Caracas son los brujos, que se
   esconden…»: «bruja» and «brujo» are the same word, so saying nobody calls them «brujas» made no sense; the
   sentence only meant that the Core's Brujas are what Caracas calls brujos. The page map is unchanged.
+- **«Los Venadores»** (2026-12-08), for Jose's review: the whole section at the end of `12-personas.typ` (its two
+  opening paragraphs and the rumours, «El deber» and its rules paragraph, the three people and their fichas), as Jose
+  has since edited it, and the two sentences that end chapter two's venadores paragraph («Los más viejos hablan
+  también de los Venadores…»). Terms to check: «el deber» and «amarrado» for the bond, «Círculo» for a Venador crew
+  (the Core's word for «crew»; Jose), «ramas» for the five («Tiene cinco ramas, que se llevan mal entre sí»).
+  Invented: the three people and everything about them (Belkis's Círculo lost in Carmen de Uria in 1999;
+  Escolástica's past in Carora and Barquisimeto, rewritten by Jose, and why she came back;
+  Darío's return in 2008, his three companions and their names, his bodyguard firm), the closed office of 1999
+  and Bogotá as the nearest, and the five rumours, told as hearsay (Jose: the first ones read like anecdotes). Real:
+  the Bello Monte morgue, the political police, the street dollar far above the official rate.

@@ -68,7 +68,8 @@ The chapters as Jose ordered them (2026-12-06); `book/book.typ` sets the order, 
    when they are a character's contact), eight elders as Terrors, and a third part, **Leyendas y espantos** (Jose:
    not a chapter of its own): seven espantos from Venezuelan folklore and legend (three of old Caracas, two from the
    llano, two of today) with three sidebars, six new blocks and the Core's Espectros for the Metro ghosts. Drafted
-   2026-12-06, for Jose's review.
+   2026-12-06, for Jose's review. It ends with **Los Venadores** (2026-12-08, §9 item 18): three Venadores with a
+   capital V as antagonists, and rumours of their five branches.
 6. **Historias** (`13-historias.typ`): three d10 tables read together (what happens, what complicates it, where),
    five longer stories built from the Recorrido's hooks, three readings of the broken truces and a calendar of the
    dated hooks. Drafted 2026-12-06, for Jose's review.
@@ -240,3 +241,9 @@ Jose's answers (2026-12-06):
     appendix. Chapter four organises the elders and Families in invented secret groups, taking from the unpublished
     source only general ideas in our own words; its territory blocks may follow that source's rules, never copying
     or citing them.
+18. **The Venadores with a capital V** (Jose, 2026-12-07/08): antagonists for the Guía only; characters may not play
+    them until the Spanish Player's Guide. Very scarce: three in the whole city in 2010 (a resident crime reporter, one
+    of the Hermanas de la Cruz, a contractor who lives in Sabana Grande and hunts for whoever pays; all three are there all year), plus at least one rumour for each of the five branches,
+    which stay rumours. The branches' Spanish names are Jose's: los Árbitros, la Última Legión, el Ministerio de la
+    Retribución, Némesis, el Underground. The places stay untouched; the section is in «Personas y amenazas», with two
+    sentences in chapter two and no calendar line.
