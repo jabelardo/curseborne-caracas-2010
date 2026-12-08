@@ -1605,3 +1605,12 @@
     calling the workers by name); cut of the Santaella's elevators;
   - `07-avila.typ` and `01-coast.typ`: cuts of «nadie sabe bien quién se encargó de ellos» (the summit truce) and of the
     Teleférico's night operators; «De los cuerpos de verdad no hay rastro» (Knoche's mausoleum).
+- **Style passes E6 and E7** (2026-12-08, approved by Jose), new Spanish lines:
+  - `11-introduccion.typ`, «Lo real y lo inventado»: the book follows the real Caracas closely but is fiction and takes
+    liberties; some details (a plaque, a painting, a neighbourhood custom) are invented, though they could be true
+    (Jose: «basado en lo real pero con libertad artística»);
+  - `10-caracas-2010.typ`: «Casi todas son de buen corazón» (the five Hermanas de la Cruz); la abuela Saturnina «Le
+    temen hasta los otros mayores»;
+  - `13-historias.typ`: «Un ejemplo» says it was the mother who promised something to a dead man for the daughter's
+    visa; the Domingo de Ramos cogollos, which the casco says the dead palmeros brought down;
+  - `15-territorios.typ`: a repeated «(ver «Carmen de Uria»)» removed.

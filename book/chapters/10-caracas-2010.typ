@@ -336,7 +336,7 @@ En Caracas se le dice mayor al Maldito que lleva tanto tiempo en la ciudad que l
   [*Doña Chela*, Sombra. Lleva en el Cementerio General del Sur más años de los que confiesa (ver «El Cementerio General del Sur»).],
   [*Doña Nieves Brito*, de la Progenie de Vodník. Dirige a los Brito desde su casa frente al muelle de pescadores de La Guaira; su padre, el viejo Ramón, hace años que no sale del agua (ver «El puerto de La Guaira»).],
   [*Don Ceferino Ortega*, de los Guardianes de la Vid Rota. Escoge cada año a los muchachos que suben al Ávila a cortar las palmas (ver «Chacao»).],
-  [*La abuela Saturnina*, de la Camada de Lyka. Exige paz en su montaña de El Volcán, aparenta muchos menos años de los que tiene y muchos le temen (ver «El Volcán y los caseríos»).],
+  [*La abuela Saturnina*, de la Camada de Lyka. Exige paz en su montaña de El Volcán y aparenta muchos menos años de los que tiene. Le temen hasta los otros mayores (ver «El Volcán y los caseríos»).],
 )
 
 Falta uno. Teodoro Volsce, de los Herederos, desapareció en 2009, y nadie sabe si está muerto, escondido o en otra parte. Los Herederos todavía cuentan lo que les quedó, y los demás cuentan lo que les toca ahora que él no está.
@@ -351,7 +351,7 @@ Los mayores no se reúnen. Se mandan recados, se deben favores y se vigilan. La 
 
 Los Malditos de Caracas no son los únicos que andan de noche, y no todos los que andan de noche les tienen miedo.
 
-*Las Hermanas de la Cruz* (#lr(<c8-ES-07007>)). El Vaticano rara vez manda dos conventos a una misma ciudad, y a Caracas le tocó uno: cinco hermanas, cada una con el nombre de una santa, que se mueven por todo el valle, de Antímano a Petare y de Santa Teresa a los pueblos de Baruta y El Hatillo, y que llegan hasta Los Teques. Casi ningún cura de la ciudad sabe quiénes son. Muchas son de buen corazón, y eso es lo peor: matar a una pesa como pocas cosas. En 2010 tienen trabajo de sobra, y en el casco de Petare ya predican en la plaza (ver «El casco de Petare»).
+*Las Hermanas de la Cruz* (#lr(<c8-ES-07007>)). El Vaticano rara vez manda dos conventos a una misma ciudad, y a Caracas le tocó uno: cinco hermanas, cada una con el nombre de una santa, que se mueven por todo el valle, de Antímano a Petare y de Santa Teresa a los pueblos de Baruta y El Hatillo, y que llegan hasta Los Teques. Casi ningún cura de la ciudad sabe quiénes son. Casi todas son de buen corazón, y eso es lo peor: matar a una pesa como pocas cosas. En 2010 tienen trabajo de sobra, y en el casco de Petare ya predican en la plaza (ver «El casco de Petare»).
 
 *Los venadores* (#lr(<c8-ES-07061>)). Casi todos se toparon con una maldición, sobrevivieron y no pudieron olvidarla. En 2010 se encuentran en internet, en un foro anónimo que llaman El Muro, donde se cruzan fotos borrosas, direcciones y nombres. Algunos ya salen a cazar: unos venadores de la ciudad alquilaron una posada en Galipán y suben cada noche al bosque con linternas y perros (ver «Galipán»). Y no hay barrio sin una muchacha que sobrevivió a un Maldito, le quitó la piel y se la puso: las Caperucitas Rojas (#lr(<c8-ES-07122>)). Los más viejos hablan también de los Venadores, con mayúscula, una organización que caza Malditos desde hace siglos. Casi todos creen que es un cuento; no lo es, pero en Caracas son poquísimos (ver «Los Venadores»).
 

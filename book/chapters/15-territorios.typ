@@ -574,7 +574,7 @@ De todos estos lugares, la gaveta es el único que ya es un territorio, aunque n
   _Archivo._ Una vez por historia, los dueños abren la gaveta y le hacen al Guía Narrativo una pregunta sobre un muerto de la ciudad, y él la responde con detalle.
 ]
 
-Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapareció bajo el deslave de diciembre de 1999 (ver «Carmen de Uria»). Los Archivistas llevan allí su lista de los desaparecidos, y todas las roscas, hasta las que no respetan nada, dejan el pueblo en paz, aunque no todos los Malditos hagan lo mismo (ver «Carmen de Uria»).
+Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapareció bajo el deslave de diciembre de 1999. Los Archivistas llevan allí su lista de los desaparecidos, y todas las roscas, hasta las que no respetan nada, dejan el pueblo en paz, aunque no todos los Malditos hagan lo mismo (ver «Carmen de Uria»).
 
 #sidebar(title: [Las roscas y las treguas rotas])[
   Si una mano rompió las tres treguas de 2010 (ver «Las treguas rotas»), puede ser la de una rosca. Cada una sospecha de las demás, y cada una tiene algo que esconder.

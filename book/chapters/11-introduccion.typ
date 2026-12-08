@@ -99,7 +99,7 @@ Las leyendas, en cambio, no tienen fecha. Algunas vienen de la colonia, otras se
 
 == Lo real y lo inventado
 
-Los lugares, las calles, los edificios, las instituciones y la historia de este libro son reales, y se han revisado. Donde un lugar cambió o desapareció después, el libro lo cuenta como era en 2010.
+Los lugares, las calles, los edificios, las instituciones y la historia de este libro parten de la Caracas real, y la siguen de cerca. Pero el libro no pretende ser un retrato exacto: es ficción, y se toma libertades. Algunos detalles, como una placa, un cuadro o una costumbre de barrio, son inventados, aunque podrían ser ciertos. Donde un lugar cambió o desapareció después, el libro lo cuenta como era en 2010.
 
 La gente es otra cosa. Las figuras históricas aparecen con su nombre: Losada, Bolívar, Guzmán Blanco, Gómez, José Gregorio Hernández, Reverón y, en el calendario, Carlos Andrés Pérez, que muere en diciembre de 2010. Quienes tienen un cargo público en 2010 aparecen solo por ese cargo: el presidente, el alcalde, el gobernador. Todos los demás —los Malditos, sus mayores, los vecinos, los policías, los brujos y los muertos— son inventados. Si alguno se parece a alguien, es porque Caracas está llena de gente así.
 
