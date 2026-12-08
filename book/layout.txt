@@ -205,7 +205,7 @@ pages 202
  123 R El Ávila
  124 L   Los Malditos del Ávila
  124 L   San Bernardino
- 126 L     Ejemplo: El Hotel Ávila
+ 125 R     Ejemplo: El Hotel Ávila
  126 L     Ejemplo: La Quinta de Anauco
  126 L   El Camino de los Españoles
  127 R     Ejemplo: El fortín de La Cumbre
@@ -220,7 +220,7 @@ pages 202
  131 R     Ejemplo: Las bóvedas
  131 R     Ejemplo: La cresta
  131 R   Galipán
- 133 R     Ejemplo: La gruta de la Virgen Milagrosa
+ 132 L     Ejemplo: La gruta de la Virgen Milagrosa
  133 R     Ejemplo: El Picacho de Galipán
  133 R   Sabas Nieves
  134 L     Ejemplo: La quebrada Quintero y la cueva de los Palmeros

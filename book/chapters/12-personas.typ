@@ -822,7 +822,7 @@ En 1986 apareció en la autopista Caracas–La Guaira una mancha negra, aceitosa
 
 #field([Dónde se cuenta], [La autopista Caracas–La Guaira, en las curvas de bajada hacia el mar (ver «La autopista y la carretera vieja»), y a veces en las avenidas del centro.])
 
-Para los Malditos, la Mancha Negra es un espacio destrozado (#lr(<c8-ES-06507>)): un pedazo de camino que el Afuera se comió por dentro. Se alimenta de choques, y cuando ha comido bastante se duerme. Lo que nadie sabe es qué la despierta:
+Para los Malditos, la Mancha Negra es un espacio destrozado (#lr(<c8-ES-06507>)): un pedazo de camino que el Afuera se comió por dentro. Se alimenta de choques, y cuando ha comido bastante se duerme. Qué la despierta es otra discusión:
 
 #bullets(
   [*Un trato.* La Liga de la Encrucijada Oculta cierra tratos en las curvas (ver «La autopista y la carretera vieja»). Hay quien dice que la Mancha es lo que cobra un Forastero por un trato de 1986 que nadie ha terminado de pagar.],
@@ -911,7 +911,7 @@ En la práctica un Venador amarrado tiene una Mejora +1 para rastrear, emboscar,
 
 Belkis Ochoa lleva quince años en la acera de la morgue de Bello Monte. Es periodista de sucesos y cuenta los cuerpos que entran, porque el gobierno ya no da las cifras (ver «La morgue de Bello Monte»). Lleva además otra cuenta, que no publica: los muertos que no cuadran. El que llegó sin una gota de sangre, el que tenía mordiscos que no eran de perro, la muchacha que salió caminando. Cada mes manda esa cuenta por correo electrónico a una dirección de Bogotá, y hace años que nadie le contesta.
 
-Es del Underground, y caza sola desde diciembre de 1999, cuando el resto de su Círculo siguió algo extraño quebrada abajo hasta Carmen de Uria, y la crecida se los llevó a todos. Ella se había quedado en Caracas cerrando una nota. Los Venadores dicen que el que caza solo termina siendo lo que caza, y Belkis lleva once años sola. Cada vez que se queda sin deber baja a Carmen de Uria y pasa la noche entre las luces del pueblo que ya no existe, buscando a los suyos en la calle de 1999 (ver «Carmen de Uria»). La última vez, en una esquina, uno de ellos la saludó por su nombre y le pidió que se fuera antes de que lloviera.
+Es del Underground, y caza sola desde diciembre de 1999, cuando el resto de su Círculo siguió algo extraño quebrada abajo hasta Carmen de Uria, y la crecida se los llevó a todos. Ella se había quedado en Caracas cerrando una nota. Los Venadores dicen que el que caza solo termina siendo lo que caza, y Belkis lleva once años sola. Cada vez que se queda sin deber baja a Carmen de Uria y pasa la noche entre las luces del pueblo que ya no existe, buscando a los suyos en la calle de 1999 (ver «Carmen de Uria»). La última vez, en una esquina, uno de ellos, seco, le preguntó si ya había terminado la nota.
 
 Belkis no dispara. Lo suyo es investigar y publicar, que es lo que más temen los Malditos de una ciudad donde no se calienta la zona. Les paga favores a los empleados de la morgue y a los choferes de las funerarias, y a dos o tres de los que escriben en El Muro les manda, en privado, una dirección y una hora. Ahora que le está siendo cada vez más difícil publicar en la prensa, empieza a pensar que tendrá que hacerlo ella misma de alguna manera.
 

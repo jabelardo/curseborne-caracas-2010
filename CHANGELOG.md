@@ -1567,7 +1567,7 @@
 - **El Centro, style pass E2** (2026-12-08, approved by Jose), new Spanish lines in `02-centro.typ`:
   - «Las esquinas»: the Ánimas corner told as the old people tell it (a painting of the souls in purgatory; plausible
     invention), in place of «Nadie recuerda qué pasó en Ánimas…»;
-  - Ejemplos: the Metrocable cabin with its glass fogged from inside; Joaquina Sánchez on the bench facing west and
+  - Ejemplos: the Metrocable cabin arriving swinging, as if someone had just jumped out (E5); Joaquina Sánchez on the bench facing west and
     the buhoneros' untouched coffee (Parque Carabobo); the security cameras in the bank's basements (Carmelitas);
     the Helicoide's dome without witnesses; Miraflores ends on the Guardia de Honor;
   - «Los Malditos del Centro»: the night of the exhumation, the paintings falling one by one in the old houses;
@@ -1580,19 +1580,28 @@
     (Pérez Carreño's hope); the children calling each other with short growls (Caricuao's hook); the hacienda ruins
     smelling of roasted coffee and Ruperta keeping away (Caricuao zoo); cuts of the moral endings of the Manicomio's
     and Caricuao's hopes, of the Pérez Carreño's wound, and of «de noche nadie se acerca» (parque del Oeste);
-  - `04-sur.typ`: La Peste's dead «esperando a que alguien diga sus nombres» (in place of the joke about 1918 and
+  - `04-sur.typ`: La Peste's dead, none of whom knows yet that he died (E5) (in place of the joke about 1918 and
     1989); the El Valle curse about the crying child (the children of the block are asleep at that hour); the
     Poliedro's twenty thousand hangovers, worse than usual; cuts of the watchman's sighting (Comunicación Social) and of El Valle's
     moral ending.
 - **El Este and Los Cerros, style pass E4** (2026-12-08, approved by Jose), new Spanish lines:
   - `05-este.typ`: the runner of the Cota Mil whom no one gets any closer to (no more blistered feet); the
-    unfinished floor of the Domingo Luciani, with a torn plastic and a warm sheet (in place of an eighth elevator);
+    Domingo Luciani's admissions book with a patient on the unfinished floor, in the hand of a retired nurse (E5; in
+    place of an eighth elevator);
     the Muchacho de la Nieve changing sides according to who leaves him coffee; cut of the memory loss under the
     obelisk;
-  - `06-cerros.typ`: the cacique's plume kept by someone in the cerros; a fresh orchid on the floor of the Villa
-    Planchart (in place of Calder's mobile moving without wind); the mural's flowers closing as the cars pass and
+  - `06-cerros.typ`: the cacique's plume kept by someone in the cerros; the wall of the Villa Planchart where a Reverón
+    hung, whiter every year (E5) (in place of Calder's mobile moving without wind); the mural's flowers closing as the cars pass and
     opening again, like crossing oneself at a funeral (Jardín Lumínico); the woman's voice counting down from El
-    Volcán, which reached one last night (in place of the unknown language); cuts of the sweeping in Baruta's
+    Volcán, which reached one last night (in place of the unknown language), whom la abuela Saturnina wants silenced tonight; cuts of the sweeping in Baruta's
     sacristy and of the Cementerio del Este's moral ending;
   - `02-centro.typ`: the smell of fresh popcorn from the Teatro Alameda (in place of the full house, too close to the
     Teatro Catia's hook).
+- **Style pass E5** (2026-12-08, approved by Jose): the E2–E4 lines above that repeated other places were rewritten
+  (marked E5), and:
+  - `12-personas.typ`: Belkis Ochoa's dead colleague in Carmen de Uria, dry, asking whether she has finished the piece
+    (in place of the greeting that repeated Carmen de Uria); «Qué la despierta es otra discusión» (La Mancha Negra);
+  - `08-periferia.typ`: the scrub growing back knee-high overnight on the Colonia Tovar plot (in place of the voices
+    calling the workers by name); cut of the Santaella's elevators;
+  - `07-avila.typ` and `01-coast.typ`: cuts of «nadie sabe bien quién se encargó de ellos» (the summit truce) and of the
+    Teleférico's night operators; «De los cuerpos de verdad no hay rastro» (Knoche's mausoleum).
