@@ -1555,3 +1555,12 @@
   Darío's return in 2008, his three companions and their names, his bodyguard firm), the closed office of 1999
   and Bogotá as the nearest, and the five rumours, told as hearsay (Jose: the first ones read like anecdotes). Real:
   the Bello Monte morgue, the political police, the street dollar far above the official rate.
+- **Zone openers, style pass E1** (2026-12-08, approved by Jose), the new Spanish lines of four fictions:
+  - El Litoral (`01-coast.typ`): the two weeks of rain, Carmen de Uria's roofs under the mud, «la tragedia», the
+    river heard at night; the drowned child's shoe and the thing that asks for its house are gone (the victims are
+    never the monster). The roofs under the mud are plausible invention (Jose: fiction may invent what is plausible);
+  - El Oeste (`03-oeste.typ`): the last four lines, now the women of the bloques who go out to look for whoever
+    doesn't come back (in place of «o alguien viene a buscarte»);
+  - El Este (`05-este.typ`): the whole fiction, now the night watchman in his garita;
+  - La Periferia (`08-periferia.typ`): the ending, now the Maldito who gets off the 4:30 camioneta where there are no
+    houses.

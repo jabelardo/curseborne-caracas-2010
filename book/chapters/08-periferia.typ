@@ -18,9 +18,13 @@
     la cola del tren, la del metro, la de la camioneta, \
     doce horas en Caracas \
     y de vuelta, de noche, a dormir con la culebra. \
-    Los Malditos hacen el mismo viaje. \
-    Pero hay cosas en el monte que no bajan nunca, \
-    y nadie sube a buscarlas.
+    Los Malditos hacen el mismo viaje, \
+    y en la camioneta de las cuatro y media \
+    se reconocen sin saludarse. \
+    Uno se baja antes de llegar, \
+    en una parada donde no hay casas, \
+    y el chofer, que lo deja ahí todos los días, \
+    nunca le ha preguntado adónde va.
   ],
 )
 

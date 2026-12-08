@@ -16,10 +16,11 @@
     Se sube por escaleras \
     que nadie ha contado \
     y se baja con el último Metro. \
-    Al oeste nadie viene de visita: \
-    o vives aquí, \
-    o vienes a buscar a alguien, \
-    o alguien viene a buscarte.
+    En los bloques, las señoras saben quién subió, \
+    con quién \
+    y a qué hora. \
+    Cuando alguien no vuelve, \
+    son ellas las que salen a buscarlo.
   ],
 )
 

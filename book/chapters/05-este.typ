@@ -14,15 +14,17 @@
   title: [El Este],
   theme: "teal",
   fiction: [
-    En el este, el Ávila se ve desde la cama. \
-    Las casas tienen rejas, \
-    las rejas tienen vigilante \
-    y el vigilante, cuando termina el turno, \
-    se va a dormir a Petare. \
-    En el este, los dólares se compran en voz baja \
-    y los bancos cierran de un día para otro. \
-    Todo el mundo quiere vivir en el este. \
-    Pocos saben qué vive allí.
+    El vigilante entra a las seis de la tarde \
+    y sale a las seis de la mañana: \
+    doce horas en una garita de dos metros, \
+    con un radio, un termo de café \
+    y el Ávila de frente. \
+    Ha visto los dólares que se cuentan dentro del carro \
+    y el banco de la esquina que amaneció con cadena. \
+    De lo que se oye en la quinta vacía de al lado \
+    no habla. \
+    A las seis agarra la camioneta para Petare, \
+    y en Petare duerme tranquilo.
   ],
 )
 

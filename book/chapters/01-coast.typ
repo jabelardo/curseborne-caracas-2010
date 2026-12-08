@@ -10,14 +10,17 @@
   title: [El Litoral],
   theme: "teal",
   fiction: [
-    La montaña bajó una noche de diciembre \
-    y nadie la vio venir. \
-    Diez años después, \
-    el mar sigue devolviendo cosas: \
-    una puerta, una muñeca, un zapato de niño. \
-    Y a veces, \
-    si uno se queda quieto en la orilla, \
-    algo que todavía pregunta por su casa.
+    En diciembre llovió dos semanas sin parar \
+    y una noche la montaña bajó con todo: \
+    piedras del tamaño de una casa, \
+    casas del tamaño de una piedra. \
+    Diez años después, en Carmen de Uria, \
+    todavía se ven techos debajo del barro. \
+    La gente de la costa no habla de eso: \
+    dice «la tragedia» y cambia de tema. \
+    Pero cuando llueve fuerte de noche \
+    se despiertan todos a la misma hora \
+    y se quedan oyendo el río.
   ],
 )
 
