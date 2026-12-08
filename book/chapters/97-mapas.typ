@@ -22,32 +22,37 @@
   credit
 }))
 
+// The Metro schematic with its legend in the empty corner right of Line 3, and its text: the website shows them
+// too (tools/website.py imports both)
+#let metro-figure = box({
+  metro-map()
+  place(top + left, dx: 8pt + 16.3 * 21.5pt, dy: 54pt + 2.4 * 24pt, metro-legend())
+})
+
+#let metro-text = [
+    La línea 1 cruza el valle de oeste a este, de Propatria a Palo Verde. La 2 sale de El Silencio hacia el suroeste
+    y en Mamera se abre en dos ramales, a Zoológico y a Las Adjuntas, donde empieza el Metro de Los Teques. La 3 baja
+    de Plaza Venezuela hacia el sur, hasta La Rinconada, de donde sale el tren a los Valles del Tuy. La 4, abierta en
+    julio de 2006, corre al sur de la 1 entre Capuchinos y Zona Rental; desde entonces, el tramo de la línea 2 entre
+    El Silencio y Capuchinos funciona como un ramal aparte.
+
+    En 2010 la red crece: el 9 de enero abren Los Jardines, Coche y Mercado, en la línea 3, y el 20 de enero el
+    Metrocable sube de Parque Central al cerro de San Agustín. La estación Miranda se llamaba Parque del Este
+    hasta 2008. El Metro de Los Teques va sin paradas de Las Adjuntas a Alí Primera, antes El Tambor, y el tren corre
+    cuarenta y un kilómetros, casi todos en túneles, de la estación Libertador Simón Bolívar, junto a La Rinconada,
+    hasta Cúa. Todavía no existen la línea 5, el Cabletren de Petare ni el Metrocable de Mariche.
+]
+
 #let metro-page = {
   pagebreak(weak: true)
   place(top, float: true, scope: "parent", clearance: 0pt, box(width: 100%, height: full, {
     heading(level: 2)[El Metro en 2010]
     v(4pt)
-    // the legend in the empty corner right of Line 3
-    box({
-      metro-map()
-      place(top + left, dx: 8pt + 16.3 * 21.5pt, dy: 54pt + 2.4 * 24pt, metro-legend())
-    })
+    metro-figure
     v(10pt)
     set text(size: 9pt)
     set par(leading: 1.8pt, spacing: 5pt)
-    columns(2, gutter: 12pt)[
-      La línea 1 cruza el valle de oeste a este, de Propatria a Palo Verde. La 2 sale de El Silencio hacia el suroeste
-      y en Mamera se abre en dos ramales, a Zoológico y a Las Adjuntas, donde empieza el Metro de Los Teques. La 3 baja
-      de Plaza Venezuela hacia el sur, hasta La Rinconada, de donde sale el tren a los Valles del Tuy. La 4, abierta en
-      julio de 2006, corre al sur de la 1 entre Capuchinos y Zona Rental; desde entonces, el tramo de la línea 2 entre
-      El Silencio y Capuchinos funciona como un ramal aparte.
-
-      En 2010 la red crece: el 9 de enero abren Los Jardines, Coche y Mercado, en la línea 3, y el 20 de enero el
-      Metrocable sube de Parque Central al cerro de San Agustín. La estación Miranda se llamaba Parque del Este
-      hasta 2008. El Metro de Los Teques va sin paradas de Las Adjuntas a Alí Primera, antes El Tambor, y el tren corre
-      cuarenta y un kilómetros, casi todos en túneles, de la estación Libertador Simón Bolívar, junto a La Rinconada,
-      hasta Cúa. Todavía no existen la línea 5, el Cabletren de Petare ni el Metrocable de Mariche.
-    ]
+    columns(2, gutter: 12pt, metro-text)
   }))
 }
 

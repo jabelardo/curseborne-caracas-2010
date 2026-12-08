@@ -337,3 +337,7 @@ body.map-page footer.bottom { display: none; }
 /* credits */
 .credits li { margin-bottom: .55rem; }
 figure.photo.wide { max-width: 44rem; margin: 1.6rem 0; }
+
+/* The Metro in 2010: the book's schematic, white like the page it comes from; scrolls sideways on a phone */
+figure.metro { margin: 1rem 0 1.4rem; overflow-x: auto; }
+figure.metro img { display: block; width: 100%; min-width: 640px; height: auto; background: #fff; border-radius: 3px; }

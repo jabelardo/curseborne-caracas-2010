@@ -4,7 +4,8 @@
 Typst exports book/book.typ to HTML; in that export the template marks each chapter opener (<blockquote
 class="fiction chapter">), zone opener (<blockquote class="fiction">), place (<section class="site">), «Ejemplo:»
 site, sidebar (<aside>) and field bar (<h4 class="bar">). This script splits the export into a home page, one page
-per chapter, per zone and per place, a city map and a credits page. Coordinates and pin types come from build/places.json (written by tools/build.py), the photos from the
+per chapter, per zone and per place, a city map, the Metro in 2010 (the maps appendix's schematic, as an SVG) and
+a credits page. Coordinates and pin types come from build/places.json (written by tools/build.py), the photos from the
 image bank (art/bank.yaml, prepared in build/art/ by tools/art_bank.py): only the photos the book uses, never the
 kit's art. Static files come from site/: the style, the top bar's script (top.js), the map script, Leaflet and the
 Londrina Solid font (both under their own licences, kept beside them).
@@ -31,7 +32,7 @@ import lxml.html
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build import BOOK, BUILD, ROOT, TYPST_ARGS, query, run, text_of   # noqa: E402
+from build import BOOK, BUILD, PROOF_FONTS, ROOT, SITE_FONTS, TYPST_ARGS, query, run, text_of   # noqa: E402
 
 OUT = BUILD / 'site'
 STATIC = ROOT / 'site'
@@ -82,6 +83,22 @@ def esc(text):
 def export_html():
     run(['typst', 'compile', *TYPST_ARGS, '--features', 'html', '--format', 'html', str(BOOK), str(EXPORT)])
     return lxml.html.fromstring(EXPORT.read_text(encoding='utf-8'))
+
+
+def metro():
+    """The Metro schematic of the maps appendix as an SVG (always in the proof's open fonts, so no kit or system
+    font goes public) and its text as HTML paragraphs; both from book/chapters/97-mapas.typ."""
+    src = BUILD / 'metro.typ'
+    src.write_text('#import "/book/template.typ": *\n#import "/book/chapters/97-mapas.typ": metro-figure, metro-text\n'
+                   '#set page(width: auto, height: auto, margin: 6pt, fill: white)\n'
+                   '#context if target() == "html" { metro-text } else { metro-figure }\n', encoding='utf-8')
+    args = ['--root', str(ROOT), '--font-path', str(PROOF_FONTS), '--font-path', str(SITE_FONTS),
+            '--ignore-system-fonts', '--input', 'proof=1']
+    svg, export = BUILD / 'metro.svg', BUILD / 'metro.html'
+    run(['typst', 'compile', *args, '--format', 'svg', str(src), str(svg)])
+    run(['typst', 'compile', *args, '--features', 'html', '--format', 'html', str(src), str(export)])
+    paras = lxml.html.fromstring(export.read_text(encoding='utf-8')).xpath('//body//p')
+    return svg, ''.join(fragment(el) for el in paras)
 
 
 def split_zones(doc):
@@ -359,7 +376,7 @@ def page(title, body, root, nav_items, current=None, theme='purple', extra_head=
 {extra_head}</head>
 <body class="theme-{theme} {body_class}">
 <header class="top"><a class="brand" href="{root}index.html">{SITE_TITLE}</a>
-<nav>{nav} <a class="map-link" href="{root}mapa.html"{here if current == "mapa" else ""}>Mapa</a></nav>
+<nav>{nav} <a class="map-link" href="{root}mapa.html"{here if current == "mapa" else ""}>Mapa</a> <a class="map-link" href="{root}metro.html"{here if current == "metro" else ""}>Metro</a></nav>
 </header>
 <script src="{root}top.js"></script>
 <main>
@@ -588,6 +605,15 @@ def main():
                                         extra_head=map_assets(''),
                                         scripts=map_scripts('', map_config('city', 'city-map', pins, zones))),
                                    encoding='utf-8')
+
+    # the Metro in 2010: the book's schematic and its text
+    svg, text = metro()
+    shutil.copy(svg, OUT / 'metro.svg')
+    body = (f'<h1 style="margin-top:1.4rem">El Metro en 2010</h1>'
+            f'<figure class="metro"><a href="metro.svg"><img src="metro.svg" alt="Plano esquemático del Metro de '
+            f'Caracas en 2010: las líneas 1 a 4, el Metro de Los Teques, el Metrocable de San Agustín y el tren a '
+            f'los Valles del Tuy"></a></figure><div class="prose">{text}</div>')
+    (OUT / 'metro.html').write_text(page('El Metro en 2010', body, '', nav, current='metro'), encoding='utf-8')
 
     # credits: the book's introduction to its credits page, every photo shown, then the map, Leaflet and the font
     items = ''.join(f'<li>{credit(photos[i])} <span class="map-note">({esc(where)})</span></li>'

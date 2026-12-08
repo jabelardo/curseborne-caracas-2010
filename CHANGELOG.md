@@ -861,6 +861,9 @@
   book's people were checked against the Core: no other name is shared. Page map unchanged but for the two headings.
 - Version 0.4 (8 December 2026) on the credits page, for a delivery.
 - Version 0.5 (8 December 2026) on the credits page: the style pass E1–E7.
+- Maps: `tools/maps.py` tries public Overpass mirrors in turn; the OpenStreetMap and terrain downloads are in git.
+- Website: a «Metro» page (`metro.html`, linked beside «Mapa») with the maps appendix's schematic as an SVG in the
+  open fonts and the appendix's text; `97-mapas.typ` names them `metro-figure` and `metro-text` (the PDF is unchanged).
 
 ### Written by Claude (drafts, not approved)
 
@@ -1615,3 +1618,5 @@
   - `13-historias.typ`: «Un ejemplo» says it was the mother who promised something to a dead man for the daughter's
     visa; the Domingo de Ramos cogollos, which the casco says the dead palmeros brought down;
   - `15-territorios.typ`: a repeated «(ver «Carmen de Uria»)» removed.
+- Website «Metro» page: the picture's alt text («Plano esquemático del Metro de Caracas en 2010: …») and the menu's
+  «Metro».
