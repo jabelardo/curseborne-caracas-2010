@@ -643,7 +643,7 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
       Desde el 20 de enero de 2010, cabinas de ocho puestos suben desde Parque Central hasta lo más alto de San Agustín por un cable de 1,8 kilómetros, con cinco estaciones: Parque Central, Hornos de Cal, La Ceiba, El Manguito y San Agustín. Las primeras semanas, la gente se montaba solo para ver la ciudad desde arriba. En las pruebas de madrugada, una cabina salió vacía de Parque Central y llegó arriba con el vidrio empañado por dentro, como si alguien hubiera respirado contra él todo el viaje.
     ]),
     (name: [El Teatro Alameda], coords: (10.4948, -66.9050), pin: "generic", body: [
-      En el sector Marín, el Teatro Alameda abrió como cine en 1943 y dejó de serlo en 1967. En 2010 está cerrado, con la fachada art déco descascarada y las puertas encadenadas. Algunas noches se oye adentro la música de una película vieja, y quien se asoma por las rendijas ve la sala llena.
+      En el sector Marín, el Teatro Alameda abrió como cine en 1943 y dejó de serlo en 1967. En 2010 está cerrado, con la fachada art déco descascarada y las puertas encadenadas. Algunas noches sale por las rendijas olor a cotufas recién hechas.
     ]),
   ),
 )[

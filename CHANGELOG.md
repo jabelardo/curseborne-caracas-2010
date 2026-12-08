@@ -1584,3 +1584,15 @@
     1989); the El Valle curse about the crying child (the children of the block are asleep at that hour); the
     Poliedro's twenty thousand hangovers, worse than usual; cuts of the watchman's sighting (Comunicación Social) and of El Valle's
     moral ending.
+- **El Este and Los Cerros, style pass E4** (2026-12-08, approved by Jose), new Spanish lines:
+  - `05-este.typ`: the runner of the Cota Mil whom no one gets any closer to (no more blistered feet); the
+    unfinished floor of the Domingo Luciani, with a torn plastic and a warm sheet (in place of an eighth elevator);
+    the Muchacho de la Nieve changing sides according to who leaves him coffee; cut of the memory loss under the
+    obelisk;
+  - `06-cerros.typ`: the cacique's plume kept by someone in the cerros; a fresh orchid on the floor of the Villa
+    Planchart (in place of Calder's mobile moving without wind); the mural's flowers closing as the cars pass and
+    opening again, like crossing oneself at a funeral (Jardín Lumínico); the woman's voice counting down from El
+    Volcán, which reached one last night (in place of the unknown language); cuts of the sweeping in Baruta's
+    sacristy and of the Cementerio del Este's moral ending;
+  - `02-centro.typ`: the smell of fresh popcorn from the Teatro Alameda (in place of the full house, too close to the
+    Teatro Catia's hook).
