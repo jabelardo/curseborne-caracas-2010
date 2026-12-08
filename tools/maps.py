@@ -38,7 +38,12 @@ CONFIG = ROOT / 'book' / 'maps.yaml'
 OSM = ROOT / 'assets' / 'osm'   # the downloads, committed (ODbL; credited on every map)
 DEM = ROOT / 'assets' / 'dem'   # committed too (SRTM-derived, public domain)
 OUT = ROOT / 'build' / 'maps'
-OVERPASS = 'https://overpass-api.de/api/interpreter'
+# Public Overpass servers, tried in order (https://wiki.openstreetmap.org/wiki/Overpass_API); OVERPASS=<url> picks one
+OVERPASS = [os.environ['OVERPASS']] if os.environ.get('OVERPASS') else [
+    'https://ovp.dresel.systems/api-sa/interpreter',          # South America only; 4 parallel queries per IP
+    'https://maps.vk.com/osm/tools/overpass/api/interpreter',
+    'https://overpass-api.de/api/interpreter',                # the main server, often busy
+]
 TERRAIN = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'
 CONTACT = os.environ.get('WIKIMEDIA_CONTACT', 'https://jabelardo.github.io/curseborne-caracas-2010').strip()
 UA = 'curseborne-caracas-maps/0.1 (book layout tool' + (f'; {CONTACT})' if CONTACT else ')')
@@ -137,15 +142,23 @@ def osm_data(name, m, proj, part):
   relation["boundary"="national_park"]{bbox};'''
     query = f'[out:json][timeout:300];\n(\n  {body}\n);\nout geom;'
     print(f'  {name}: OpenStreetMap {part} (Overpass)')
-    for _ in range(4):
-        body = http(OVERPASS, urllib.parse.urlencode({'data': query}).encode())
-        try:
-            data = json.loads(body)
-        except ValueError:
+    data = None
+    for _ in range(3):
+        for server in OVERPASS:
+            try:
+                body = http(server, urllib.parse.urlencode({'data': query}).encode(), tries=2)
+                data = json.loads(body)
+            except (urllib.error.URLError, TimeoutError, ValueError) as err:
+                print(f'  {server}: no data ({type(err).__name__})', file=sys.stderr)
+                data = None
+                continue
+            if 'error' not in data.get('remark', ''):
+                break
+            print(f'  {server}: {data["remark"].strip()[:120]}', file=sys.stderr)
             data = None
-        if data is not None and 'error' not in data.get('remark', ''):
+        if data is not None:
             break
-        print('  Overpass gave no data; trying again in 60 s', file=sys.stderr)
+        print('  no Overpass server gave data; trying again in 60 s', file=sys.stderr)
         time.sleep(60)
     else:
         sys.exit(f'Overpass gave no {part} for {name}')
@@ -413,13 +426,17 @@ def draw_blank(name, m):
 
 
 def reachable():
-    """Whether the Overpass API answers, asked once with a short timeout (no retries)."""
-    try:
-        req = urllib.request.Request('https://overpass-api.de/api/status', headers={'User-Agent': UA})
-        with urllib.request.urlopen(req, timeout=10):
-            return True
-    except (urllib.error.URLError, OSError):
-        return False
+    """Whether any Overpass server answers a tiny query, asked once each with a short timeout (no retries)."""
+    query = urllib.parse.urlencode({'data': '[out:json][timeout:10];node(1);out ids;'}).encode()
+    for server in OVERPASS:
+        try:
+            req = urllib.request.Request(server, data=query, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                json.loads(r.read())
+                return True
+        except (urllib.error.URLError, OSError, ValueError):
+            continue
+    return False
 
 
 def main():
