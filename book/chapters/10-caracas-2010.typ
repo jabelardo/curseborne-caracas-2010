@@ -34,7 +34,7 @@ Este capítulo muestra a la ciudad desde dos ópticas: la que ven todos y la que
 
 Caracas es un valle con una montaña encima y el mar detrás. En ella viven unas tres millones de personas, repartidas en cinco municipios. Es una ciudad de colas, y casi todos pasan una parte del día en una: para el Metro, para el agua, para el pan, para el banco, para un trámite, para salir de la ciudad o para salir del país. Es una ciudad que se queja de todo y no cambiaría su montaña por ninguna otra, que se ríe de lo que le duele y que pone música cuando se va la luz. Los caraqueños la llaman la sucursal del cielo, y algunas veces lo es.
 
-Esta parte cuenta la ciudad que ven los mundanos: el valle y la costa, los cuatro siglos que la hicieron, el año en que transcurren las historias de este libro, cómo se mueve la gente y cómo habla. Es la ciudad que los Malditos comparten con sus vecinos, la que pagan, la que sufren y la que los esconde. Lo que ellos ven y los demás no, lo cuenta la segunda parte de este capítulo.
+La primera parte de este capítulo cuenta la ciudad que ven los mundanos: el valle y la costa, los cuatro siglos que la hicieron, el año en que transcurren las historias de este libro, cómo se mueve la gente y cómo habla. Es la ciudad que los Malditos comparten con sus vecinos, la que pagan, la que sufren y la que los esconde. Lo que ellos ven y los demás no, se cuenta en la segunda parte.
 
 === El valle
 
