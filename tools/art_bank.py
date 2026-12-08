@@ -4,7 +4,7 @@
 Each bank entry is either a photo (Wikimedia Commons or Openverse/Flickr, under CC0, public domain, CC BY or
 CC BY-SA, licences that allow commercial use and changes) or an illustration from the community kit's art pack.
 
-- Photos are downloaded once into build/art-src/ (a cache), then get a light painterly filter: Kuwahara (radius
+- Photos are downloaded once into assets/photos/ (committed, so a build needs no download), then get a light painterly filter: Kuwahara (radius
   `paint`, default 5, at 2200 px on the long side) and one light oil-paint pass, with saturation and contrast
   given back to the photo's own, a faint canvas grain and a barely visible vignette. Saved as JPEG, 2200 px on the
   long side, or `long_side` px for a picture that needs more (the cover); the radius grows with the size, so the
@@ -46,7 +46,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 BANK = ROOT / 'art' / 'bank.yaml'
 BOOK = ROOT / 'book'
-SRC = ROOT / 'build' / 'art-src'
+SRC = ROOT / 'assets' / 'photos'   # the downloads, committed: open licences (art/bank.yaml)
 OUT = ROOT / 'build' / 'art'
 # the contact Wikimedia asks automated clients for (Jose, 2026-12-06: the project's site); override with
 # WIKIMEDIA_CONTACT, or set it empty to send none

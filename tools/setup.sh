@@ -4,7 +4,7 @@
 #   - the Python modules in requirements.txt, into .venv (tools/build.py finds it);
 #   - ImageMagick 7 (`magick`), needed only for the photos: it tries the system's package manager, and with only
 #     ImageMagick 6 it puts a small `magick` wrapper in ~/.local/bin.
-# Nothing here needs the kit or the Spanish Core: without them tools/build.py makes the proof
+# Nothing else here needs the kit or the Spanish Core: without them tools/build.py makes the proof
 # (dist/Caracas_2010_ES-prueba.pdf), which breaks every page as the real book does.
 #
 #     tools/setup.sh && .venv/bin/python tools/build.py
@@ -67,5 +67,22 @@ else
   echo "AVISO: no ImageMagick: the photos will be grey boxes (the pages break the same)" >&2
 fi
 
+# The community kit (never in git: Onyx Path's): unpacked from Onyx Path's three files when they are at hand, by
+# default in the folder above the checkout (KIT_ZIPS=… to look elsewhere); see README, «Setup».
+KIT_ZIPS="${KIT_ZIPS:-..}"
+if [ ! -d kit ] && [ -f "$KIT_ZIPS/Curseborne_CommunityContent_Interior.pdf" ] \
+    && [ -f "$KIT_ZIPS/Curseborne_CommunityContent_LayoutTemplates.zip" ] \
+    && [ -f "$KIT_ZIPS/Curseborne_Community_Content_Art_Pack_1.zip" ]; then
+  tmp=$(mktemp -d)
+  unzip -q "$KIT_ZIPS/Curseborne_CommunityContent_LayoutTemplates.zip" -d "$tmp/lt"
+  unzip -q "$KIT_ZIPS/Curseborne_Community_Content_Art_Pack_1.zip" -d "$tmp/ap"
+  mkdir -p kit/layout-templates
+  mv "$tmp/lt/Curseborne_CommunityContent_Interior Folder" kit/layout-templates/interior
+  mv "$tmp/lt/Curseborne_CommunityContent_Cover Folder" kit/layout-templates/cover
+  mv "$tmp/ap/ArtPack" kit/art-pack-1
+  cp "$KIT_ZIPS/Curseborne_CommunityContent_Interior.pdf" kit/
+  rm -rf "$tmp"
+  echo "kit: unpacked from $KIT_ZIPS"
+fi
 [ -d kit ] || echo "No kit/: tools/build.py will make the proof, dist/Caracas_2010_ES-prueba.pdf"
 case ":$ORIGINAL_PATH:" in *":$BIN:"*) ;; *) echo "Add $BIN to your PATH for typst and magick" ;; esac

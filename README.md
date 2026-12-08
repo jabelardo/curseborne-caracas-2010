@@ -21,12 +21,18 @@ tools/setup.sh                       # Typst 0.15.1 into ~/.local/bin, the Pytho
 .venv/bin/python tools/build.py      # without kit/: the proof, dist/Caracas_2010_ES-prueba.pdf
 ```
 
-Not in git, put in place by hand, for the real book:
+In git, so a build needs no download: `assets/photos/` (the photos, under the open licences `art/bank.yaml` records)
+and `assets/osm/`, `assets/dem/` (the maps' OpenStreetMap data, ODbL, and terrain tiles).
+
+Not in git, for the real book:
 
 - `kit/`: Onyx Path's Storypath Nexus community content kit, arranged as `kit/Curseborne_CommunityContent_Interior.pdf`,
   `kit/layout-templates/{interior,cover}/` (the InDesign packages with `Document fonts/` and `Links/`) and
   `kit/art-pack-1/`. The book's fonts and background art come from here. Everyone who builds the real book needs
-  their own copy: the kit may not be shared.
+  their own copy: the kit may not be shared. `tools/setup.sh` unpacks it from the three files Onyx Path gives
+  (`Curseborne_CommunityContent_Interior.pdf`, `Curseborne_CommunityContent_LayoutTemplates.zip` and
+  `Curseborne_Community_Content_Art_Pack_1.zip`) when it finds them in the folder `KIT_ZIPS` names, by default the
+  one above the checkout.
 - `sources/`: the source books (`sources/pdf/`), their extracted text and our notes on them (not needed to build).
 - `../curseborne-es/dist/Curseborne_Libro_de_Reglas_ES.pdf`, the Spanish Core the book cites: only to update
   `book/core-pages.json`, its page table (labels and page numbers, kept in git), when the Core changes.
@@ -50,7 +56,7 @@ It converts the kit art to `build/kit/` (with two layers rendered from the kit's
 cover template's dark torn corners and the credits page's background), prepares the image bank's art in `build/art/` (see Art), writes
 `build/core-pages.json` (printed page of every Core label), draws the appendix maps' base layers in `build/maps/`
 (`tools/maps.py`: OpenStreetMap data through the Overpass API and SRTM terrain tiles, downloaded once into
-`build/osm/` and `build/dem/`), compiles the book to `dist/`, writes the alphabetical index's entries to
+`assets/osm/` and `assets/dem/`, committed), compiles the book to `dist/`, writes the alphabetical index's entries to
 `build/index.json` (`tools/book_index.py`, from `book/index.yaml` and the PDF) and compiles once more if they changed,
 extracts every place's data to `build/places.json` and `build/osm-world-map-pins.json` (pins in the format
 osm-world-map imports), and writes the page map, `book/layout.txt` (`tools/layout.py`).
@@ -87,7 +93,7 @@ openers on left pages and no blank page. Only the real book is delivered.
 illustrations from the kit's art pack, each with its author, licence, source and the place it is for. The bank also
 keeps vetted alternates; only the entries the chapters use are prepared.
 
-- `tools/art_bank.py` downloads each new photo once into `build/art-src/` (the original file from Wikimedia's CDN,
+- `tools/art_bank.py` downloads each new photo once into `assets/photos/`, which is committed (the original file from Wikimedia's CDN,
   after checking its licence again), gives it a light painterly filter and saves it in `build/art/`. The filter is
   a Kuwahara smoothing (radius 5 at 2200 px; `paint:` per photo; `long_side:` keeps more pixels for a photo that
   needs them, the cover, with the radius scaled to match), one light oil-paint pass, the photo's own

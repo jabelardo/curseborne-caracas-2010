@@ -130,8 +130,8 @@ keys, these docs, commit messages) is **English**.
   on the maps' first page and the credits'), so the maps and credits never count as mentions.
 - **Maps:** the appendix «Mapas» (`book/chapters/97-mapas.typ`): the region, the valley across a spread, El Centro
   larger and the 2010 Metro. `tools/maps.py` draws the base layers from OpenStreetMap (Overpass) and SRTM terrain
-  tiles into `build/maps/`; the downloads are kept in `build/osm/` and `build/dem/` (delete a map's
-  `build/osm/<map>-*.json` to fetch it again). Edges, labels and pin nudges are in `book/maps.yaml`; the Metro in
+  tiles into `build/maps/`; the downloads are kept, committed, in `assets/osm/` and `assets/dem/` (delete a map's
+  `assets/osm/<map>-*.json` to fetch it again). Edges, labels and pin nudges are in `book/maps.yaml`; the Metro in
   `book/metro-2010.yaml` (facts: `notes/research/metro-2010.md`). Pins number themselves: every place with
   coordinates, in book order, coloured by zone. When a place gains or moves coordinates, check that no two pins
   overlap and that none sits within 10 pt of the valley spread's fold (x = 558 on its map): add a `nudge`. The spread

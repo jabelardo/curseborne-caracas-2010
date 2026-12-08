@@ -2,15 +2,15 @@
 """Draw the base layers of the book's maps (book/maps.yaml) from OpenStreetMap and SRTM terrain data.
 
 For each map it downloads, once, the OpenStreetMap features it needs through the Overpass API
-(build/osm/<map>-features.json, <map>-urban.json) and the terrain tiles under it (Terrain Tiles on AWS Open Data,
-Terrarium PNGs: build/dem/<z>/<x>/<y>.png), and writes to build/maps/:
+(assets/osm/<map>-features.json, <map>-urban.json) and the terrain tiles under it (Terrain Tiles on AWS Open Data,
+Terrarium PNGs: assets/dem/<z>/<x>/<y>.png), and writes to build/maps/:
   <map>.jpg    the land: paper colour, the built-up areas and the national parks tinted, shaded by the terrain; an
                opaque picture (the PDF gets no soft masks)
   <map>.svg    the sea, lakes, rivers, roads, railway and park edges, as vectors
   <map>.json   the projection for book/template.typ (book-map): the edges and the size in pt, in Web Mercator like
                the tiles
 Typst sets the frame, the pins, the names, the scale and the keys over them. A map is drawn again when its files are
-older than book/maps.yaml, this script or its data; delete build/osm/<map>-*.json to download its data again.
+older than book/maps.yaml, this script or its data; delete assets/osm/<map>-*.json to download its data again.
 Without network (or with CARACAS_OFFLINE=1) a map whose data isn't downloaded yet gets blank layers (plain land, no
 sea or roads, marked by build/maps/<map>.blank) and its projection: the frame, pins and names stay where they belong,
 for a proof. The next build that can download draws it.
@@ -35,8 +35,8 @@ from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / 'book' / 'maps.yaml'
-OSM = ROOT / 'build' / 'osm'
-DEM = ROOT / 'build' / 'dem'
+OSM = ROOT / 'assets' / 'osm'   # the downloads, committed (ODbL; credited on every map)
+DEM = ROOT / 'assets' / 'dem'   # committed too (SRTM-derived, public domain)
 OUT = ROOT / 'build' / 'maps'
 OVERPASS = 'https://overpass-api.de/api/interpreter'
 TERRAIN = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'
