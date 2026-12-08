@@ -44,7 +44,7 @@ Nadie en Caracas necesita una brújula. El Ávila está siempre al norte, y la c
 
 Desde arriba, el valle se lee como un mapa de quién tiene qué. El centro viejo, con su cuadrícula colonial y sus torres de los años cincuenta, queda al oeste. Más al oeste, y en casi todos los cerros, se amontonan los barrios: casas de bloque rojo sin frisar, unas encima de otras, que subieron por las laderas en medio siglo de gente que llegaba del interior. El este es más plano, más verde y más caro: edificios con vigilante, quintas con muro y alambre de púas, centros comerciales, campos de golf. Pero en Caracas nada queda lejos de nada. No hay urbanización del este sin un barrio en el cerro de enfrente, ni barrio sin un edificio de clase media al pie, y la frontera entre unos y otros no la marcan las zonas, sino las rejas, las garitas y los portones.
 
-Y la ciudad está llena de vida que no pide permiso. Al atardecer pasan las guacamayas gritando sobre los edificios, de dos en dos, de vuelta a sus árboles. En la estación seca las chicharras cantan hasta aturdir; los zamuros dan vueltas sobre los cementerios y los basureros; en los parques toman el sol las iguanas. Caracas huele a gasolina, a mango podrido en la acera, a café de panadería y, después del aguacero, a tierra mojada sobre el asfalto caliente.
+Y la ciudad está llena de vida que no pide permiso. Al atardecer pasan las guacamayas gritando sobre los edificios, de dos en dos, de vuelta a sus árboles. En la estación seca las chicharras cantan hasta aturdir; los zamuros dan vueltas sobre los cementerios y los basureros; en los parques toman el sol las iguanas. Caracas huele a gasolina, a mango podrido en la acera, a café de panadería y, después del aguacero, a barro sobre el asfalto caliente.
 
 === La costa
 
