@@ -28,7 +28,7 @@
 
 = Bienvenidos a Caracas
 
-Este capítulo presenta la ciudad dos veces: primero la que ven todos, después la que ven los Malditos. Es la misma ciudad, y conviene conocer las dos antes de salir a la calle.
+Este capítulo muestra a la ciudad desde dos ópticas: la que ven todos y la que ven los Malditos. Es la misma ciudad pero también son dos, y conviene conocerlas antes de salir a la calle.
 
 == Caracas, 2010
 
