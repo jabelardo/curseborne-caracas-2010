@@ -859,6 +859,7 @@
   Saturnina**: every mention, Madre Ilona's section, the territory «La quinta de Madre Ilona», the index and
   `notes/existing-canon.md`; the same names in the Personajes book (Evi) and the Foundry modules. The rest of the
   book's people were checked against the Core: no other name is shared. Page map unchanged but for the two headings.
+- Version 0.4 (8 December 2026) on the credits page, for a delivery.
 
 ### Written by Claude (drafts, not approved)
 
