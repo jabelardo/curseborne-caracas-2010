@@ -18,7 +18,7 @@
       las imágenes»#context { let m = query(<image-credits>); if m.len() > 0 [ (pág. #m.first().location().page())] }]),
     ([Mapas], [con datos de © colaboradores de OpenStreetMap (ODbL) y el relieve SRTM (USGS)]),
     ([Plantilla, fondos y logotipos], [del kit de contenido comunitario de Storypath Nexus, de Onyx Path Publishing]),
-    ([Versión], [0.2 (7 de diciembre de 2026)]),
+    ([Versión], [0.3 (8 de diciembre de 2026)]),
   ),
   requires: [Requiere el uso del Libro de Reglas de Curseborne],
   legal: [

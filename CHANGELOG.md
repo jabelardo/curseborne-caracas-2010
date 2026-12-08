@@ -851,6 +851,7 @@
   and the section fills pp. 182–183. The chapter now ends on a right page, so the full-page photo that closed it
   (`centro-lluvia`, p. 183) is out too: «Historias» opens on its left page as before, the book keeps its 202 pages, and
   no page outside the section moved.
+- Version 0.3 (8 December 2026) on the credits page, for a delivery.
 
 ### Written by Claude (drafts, not approved)
 
