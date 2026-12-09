@@ -14,7 +14,8 @@
 # licence_url, date, subject (English), paint (Kuwahara radius at 2200 px, default 5; 0 = no filter), long_side (the
 # prepared image's long side in px, default 2200; the radius grows with it), focus ([x, y], 0–1, the point the crops
 # keep in view), opener (true: also make the darkened copy for white text, for zone openers and art pages), role
-# (where it was meant to go), note (caveats: anachronisms, weak stand-ins).
+# (where it was meant to go), note (caveats: anachronisms, weak stand-ins), site (true: the website shows it, for a
+# place the book shows no photo of; never in the book), crop ([left, top, right, bottom], fractions: the box kept).
 
 # Kit art. Not placed at present: the kit guide has no layout for cut-out figures, and the art pack is too small
 # for the full-width and full-page frames. Kept for a possible art-side panel.
@@ -160,6 +161,8 @@
 
 # Photos: El Centro and El Oeste (search group A)
 - id: edificio-la-francia-fachada
+  site: true
+  crop: [0, 0, 0.74, 1]   # the neighbouring sign
   for: edificio-la-francia
   role: landmark
   source: commons
@@ -193,6 +196,7 @@
   note: 2017, scaffolding at street level; just under 2000 px tall-side 2592 px; small flag on the facade
 
 - id: palacio-academias-avenida
+  site: true
   for: palacio-de-las-academias
   role: landmark
   source: commons
@@ -293,6 +297,7 @@
   note: 2021 photo; the plaza and blocks looked the same in 2010 as far as can be seen
 
 - id: panteon-nacional-avila
+  site: true
   for: panteon-nacional
   role: landmark
   source: commons
@@ -395,6 +400,7 @@
   note: 2014, CC0; shows the occupied tower as it was from 2007 on
 
 - id: bellas-artes-museo
+  site: true
   for: bellas-artes
   role: landmark
   source: commons
@@ -477,6 +483,7 @@
   note: 2009, CC BY-SA 2.0
 
 - id: nuevo-circo-anochecer
+  site: true
   for: nuevo-circo-san-agustin
   role: landmark
   source: commons
@@ -559,6 +566,7 @@
   note: Public domain (Correio da Manhã collection, Arquivo Nacional, Brazil), 1957; photo of a model, black and white
 
 - id: el-calvario-arco-capilla
+  site: true
   for: el-calvario
   role: landmark
   source: commons
@@ -623,6 +631,7 @@
   note: '2014; 2048 px; very atmospheric: also fits mood or a half-page opener'
 
 - id: el-junquito-crepusculo
+  site: true
   for: el-junquito
   role: landmark
   source: commons
@@ -639,6 +648,7 @@
   note: 2016; the landscape is timeless. No usable photo of the town itself on Commons
 
 - id: la-yaguara-estacion
+  site: true
   for: la-yaguara
   role: landmark
   source: commons
@@ -656,6 +666,8 @@
     small figures.'
 
 - id: perez-carreno-hospital
+  site: true
+  crop: [0, 0, 1, 0.76]   # the ambulance
   for: perez-carreno
   role: landmark
   source: commons
@@ -672,6 +684,7 @@
   note: '2022 photo, CC0; building unchanged since the 1970s but the ambulance livery is recent: crop or paint it out'
 
 - id: antimano-crepusculo
+  site: true
   for: antimano
   role: landmark
   source: commons
@@ -755,6 +768,7 @@
   opener: true
 
 - id: la-candelaria-iglesia
+  site: true
   for: la-candelaria
   role: landmark
   source: commons
@@ -788,6 +802,7 @@
     blue in 2007) People: small figures.'
 
 - id: altagracia-palacio-blanco
+  site: true
   for: altagracia
   role: landmark
   source: commons
@@ -979,6 +994,7 @@
   note: 2013, CC BY-SA 3.0; a plant with pink flowers in the right foreground
 
 - id: el-paraiso-tunel
+  site: true
   for: el-paraiso
   role: landmark
   source: commons
@@ -1013,6 +1029,7 @@
   note: 2008, CC BY-SA 3.0; 2048 px; Commons category places it in El Paraíso
 
 - id: la-vega-hacienda
+  site: true
   for: la-vega
   role: landmark
   source: commons
@@ -1197,6 +1214,7 @@
     figures.'
 
 - id: tres-gracias-diluvio
+  site: true
   for: santa-monica
   role: landmark
   source: commons
@@ -1312,6 +1330,7 @@
   note: 2008; 1950 px wide
 
 - id: hipodromo-la-rinconada-tribuna
+  site: true
   for: la-rinconada
   role: landmark
   source: commons
@@ -1394,6 +1413,7 @@
   note: 2012; good dark filler or opener material (landscape)
 
 - id: plaza-brion-2008
+  site: true
   for: chacaito
   role: landmark
   source: commons
@@ -1410,6 +1430,8 @@
   note: '2008; one man walking mid-distance (not a portrait) People: small figures.'
 
 - id: el-rosal-autopista-2007
+  site: true
+  crop: [0, 0, 1, 0.84]   # the dashboard
   for: el-rosal
   role: landmark
   source: commons
@@ -1442,6 +1464,7 @@
   note: 2018; check no tower dominating the frame was built after 2010
 
 - id: altamira-obelisco-avila-nublado
+  site: true
   for: altamira
   role: landmark
   source: commons
@@ -1491,6 +1514,7 @@
   note: 2012; 2000x1125, dusk mood; filler or spot art
 
 - id: country-club-golf-desde-avila
+  site: true
   for: country-club
   role: landmark
   source: commons
@@ -1571,6 +1595,7 @@
   note: '2007; very wide (7040x2000): crop a section; dark, good under text'
 
 - id: los-dos-caminos-noche
+  site: true
   for: los-ruices
   role: alternate
   source: commons
@@ -1602,6 +1627,7 @@
   note: '2014; a low building painted in flag colours with stars at bottom left: crop it out or keep it small'
 
 - id: la-urbina-tejados-tarde
+  site: true
   for: la-urbina
   role: alternate
   source: commons
@@ -1683,6 +1709,7 @@
   note: 2013; dramatic sky; landscape
 
 - id: el-cafetal-vista-avila
+  site: true
   for: el-cafetal
   role: landmark
   source: commons
@@ -1748,6 +1775,7 @@
   note: 2014; dark and dramatic
 
 - id: bello-monte-mirador-atardecer
+  site: true
   for: morgue-bello-monte
   role: landmark
   source: commons
@@ -1783,6 +1811,7 @@
   note: 2007; branded billboard dominates the tower (crop or accept as period detail)
 
 - id: terminal-la-bandera
+  site: true
   for: la-bandera
   role: landmark
   source: commons
@@ -1816,6 +1845,7 @@
   note: '2010-07-14; one motion-blurred figure on the stairs; good Metro mood People: small figures.'
 
 - id: usb-jardines-2010
+  site: true
   for: usb
   role: landmark
   source: commons
@@ -1832,6 +1862,7 @@
   note: 2010-01-31; the original is a TIFF (3582x2398)
 
 - id: iglesia-san-jose-chacao-2007
+  site: true
   for: chacao
   role: landmark
   source: commons
@@ -1865,6 +1896,7 @@
   note: '2009'
 
 - id: parque-cristal-los-palos-grandes
+  site: true
   for: los-palos-grandes
   role: landmark
   source: commons
@@ -1995,6 +2027,7 @@
   note: 2009; moody, portrait
 
 - id: las-minas-carretera-vieja-2007
+  site: true
   for: las-minas
   role: landmark
   source: commons
@@ -2028,6 +2061,7 @@
   note: 2012; muted and gloomy
 
 - id: vista-desde-cementerio-del-este
+  site: true
   for: cementerio-este
   role: landmark
   source: commons
@@ -2328,6 +2362,7 @@
   note: 2010-01-31; the original is a TIFF (3836x2568); slightly wide-angle, level it
 
 - id: hacienda-la-trinidad-tabacaleras
+  site: true
   for: prados-del-este
   role: landmark
   source: commons
@@ -2361,6 +2396,7 @@
   note: CC0, date on Commons partial («2 March 20…»); plain daylight
 
 - id: iglesia-rumana-la-lagunita
+  site: true
   for: la-lagunita
   role: landmark
   source: commons
@@ -2412,6 +2448,7 @@
   opener: true
 
 - id: iglesia-baruta-2007
+  site: true
   for: casco-baruta
   role: landmark
   source: commons
@@ -2445,6 +2482,8 @@
   note: '2008, portrait 1536x2048; shows the «pueblo between barrios and urbanizaciones» People: small figures.'
 
 - id: el-valle-bloques-barrio-san-antonio
+  site: true
+  crop: [0, 0, 1, 0.46]   # the flag-painted column and the mural
   for: el-valle
   role: landmark
   source: commons
@@ -2465,6 +2504,7 @@
 
 # Photos: El Ávila, El Litoral and La periferia (search group C)
 - id: camino-espanoles-empedrado
+  site: true
   for: camino-de-los-espanoles
   role: landmark
   source: commons
@@ -2498,6 +2538,7 @@
   note: 'The ruin itself is not in the frame: a view from it. Dark lower half; could also open a chapter.'
 
 - id: los-venados-casona
+  site: true
   for: los-venados
   role: landmark
   source: commons
@@ -2597,6 +2638,7 @@
   note: 4608 px; also works as a chapter opener (tower in the left-centre survives a portrait crop).
 
 - id: galipan-casas-ladera
+  site: true
   for: galipan
   role: landmark
   source: commons
@@ -2629,6 +2671,7 @@
   note: Dark and ominous; good chapter-end filler.
 
 - id: sabas-nieves-entrada
+  site: true
   for: sabas-nieves
   role: landmark
   source: commons
@@ -2661,6 +2704,7 @@
   note: 2048 px; 2014.
 
 - id: silla-de-caracas-amanecer
+  site: true
   for: silla-de-caracas
   role: landmark
   source: commons
@@ -2695,6 +2739,7 @@
     over the city, for a chapter whose stories include the palms that did not come down in 2010.'
 
 - id: pico-naiguata-cara-oeste
+  site: true
   for: pico-naiguata
   role: landmark
   source: commons
@@ -2876,6 +2921,7 @@
   note: Road sign in the foreground (crop it). The new viaduct opened in June 2007, so it stood finished in 2010.
 
 - id: planta-tacoa-aerea
+  site: true
   for: planta-tacoa
   role: landmark
   source: commons
@@ -2909,6 +2955,7 @@
     behind its wall.
 
 - id: maiquetia-vitral-ocaso
+  site: true
   for: aeropuerto-maiquetia
   role: landmark
   source: commons
@@ -2973,6 +3020,7 @@
   note: Public domain, 7000 px; caption printed small at the bottom edge (crop it).
 
 - id: la-guaira-calle-colonial
+  site: true
   for: la-guaira-casco-colonial
   role: landmark
   source: commons
@@ -3070,6 +3118,7 @@
   note: '1800 px (2008). People: small figures.'
 
 - id: naiguata-muelle-anochecer
+  site: true
   for: naiguata
   role: landmark
   source: commons
@@ -3102,6 +3151,7 @@
   note: Portrait, 1800 px (2012).
 
 - id: chichiriviche-de-la-costa-bahia
+  site: true
   for: extremos-costa
   role: landmark
   source: commons
@@ -3264,6 +3314,7 @@
     hills, CC0, 2014).'
 
 - id: guarenas-27-de-febrero-noche
+  site: true
   for: guarenas-guatire
   role: landmark
   source: commons
@@ -3345,6 +3396,7 @@
   note: Painting, public domain, 2402 px.
 
 - id: colonia-tovar-iglesia
+  site: true
   for: colonia-tovar
   role: landmark
   source: commons

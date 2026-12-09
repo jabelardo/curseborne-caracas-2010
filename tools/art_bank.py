@@ -14,9 +14,11 @@ CC BY-SA, licences that allow commercial use and changes) or an illustration fro
 - Entries marked `opener: true` also get a darkened version, <id>-dark.jpg, for the pages that set white text over
   the whole picture: the zone openers and the full-page art pages (kit page 5).
 
-Only the entries the book uses are prepared (their id appears in quotes in book/*.typ or book/chapters/*.typ), and
-the website's home photo (HOME_ART in tools/website.py): the bank also keeps vetted alternates. --all prepares every
-entry.
+Only the entries the book uses are prepared (their id appears in quotes in book/*.typ or book/chapters/*.typ), the
+website's home photo (HOME_ART in tools/website.py) and the website's own photos (`site: true`: shown on the site,
+never in the book; Jose, 2026-12-09): the bank also keeps vetted alternates. --all prepares every entry. A site-only
+photo is kept in assets/photos/ at SITE_SOURCE px on the long side, not as the original: the site never shows more,
+and the repository stays small. `crop: [left, top, right, bottom]` (fractions of the photo) keeps only that box.
 
 build/art/index.json gives each prepared image's pixel size, for the template's crops. The book's image credits
 are read from art/bank.yaml itself. Needs ImageMagick (`magick`) and PyYAML; network only for new photos.
@@ -57,6 +59,7 @@ OFFLINE = os.environ.get('CARACAS_OFFLINE') == '1'
 LONG_SIDE = 2200
 THUMB_WIDTH = 1920                   # a standard thumbnail width (cached), only for very large originals
 MAX_ORIGINAL = 30_000_000
+SITE_SOURCE = 2200                   # long side of a site-only photo's kept download (the filter's own size)
 DARK_MEAN = 0.13                     # target mean brightness of an opener's darkened copy
 DARK_TOP = 0.5                       # and its brightest value
 SIGNATURES = {b'\xff\xd8\xff': 'jpg', b'\x89PNG\r\n\x1a\n': 'png', b'II*\x00': 'tiff', b'MM\x00*': 'tiff'}
@@ -115,7 +118,8 @@ def used_ids():
     home photo (HOME_ART in tools/website.py), which the book may not use (2026-12-07: the Ávila storm)."""
     text = ''.join(f.read_text(encoding='utf-8') for f in [*BOOK.glob('*.typ'), *BOOK.glob('chapters/*.typ')])
     home = re.search(r"^HOME_ART = '([a-z0-9-]+)'", (ROOT / 'tools' / 'website.py').read_text(encoding='utf-8'), re.M)
-    return set(re.findall(r'"([a-z0-9][a-z0-9-]*)"', text)) | ({home[1]} if home else set())
+    site = {e['id'] for e in yaml.safe_load(BANK.read_text(encoding='utf-8')) or [] if e.get('site')}
+    return set(re.findall(r'"([a-z0-9][a-z0-9-]*)"', text)) | ({home[1]} if home else set()) | site
 
 
 def kind_of(data):
@@ -137,6 +141,13 @@ def fetch(entry, urls):
         raise ValueError(f"{entry['id']}: the download is not a JPEG, PNG or TIFF ({url})")
     path = SRC / f"{entry['id']}.{kind}"
     path.write_bytes(data)
+    if entry.get('site'):   # the site's own photos are kept smaller (SITE_SOURCE)
+        small = SRC / f"{entry['id']}.jpg"
+        magick(f'{kind}:{path}[0]', '-auto-orient', '-colorspace', 'sRGB',
+               '-resize', f'{SITE_SOURCE}x{SITE_SOURCE}>', '-quality', '92', f'jpg:{small}')
+        if small != path:
+            path.unlink()
+        path = small
     time.sleep(PAUSE)
     return path
 
@@ -145,12 +156,24 @@ def magick(*args):
     subprocess.run(['magick', *map(str, args)], check=True)
 
 
-def paint(src, dst, radius, long_side=LONG_SIDE):
+def cropping(src, kind, crop):
+    """ImageMagick options that keep the box `crop` ([left, top, right, bottom], fractions) of the upright photo."""
+    if not crop:
+        return []
+    w, h = map(int, subprocess.run(['magick', f'{kind}:{src}[0]', '-auto-orient', '-format', '%w %h', 'info:'],
+                                   capture_output=True, text=True, check=True).stdout.split())
+    left, top, right, bottom = crop
+    return ['-crop', f'{round((right - left) * w)}x{round((bottom - top) * h)}+{round(left * w)}+{round(top * h)}',
+            '+repage']
+
+
+def paint(src, dst, radius, long_side=LONG_SIDE, crop=None):
     """The painterly filter. `radius` is for LONG_SIDE px; a larger long_side scales it, so the brush keeps its look.
     The explicit format prefix keeps ImageMagick to the expected decoder."""
     kind = kind_of(src.read_bytes()[:8])
     tmp = dst.with_suffix('.canvas.png')
-    size = subprocess.run(['magick', f'{kind}:{src}[0]', '-resize', f'{long_side}x{long_side}>',
+    cut = cropping(src, kind, crop)
+    size = subprocess.run(['magick', f'{kind}:{src}[0]', '-auto-orient', *cut, '-resize', f'{long_side}x{long_side}>',
                            '-format', '%wx%h', 'info:'], capture_output=True, text=True, check=True).stdout
     w, h = map(int, size.split('x'))
     radius = round(radius * long_side / LONG_SIDE)
@@ -161,7 +184,7 @@ def paint(src, dst, radius, long_side=LONG_SIDE):
     # light touch (Jose: the first filter made the photos too dull): the smoothing lowers saturation and contrast,
     # so both are given back (measured: the result keeps the photo's mean brightness, contrast and saturation);
     # then the grain and a barely visible vignette
-    magick(f'{kind}:{src}[0]', '-auto-orient', '-colorspace', 'sRGB', '-resize', f'{w}x{h}!', *steps,
+    magick(f'{kind}:{src}[0]', '-auto-orient', *cut, '-colorspace', 'sRGB', '-resize', f'{w}x{h}!', *steps,
            '-modulate', '104,112', '-sigmoidal-contrast', '3,50%',
            tmp, '-compose', 'overlay', '-composite',
            '(', '-size', f'{w}x{h}', 'radial-gradient:white-gray92', '-resize', f'{w}x{h}!', ')',
@@ -211,7 +234,7 @@ def main():
             continue   # not downloaded yet: listed once below
         else:
             try:
-                paint(fetch(e, urls), dst, e.get('paint', 5), e.get('long_side', LONG_SIDE))
+                paint(fetch(e, urls), dst, e.get('paint', 5), e.get('long_side', LONG_SIDE), e.get('crop'))
             except Exception as err:   # one bad download must not stop the book
                 print(f"AVISO: {e['id']}: {err}", file=sys.stderr)
                 continue

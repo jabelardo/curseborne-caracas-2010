@@ -150,11 +150,12 @@ def load_places():
 
 
 def load_photos():
-    """Bank photos the book uses (not the kit's art), by id, with the place or zone each is for, and the home page's
-    photo (HOME_ART), which the book may not use (2026-12-07: the Ávila storm left the book)."""
+    """Bank photos the book uses (not the kit's art), by id, with the place or zone each is for, the home page's
+    photo (HOME_ART), which the book may not use (2026-12-07: the Ávila storm left the book), and the site's own
+    photos (`site: true`: one for each place the book shows none of; Jose, 2026-12-09)."""
     bank = {e['id']: e for e in (yaml.safe_load((ROOT / 'art' / 'bank.yaml').read_text(encoding='utf-8')) or [])}
     used = []
-    for art_id in [*query('art-use'), HOME_ART]:
+    for art_id in [*query('art-use'), HOME_ART, *(i for i, e in bank.items() if e.get('site'))]:
         if art_id not in used:
             used.append(art_id)
     return {i: bank[i] for i in used if i in bank and bank[i].get('source') != 'kit' and (ART / f'{i}.jpg').exists()}
@@ -251,18 +252,17 @@ def web_images(ids):
                             '-quality', str(quality), f'jpg:{dst}'], check=True)
 
 
-def credit(e, short=False):
-    """A photo's credit, worded as the book's credits page."""
+def credit(e):
+    """A photo's credit (Jose, 2026-12-09): «title, de author, licence; modificada y publicada bajo la misma licencia»,
+    the title linked to its page (Wikimedia Commons). A public-domain or CC0 photo has no licence to keep: only
+    «modificada». The same wording in the captions and on the credits page."""
     title = re.sub(r'\.[A-Za-z]+$', '', re.sub(r'^File:', '', e['file']))
-    via = 'Wikimedia Commons' if e['source'] == 'commons' else e['source'].replace('openverse:', '').title()
     url = e.get('licence_url') or ''
-    lic = f'<a href="{esc(url)}">{esc(e["licence"])}</a>' if url else 'dominio público'
-    same = ' y publicada bajo la misma licencia' if 'SA' in e['licence'] else ''
-    if short:
-        return (f'Foto: <a href="{esc(e["page"])}">{esc(title)}</a>, de {esc(e["author"])}, {lic}, vía {via}; '
-                f'modificada{same}.')
-    return (f'«<a href="{esc(e["page"])}">{esc(title)}</a>», de {esc(e["author"])}, {lic}, vía {via}; '
-            f'modificada (filtro pictórico){same}.')
+    free = e['licence'] in ('CC0', 'Public domain')
+    lic = ('dominio público' if e['licence'] == 'Public domain' or not url
+           else f'<a href="{esc(url)}">{esc(e["licence"])}</a>')
+    return (f'<a href="{esc(e["page"])}">{esc(title)}</a>, de {esc(e["author"])}, {lic}; '
+            f'modificada{"" if free else " y publicada bajo la misma licencia"}.')
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -398,7 +398,7 @@ def hero_html(item, photos, root, fiction=''):
     return (f'<section class="{kind}" style="background-image:url({root}img/{item["art"]}.jpg);'
             f'background-position:{float(focus[0]) * 100:.0f}% {float(focus[1]) * 100:.0f}%">'
             f'<div class="hero-text"><h1>{esc(item["title"])}</h1>{fiction}</div>'
-            + (f'<div class="hero-credit">{credit(photo, short=True)}</div>' if photo else '')
+            + (f'<div class="hero-credit">{credit(photo)}</div>' if photo else '')
             + '</section>')
 
 
@@ -523,7 +523,7 @@ def main():
         body = (hero
                 + f'<div class="prose">{link_refs(intro_html(z), targets, root)}</div>'
                 + ''.join(f'<figure class="photo wide"><img src="{root}img/{i}.jpg" alt="" loading="lazy">'
-                          f'<figcaption>{credit(photos[i], short=True)}</figcaption></figure>'
+                          f'<figcaption>{credit(photos[i])}</figcaption></figure>'
                           for i in zone_photos[z['key']])
                 + f'<h2>Lugares</h2><div id="zone-map" class="zone-map"></div>'
                 + f'<p class="map-note">{esc(MAP_LABELS["note"])} '
@@ -541,7 +541,7 @@ def main():
             root = '../'
             figs = ''.join(
                 f'<figure class="photo"><img src="{root}img/{i}.jpg" alt="{esc(p["name"])}">'
-                f'<figcaption>{credit(photos[i], short=True)}</figcaption></figure>'
+                f'<figcaption>{credit(photos[i])}</figcaption></figure>'
                 for i in place_photos.get(p['slug'], []))
             place_pins = [q for q in pins if q['id'] == p['slug'] or q['id'].startswith(p['slug'] + '--')]
             side = figs + ('<div id="place-map" class="mini-map"></div>'
@@ -592,7 +592,7 @@ def main():
     home_photo = photos.get(HOME_ART)
     body = (f'<section class="hero" style="background-image:url(img/{HOME_ART}.jpg)"><div class="hero-text">'
             f'<h1>{SITE_TITLE}</h1><p class="tagline">{esc(TAGLINE)}</p></div>'
-            + (f'<div class="hero-credit">{credit(home_photo, short=True)}</div>' if home_photo else '')
+            + (f'<div class="hero-credit">{credit(home_photo)}</div>' if home_photo else '')
             + f'</section><div class="prose"><p style="margin-top:1.6rem">{esc(HOME_INTRO)}</p>'
             f'<p><a href="mapa.html"><strong>Ver todos los lugares en el mapa →</strong></a></p></div>'
             + (f'<h2>Capítulos</h2><div class="cards">{"".join(chapter_cards)}</div>' if chapter_cards else '')

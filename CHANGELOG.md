@@ -867,6 +867,14 @@
 
 ### Written by Claude (drafts, not approved)
 
+- Website photos (Jose, 2026-12-09): every place the book shows no photo of gets one on the site (47 places, chosen
+  from the bank's vetted alternates and approved by Jose), marked `site: true` in `art/bank.yaml`; never in the book
+  (the PDF is unchanged). Their downloads are kept at 2200 px in `assets/photos/` (+39 MB). A new bank field, `crop`,
+  keeps a box of a photo (La Francia's neighbouring sign, El Rosal's dashboard, Pérez Carreño's ambulance, El Valle's
+  flag-painted column). Still without a photo: El Manicomio, La Mariposa, Carmen de Uria.
+- Website credits (Jose, 2026-12-09): «title, de author, licence; modificada y publicada bajo la misma licencia»,
+  without «Foto:» or «vía Wikimedia Commons» (the title links to the photo's page); public domain and CC0 end in
+  «modificada». The book's credits page keeps its wording.
 - **El Litoral pilot** (`book/chapters/01-coast.typ`), all of its Spanish text, for Jose's review:
   - the chapter introduction, «Los Malditos del Litoral» with its three rules, and the sidebars «El estado Vargas en
     2010» and «Diciembre de 1999»;
