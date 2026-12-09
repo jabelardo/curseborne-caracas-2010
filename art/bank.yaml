@@ -2641,6 +2641,7 @@
     the old cabins on display, July 2010).'
 
 - id: hotel-humboldt-niebla
+  site: true
   for: hotel-humboldt
   role: landmark
   source: commons
@@ -2858,6 +2859,7 @@
   opener: true
 
 - id: avila-amanecer-silueta-naiguata
+  site: true
   for: zone:avila
   role: opener
   source: commons

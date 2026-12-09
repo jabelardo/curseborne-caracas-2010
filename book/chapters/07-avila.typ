@@ -455,7 +455,7 @@ Qué es lo que duerme allá arriba, cada uno lo cuenta a su manera. Los Ángeles
     (name: [El topo Goering y el Anfiteatro], coords: (10.5334, -66.8037), pin: "generic", body: [
       Antes del Naiguatá, el sendero de La Julia pasa por el topo Goering, a unos dos mil cuatrocientos setenta metros, que lleva el nombre del naturalista y pintor alemán Anton Goering, uno de los dos primeros que subieron al pico. Al pie del Naiguatá está el Anfiteatro, el campamento de los que suben. El agua de su fuente sabe distinta cada noche, y la noche que sabe a sal, los que conocen la fila no siguen hacia la cumbre.
     ]),
-    (name: [El Remanso de Naiguatá], body: [
+    (name: [El Remanso de Naiguatá], coords: (10.5334, -66.8037), pin: "occult", body: [
       A unos quinientos metros del Anfiteatro, fuera de todo sendero, una grieta entre las rocas baja a un claro de hierba que no sale en ningún mapa y que la neblina tapa casi siempre. Los excursionistas pasan cerca sin verlo. Los Malditos lo llaman el Remanso, no le enseñan el camino a nadie y suben a él cuando tienen que hablar con un enemigo: es una fisura (#lr(<c1-ES-00978>)) y terreno neutral (ver «Terreno neutral»).
     ]),
   ),

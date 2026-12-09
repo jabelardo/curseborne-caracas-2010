@@ -88,15 +88,17 @@ def export_html():
 def metro():
     """The Metro schematic of the maps appendix as an SVG (always in the proof's open fonts, so no kit or system
     font goes public) and its text as HTML paragraphs; both from book/chapters/97-mapas.typ."""
-    src = BUILD / 'metro.typ'
-    src.write_text('#import "/book/template.typ": *\n#import "/book/chapters/97-mapas.typ": metro-figure, metro-text\n'
-                   '#set page(width: auto, height: auto, margin: 6pt, fill: white)\n'
-                   '#context if target() == "html" { metro-text } else { metro-figure }\n', encoding='utf-8')
+    head = '#import "/book/template.typ": *\n#import "/book/chapters/97-mapas.typ": metro-figure, metro-text\n'
+    # Two sources: the page rule only for the SVG (HTML export ignores it, with a warning).
+    src_svg, src_html = BUILD / 'metro.typ', BUILD / 'metro-html.typ'
+    src_svg.write_text(head + '#set page(width: auto, height: auto, margin: 6pt, fill: white)\n#metro-figure\n',
+                       encoding='utf-8')
+    src_html.write_text(head + '#metro-text\n', encoding='utf-8')
     args = ['--root', str(ROOT), '--font-path', str(PROOF_FONTS), '--font-path', str(SITE_FONTS),
             '--ignore-system-fonts', '--input', 'proof=1']
     svg, export = BUILD / 'metro.svg', BUILD / 'metro.html'
-    run(['typst', 'compile', *args, '--format', 'svg', str(src), str(svg)])
-    run(['typst', 'compile', *args, '--features', 'html', '--format', 'html', str(src), str(export)])
+    run(['typst', 'compile', *args, '--format', 'svg', str(src_svg), str(svg)])
+    run(['typst', 'compile', *args, '--features', 'html', '--format', 'html', str(src_html), str(export)])
     paras = lxml.html.fromstring(export.read_text(encoding='utf-8')).xpath('//body//p')
     return svg, ''.join(fragment(el) for el in paras)
 
