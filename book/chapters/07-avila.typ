@@ -49,7 +49,7 @@ El Ávila no tiene corte ni dueño. Los Malditos de Caracas lo miran como los de
 
 La primera la repiten todos los caraqueños que suben, y casi ninguno la dice en serio: *al Ávila se le pide permiso*. Los Malditos sí la dicen en serio. Nadie reclama el Ávila como su loma, y no por falta de ganas: los que lo intentaron, cuentan los viejos, se perdieron en la neblina, se cayeron por un barranco o bajaron cambiados. La montaña no es de nadie porque ya está ocupada. Se sube pidiendo permiso y se baja dando las gracias.
 
-La segunda nació con el Hotel Humboldt: *en la cumbre no se cobra*. La cresta del Ávila separa a Caracas del Litoral, y en la cresta no vale ninguna deuda de abajo, ni de un lado ni del otro. Desde hace medio siglo, cuando los Malditos de la ciudad y los de la costa tienen que hablar, suben al hotel vacío (ver «El Hotel Humboldt»), y allí se sientan a la misma mesa enemigos que abajo se matarían. Nadie se cobra nada en la cumbre: ni una deuda, ni una ofensa, ni una vida. Los pocos que rompieron la tregua no volvieron a bajar.
+La segunda nació con el Hotel Humboldt: *en la cumbre no se agrede*. La cresta del Ávila separa a Caracas del Litoral, y en la cresta nadie le pone la mano encima a nadie, por ninguna deuda de abajo, ni de un lado ni del otro. Desde hace medio siglo, cuando los Malditos de la ciudad y los de la costa tienen que hablar, suben al hotel vacío (ver «El Hotel Humboldt»), y allí se sientan a la misma mesa enemigos que abajo se matarían. Nadie se cobra nada en la cumbre: ni una deuda, ni una ofensa, ni una vida. Los pocos que rompieron la tregua no volvieron a bajar. Cerca del Naiguatá ni hace falta la regla: allí hay una fisura que solo conocen los Malditos (ver «El pico Naiguatá»).
 
 La tercera es la que más pesa en 2010: *en la montaña no se prende candela*. Cada temporada seca el Ávila arde, y casi siempre lo prende alguien: un cazador, un descuido, un incendiario, unas velas olvidadas; en marzo de este año, Inparques nombra entre las causas posibles las «prácticas mágico-religiosas». Desde hace dos siglos Caracas teme que la montaña sea un volcán, y los Malditos más viejos tienen su propia versión: que el fuego despierta lo que duerme debajo de la Silla. El Maldito que prende candela en la montaña tiene en contra a todos los demás, y este año, con el Ávila quemado como nunca, todos andan buscando a quién culpar.
 
@@ -455,6 +455,9 @@ Qué es lo que duerme allá arriba, cada uno lo cuenta a su manera. Los Ángeles
     (name: [El topo Goering y el Anfiteatro], coords: (10.5334, -66.8037), pin: "generic", body: [
       Antes del Naiguatá, el sendero de La Julia pasa por el topo Goering, a unos dos mil cuatrocientos setenta metros, que lleva el nombre del naturalista y pintor alemán Anton Goering, uno de los dos primeros que subieron al pico. Al pie del Naiguatá está el Anfiteatro, el campamento de los que suben. El agua de su fuente sabe distinta cada noche, y la noche que sabe a sal, los que conocen la fila no siguen hacia la cumbre.
     ]),
+    (name: [El Remanso de Naiguatá], body: [
+      A unos quinientos metros del Anfiteatro, fuera de todo sendero, una grieta entre las rocas baja a un claro de hierba que no sale en ningún mapa y que la neblina tapa casi siempre. Los excursionistas pasan cerca sin verlo. Los Malditos lo llaman el Remanso, no le enseñan el camino a nadie y suben a él cuando tienen que hablar con un enemigo: es una fisura (#lr(<c1-ES-00978>)) y terreno neutral (ver «Terreno neutral»).
+    ]),
   ),
 )[
   El pico Naiguatá, a dos mil setecientos sesenta y cinco metros, es el punto más alto del Ávila. Está al este de la Silla, al final de la fila, en el límite entre Miranda y el estado Vargas, y lleva el nombre de un cacique que, según la tradición, peleó contra los españoles junto a Guaicaipuro, el mismo que le dio su nombre al pueblo de la costa. Arriba hay matorrales de subpáramo, unas rocas a las que llaman los Platos del Diablo, un campamento al que llaman el Anfiteatro y una cruz.
@@ -464,9 +467,9 @@ Qué es lo que duerme allá arriba, cada uno lo cuenta a su manera. Los Ángeles
   En 2010, el este de la montaña es el que más arde. Entre febrero y abril, el fuego quema más de cuatrocientas hectáreas en Curupao e Izcaragua, en el extremo de Guarenas y Guatire, y en la ladera sureste se cuentan ciento catorce incendios en seis días de abril. El 24 de marzo se apaga el foco más alto, en la Cabeza de Elefante, y a finales de mes arden todavía el estribo de La Julia, Dos Banderas y la quebrada Galindo. Cuando se reabren las rutas del este, los excursionistas que vuelven a la fila dicen que la montaña huele a quemado hasta que llegan las lluvias.
 ]
 
-// El Ávila's text ends on p. 136 (Jose, 2026-12-07: the photo at the foot of p. 133 is out, and the storm photo, a
-// side panel in La Silla de Caracas before, is out too): a full page on p. 137, before El Litoral's opener, shows
-// the place the zone ends with, Pico Naiguatá in silhouette at dawn (Jose: a mood photo only when the page's places
-// have none). The break first, or the float lands on p. 136.
-#book-only(pagebreak(weak: true))
-#art-page("avila-amanecer-silueta-naiguata", focus: (0.62, 0.5))[]
+// El Ávila's text ended on p. 136, and a full page on p. 137 showed Pico Naiguatá in silhouette at dawn (Jose,
+// 2026-12-07: a mood photo only when the page's places have none). Since «El Remanso de Naiguatá» (2026-12-09) the text reaches
+// p. 137 itself, so the photo is out. If the text ends on p. 136 again, restore it (the break first, or the float
+// lands on p. 136):
+// #book-only(pagebreak(weak: true))
+// #art-page("avila-amanecer-silueta-naiguata", focus: (0.62, 0.5))[]

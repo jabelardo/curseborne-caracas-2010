@@ -57,7 +57,7 @@ No hace falta preparar la ciudad entera. Basta con la zona más cercana a la vid
   #set par(first-line-indent: 0pt, spacing: 7pt)
   *Recién llegados.* Los personajes acaban de llegar a Caracas, o acaban de despertar a su maldición, y nadie les ha explicado cómo funciona la ciudad. Aprenden las reglas rompiéndolas (ver «Las reglas de la ciudad»).
 
-  *La tregua rota.* Las tres grandes treguas de la ciudad se rompen (ver «Terreno neutral»). Alguien le pide al Círculo que investigue. Cada respuesta enciende un conflicto distinto.
+  *La tregua rota.* Las tres grandes treguas de la ciudad se rompen (ver «Las treguas rotas»). Alguien le pide al Círculo que investigue. Cada respuesta enciende un conflicto distinto.
 
   *Un año entero.* Una historia por mes, de enero a diciembre, con el calendario de fondo: la devaluación, el Ávila en llamas, el Bicentenario, el ataúd del Libertador, las lluvias (ver «2010, mes a mes» y «Un año de historias»). La ciudad cambia aunque los personajes no hagan nada.
 

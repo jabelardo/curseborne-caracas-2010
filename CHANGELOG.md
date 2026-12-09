@@ -872,6 +872,60 @@
 
 ### Written by Claude (drafts, not approved)
 
+- «Las reglas de la ciudad», «todo tiene dueño» (2026-12-09): Jose asked for the city's mundane power and rewrote
+  Claude's draft; Claude's review fixes, applied at his request: «y casi nunca es un Maldito, sino el gobierno…»,
+  «Lo que sí reclaman los Malditos, aunque no siempre con éxito, son los espacios liminales: cuando se descubre uno
+  dentro de la propiedad de un mundano, tarde o temprano alguien busca hacerse con él. Y, al final, cada Familia y
+  cada Maldito reclama su cuadra…»; typos.
+- «Las reglas de cada zona», opening (2026-12-09, Jose: three rules is too mechanical; they mirror the zone's
+  Malditos): «Los Malditos de cada zona tienen además costumbres propias. No son un código ni son las únicas: el
+  Recorrido recoge tres por zona, las que más se oyen y las que mejor dicen qué les importa a sus Malditos. Aquí van
+  resumidas.» «La tercera» lost its last sentence (the Ávila's summit; Jose). «La segunda»: review fixes.
+- «Los Hambrientos» (2026-12-09, review of Jose's edit on the «Los Muertos» criteria): «En Caracas, los
+  Hambrientos…»; don Severo «no hay nadie en la ciudad que sepa tanto ni que lo cobre tan caro»; Madre Ilona «reina
+  sobre hermanos que casi todos vienen de abajo y no piensan volver»; the Corazones Negros «se beben las emociones
+  fuertes»; the Profesor «se comió durante décadas a policías, delatores y torturadores»; the Vorare «que comen almas,
+  protegen a quien les parece que lo merece».
+  Second pass on Jose's re-edit (what they eat woven in, not «que comen…» asides): Madre Ilona «reina sobre unos
+  hermanos que vienen de abajo y se niegan a regresar»; «Una procesión del Nazareno, con su dolor, su culpa y su
+  esperanza a gritos, es para los Corazones Negros un banquete…»; «a los Gaki nunca les han faltado fantasmas para la
+  mesa».
+  The Vorare close the paragraph with the engineer of La Mariposa: «Y en la planta de Las Mayas, el ingeniero Édgar
+  Álvarez, un Vorare, decide en secreto qué barrios reciben agua primero, y se come el alma de los que la acaparan;
+  lleva la cuenta en una libreta que ya va por la mitad».
+- «El casco de Petare» (2026-12-09): the señora Yajaira Mota «Cuida a los de la redoma, y el que se mete con ellos lo
+  paga con el alma», replacing «Los Vorare comen almas para proteger a los necesitados».
+- «Los Muertos» (2026-12-09, Jose: the Families' drives were wrong, e.g. the Furias «no olvidan»; tie the drives to
+  what they do in Caracas): the Zeds at the morgue «a unos los despacha para que terminen de irse y a otros les ofrece
+  un puesto en la empresa»; the Guardianes «a veces los cuidan tanto que los ahogan»; the Sombras «siguen de cerca a
+  los que tienen algo que esconder… hasta que la culpa los tumba, y después lo cuentan en los velorios de Misia
+  Eloína»; the Furias guide the Retén's spectres hunting the guards, others the Caracazo's shooters; the Mavens «viven para
+  las noches de estreno de Bellas Artes, y no siempre esperan a que la emoción llegue sola»; «otros repiten cada
+  sábado en Los Palos Grandes la fiesta en la que murieron en 1967»; «Uno de los Poltergeists vive dentro del Cristo
+  de Antímano»; doña Chela «al que no paga
+  lo deja en la ruina y en boca de todos».
+- The Cerros' third rule is «lo enterrado allí se deja» everywhere (2026-12-09, Jose): the Recorrido's poem and
+  «Los Malditos de los Cerros».
+- The Ávila's summit rule is «en la cumbre no se agrede» everywhere (2026-12-09, Jose): the Recorrido's poem, «Los
+  Malditos del Ávila» («en la cresta nadie le pone la mano encima a nadie, por ninguna deuda de abajo…»), the Hotel
+  Humboldt in «Terreno neutral» («nadie agrede a nadie, por ninguna deuda de abajo…») and «El cuaderno del alemán»
+  («En la cumbre no se agrede, y sin embargo alguien mató»).
+- A fisura near Pico Naiguatá (2026-12-09, Jose: a place mundanes don't visit, whose way only the Malditos know,
+  about 500 m from the Anfiteatro; only «es una fisura» and the Core page, no description): «El Remanso de Naiguatá», a new
+  example in «El pico Naiguatá» («A unos quinientos metros del Anfiteatro, fuera de todo sendero, una grieta entre
+  las rocas baja a un claro de hierba que no sale en ningún mapa…»), with no map pin; a neutral ground in «Terreno
+  neutral» («*El Remanso.* … Es una fisura (LR), el único terreno neutral de la ciudad que nadie puede romper»; «Solo
+  uno de ellos no depende del miedo, porque es una fisura»; ); in «Los Malditos del Ávila» («Cerca del Naiguatá ni hace falta la regla: allí hay una
+  fisura que solo conocen los Malditos»). The broken-truces paragraph left chapter two (Jose: it is a story hook,
+  and «Las treguas rotas» in «Historias» has it); the references to it now point there, and that sidebar adds «El
+  Remanso no le sirve: una fisura no se rompe». Amparo Núñez's quinta sentence repaired. El Ávila's text now reaches
+  p. 137, so its dawn Naiguatá photo is out (kept in a comment). The book stays at 202 pages.
+- «¿Cuántos son?» (2026-12-09, review of Jose's edits, applied at his request): «en Caracas pueden pasar años antes
+  de que alguien la note»; «La mayoría de los Círculos de la ciudad no aparece…»; «Entre ellos estará, seguramente,
+  el de tus jugadores»; typos.
+- «La Caracas de los Malditos» (2026-12-09, review of Jose's rewrite, applied at his request): «conspiraciones pequeñas
+  y no tan pequeñas que se enredan con las vidas de millones de personas…», «El que no la tiene, espera y hace cola»,
+  «para orientarse en ella»; typos and agreement. Calendar: «una foto de cadáveres».
 - «Caracas, 2010» (2026-12-09, review of Jose's edits, applied at his request): «En 1998 fue elegido presidente uno de
   los líderes de esos golpes, y en 1999 llegaron una constitución nueva y el deslave de Vargas»; «raspar el cupo»
   glossed («es decir, sacar con la tarjeta los dólares del viaje y venderlos al volver»); «se devalúa el bolívar»;

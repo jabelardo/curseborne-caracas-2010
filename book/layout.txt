@@ -33,6 +33,7 @@ pages 202
   18 L     ¿Cuántos son?
   18 L     Las reglas de la ciudad
   19 R     Terreno neutral
+  20 L     Personalidades neutrales
   20 L     Las Familias en Caracas
   20 L       Los Muertos
   20 L       Los Hambrientos
@@ -205,7 +206,7 @@ pages 202
  123 R El Ávila
  124 L   Los Malditos del Ávila
  124 L   San Bernardino
- 125 R     Ejemplo: El Hotel Ávila
+ 126 L     Ejemplo: El Hotel Ávila
  126 L     Ejemplo: La Quinta de Anauco
  126 L   El Camino de los Españoles
  127 R     Ejemplo: El fortín de La Cumbre
@@ -220,7 +221,7 @@ pages 202
  131 R     Ejemplo: Las bóvedas
  131 R     Ejemplo: La cresta
  131 R   Galipán
- 132 L     Ejemplo: La gruta de la Virgen Milagrosa
+ 133 R     Ejemplo: La gruta de la Virgen Milagrosa
  133 R     Ejemplo: El Picacho de Galipán
  133 R   Sabas Nieves
  134 L     Ejemplo: La quebrada Quintero y la cueva de los Palmeros
@@ -231,6 +232,7 @@ pages 202
  135 R   El pico Naiguatá
  136 L     Ejemplo: Las ruinas de Mesteatti
  136 L     Ejemplo: El topo Goering y el Anfiteatro
+ 137 R     Ejemplo: El Remanso de Naiguatá
  139 R El Litoral
  139 R   Los Malditos del Litoral
  140 L   La autopista y la carretera vieja
@@ -347,6 +349,6 @@ pages 202
  197 R Apéndice: Créditos de las imágenes
  199 R Índice alfabético
 
-without text: 23, 46, 65, 137, 169
+without text: 23, 46, 65, 169
 art-side en columna interior: -
 LR pág. ??: -

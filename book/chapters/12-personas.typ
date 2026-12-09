@@ -288,7 +288,7 @@ En 2010, con las expropiaciones y las invasiones en boca de todos, Madre Ilona v
 
 Doña Clementina es una Nefilim de edad imposible de calcular, y atiende un puesto de fotocopias y timbres fiscales a media cuadra de Gradillas. Es la guardiana de la tregua de la plaza Bolívar: anota en un libro de actas cada encuentro que se celebra en la plaza, cada trato que se cierra a la sombra de la estatua y cada vez que alguien estuvo a punto de romper la tregua (ver «La plaza Bolívar»). Los martes por la mañana lee libros parroquiales y genealogías en el Palacio de las Academias.
 
-En 2010 la tregua de la plaza amaneció rota (ver «Terreno neutral»), y doña Clementina quiere al culpable antes de que las Familias se cobren por su cuenta. Nadie la ha visto nunca levantar la mano. Nadie quiere ser el primero.
+En 2010 la tregua de la plaza amaneció rota (ver «Las treguas rotas»), y doña Clementina quiere al culpable antes de que las Familias se cobren por su cuenta. Nadie la ha visto nunca levantar la mano. Nadie quiere ser el primero.
 
 #ficha[
   *Plantilla:* Terror

@@ -22,8 +22,8 @@
     Al cerro se sube con permiso. \
     Al muerto se le deja pasar. \
     Lo que se apuesta se paga. \
-    Lo enterrado no se desentierra. \
-    En la cumbre no se cobra. \
+    Lo enterrado allí se deja. \
+    En la cumbre no se agrede. \
     Rómpelas, si quieres. \
     Esa misma noche \
     vas a conocer a todo el mundo.

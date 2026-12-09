@@ -145,7 +145,7 @@ Gottfried Knoche, el médico alemán que embalsamaba a los muertos en su haciend
 #field([Dónde], [El Hotel Humboldt (ver «El Hotel Humboldt»), la hacienda y su mausoleo (ver «La Hacienda Buena Vista»), Galipán (ver «Galipán») y el piso cuarenta de Parque Central (ver «Parque Central»).])
 
 #bullets(
-  [*La piscina.* Víctor Moreno, el Guardián que cuida el hotel, busca a los personajes porque no estaban en la reunión y no le deben nada a nadie. En la cumbre no se cobra, y sin embargo alguien cobró. Víctor cree que lo que mató al Hyde no subió por el teleférico ni por la carretera, sino desde abajo, por dentro de la montaña.],
+  [*La piscina.* Víctor Moreno, el Guardián que cuida el hotel, busca a los personajes porque no estaban en la reunión y no le deben nada a nadie. En la cumbre no se agrede, y sin embargo alguien mató. Víctor cree que lo que mató al Hyde no subió por el teleférico ni por la carretera, sino desde abajo, por dentro de la montaña.],
   [*La hacienda.* Los Hydes que quedan esperan en las ruinas, divididos y armados. En el mausoleo hay cuerpos recién embalsamados que no estaban hace un mes: alguien roba muertos del cementerio de La Guaira y los sube de noche. Los Zeds quieren saber quién; unos Cultistas creen que Knoche va a volver.],
   [*La bóveda de Galipán.* En marzo, un aguacero dejó al aire, debajo de una casa de San José, una bóveda de piedra. Los Hydes dicen que es un segundo laboratorio de Knoche; doña Candelaria Abreu dice que es más vieja que él. En Galipán, las noches de lluvia, se oyen las mulas de Knoche.],
   [*Don Severo.* El mayor de los Ascetas no pregunta quién mató al Hyde. Pregunta quién tiene la libreta, y paga bien por la respuesta. No la quiere para leerla: quiere beberse lo que sabe el que la leyó, para que después nadie más lo sepa.],
@@ -218,7 +218,7 @@ En noviembre se disolvió don Eleazar Tovar, un Sombra que llevaba en Caracas de
 
   *Tres historias.* Cada tregua se rompió por su lado, y cada una tiene sus sospechosos: los de la plaza (ver «La plaza Bolívar»), los del Humboldt (ver «El cuaderno del alemán») y los de la Central (ver «La Ciudad Universitaria»). Que pasaran el mismo año es casualidad, o la manera de ser de 2010.
 
-  *Una mano.* Alguien quiere una Caracas sin terreno neutral, donde todo tenga dueño y nadie pueda sentarse a hablar. Puede ser un recién llegado que entró por Maiquetía sin que nadie lo supiera, una Familia que gana más con la guerra que con la paz o uno de los mayores, cansado de compartir. Si es así, todavía le quedan dos lugares: la quinta de la señora Amparo Núñez y los velorios de Misia Eloína (ver «El velorio»).
+  *Una mano.* Alguien quiere una Caracas sin terreno neutral, donde todo tenga dueño y nadie pueda sentarse a hablar. Puede ser un recién llegado que entró por Maiquetía sin que nadie lo supiera, una Familia que gana más con la guerra que con la paz o uno de los mayores, cansado de compartir. Si es así, todavía le quedan dos lugares: la quinta de la señora Amparo Núñez y los velorios de Misia Eloína (ver «El velorio»). El Remanso no le sirve: una fisura no se rompe.
 
   *La ciudad.* Nadie rompió nada. Las treguas aguantaron porque la ciudad las quería, y este año la ciudad está cambiando: se abrió el ataúd del Libertador, las palmas no bajaron, los papeles ya no valen. Entonces no hay culpable que entregar, pero sí algo que hacer: una tregua nueva, hecha por los que todavía creen que hace falta. Puede que los personajes sean los primeros.
 ]
