@@ -23,10 +23,11 @@ pages 202
   15 R       La luz y el agua
   15 R       El dólar
   15 R       El Bicentenario
-  16 L       El miedo
+  15 R       El miedo
   16 L       Los que se van
   16 L     Moverse por Caracas
   16 L     Cómo hablan los caraqueños
+  17 R     Supersticiones
   17 R     Santos y fiestas
   18 L   La Caracas de los Malditos
   18 L     ¿Cuántos son?
@@ -35,11 +36,11 @@ pages 202
   20 L     Las Familias en Caracas
   20 L       Los Muertos
   20 L       Los Hambrientos
-  20 L       Los Proscritos
-  20 L       Los Primordiales
-  20 L       Los Hechiceros
+  21 R       Los Proscritos
+  21 R       Los Primordiales
+  21 R       Los Hechiceros
   21 R     Los mayores
-  21 R     Los que cazan a los Malditos
+  22 L     Los que cazan a los Malditos
   22 L     La maldición de la ciudad
   26 L El Recorrido
   26 L   Cómo leer un lugar

@@ -9,3 +9,6 @@
 # Python bytecode, and the tools' environment (tools/setup.sh)
 __pycache__/
 /.venv/
+
+# Jose's editor comments
+book/.texpile/

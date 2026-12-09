@@ -872,6 +872,21 @@
 
 ### Written by Claude (drafts, not approved)
 
+- «Caracas, 2010» (2026-12-09, review of Jose's edits, applied at his request): «En 1998 fue elegido presidente uno de
+  los líderes de esos golpes, y en 1999 llegaron una constitución nueva y el deslave de Vargas»; «raspar el cupo»
+  glossed («es decir, sacar con la tarjeta los dólares del viaje y venderlos al volver»); «se devalúa el bolívar»;
+  «Además está el Metrocable de San Agustín»; the «2010, mes a mes» cross-reference restored; typos and «» quotes.
+- «Supersticiones» (2026-12-09, Jose asked for it; Jose's heading and first paragraph): the household defences
+  (sábila with a red ribbon, the broom behind the door, azabache, the red thread for hiccups, the ojeado child, the
+  handbag on the floor, «el martes, ni te cases ni te embarques», the black moth, the owl, New Year's Eve) and a
+  closing paragraph: some of them work in the Malditos' world, «un poco de folclore urbano basta para quitarse la
+  _Mala Suerte_» (the Core's Mala Suerte status, #lr). To keep the book at 202 pages, the Hotel Humboldt side photo
+  on p. 22 is gone: the chapter's text now fills that page.
+- «Cómo hablan los caraqueños» (2026-12-09, Jose asked for it): the pava paragraph rewritten on the Core's idea that
+  the world is a little worse and more cursed than ours («Todos Están Malditos»; «Incrustaciones y Brechas») and
+  that the Malditos resist and control curses (Entramado): «en el mundo de los Malditos todo es un poco peor que en el
+  real…», «la pava que a los demás les cae encima, ellos la ven venir, la aguantan y, con práctica, la tuercen o se la
+  echan a otro. En Caracas, un Maldito no es el más pavoso de todos, sino el que sabe echar la pava.»
 - Introducción (2026-12-09, review of Jose's rewrite; Jose asked for them): «lo que le da al Guía Narrativo opciones
   para seguir con agilidad en otro lugar», the «ver» convention restored («cuando el texto dice «ver» y un nombre
   entre comillas…»), «tan parecido o tan distinto a lo que aquí se cuenta como decidan el Guía Narrativo y sus

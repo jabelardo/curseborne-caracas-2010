@@ -17,7 +17,7 @@
     El Ávila amaneció despejado \
     y nadie sabe a cómo está el dólar. \
     Una guacamaya se paró en un semáforo \
-    de Altamira, y no hay quien la quite. \
+    de Altamira, y no hay quien la baje. \
     Salga temprano. \
     De noche, no se pare en los semáforos. \
     Y si ve a alguien caminando \
@@ -56,17 +56,17 @@ Para Caracas, la costa es la puerta por donde entra y sale todo, la playa de los
 
 Diego de Losada fundó Santiago de León de Caracas en 1567, en un valle que ya tenía dueños. Guaicaipuro, el cacique de los teques que había resistido a los españoles, murió peleando poco después, y la ciudad creció encima: una cuadrícula de calles en torno a una plaza mayor, casas de bahareque con techos de teja, conventos, haciendas de cacao y de caña, y un camino empedrado que subía la montaña y bajaba al puerto (ver «El Camino de los Españoles»). Siglos después, un cronista la llamaría la ciudad de los techos rojos.
 
-La tierra la ha tumbado varias veces. El terremoto de 1641 derribó la catedral. El del Jueves Santo de 1812 tumbó media ciudad en plena guerra de independencia, y hubo curas que dijeron desde los púlpitos que era el castigo de Dios por la rebelión. Caracas había empezado esa guerra el 19 de abril de 1810, cuando su cabildo desconoció a las autoridades españolas, y había firmado la independencia el 5 de julio de 1811. En Caracas nació Bolívar, y a Caracas volvieron sus restos en 1842, a la catedral primero y desde 1876 al Panteón (ver «El Panteón Nacional»).
+La tierra la ha tumbado varias veces. El terremoto de 1641 derribó la catedral. El del Jueves Santo de 1812 tumbó media ciudad en plena guerra de independencia, y hubo curas que dijeron desde los púlpitos que era castigo divino por la rebelión. Caracas había empezado esa guerra el 19 de abril de 1810, cuando su cabildo desconoció a las autoridades españolas, y había firmado la independencia el 5 de julio de 1811. En Caracas nació Bolívar, y a Caracas volvieron sus restos en 1842, a la catedral primero y desde 1876 al Panteón (ver «El Panteón Nacional»).
 
-Después vinieron cien años de guerras entre caudillos y un presidente, Antonio Guzmán Blanco, que quiso hacer de Caracas una pequeña París: el Capitolio, el Panteón, un teatro con su nombre y estatuas de bronce, dos de ellas suyas. Las tumbaron cuando cayó. En el siglo veinte llegó el petróleo, y con el petróleo llegó el país entero. Juan Vicente Gómez gobernó veintisiete años desde Maracay; después de él, la gente dejó los campos vacíos y la capital creció hacia el este, hacia los cerros y hacia arriba. En los años cincuenta, otro dictador, Marcos Pérez Jiménez, la rehízo a punta de concreto: autopistas, el Hotel Humboldt en la cumbre del Ávila, el Helicoide que nunca se terminó, y los superbloques que hoy se llaman 23 de Enero por el día de 1958 en que lo echaron (ver «El 23 de Enero»).
+Después vinieron cien años de guerras entre caudillos y un presidente, Antonio Guzmán Blanco, que quiso hacer de Caracas una pequeña París: el Capitolio, el Panteón, un teatro con su nombre y estatuas de bronce, dos de ellas suyas, que tumbaron cuando cayó. En el siglo veinte llegó el petróleo, y con el petróleo llegó el país entero. Juan Vicente Gómez gobernó veintisiete años desde Maracay; después de él, la gente dejó los campos vacíos y la capital creció hacia el este, hacia los cerros y hacia arriba. En los años cincuenta, otro dictador, Marcos Pérez Jiménez, la rehízo a punta de concreto: autopistas, el Hotel Humboldt en la cumbre del Ávila, el Helicoide que nunca se terminó, y los superbloques que hoy se llaman 23 de Enero por el día de 1958 en que lo echaron del poder (ver «El 23 de Enero»).
 
-La democracia trajo cuarenta años de bonanza y de deudas. En los setenta, cuando el petróleo valía oro, al país lo llamaban la Venezuela saudita y los caraqueños se iban de compras a Miami: «’ta barato, dame dos». El 18 de febrero de 1983, un viernes, se devaluó la moneda y la fiesta se acabó. El 27 de febrero de 1989 los barrios bajaron y saquearon los comercios durante días, y la respuesta fueron los fusiles: los muertos del Caracazo todavía no tienen una cifra en la que todos crean (ver «El Cementerio General del Sur»). En 1992 hubo dos intentos de golpe de Estado. En 1999, la constitución nueva y el deslave. En 2002, la ciudad se partió en dos: marchas de cientos de miles, dos días de abril con el presidente fuera del poder, un paro de dos meses. En 2003 llegó el control de cambio, y desde entonces en Caracas casi todo se mide en dos monedas y casi toda conversación termina en política, menos las que terminan en béisbol.
+La democracia trajo cuarenta años de bonanza y de deudas. En los setenta, cuando el petróleo valía oro, al país lo llamaban la Venezuela saudita y los caraqueños se iban de compras a Miami: «’ta barato, dame dos». El 18 de febrero de 1983, un viernes, se devaluó la moneda y la fiesta se acabó. El 27 de febrero de 1989 los barrios se alzaron en protesta y hubo disturbios y saqueos durante días, y la respuesta fue con fusiles. Los muertos del Caracazo todavía no tienen una cifra en la que todos crean (ver «El Cementerio General del Sur»). En 1992 hubo dos intentos de golpe de Estado. En 1998 fue elegido presidente uno de los líderes de esos golpes, y en 1999 llegaron una constitución nueva y el deslave de Vargas. En 2002, la ciudad se partió en dos: marchas de cientos de miles, dos días de abril con el presidente fuera del poder, un paro nacional de dos meses. En 2003 llegó el control de cambio, y desde entonces en Caracas casi todo se mide en dos monedas y casi toda conversación termina en política, menos las que terminan en béisbol.
 
-Los Malditos más viejos recuerdan parte de todo eso. Don Severo Iturriza recuerda a Gómez; los Archivistas guardan papeles del terremoto de 1812; hay Furias que no han olvidado el Caracazo. Para ellos la historia de Caracas no es una lista de fechas, sino de deudas: cada terremoto, cada guerra y cada deslave dejó muertos que no se fueron y lugares que ya no son del todo de este mundo.
+Los Malditos más viejos recuerdan parte de todo eso. Don Severo Iturriza recuerda a Gómez; los Archivistas guardan papeles del terremoto de 1812; hay Furias que no han olvidado el Caracazo. Para ellos la historia de Caracas no es una lista de fechas, sino de deudas: cada terremoto, cada conflicto y cada deslave dejó muertos que dejaron ecos y lugares que ya no son del todo de este mundo.
 
 === El año 2010
 
-Para los que lo viven, 2010 es el año del Bicentenario, de los apagones, del agua por turnos, de las expropiaciones y de las lluvias. Para los que juegan en él, es un año en que todo parece a punto de romperse y nada termina de romperse: la ciudad aguanta, como aguanta siempre, a fuerza de colas, de matar tigres y de chistes. Las fechas del año están al final de esta parte (ver «2010, mes a mes»).
+Para los que lo viven, 2010 es el año del Bicentenario, de los apagones, del agua racionada, de las expropiaciones y de las lluvias. Para los que juegan en él, es un año en que todo parece a punto de romperse y nada termina de romperse: la ciudad y su gente resisten, como siempre resisten, a fuerza de ingenio, de «resolver», sacando un chiste de todo y poniéndole al mal tiempo buena cara. Las fechas del año están al final de esta parte (ver «2010, mes a mes»).
 
 ==== La luz y el agua
 
@@ -76,49 +76,45 @@ Los edificios llenan tanques y pipotes, los vecinos suben el agua en tobos por l
 
 ==== El dólar
 
-En Venezuela los dólares no se compran: se piden. Desde 2003 el gobierno controla el cambio, y quien necesita divisas para importar, para estudiar afuera o para viajar se las solicita a CADIVI, la comisión que las asigna a precio oficial, con planillas, requisitos y meses de espera. El 8 de enero de 2010 se devalúa el bolívar fuerte: el dólar oficial pasa de 2,15 a 2,60 bolívares para la comida y las medicinas, y a 4,30 para todo lo demás. El otro dólar, el paralelo, el de la calle, cuesta el doble o el triple, y nadie lo dice muy alto: en enero anda por seis, en mayo pasa de ocho. A mediados de mayo el gobierno cierra el mercado de permuta por donde corría, la policía allana casas de bolsa, y en junio el Banco Central abre su propio sistema, el SITME, solo a través de los bancos y para montos de mil dólares para arriba.
-
-La distancia entre un dólar y otro lo explica casi todo. Explica a los que viajan para «raspar el cupo»: sacan afuera, con la tarjeta de crédito, los dólares que CADIVI les asigna para el viaje, y los venden al volver. Explica las empresas de maletín, los importadores que no importan nada, los contenedores de comida que se pudren en los puertos y las fortunas que se hacen de un día para otro con una firma. Y explica que en Caracas todo el mundo sepa a cuánto está el dólar aunque nadie sepa decir dónde lo leyó. La gasolina, en cambio, es casi gratis: llenar el tanque cuesta menos que una botella de agua, y nadie apaga el motor en una cola.
+En Venezuela los dólares no se compran, «se piden». Desde 2003 el gobierno controla el cambio, y quien necesita divisas para importar, estudiar en el extranjero o viajar debe solicitar a CADIVI, la comisión que las asigna a precio oficial, una autorización para comprarlas, con planillas, requisitos y meses de espera. El 8 de enero de 2010 se devalúa el bolívar. El otro dólar, el paralelo, el de la calle, cuesta el doble o el triple, y esto explica muchas cosas. Explica a los que viajan para «raspar el cupo», es decir, sacar con la tarjeta los dólares del viaje y venderlos al volver. Explica las empresas de maletín, los importadores que no importan nada, los contenedores de comida que se pudren en los puertos y las fortunas que se hacen de un día para otro con una firma. Y explica que en Caracas todo el mundo sepa a cuánto está el dólar ese día. La gasolina, en cambio, es casi gratis: llenar el tanque cuesta menos que una botella de agua.
 
 ==== El Bicentenario
 
-El 19 de abril se cumplen doscientos años del día en que el cabildo de Caracas desconoció al gobernador español, y la ciudad se viste para la fiesta. El Bicentenario está en todas partes: en las vallas, en los membretes, en el nombre de las cosas nuevas; hasta el banco que el gobierno armó a finales de 2009 con los bancos intervenidos se llama Banco Bicentenario. Ese día, presidentes de otros países ponen flores en el Panteón y un gran desfile recorre Los Próceres. En julio, en una noche de cámaras y batas blancas, se abre en el Panteón el ataúd del Libertador para estudiar sus restos. Es también el año de las expropiaciones: empresas, tierras y edificios, hasta los de las esquinas de la plaza Bolívar (ver «El edificio La Francia»). A los caraqueños les toca la fiesta de la patria entre apagones, colas y entierros, y cada uno decide si el Bicentenario es un orgullo, una burla o un día libre.
+El 19 de abril de 2010 se cumplen doscientos años del día en que el cabildo de Caracas desconoció al gobernador español, y la ciudad se viste para la fiesta. El Bicentenario está en todas partes: en las vallas, en los membretes, en el nombre de las cosas nuevas; hasta el banco que el gobierno armó a finales de 2009 con los bancos intervenidos se llama Banco Bicentenario. Ese día, presidentes de otros países ponen flores en el Panteón y un gran desfile recorre Los Próceres. En julio, en una noche de cámaras y batas blancas, se abre en el Panteón el ataúd del Libertador para estudiar sus restos. Es también el año de las expropiaciones: empresas, tierras y edificios, hasta los de las esquinas de la plaza Bolívar (ver «El edificio La Francia»). A los caraqueños les toca la fiesta de la patria entre apagones, colas y entierros, y cada uno decide si el Bicentenario es un orgullo, una burla o un día libre.
 
 ==== El miedo
 
-Caracas tiene miedo, y tiene razones. Cada lunes los periódicos cuentan los muertos del fin de semana que llegaron a la morgue de Bello Monte, y en las panaderías se comentan con la misma voz con que se comenta el béisbol (ver «La morgue de Bello Monte»). El 13 de agosto un periódico publica en primera página una foto de los cadáveres amontonados en la morgue, y un tribunal prohíbe a la prensa publicar imágenes violentas.
+Caracas tiene miedo, y tiene razones para tenerlo. Cada lunes los periódicos cuentan en decenas los muertos del fin de semana, y en las panaderías se comentan con la misma voz con que se comenta el béisbol. El 13 de agosto un periódico publica en primera página una foto de los cadáveres amontonados en la morgue de Bello Monte, y un tribunal prohíbe a la prensa publicar imágenes violentas (ver «La morgue de Bello Monte»).
 
 El miedo cambia la manera de vivir. De noche nadie se para en un semáforo en rojo. Las ventanas tienen rejas; los edificios, garita y portón eléctrico; los carros, vidrios ahumados, y el que puede blinda su camioneta. Se le teme al secuestro exprés, al motorizado que se para al lado en la cola, al taxi pirata, a la bala perdida del 31 de diciembre. Todo se cuenta: la mamá que llama tres veces antes de que llegues, el vecino al que atracaron el martes, el primo al que mataron por un teléfono. Y casi nada se denuncia, porque casi nada se resuelve. Para un Maldito esa costumbre es un escondite perfecto: un muerto más no sale en el periódico, y un grito en la noche no hace que nadie se asome. También es una trampa, porque en Caracas el monstruo de la esquina no siempre es el Maldito.
 
 ==== Los que se van
 
-En 2010 ya se va gente. Casi todas las familias de clase media tienen a alguien en Miami, en Madrid, en Panamá o en Canadá, y casi todos los muchachos que salen de la universidad se preguntan si se quedan. En Maiquetía hay despedidas todos los días; en Facebook se mezclan las fotos de la nieve con las del Ávila. Se van los médicos, los ingenieros, los que consiguieron una beca o un pasaporte europeo de un abuelo; se quedan los viejos, las casas vacías, las matas que alguien tiene que regar y los perros. Y los que se quedan discuten si irse es una traición o lo único sensato, y lo siguen discutiendo después de que el otro se fue.
+En 2010 ya se va gente del país. Casi todas las familias de clase media tienen a alguien en Miami, en Madrid, en Panamá o en Canadá, y casi todos los muchachos que salen de la universidad se preguntan si se quedan. En Maiquetía hay despedidas todos los días; en Facebook se mezclan las fotos de la nieve con las del Ávila. Se van los médicos, los ingenieros, los que consiguieron una beca o un pasaporte europeo de un abuelo; se quedan los viejos, las casas vacías, las matas que alguien tiene que regar y los perros. Y los que se quedan discuten si irse es una traición o lo único sensato.
 
 === Moverse por Caracas
 
-El Metro es el orgullo de la ciudad desde 1983: rápido, fresco y barato, y en sus mejores años tan limpio que los caraqueños se portaban mejor bajando sus escaleras que en la calle. En 2010 va lleno a reventar y empieza a fallar, y en noviembre los usuarios protestan en Propatria por el mal servicio, pero sigue siendo la manera más rápida de cruzar el valle. La Línea 1 lo atraviesa de oeste a este, de Propatria a Palo Verde. La 2 va hacia el suroeste, hacia Caricuao y Las Adjuntas, de donde sale el metro de Los Teques. La 3 baja al sur hasta La Rinconada, donde empalma con el tren de los Valles del Tuy, y desde enero de 2010 hace todas sus paradas. La 4, la más nueva, le quita gente a la 1 en el centro. Y en enero se inaugura el Metrocable de San Agustín: unas cabinas rojas que suben el cerro desde Parque Central (ver «El Nuevo Circo y San Agustín»).
+El Metro es el orgullo de la ciudad desde 1983: rápido, fresco y barato, y en sus mejores años tan limpio que los caraqueños se portaban mejor al bajar sus escaleras que en la calle. En 2010 va lleno a reventar y empieza a fallar, y en noviembre los usuarios protestan en Propatria por el mal servicio, pero sigue siendo la manera más rápida de cruzar el valle. La Línea 1 lo atraviesa de oeste a este, de Propatria a Palo Verde. La 2 va hacia el suroeste, hacia Caricuao y Las Adjuntas, de donde sale el metro de Los Teques. La 3 baja al sur hasta La Rinconada, donde empalma con el tren de los Valles del Tuy. La 4, la más nueva, le quita gente a la 1 en el centro. Además está el Metrocable de San Agustín: unas cabinas rojas que suben el cerro desde Parque Central (ver «El Nuevo Circo y San Agustín»).
 
 Donde no llega el Metro llegan las camioneticas y los por puestos, autobuses pequeños y carros viejos que recorren rutas fijas y paran donde alguien grita «¡en la parada!», con el colector colgado de la puerta. A los barrios se sube en rústico, unos jeeps que trepan por calles que no salen en ningún mapa, o en mototaxi. Los taxis no tienen taxímetro: el precio se discute antes de subir, y el que para uno en la calle de noche, sin conocer al chofer, se arriesga.
 
-El que tiene carro hace cola. La Francisco Fajardo, la Cota Mil, El Pulpo, la Prados del Este: en hora pico Caracas es un estacionamiento entre los cerros, y entre los carros parados pasan los vendedores de periódicos, de agua, de cotufas y de cargadores para el teléfono, mientras los motorizados zigzaguean a toda velocidad entre los canales, rozando los retrovisores. A los motorizados se les teme y se les necesita: llevan los documentos, las medicinas y la comida, y a veces se paran al lado de un carro con una pistola. Los caraqueños no miden las distancias en kilómetros sino en cola: «salgo a las cinco y llego a las siete».
+El que tiene carro hace cola. La Francisco Fajardo, la Cota Mil, El Pulpo, la Prados del Este: en hora pico Caracas es un estacionamiento entre los cerros, y entre los carros parados pasan los vendedores de periódicos, de agua, de cotufas y de cargadores para el celular, mientras los motorizados zigzaguean a toda velocidad entre los canales, rozando los retrovisores. A los motorizados se les teme y se les necesita: llevan los documentos, las medicinas y la comida, y a veces se paran al lado de un carro con una pistola. Los caraqueños no miden las distancias en kilómetros sino en tiempo: «salgo a las cinco y llego a las siete».
 
 Al mar se baja por la autopista, y cuando la autopista se cierra, por la carretera vieja, que nadie en su sano juicio toma de noche (ver «La autopista y la carretera vieja»). Al Ávila se sube a pie desde Sabas Nieves y otros puntos de la Cota Mil, en el teleférico desde Maripérez, o en rústico desde Cotiza hasta Galipán. Y del país se sale por Maiquetía, que en 2010 es también el mejor termómetro del control de cambio (ver «El aeropuerto de Maiquetía»).
 
 #sidebar(title: [Lo que hay en 2010])[
-  *Teléfonos.* Casi todo el mundo tiene celular, y casi todos los celulares tienen cámara, mala. Los que pueden tienen un BlackBerry y se escriben por el pin; los demás, por mensajes de texto. Un teléfono es lo primero que se llevan en un atraco.
+  *Teléfonos celulares.* Casi todo el mundo tiene celular, y casi todos los celulares tienen cámara, mala. Los que pueden tienen un BlackBerry y se escriben por el pin; los demás, por mensajes de texto. El celular es lo primero que se llevan en un atraco.
 
   *Internet.* En la casa, el ABA de CANTV, cuando funciona; en la calle, los cibercafés. Facebook, YouTube y el Messenger; Twitter empieza a crecer. No hay mapas con el tráfico al día: la cola se sabe por la radio.
 
-  *Dinero.* El bolívar fuerte, desde 2008, con billetes de dos a cien. Muchos todavía cuentan en bolívares viejos: «eso cuesta cinco mil» quiere decir cinco bolívares fuertes. Los dólares se guardan en la casa, en una media.
+  *Dinero.* El bolívar fuerte, desde 2008, con billetes de dos a cien. Muchos todavía cuentan en bolívares viejos: «eso cuesta cinco mil» quiere decir cinco bolívares fuertes. El dólar no se usa en el día a día.
 
   *Papeles.* La cédula de identidad se pide para todo, y en cada alcabala. Sin cédula no hay trámite, ni cita en el hospital, ni pasaje de autobús al interior.
 ]
 
 === Cómo hablan los caraqueños
 
-Los caraqueños hablan rápido, se comen las eses y tutean a todo el mundo, menos a los viejos y a los policías. En la calle se llaman «mi amor», «mi reina» o «papá» sin conocerse. Todo se pide en diminutivo, «un cafecito», «un momentico», y «ahorita» puede querer decir en cinco minutos o nunca. Se ríen de todo: de los apagones, del dólar, de la política y de la muerte. Un caraqueño que no echa un chiste en una cola está enfermo o es de afuera.
-
-Y hablan de la mala suerte con cuidado. El que no tiene suerte está salado, o tiene la pava; el que la trae es un pavoso, y al pavoso no se le invita a la rumba ni se le deja tocar el _ticket_ de la lotería. Los Malditos de la ciudad usan las mismas palabras, y algunas les sirven mejor que a nadie: en Caracas, un Maldito no es un monstruo, sino alguien muy pavoso.
+Los caraqueños hablan rápido, se comen las «eses» y tutean a todo el mundo, menos a los viejos y a los policías. En la calle se llaman «mi amor», «mi reina» o «papá» sin conocerse. Todo se pide con diminutivos: «un cafecito», «un momentico», y «ahorita» puede querer decir en cinco minutos o nunca. Se ríen de todo: de los apagones, del dólar, de la política y de la muerte. Un caraqueño que no eche un chiste en una cola está enfermo o es un amargado.
 
 #sidebar(title: [Hablar caraqueño])[
   #set par(first-line-indent: 0pt, hanging-indent: 9pt)
@@ -166,6 +162,22 @@ Y hablan de la mala suerte con cuidado. El que no tiene suerte está salado, o t
 
   *Zaperoco*: alboroto, pelea.
 ]
+
+=== Supersticiones
+
+Los caraqueños hablan de la mala suerte con cuidado, y con razón. En la ciudad, la mala suerte nunca anda sola: el agua que no llega, el carro que se accidenta en la autopista, el atraco a la vuelta de la esquina. Nadie se sienta a llorar su suerte; se dice que fue la pava y se sigue adelante. El que no tiene suerte está salado, o tiene la pava; el que la trae es un pavoso. Los Malditos de la ciudad usan las mismas palabras, pero las entienden mejor: la pava que a los demás les cae encima, ellos la ven venir, la aguantan y, con práctica, la tuercen o se la echan a otro. En Caracas, un Maldito no es el más pavoso de todos, sino el que controla la pava.
+
+Contra la pava, cada casa tiene sus defensas. Casi nadie dice que cree en ellas, y casi todos las cumplen, por si acaso:
+
+#bullets(
+  [*Detrás de la puerta.* Una mata de sábila colgada con una cinta roja, para que no entren la envidia ni el mal de ojo. Y cuando la visita no se va, una escoba boca arriba detrás de la puerta.],
+  [*Los niños.* Una pulsera de azabache contra el mal de ojo, y un hilito rojo mojado en la frente para el hipo. Al niño ojeado, que llora sin razón y no come, lo llevan donde una señora que lo rece.],
+  [*La cartera.* Nunca en el piso, porque se va la plata. Y el martes, ni te cases ni te embarques.],
+  [*Los avisos.* La mariposa negra que entra en la casa anuncia un muerto, y no se mata: se saca con cuidado. Cuando la lechuza canta, alguien muere.],
+  [*El 31 de diciembre.* Doce uvas con las doce campanadas, ropa interior amarilla, lentejas en la cartera y una vuelta a la manzana con la maleta para viajar el año que viene. La casa se barre hacia la calle, para que el año viejo se lleve lo malo.],
+)
+
+En el mundo de los Malditos, algunas de estas cosas sirven. No todas, y nunca del todo: la sábila no detiene a un espanto, pero hay cosas que no cruzan una puerta bien cuidada, y más de un Maldito lleva su cinta roja amarrada en la muñeca. El Libro de Reglas lo dice a su manera: un poco de folclore urbano basta para quitarse la _Mala Suerte_ (#lr(<c4-ES-03587>)).
 
 === Santos y fiestas
 
@@ -327,10 +339,6 @@ En Caracas se le dice mayor al Maldito que lleva tanto tiempo en la ciudad que l
 Falta uno. Teodoro Volsce, de los Herederos, desapareció en 2009, y nadie sabe si está muerto, escondido o en otra parte. Los Herederos todavía cuentan lo que les quedó, y los demás cuentan lo que les toca ahora que él no está.
 
 Los mayores no se reúnen. Se mandan recados, se deben favores y se vigilan. La última vez que se vio a varios en el mismo salón fue en un velorio de Misia Eloína, y los que estaban no se ponen de acuerdo sobre a quién velaban.
-
-// The chapter's last page (p. 22, a left page) had only half a column of text: a full-height photo fills its outer
-// column (Jose, 2026-12-07). Called here, in p. 21's right column, so it lands on p. 22.
-#art-side("hotel-humboldt-niebla", focus: (0.6, 0.5))
 
 === Los que cazan a los Malditos
 
