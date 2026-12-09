@@ -864,9 +864,19 @@
 - Maps: `tools/maps.py` tries public Overpass mirrors in turn; the OpenStreetMap and terrain downloads are in git.
 - Website: a «Metro» page (`metro.html`, linked beside «Mapa») with the maps appendix's schematic as an SVG in the
   open fonts and the appendix's text; `97-mapas.typ` names them `metro-figure` and `metro-text` (the PDF is unchanged).
+- Introducción rewritten by Jose (2026-12-09): «Caracas y sus alrededores», «Algunas maneras de empezar», «Lo real y
+  lo imaginado», a 2010 that can stretch to nearby years, looser myths, the X card left to the table's own tools;
+  gone are the player-characters paragraph, the Core-rules paragraph, the appendices' credits and index, and «Una
+  imagen» (Garrido). Still four pages; the page map moved only «El tono» (p. 8). Claude's review fixes, approved by
+  Jose: typos (este libro, ciudad, coincidencia, más, qué herramientas), agreement, commas, «las treguas se rompen».
 
 ### Written by Claude (drafts, not approved)
 
+- Introducción (2026-12-09, review of Jose's rewrite; Jose asked for them): «lo que le da al Guía Narrativo opciones
+  para seguir con agilidad en otro lugar», the «ver» convention restored («cuando el texto dice «ver» y un nombre
+  entre comillas…»), «tan parecido o tan distinto a lo que aquí se cuenta como decidan el Guía Narrativo y sus
+  jugadores», «Aun así, la base del libro es contar las cosas lo más parecidas posible a como eran en 2010», «Este
+  libro toca heridas reales: la política venezolana, la tragedia de Vargas…».
 - Website photos (Jose, 2026-12-09): every place the book shows no photo of gets one on the site (47 places, chosen
   from the bank's vetted alternates and approved by Jose), marked `site: true` in `art/bank.yaml`; never in the book
   (the PDF is unchanged). Their downloads are kept at 2200 px in `assets/photos/` (+39 MB). A new bank field, `crop`,
@@ -1621,7 +1631,7 @@
   - `07-avila.typ` and `01-coast.typ`: cuts of «nadie sabe bien quién se encargó de ellos» (the summit truce) and of the
     Teleférico's night operators; «De los cuerpos de verdad no hay rastro» (Knoche's mausoleum).
 - **Style passes E6 and E7** (2026-12-08, approved by Jose), new Spanish lines:
-  - `11-introduccion.typ`, «Lo real y lo inventado»: the book follows the real Caracas closely but is fiction and takes
+  - `11-introduccion.typ`, «Lo real y lo inventado» (now «Lo real y lo imaginado»): the book follows the real Caracas closely but is fiction and takes
     liberties; some details (a plaque, a painting, a neighbourhood custom) are invented, though they could be true
     (Jose: «basado en lo real pero con libertad artística»);
   - `10-caracas-2010.typ`: «Casi todas son de buen corazón» (the five Hermanas de la Cruz); la abuela Saturnina «Le

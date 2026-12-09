@@ -5,16 +5,15 @@ pages 202
    8 L Introducción
    8 L   Qué hay en este libro
    8 L   Una caja de herramientas
-   9 R   El tono
+   8 L   El tono
    9 R   El año 2010
-  10 L   Lo real y lo inventado
+  10 L   Lo real y lo imaginado
   10 L   Con cuidado
   10 L   Fuentes de inspiración
   10 L     Del gótico latinoamericano
   10 L     De Venezuela
   11 R     Cine y televisión
   11 R     Folclore y crónica
-  11 R     Una imagen
   14 L Bienvenidos a Caracas
   14 L   Caracas, 2010
   14 L     El valle
