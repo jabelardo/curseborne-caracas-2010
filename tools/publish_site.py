@@ -5,8 +5,9 @@
 
 GitHub Pages serves the gh-pages branch (Settings → Pages: "Deploy from a branch", gh-pages, / (root)). The branch
 holds only the generated site, one commit per publication, with the main commit it was built from in the message.
-The site can't be built on GitHub: it needs the kit, the Spanish Core PDF and the image bank's downloads, which are
-not in the repository. Work in a temporary git worktree, so the main checkout is never touched.
+The workflow «Publish the website» (.github/workflows/site.yml) runs the same three steps on GitHub, from main: the
+site needs neither the kit nor sources/ (the proof gives it the same place data). Work in a temporary git worktree,
+so the main checkout is never touched.
 """
 import shutil
 import subprocess

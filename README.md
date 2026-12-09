@@ -188,15 +188,18 @@ Londrina Solid Black, each with its licence. The maps use tiles that need no key
 default; also as «Oscuro», under a CSS filter) and OpenTopoMap («Relieve»). OpenStreetMap's tiles refuse pages
 opened as files, so look at the site through `--serve`. `mapa.html?base=Claro` opens the city map in a given style.
 
-To publish it on GitHub Pages (https://jabelardo.github.io/curseborne-caracas-2010/):
+To publish it on GitHub Pages (https://jabelardo.github.io/curseborne-caracas-2010/), either run the workflow
+«Publish the website» on GitHub (Actions → Publish the website → Run workflow; `.github/workflows/site.yml`), which
+builds the site from what is on `main`, or, on your machine:
 
 ```sh
 python3 tools/publish_site.py      # after tools/website.py
 ```
 
-It commits `build/site/` to the `gh-pages` branch, which GitHub Pages serves, and pushes that branch; the main
-checkout isn't touched. The site isn't built on GitHub, because it needs the photos' downloads. Commit the sources
-first, so that the `gh-pages` commit names the commit it was built from.
+Both commit the site to the `gh-pages` branch, which GitHub Pages serves, and push that branch; the main checkout
+isn't touched. The workflow has no kit and no `sources/`, and the site needs neither: it builds the proof for the
+place data, and the site uses no kit art or font (built from a clean clone, it matched the local build byte for
+byte). Locally, commit the sources first, so that the `gh-pages` commit names the commit it was built from.
 
 ## Layout
 
@@ -209,6 +212,7 @@ tools/           build.py, prepare_kit.py, art_bank.py, core_pages.py, maps.py, 
                  publish_site.py; setup.sh (the tools on a fresh machine)
 fonts/           the proof's open fonts: Tinos, Oswald, Special Elite (fonts/README.md)
 requirements.txt the tools' Python modules
+.github/         workflows/site.yml (publishes the website from GitHub, run by hand)
 site/            the website's static files (style, map script, Leaflet, font)
 art/             bank.yaml (the image bank)
 notes/           plan and decisions, kit notes, existing canon, Caracas facts to verify

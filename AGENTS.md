@@ -88,8 +88,10 @@ keys, these docs, commit messages) is **English**.
   {…}`. Name `html.elem` only inside that branch (the `html` module doesn't exist in the PDF build). After a
   template change, render the PDF before and after (`pdftoppm -r 30`) and check that no page differs.
 - **The website is public** on GitHub Pages (https://jabelardo.github.io/curseborne-caracas-2010/), served from the `gh-pages`
-  branch (Jose, 2026-12-06). Republish only when Jose asks: `tools/website.py`, then `tools/publish_site.py`. The
-  public-repo rules apply to it: no kit art, no local paths, no private details.
+  branch (Jose, 2026-12-06). Republish only when Jose asks: `tools/website.py`, then `tools/publish_site.py`, or
+  Jose runs the workflow «Publish the website» (`.github/workflows/site.yml`, by hand only), which builds it on
+  GitHub from `main`, without the kit: the site needs none of it. The public-repo rules apply to it: no kit art, no
+  local paths, no private details.
 - **Chapter themes:** a page's background reads the theme state at the start of the page, so a theme change must
   come before its page break (`chapter-opener` and `zone-opener` do this).
 - **Openers:** the Recorrido zones use `zone-opener` (one dark page with the title band and the fiction, on
@@ -153,8 +155,9 @@ Without `kit/` (a collaborator's machine, a cloud session) the same command make
 `dist/Caracas_2010_ES-prueba.pdf` (run `tools/setup.sh` first; README, «The proof, without the kit»). Its open fonts
 are the ones curseborne-es uses (`fonts/README.md`): Tinos has Times New Roman's metrics, so every line and page
 breaks as in the real book, and the proof is enough to check a change's layout. The kit's art becomes plain
-stand-ins, and pictures without network or kit become grey boxes. Deliver and publish only the real build. Never
-make the kit, its fonts or anything converted from it available to a cloud session or a collaborator.
+stand-ins, and pictures without network or kit become grey boxes. Deliver only the real book PDF (the website
+needs no kit, so the workflow's site is the real one). Never make the kit, its fonts or anything converted from it
+available to a cloud session or a collaborator.
 
 Before saying "done": the build prints no Typst warnings and no «LR pág. ??»; read its `AVISO (layout)` lines (what
 moved since the last `book/layout.txt`, which is in git: an odd shift puts pages on the other side, and before a

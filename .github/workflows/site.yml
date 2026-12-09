@@ -1,0 +1,44 @@
+# Build the website from what is on GitHub and publish it on the gh-pages branch (GitHub Pages serves that branch).
+# Run it by hand: Actions → «Publish the website» → Run workflow (Jose publishes only when he decides to).
+# The runner has no kit and no sources/: the site doesn't need them. tools/build.py --proof writes the place data
+# the site reads (build/places.json) with the open fonts in fonts/, which break every page as the real book does;
+# the site itself uses no kit art and no kit font. Same steps as on Jose's machine:
+#   tools/build.py && tools/website.py && tools/publish_site.py
+name: Publish the website
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write        # push the gh-pages branch
+
+concurrency:
+  group: website
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: System tools (ImageMagick, poppler)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick poppler-utils
+
+      - name: Typst and the Python modules (tools/setup.sh)
+        run: |
+          tools/setup.sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Build the place data (the proof, without the kit)
+        run: .venv/bin/python tools/build.py --proof
+
+      - name: Build the website
+        run: .venv/bin/python tools/website.py
+
+      - name: Publish on gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          .venv/bin/python tools/publish_site.py
