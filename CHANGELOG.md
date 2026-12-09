@@ -873,7 +873,7 @@
   keeps a box of a photo (La Francia's neighbouring sign, El Rosal's dashboard, Pérez Carreño's ambulance, El Valle's
   flag-painted column). Then two found on Commons (640 px, so only a light filter, `paint: 2`): Carmen de Uria (the
   «Bienvenidos» sign among the boulders, December 2000) and La Mariposa (the reservoir, 2011). El Manicomio has no
-  usable photo on Commons or Openverse: it shows an AI-generated image Jose gave (`source: generated` in the bank,
+  usable photo on Commons or Openverse: it shows an AI-generated image Jose gave (Nano Banana 3; `source: generated` in the bank,
   kept in `assets/photos/`), credited «Imagen generada con IA; no es una fotografía del lugar.».
 - Website credits (Jose, 2026-12-09): «title, de author, licence; modificada y publicada bajo la misma licencia»,
   without «Foto:» or «vía Wikimedia Commons» (the title links to the photo's page); public domain and CC0 end in
