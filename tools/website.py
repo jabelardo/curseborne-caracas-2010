@@ -256,6 +256,8 @@ def credit(e):
     """A photo's credit (Jose, 2026-12-09): «title, de author, licence; modificada y publicada bajo la misma licencia»,
     the title linked to its page (Wikimedia Commons). A public-domain or CC0 photo has no licence to keep: only
     «modificada». The same wording in the captions and on the credits page."""
+    if e['source'] == 'generated':   # an AI image (Jose, 2026-12-09): said plainly, so no one takes it for a photo
+        return 'Imagen generada con IA; no es una fotografía del lugar.'
     title = re.sub(r'\.[A-Za-z]+$', '', re.sub(r'^File:', '', e['file']))
     url = e.get('licence_url') or ''
     free = e['licence'] in ('CC0', 'Public domain')
