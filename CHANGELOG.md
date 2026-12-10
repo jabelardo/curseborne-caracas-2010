@@ -881,6 +881,104 @@
   Malditos): «Los Malditos de cada zona tienen además costumbres propias. No son un código ni son las únicas: el
   Recorrido recoge tres por zona, las que más se oyen y las que mejor dicen qué les importa a sus Malditos. Aquí van
   resumidas.» «La tercera» lost its last sentence (the Ávila's summit; Jose). «La segunda»: review fixes.
+- «Los Primordiales» (2026-12-10, same criteria as the other Lineages: each Family's concept woven into its Caracas
+  member, from the Core and the gazetteer; the opening sentence is Jose's): the Lyka's blocks «nadie les cobra nada a
+  los vecinos, y los malandros saben que allí no conviene atracar a nadie después de las diez»; Yolimar's «manada»;
+  «Otra Lyka, la abuela Saturnina… sabe quiénes son los monstruos que gobiernan el valle y nunca lo dice»; the
+  Esfinges «Desde los tejados de La Pastora, donde sus gatos son los dueños… deciden quién sube por la cuesta», and the
+  one at the Caricuao zoo; the Hydes «a buscar la fórmula que Knoche se llevó a la tumba»; the Ocho Manos «que guardan
+  secretos como otros guardan plata… un edificio que escucha todos los teléfonos»; the Vodník as the Brito of La
+  Guaira's port. Layout not yet checked.
+  Second pass on Jose's notes: the Lyka of El Silencio get a named leader (new character, below); Saturnina «a la que
+  todos temen y respetan» (Jose's); the Vodník «son los Brito de Punta de Mulatos, lancheros y estibadores que mueven
+  por el puerto lo que no puede viajar por correo: reliquias, huesos, objetos malditos, cajas que respiran»; the Ros
+  «guardan en sus cuatro quintas una biblioteca que pocos de afuera han visto, y desde que… apareció muerta la tía
+  Ondina… se vigilan entre ellos» (the name changes dropped, Jose: irrelevant here).
+  Third pass on Jose's questions (each Family through a named member): Saturnina's sentence gets its verb; the
+  Esfinges of La Pastora are the hermanas Landaeta (new, below) and the Caricuao one is Yamileth González; the Hydes
+  are doctora Mireya Salcedo and hers, at the Instituto de Medicina Tropical and Buena Vista; «Las Ocho Manos no
+  tienen jefe, sino oídos»: Aracelis Mora, Teófilo Antequera and someone in the Helicoide's basements «cuyo nombre ni
+  ellos mismos dicen»; doña Nieves Brito leads the Brito, «nada sale del puerto sin que ella lo sepa»; the Ros: the tía
+  Ondina «la que mandaba», and since her death «nadie manda» (also in «Los Chaguaramos y Santa Mónica»).
+- «Los Hechiceros» (2026-12-10, same criteria as the other Lineages: each Family's sacrifice, from the Core, woven
+  into a Caracas member from the gazetteer): «En Caracas, cada Hechicero paga su magia con algo distinto, y lo que paga
+  dice de qué Familia es» (in place of the Core summary); the Archivistas «deciden qué se recuerda y qué se pierde»
+  (Academias, Carmen de Uria «que tiene nombres de más»); the Custodios through the profesora Nancy Albornoz, Palma, and
+  the dying palmetum; the Liberados «no tienen jefes ni dueños… y nadie se queda atrás»; the Gilabert «porque cree que
+  el poder obliga», and Fuerte Tiuna «con colchones… y con cámaras»; La Red «las conexiones son la única moneda, y
+  también lo que se quema», the Catire Zambrano and Ligia Bastidas (the «compro oro» dropped); the Sin Rostro «se llaman
+  entre ellos primo y tío… no se quedan con nada de lo que roban, ni siquiera con el crédito». Layout not yet checked.
+  Second pass on Jose's edits: «dice cuál es su Familia» (not «linaje»); the Gilabert's foundation first at Fuerte
+  Tiuna «con colchones y comida, y con fotógrafos» when the December rains fill it with damnificados; Ligia Bastidas
+  «de la misma Familia», in Altagracia; the Sin Rostro «rompían juramentos, pactos y maldiciones a cambio de lo que
+  pidieran en una joyería… que nunca vendió nada» (the «primo y tío» line dropped by Jose).
+  Third pass: the Catire Zambrano knows «quién o qué llega en qué vuelo, y a quién venderle el dato»; in «Los
+  Primordiales», Saturnina «que dice tener ochenta años» (she looks far younger than she is, «Los mayores»).
+- «Los mayores» (2026-12-10, from what the Core's Lineages and Families say of their elders, from reverence to
+  horror): the young's mixed views by Lineage («Los Muertos jóvenes les piden permiso y les aguantan las historias; los
+  Hambrientos jóvenes les pagan lo que les deben y se apartan de sus pleitos; los Primordiales jóvenes se burlan de ellos
+  a sus espaldas y bajan la voz cuando entran»); don Severo's tithe «sin devolverles nada»; Misia Eloína retells her
+  stories to the young Sombras «que ya se las saben»; don Ceferino's muchachos «le dicen abuelo»; Saturnina's nickname
+  «Doña Bárbara» (Jose's), «pero nunca delante de ella»; a new paragraph on the unnamed Ocho Manos elder in the
+  Helicoide's basements who eats his young. Layout not yet checked.
+  Second pass on Jose's rewrite of the opening: «A unos se les pide permiso y se les aguantan las historias; a otros se
+  les paga el diezmo y nadie se mete en sus pleitos; y de otros se burlan los jóvenes a sus espaldas, pero bajan la voz
+  cuando entran».
+- «Los mayores», the list (2026-12-10, Jose: about two per Lineage, no repeated Family): Misia Eloína and the
+  rocker Nelly Carvallo (Muertos; Jose: her, not Romania Ponte); don Severo, Madre Ilona and doña Leonor Brandt (Hambrientos); doña Clementina and don
+  Ceferino (Proscritos); doña Nieves Brito and the abuela Saturnina (Primordiales); the profesora Nancy Albornoz, Palma,
+  «no piensa salvarlo de la sequía», and don Jaume Gilabert (Hechiceros); doña Chela moved to «Hay otros mayores, menos
+  conocidos fuera de su Familia», with the señora Romania Ponte. «Y falta uno» (Teodoro Volsce, after that sentence). Layout not yet checked.
+- New and reworked characters (2026-12-10):
+  - the señora Romania Ponte (Jose's name), the Maven of «El Cementerio del Este» who was Nelly Carvallo: she turns wakes
+    into parties (ron, cuatro, dominó), an old-school Maven whose deals have no refund, the queen of the Venezuela
+    saudita's parties, «la mejor que dio fue su propio velorio»; the place's curse becomes «Si en un velorio una señora
+    que nadie conoce te ofrece un trago, no le digas tu nombre»; its hook renamed;
+  - Nelly Carvallo, now a rocker Maven of twenty at the Greenwich Pub, «Altamira y La Castellana» (Jose: died at a Soda
+    Stereo concert): she died in July 1987 crushed against the stage at the Mata de Coco (the concerts are real, her
+    death invented) and keeps young by borrowing young bodies, «el trato no tiene devolución»;
+  - don Jaume Gilabert, the Gilabert patriarch (Jose's choice; name, 1946, the suite, «l'avi» invented), also in
+    «Altamira y La Castellana»: the suite that is never let is his.
+  All in the index.
+- «Los que cazan a los Malditos» (2026-12-10, checked against the Core's hunters): the hermana Escolástica named among
+  the five Hermanas, «la única venezolana… de Carora» (her Venador side left to «Personas y amenazas», for the Guía);
+  the Caperucitas Rojas «en más de un barrio… se quedó con algo suyo, la piel, la plata o una pluma» (was «no hay barrio
+  sin una muchacha… le quitó la piel»); the expulsionistas «A las cinco de la tarde se van, terminen o no»; the arcontes'
+  Forjados in the Metro, «el andén se llena de gente que no parpadea»; the police «renegados». Layout not yet checked.
+  Second pass on Jose's edits: the streamers' videos «circulan durante años, y cada tanto alguien sale a buscar qué fue
+  de verdad lo que se grabó»; «es probable que nadie investigue lo que hizo, a menos que se haga enemigos…»; the
+  Hermanas' «casi todas son de buen corazón: matar a una pesa como pocas cosas» restored.
+- «La maldición de la ciudad» (2026-12-10): «Las quebradas del Ávila arrastran hacia el mar…» (the Guaire flows to the
+  Tuy, not to the Litoral); «no saben con quién tratar ahora» (in place of «a quién comprar», already twice in the
+  chapter); 2010 «…y, al final, de las lluvias que dejan a miles sin casa»; «(ver «Las treguas rotas»)». Layout not yet
+  checked.
+  The palms explained (Jose: hard to follow): «Este año, por los incendios, los palmeros de Chacao no bajaron las palmas
+  del Ávila… la fiebre amarilla que esas palmas tenían encerrada en la montaña desde 1770 ya viene bajando».
+- New characters (2026-12-10): the hermanas Landaeta, three spinster Esfinges in their house at the esquina de Dos
+  Pilitas (a real La Pastora corner, from `notes/research/centro-facts.md`; names invented), added to «La Pastora» and
+  the index.
+- New character (Jose, 2026-12-10: «joven buhonera, tiene una pandilla de vigilantes»): Yusleidy Pinto, Lyka, leads
+  the Camada de El Silencio; added to «El Silencio y la avenida Baralt» (a 22-year-old who sells phone cases on the
+  Baralt, became Lyka the night she went for two men robbing her mother's goods; her «vigilantes») and to the index.
+- «Los Proscritos» (2026-12-10, Jose: written as the Nefilim see it; the Proscritos descend from beings of the
+  Afuera, not only from the arcontes; each Family's concept woven into its Caracas member; his answers to his own
+  questions in the text): «suelen echar raíces en las comunidades donde viven y meterse en lo que importa: saben que el
+  que se aísla, se pierde»; the Ángeles' war «que los demás ignoran» and Johana Ramírez; don Ceferino's palms keep up
+  there «lo que dejó la fiebre amarilla de 1770»; the Flaco Sanabria «les ofrece a otros choferes el trato que él hizo
+  con un Forastero… sin decirles cuándo se cobra»; the señora Rosalba; doña Clementina «anota en el libro de actas que
+  heredó de su familia…; en 1812, cuando se acordó la tregua, era una adolescente que aún no había despertado a su
+  Maldición», «Su pariente Rufino Quintero» in La Bandera; Ifigenia «y su pariente la Comadrona» (Families call each
+  other parientes, Jose). Review of Jose's re-edit: the Flaco «les ofrece a otros choferes el trato que hizo él, un
+  carro que no se queda atascado nunca, a un precio que nadie les dice hasta el día en que se cobra»; doña Clementina
+  «anota cada trato… en el libro de actas que su familia lleva desde 1812, cuando se acordó la tregua», «y su pariente
+  Rufino Quintero…»; Ifigenia «pierde la cuenta del tiempo y por eso cuida los relojes», the Comadrona «se le escapan
+  polillas de la boca». Third pass: the war «de la que los demás no saben nada»; don Ceferino «vela por los
+  palmeros»; Ifigenia «se ocupa de los relojes»; the Comadrona's «hospital materno infantil de Los Jardines, que nunca
+  se terminó». Layout not yet checked (chapter two still being edited).
+- New canon (Jose, 2026-12-10), also in «La plaza Bolívar»: doña Clementina inherited the truce's book from her family,
+  which has kept it since 1812; she saw it signed as an adolescent not yet awakened to her Curse. «Chacao»: the
+  epidemic of the palmeros' promise is now «la fiebre amarilla de 1770» (the traditional account; fiction may depart
+  from it).
 - «Los Hambrientos» (2026-12-09, review of Jose's edit on the «Los Muertos» criteria): «En Caracas, los
   Hambrientos…»; don Severo «no hay nadie en la ciudad que sepa tanto ni que lo cobre tan caro»; Madre Ilona «reina
   sobre hermanos que casi todos vienen de abajo y no piensan volver»; the Corazones Negros «se beben las emociones

@@ -494,10 +494,10 @@ La tercera la saben los viejos de las haciendas: *lo enterrado allí se deja*. L
   accursed: [
     El doctor Gonzalo Báez firma los certificados de defunción de la funeraria del cementerio. Es de los Gaki, que reclaman para sí a los fantasmas menores, los espectros y los ecos, y en el Cementerio del Este los colecciona: los que se quedan dando vueltas por las terrazas, los que no entienden que ya no pueden volver a su casa. Los ata a su servicio con tratos generosos y los manda a espiar a los vivos de las quintas de alrededor. Responde ante uno de los seis hijos de la Madame, y sueña con tener a un presidente.
 
-    En casi todos los velorios del cementerio aparece la señora Nelly Carvallo, de luto riguroso, y llora como nadie. Nadie de la familia la conoce, y todos creen que era amiga del difunto. Es una Muerta de los Mavens, y vive de las emociones que provoca, y en los velorios las provoca todas: hace llorar a los que no querían, reír a los que no debían y confesar a los que callaban. Lleva cuarenta años yendo a velorios, y dicen que fue a su propio entierro.
+    En algunos velorios del cementerio aparece la señora Romania Ponte, y el velorio cambia: llega el ron, alguien saca un cuatro, se arma el dominó, y a medianoche los dolientes se ríen con los cuentos del difunto como no se rieron con él en vida. Es una Muerta de los Mavens, de la vieja escuela, de las que todavía cierran tratos sin devolución: al doliente que acepta le hace sentir por una noche lo que nunca se atrevió, a cambio de prestarle el cuerpo un rato. Fue la reina de las fiestas de la Venezuela saudita, y dicen que la mejor que dio fue su propio velorio.
   ],
   threats: ([Delincuentes de Cuello Blanco], [Muerto Soplón], [Espectros], [El Haint], [Gárgolas], [Vacíos]),
-  curses: [No pises la grama encima de una tumba sin pedir permiso. Si la neblina baja mientras entierras a alguien, no te vayas hasta que suba. Nunca le digas tu nombre a una señora de luto que no conoces.],
+  curses: [No pises la grama encima de una tumba sin pedir permiso. Si la neblina baja mientras entierras a alguien, no te vayas hasta que suba. Si en un velorio una señora que nadie conoce te ofrece un trago, no le digas tu nombre.],
   complications: (
     [Son ciento setenta hectáreas de terrazas y parcelas numeradas que se parecen todas: el que no conoce el cementerio se pierde, y la neblina lo empeora.],
     [El cementerio queda al final de una sola avenida, y al anochecer los vigilantes de la concesionaria cierran las puertas.],
@@ -508,7 +508,7 @@ La tercera la saben los viejos de las haciendas: *lo enterrado allí se deja*. L
   ),
   hooks: (
     [El 25 de diciembre muere en Miami el expresidente Carlos Andrés Pérez, y su familia empieza a pelear por dónde enterrarlo. Desde esa noche, en la terraza de los presidentes, una tumba vieja amanece abierta, con la grama levantada desde adentro. El doctor Báez dice que los muertos de esa terraza se están acomodando para hacerle sitio al nuevo y que, mientras quede un hueco abierto, puede salir lo que no debe. La concesionaria quiere cerrar la tumba antes de Año Nuevo sin que se entere la prensa.],
-    [En el velorio de un empresario de La Lagunita, la señora Nelly hizo que la viuda confesara que lo había mandado a matar. Medio velorio la oyó; la viuda dice que no recuerda nada; y Escoltas del Este (ver «La Lagunita y Alto Hatillo»), que hizo el trabajo, quiere a la señora Nelly callada antes del entierro de mañana.],
+    [En el velorio de un empresario de La Lagunita, la señora Romania hizo que la viuda confesara que lo había mandado a matar. Medio velorio la oyó; la viuda dice que no recuerda nada; y Escoltas del Este (ver «La Lagunita y Alto Hatillo»), que hizo el trabajo, quiere a la señora Nelly callada antes del entierro de mañana.],
     [El Cristo de hierro que cuelga de la cúpula de la capilla amaneció girado hacia el valle. Desde entonces, los fantasmas del doctor Báez se niegan a salir de noche, y en las quintas de alrededor alguien está tocando las puertas a las tres de la mañana, siempre tres veces. El doctor quiere saber qué los asusta antes de la misa de difuntos del domingo, cuando la capilla se llena de vivos.],
   ),
   examples: (

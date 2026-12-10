@@ -447,7 +447,7 @@ terms:
   - entry: Carreño, Dilia
     find: 'Dilia Carreño'
   - entry: Carvallo, Nelly
-    find: 'Nelly Carvallo|[Ss]eñora Nelly'
+    find: 'Nelly Carvallo|Nelly'
   - entry: Castiñeira, don Manolo
     find: '[Dd]on Manolo|Manolo Castiñeira'
   - entry: Cedeño, Eleuterio
@@ -467,6 +467,8 @@ terms:
     main: La hermana Escolástica
   - entry: Figuera, doña Cruz
     find: '[Dd]oña Cruz|Cruz Figuera'
+  - entry: Gilabert, don Jaume
+    find: 'Jaume Gilabert|[Dd]on Jaume'
   - entry: Gilabert, los
     find: 'Gilabert'
   - entry: Gómez, Juan Crisóstomo (Juancho)
@@ -485,6 +487,8 @@ terms:
     find: '[Pp]adre Itriago|Baltasar Itriago'
   - entry: Knoche, Gottfried
     find: 'Knoche'
+  - entry: Landaeta, hermanas
+    find: 'hermanas Landaeta'
   - entry: Lander, Héctor
     find: 'Héctor Lander|[Cc]oronel Lander'
   - entry: Lárez, Ifigenia
@@ -539,8 +543,12 @@ terms:
     find: '[Dd]on Lisandro|Lisandro Peñaloza'
   - entry: Peraza, César
     find: 'Peraza'
+  - entry: Pinto, Yusleidy
+    find: 'Yusleidy Pinto|Yusleidy'
   - entry: Piñango, Yorman «Calavera»
     find: 'Yorman'
+  - entry: Ponte, Romania
+    find: 'Romania Ponte|[Ss]eñora Romania'
   - entry: Petra, señora
     find: '[Ss]eñora Petra'
   - entry: Profesor, el
