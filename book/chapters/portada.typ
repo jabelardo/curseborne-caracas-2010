@@ -1,9 +1,3 @@
-// The cover and the credits page, the book's first two pages (Jose, 2026-12-06: «we need a cover followed by the main
-// credits page»), laid out as the kit's cover template and credits page (cover() and credits-page() in the template).
-// The cover photo is a bank entry (art/bank.yaml), credited here from the bank and in «Créditos de las imágenes». The
-// Spanish text was written by Claude (2026-12-06) for Jose's review. The legal text is the kit's, in English as Onyx
-// Path gives it, with the year and the author's name filled in. The last credit is the version and its date (Jose,
-// 2026-12-06): raise both by hand before each delivery. Book-only.
 #import "../template.typ": *
 
 #let photo = "cover-parque-central-noche"
