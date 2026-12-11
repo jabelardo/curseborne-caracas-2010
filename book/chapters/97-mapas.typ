@@ -1,7 +1,7 @@
 // Appendix «Mapas» (Jose, 2026-12-06: «go with the recommended maps»): the region, the valley across a spread, El
 // Centro larger, and a schematic of the Metro in 2010. Base layers by tools/maps.py (OpenStreetMap and SRTM data,
 // settings in book/maps.yaml); pins, names and keys by the template (map-canvas, map-key, map-spread, metro-map;
-// Metro data in book/metro-2010.yaml). The Spanish text was written by Claude (2026-12-06) for Jose's review.
+// Metro data in book/metro-2010.yaml). 
 // Book-only: the site has its own maps. The spread must start on a left page, so the Metro page goes before it when
 // the appendix starts on a left page and after El Centro when it starts on a right one: no page is left blank.
 #import "../template.typ": *
