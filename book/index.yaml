@@ -122,11 +122,11 @@ terms:
     main: La Caracas de los Malditos
   - entry: Reglas de la ciudad
     main: Las reglas de la ciudad
-  - entry: Terreno neutral
-    find: '[Tt]erreno neutral'
-    main: Terreno neutral
-  - entry: Tregua de la plaza
-    find: '[Tt]regua de la plaza'
+  - entry: Territorio neutral
+    find: '[Tt]erritorios? neutral(es)?'
+    main: Territorio neutral
+  - entry: Paz de la plaza
+    find: '[Pp]az de la plaza'
   - entry: Treguas rotas
     find: '[Tt]reguas rotas'
     sidebar: [Las treguas rotas, Las roscas y las treguas rotas]

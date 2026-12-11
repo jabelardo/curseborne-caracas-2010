@@ -58,7 +58,7 @@ Cuando hace falta una historia ya, tira un dado de diez en la tabla «Lo que pas
   [Hay un policía metido, y nadie sabe para quién trabaja.],
   [Uno de los mayores de la ciudad lo quiere para sí.],
   [En el medio está alguien a quien uno de los personajes quiere.],
-  [Pasa en terreno neutral (ver «Terreno neutral»), o en la loma de alguien que no quiere a los personajes allí.],
+  [Pasa en territorio neutral (ver «Territorio neutral»), o en la loma de alguien que no quiere a los personajes allí.],
   [Hay una cámara: un periodista, un programa de televisión, un muchacho con un teléfono.],
   [Hay un plazo: el lunes llegan las máquinas, el viernes se vence la deuda, el domingo hay elecciones.],
   [Es una trampa, y los personajes son el cebo.],
@@ -214,11 +214,11 @@ En noviembre se disolvió don Eleazar Tovar, un Sombra que llevaba en Caracas de
 #field([Cómo puede terminar], [Si la culpa cae sobre los Iscariotes, ellos y las Sombras se disputan el Panteón hasta fin de año. Si cae sobre los Gaki, los cazan por toda la ciudad, y los Gaki tienen amigos. Si cae sobre los Guardianes, los muertos de Caracas se quedan sin quien los ayude a irse, justo antes de las lluvias de diciembre. Y si alguien cuenta lo que pasó de verdad, nadie sale bien parado, y Misia Eloína les queda debiendo una historia a los personajes.])
 
 #sidebar(title: [Las treguas rotas])[
-  Las tres grandes treguas de la ciudad han amanecido rotas en 2010 (ver «Terreno neutral»): en febrero, un Hambriento destruido frente a la Catedral, con las manos llenas de oro; una mañana, un Hyde congelado en la piscina del Humboldt; y la noche del 22 de octubre, alguien que cazó dentro de la Ciudad Universitaria. Este libro no dice quién lo hizo. Hay tres maneras de leerlo.
+  Las tres grandes treguas de la ciudad han amanecido rotas en 2010 (ver «Territorio neutral»): en febrero, un Hambriento destruido frente a la Catedral, con las manos llenas de oro; una mañana, un Hyde congelado en la piscina del Humboldt; y la noche del 22 de octubre, alguien que cazó dentro de la Ciudad Universitaria. Este libro no dice quién lo hizo. Hay tres maneras de leerlo.
 
   *Tres historias.* Cada tregua se rompió por su lado, y cada una tiene sus sospechosos: los de la plaza (ver «La plaza Bolívar»), los del Humboldt (ver «El cuaderno del alemán») y los de la Central (ver «La Ciudad Universitaria»). Que pasaran el mismo año es casualidad, o la manera de ser de 2010.
 
-  *Una mano.* Alguien quiere una Caracas sin terreno neutral, donde todo tenga dueño y nadie pueda sentarse a hablar. Puede ser un recién llegado que entró por Maiquetía sin que nadie lo supiera, una Familia que gana más con la guerra que con la paz o uno de los mayores, cansado de compartir. Si es así, todavía le quedan dos lugares: la quinta de la señora Amparo Núñez y los velorios de Misia Eloína (ver «El velorio»). El Remanso no le sirve: una fisura no se rompe.
+  *Una mano.* Alguien quiere una Caracas sin territorio neutral, donde todo tenga dueño y nadie pueda sentarse a hablar. Puede ser un recién llegado que entró por Maiquetía sin que nadie lo supiera, una Familia que gana más con la guerra que con la paz o uno de los mayores, cansado de compartir. Si es así, todavía le quedan dos lugares: la quinta de la señora Amparo Núñez y los velorios de Misia Eloína (ver «El velorio»). El Remanso no le sirve: una fisura no se rompe.
 
   *La ciudad.* Nadie rompió nada. Las treguas aguantaron porque la ciudad las quería, y este año la ciudad está cambiando: se abrió el ataúd del Libertador, las palmas no bajaron, los papeles ya no valen. Entonces no hay culpable que entregar, pero sí algo que hacer: una tregua nueva, hecha por los que todavía creen que hace falta. Puede que los personajes sean los primeros.
 ]

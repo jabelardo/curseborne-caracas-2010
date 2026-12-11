@@ -286,14 +286,14 @@ En 2010, con las expropiaciones y las invasiones en boca de todos, Madre Ilona v
 
 === Doña Clementina Mijares
 
-Doña Clementina es una Nefilim de edad imposible de calcular, y atiende un puesto de fotocopias y timbres fiscales a media cuadra de Gradillas. Es la guardiana de la tregua de la plaza Bolívar: anota en un libro de actas cada encuentro que se celebra en la plaza, cada trato que se cierra a la sombra de la estatua y cada vez que alguien estuvo a punto de romper la tregua (ver «La plaza Bolívar»). Los martes por la mañana lee libros parroquiales y genealogías en el Palacio de las Academias.
+Doña Clementina es una Nefilim de edad imposible de calcular, y atiende un puesto de fotocopias y timbres fiscales a media cuadra de Gradillas. Es la que lleva el libro de la plaza Bolívar: anota en un libro de actas cada encuentro que se celebra en la plaza, cada trato que se cierra a la sombra de la estatua y cada vez que alguien estuvo a punto de romper la paz (ver «La plaza Bolívar»). El libro lo lleva su familia desde 1812: cuando se hizo el acuerdo, doña Clementina era una adolescente que aún no había despertado a su Maldición, y vio a los Malditos de Caracas firmarlo entre los escombros. Los martes por la mañana lee libros parroquiales y genealogías en el Palacio de las Academias.
 
-En 2010 la tregua de la plaza amaneció rota (ver «Las treguas rotas»), y doña Clementina quiere al culpable antes de que las Familias se cobren por su cuenta. Nadie la ha visto nunca levantar la mano. Nadie quiere ser el primero.
+En 2010 la paz de la plaza amaneció rota (ver «Las treguas rotas»), y doña Clementina quiere al culpable antes de que las Familias se cobren por su cuenta. Nadie la ha visto nunca levantar la mano. Nadie quiere ser el primero.
 
 #ficha[
   *Plantilla:* Terror
 
-  *Motivación:* Que la tregua se cumpla, y que quede por escrito.
+  *Motivación:* Que en la plaza se respete la paz, y que quede por escrito.
 
   *Reserva Principal:* 10 (Recordar tratos y genealogías, encontrar papeles, mediar)
 
@@ -317,7 +317,7 @@ En 2010 la tregua de la plaza amaneció rota (ver «Las treguas rotas»), y doñ
 
   *Poderes Temibles:* Leer Mentes x1, Imprecar x1, Fetiche de Amarre (su libro de actas) x1, Salto x1
 
-  *Especial:* Quien rompe la tregua en la plaza en su presencia no puede usar ninguna Ventaja contra ella durante el resto de la escena. Si doña Clementina usa todos sus Poderes Temibles en una sola escena, deja ver lo que es: todos los testigos mundanos sufren el efecto de estado Asombrado.
+  *Especial:* Quien rompe la paz de la plaza en su presencia no puede usar ninguna Ventaja contra ella durante el resto de la escena. Si doña Clementina usa todos sus Poderes Temibles en una sola escena, deja ver lo que es: todos los testigos mundanos sufren el efecto de estado Asombrado.
 ]
 
 === Misia Eloína

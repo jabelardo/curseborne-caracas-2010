@@ -38,7 +38,7 @@
 
 El Recorrido es el corazón de este libro: más de ochenta lugares de Caracas, del litoral y de los pueblos de alrededor, repartidos en ocho zonas. Se puede leer de corrido, como un paseo por la ciudad, o abrir en el lugar donde va a pasar la próxima escena.
 
-Cada zona empieza con sus Malditos, sus territorios neutrales, si lo tiene, y las supersticiones y creencias de su gente, que pudieran encerrar algo cierto. Después vienen sus lugares, cada uno con lo que hace falta para dirigir una escena allí.
+Cada zona empieza con sus Malditos, sus territorios neutrales, si los tiene, y las supersticiones y creencias de su gente, que pudieran encerrar algo cierto. Después vienen sus lugares, cada uno con lo que hace falta para dirigir una escena allí.
 
 #bullets(
   [*El Centro.* La plaza Bolívar y las cuadras que la rodean: la Catedral, el Panteón, Miraflores, El Silencio, Altagracia y La Pastora.],

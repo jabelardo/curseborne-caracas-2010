@@ -37,7 +37,7 @@ Este libro no es una guía de turismo ni un libro de historia, aunque tiene un p
 
 #bullets(
   [*Capítulo uno, «Introducción».* Este capítulo: cómo está hecho el libro, el tono, el año y las reglas que sigue.],
-  [*Capítulo dos, «Bienvenidos a Caracas».* La ciudad dos veces. «Caracas, 2010» cuenta la que ven los mundanos: el valle y la costa, cuatro siglos de historia, el año 2010, cómo se mueve la gente y cómo habla. «La Caracas de los Malditos» cuenta la que ven los Malditos: cuántos son, las reglas que se han dado, el terreno neutral, las Familias, los mayores, los que los cazan y la maldición de la ciudad.],
+  [*Capítulo dos, «Bienvenidos a Caracas».* La ciudad dos veces. «Caracas, 2010» cuenta la que ven los mundanos: el valle y la costa, cuatro siglos de historia, el año 2010, cómo se mueve la gente y cómo habla. «La Caracas de los Malditos» cuenta la que ven los Malditos: cuántos son, las reglas que se han dado, el territorio neutral, las Familias, los mayores, los que los cazan y la maldición de la ciudad.],
   [*Capítulo tres, «El Recorrido».* El corazón del libro: más de ochenta lugares repartidos en ocho zonas: El Centro, El Oeste, El Sur, El Este, Los Cerros, El Ávila, El Litoral y La periferia. Empieza explicando cómo se lee un lugar; después, cada zona abre con sus Malditos y sus reglas, y sigue con sus lugares.],
   [*Capítulo cuatro, «Territorios de los Malditos».* Lo que el Recorrido no cuenta: las roscas, los grupos secretos que juntan a muchos de los mayores de distintas Familias de Malditos para repartirse la ciudad, con sus territorios, y los lugares que todas quieren.],
   [*Capítulo cinco, «Personas y amenazas».* La gente de la ciudad con la que se cruzan los Malditos, ocho de los mayores y los espantos que cuenta la ciudad, de la vieja Caracas, del llano y de ahora.],
@@ -57,7 +57,7 @@ No hace falta preparar la ciudad entera. Basta con la zona más cercana a la vid
   #set par(first-line-indent: 0pt, spacing: 7pt)
   *Recién llegados.* Los personajes acaban de llegar a Caracas, o acaban de despertar a su maldición, y nadie les ha explicado cómo funciona la ciudad. Aprenden las reglas rompiéndolas (ver «Las reglas de la ciudad»).
 
-  *La tregua rota.* Las tres grandes treguas de la ciudad se rompen (ver «Las treguas rotas»). Alguien le pide al Círculo que investigue. Cada respuesta enciende un conflicto distinto.
+  *La paz rota.* La paz de la ciudad está rota en tres lugares (ver «Las treguas rotas»). Alguien le pide al Círculo que investigue. Cada respuesta enciende un conflicto distinto.
 
   *Un año entero.* Una historia por mes, de enero a diciembre, con el calendario de fondo: la devaluación, el Ávila en llamas, el Bicentenario, el ataúd del Libertador, las lluvias (ver «2010, mes a mes» y «Un año de historias»). La ciudad cambia aunque los personajes no hagan nada.
 

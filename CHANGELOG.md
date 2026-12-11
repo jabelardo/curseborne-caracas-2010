@@ -884,7 +884,7 @@
   after El Centro keep their sides; the half-page photos at the end of El Este (`barrio-petare-bn-2010`) and of Los
   Cerros (`cerro-el-volcan-antenas`) left out, as each had fallen alone onto a page of its own (both `site: true`).
 - Chapter two's last page (p. 22, Jose, 2026-12-11): a photo of a 2010 storm over the Ávila at its foot
-  (`avila-tormenta-rayos-2010`, 255 pt high, the most that keeps the page's text on it).
+  (`avila-tormenta-rayos-2010`, 230 pt high, the most that keeps the page's text on it).
 - El Remanso de Naiguatá's pin moved about 500 m north (10.5379, -66.8037): it sat on the Anfiteatro's.
 - «Bienvenidos a Caracas» (Jose, 2026-12-11): the sidebar «Lo que hay en 2010» moved to just before «Santos y fiestas».
 - The sidebar «Las reglas de cada zona» is now «Costumbres malditas de cada zona» (Jose, 2026-12-11), with its
@@ -892,6 +892,24 @@
 
 ### Written by Claude (drafts, not approved)
 
+- The broken truces as «la paz rota» outside «Historias» (Jose, 2026-12-11): chapter two «Y la paz de la ciudad se ha
+  roto»; Introducción «*La paz rota.* La paz de la ciudad está rota en tres lugares»; Territorios «con la paz rota de
+  2010», «Si una mano rompió la paz de la ciudad en 2010». The sidebar title «Las roscas y las treguas rotas» stays.
+- Territorios neutrales (Jose, 2026-12-11; Claude's wording, approved): two new ones, El Sambil («Y luego está el
+  Sambil… todos son clientes») and el parque del Oeste («nadie lo acordó: … los muertos de 1992 no soportan la
+  violencia… Los Malditos no tuvieron que ponerse de acuerdo. Aprendieron»), in their zones, their places and chapter
+  two, whose introduction now names two that do not depend on fear. Doña Clementina and Víctor Moreno are people one
+  usually finds there, not guardians («Allí se encuentra casi siempre a doña Clementina…», «En el hotel los recibe
+  Víctor Moreno…»); Clementina's 1812 memory moved from «La plaza Bolívar» to her own entry. «Tregua» becomes «paz» or
+  «acuerdo» outside «Historias» (the chronicle «Las treguas rotas» and the references to it keep it); index entry
+  «Paz de la plaza». El Este: only the Accursed's gatherings are by invitation («Cuando los Malditos del este se
+  reúnen, nadie entra sin invitación»; «Pero todos se reúnen igual: a puerta cerrada»; Petare's «no bajan a cazar a
+  las urbanizaciones»), and El Oeste's contrast follows. The storm photo on p. 22 is now 230 pt high.
+- «Terreno neutral» is now «Territorio neutral» throughout (Jose, 2026-12-11), and the zones say it more fluently
+  (Claude's wording, approved): «Y en medio de todo está la plaza Bolívar, territorio neutral desde hace dos siglos»;
+  «La Ciudad Universitaria, en cambio, no es de nadie: … los Malditos la respetan como territorio neutral»; «El Ávila
+  tiene dos territorios neutrales. Uno es la cumbre, y la paz que allí se guarda es más vieja que Caracas… El otro es
+  el Remanso, un claro cerca del Naiguatá que solo conocen los Malditos, y ese no necesita tregua: es una fisura…».
 - Introducción, «Una caja de herramientas» (2026-12-11): Jose's new paragraph on the book's myths, with Claude's fixes
   (approved): «Los mitos y leyendas de este libro mezclan tres cosas: lo que el material publicado por Onyx Path
   Publishing establece…; mitos y leyendas que existen en Venezuela y en otras partes, sobre todo en América Latina; y

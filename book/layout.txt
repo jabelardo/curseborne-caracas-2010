@@ -32,7 +32,7 @@ pages 204
   17 R   La Caracas de los Malditos
   18 L     ¿Cuántos son?
   18 L     Las reglas de la ciudad
-  19 R     Terreno neutral
+  19 R     Territorio neutral
   19 R     Personalidades neutrales
   19 R     Las Familias en Caracas
   19 R       Los Muertos
@@ -40,7 +40,7 @@ pages 204
   20 L       Los Proscritos
   20 L       Los Primordiales
   20 L       Los Hechiceros
-  20 L     Los mayores
+  21 R     Los mayores
   21 R     Los que cazan a los Malditos
   22 L     La maldición de la ciudad
   26 L El Recorrido
@@ -165,8 +165,8 @@ pages 204
  100 L     Ejemplo: El Hospital Domingo Luciani
  100 L   El casco de Petare
  102 L     Ejemplo: La iglesia del Dulce Nombre de Jesús
- 102 L     Ejemplo: El Museo de Arte Popular Bárbaro Rivas
- 102 L   Los barrios de Petare
+ 103 R     Ejemplo: El Museo de Arte Popular Bárbaro Rivas
+ 103 R   Los barrios de Petare
  104 L     Ejemplo: José Félix Ribas
  104 L     Ejemplo: La cruz de El Morro
  106 L Los Cerros

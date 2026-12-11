@@ -45,7 +45,7 @@ Las Familias y los Círculos tienen los barrios, las lomas y las cuadras, que es
 
 Una rosca no es una Familia. Junta a Malditos de Familias distintas que creen lo mismo sobre lo que la ciudad es y lo que debería ser, y que llevan tanto tiempo en ella que ya pueden cambiarla. Casi todos los mayores están en una, o tienen una en contra. Ninguna manda sola: cada una tiene enemigos que la vigilan, y las débiles sobreviven juntándose contra las fuertes.
 
-Este capítulo cuenta tres roscas fuertes, cinco débiles y el pacto más viejo de la ciudad, que dice no ser una rosca. De las fuertes dice lo que cree, quiénes la forman, lo que tiene, la gente que da la cara por ella, cómo se la descubre y con quién está peleada; de las débiles, lo que cree, quiénes son, su territorio y un gancho. Al final están los lugares que todas quieren y lo que cada una podría tener que ver con las treguas rotas de 2010.
+Este capítulo cuenta tres roscas fuertes, cinco débiles y el pacto más viejo de la ciudad, que dice no ser una rosca. De las fuertes dice lo que cree, quiénes la forman, lo que tiene, la gente que da la cara por ella, cómo se la descubre y con quién está peleada; de las débiles, lo que cree, quiénes son, su territorio y un gancho. Al final están los lugares que todas quieren y lo que cada una podría tener que ver con la paz rota de 2010.
 
 #float-top(sidebar(title: [Cómo se descubre una rosca])[
   Una crónica de Malditos recién llegados no empieza con roscas. Empieza con un malandro, un funcionario, un pastor o una funeraria: enemigos del tamaño de los personajes. Algunos trabajan para una rosca y no lo saben, y eso no los hace menos peligrosos.
@@ -481,7 +481,7 @@ Los planos del Helicoide tienen trescientos locales; los que vivieron allí entr
 
 Los Hydes estudian la maldición como una enfermedad tropical, y los Archivistas guardan la memoria de todo lo que la maldición ha hecho en la ciudad. Los de la Central son los dos juntos, en los laboratorios y las bibliotecas de la Ciudad Universitaria (ver «La Ciudad Universitaria»), y creen algo que a las demás roscas les parece ingenuo o peligroso: que la maldición se puede entender, y que lo que se entiende se puede curar. Los dirige, sin que nadie la haya nombrado, la doctora Mireya Salcedo, del Instituto de Medicina Tropical.
 
-La Central es terreno neutral, y ellos son los primeros en respetarlo: no reclaman ni un pasillo. Su único territorio está lejos, en las ruinas de la hacienda de Knoche, adonde los Hydes suben como quien va a misa (ver «La Hacienda Buena Vista»). Su enemigo es don Severo, que quiere la libreta del alemán y al que los Archivistas vigilan desde hace años.
+La Central es territorio neutral, y ellos son los primeros en respetarlo: no reclaman ni un pasillo. Su único territorio está lejos, en las ruinas de la hacienda de Knoche, adonde los Hydes suben como quien va a misa (ver «La Hacienda Buena Vista»). Su enemigo es don Severo, que quiere la libreta del alemán y al que los Archivistas vigilan desde hace años.
 
 ==== El laboratorio de Buena Vista
 
@@ -577,13 +577,13 @@ De todos estos lugares, la gaveta es el único que ya es un territorio, aunque n
 Y hay un lugar que ninguna rosca reclama: Carmen de Uria, el pueblo que desapareció bajo el deslave de diciembre de 1999. Los Archivistas llevan allí su lista de los desaparecidos, y todas las roscas, hasta las que no respetan nada, dejan el pueblo en paz, aunque no todos los Malditos hagan lo mismo (ver «Carmen de Uria»).
 
 #sidebar(title: [Las roscas y las treguas rotas])[
-  Si una mano rompió las tres treguas de 2010 (ver «Las treguas rotas»), puede ser la de una rosca. Cada una sospecha de las demás, y cada una tiene algo que esconder.
+  Si una mano rompió la paz de la ciudad en 2010 (ver «Las treguas rotas»), puede ser la de una rosca. Cada una sospecha de las demás, y cada una tiene algo que esconder.
 
   *La plaza Bolívar.* El Hambriento destruido frente a la Catedral tenía las manos llenas de oro, y en el centro el oro lo compran los «compro oro» de La Aduana. El Sello saldría ganando si la plaza dejara de valer: su despacho sería la única mesa que queda frente a ella.
 
   *El Hotel Humboldt.* El Hyde muerto subía a Buena Vista con Los de la Central, e iba a venderle la libreta de Knoche a don Severo. El Sello jura que no lo mandó a matar; Los de la Central están divididos; y La Aduana gana si los Malditos de la costa dejan de subir a la cumbre y tienen que hablar en el puerto.
 
-  *La Ciudad Universitaria.* Alguien cazó dentro del campus, el único lugar donde trabajan Los de la Central. La Corte caza con ceremonia y no soporta que le digan dónde no; los hijos de la Madame comen fantasmas, y un fantasma nuevo es comida fresca; y para El Ajuste no hay terreno neutral cuando el culpable está adentro.
+  *La Ciudad Universitaria.* Alguien cazó dentro del campus, el único lugar donde trabajan Los de la Central. La Corte caza con ceremonia y no soporta que le digan dónde no; los hijos de la Madame comen fantasmas, y un fantasma nuevo es comida fresca; y para El Ajuste no hay territorio neutral cuando el culpable está adentro.
 
   *O ninguna.* Puede que las roscas se estén culpando unas a otras para no ver lo que de verdad pasa: que la ciudad está cambiando sus reglas, y que a ellas tampoco les pidió permiso.
 ]
