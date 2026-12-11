@@ -165,3 +165,9 @@ Los Malditos de Caracas también dicen que Caracas es Caracas y lo demás es mon
 
   El pueblo celebra su fundación cada 8 de abril, con desfile de carrozas y reina; en carnaval salen los Jokili, unos bufones con máscaras de madera tallada que golpean a los curiosos con una vejiga de cerdo amarrada a un palo; en octubre hay fiesta de la cerveza, y el 11 de noviembre, la feria de San Martín. Los Malditos de Caracas suben poco, y casi siempre huyendo.
 ]
+
+// La periferia ends on a left page (2026-12-11: the page references made the book shorter), and the next chapter's
+// opener needs one: a full-page photo fills the right page between them, which would otherwise be blank. The page
+// break first, or the float lands on the zone's last page.
+#book-only(pagebreak(weak: true))
+#art-page("colonia-tovar-neblina", focus: (0.5, 0.5))[]

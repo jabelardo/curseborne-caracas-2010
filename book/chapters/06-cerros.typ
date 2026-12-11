@@ -50,13 +50,11 @@ En 2010, los cerros tienen miedo. Las asociaciones de vecinos cierran las calles
 
 == Los Malditos de los Cerros
 
-En los cerros no hay una corte. La de Madre Ilona Varga está al otro lado del Guaire, en el Country Club, y aquí la miran de lejos (ver «El Country Club»). Hay mayores en las quintas, Herederos en las colinas, Proscritos y una camada en la universidad, una Maven y un Gaki en el cementerio y, en la montaña de El Volcán, una vieja Primordial que no quiere ruido. Lo que los une son tres reglas.
+En los cerros no hay una corte. La de Madre Ilona Varga está al otro lado del Guaire, en el Country Club, y aquí la miran de lejos (ver «El Country Club»). Hay mayores en las quintas, Herederos en las colinas, Proscritos y una camada en la universidad, una Maven y un Gaki en el cementerio y, en la montaña de El Volcán, una vieja Primordial que no quiere ruido.
 
-La primera es la de los Primordiales, y aquí la cumplen todos: *cada loma tiene dueño*. Cada colina, cada urbanización y cada barrio tiene un Maldito que la reclama, y el que caza en la loma de otro sin pedir permiso le queda debiendo. Los dueños se conocen, se visitan y se cobran. La loma más antigua es la de El Volcán, donde la abuela Saturnina exige paz.
+Aquí el reparto es el de los Primordiales, y lo respetan todos: cada loma tiene dueño. Cada colina, cada urbanización y cada barrio tiene un Maldito que la reclama, y el que caza en la loma de otro sin preguntar le queda debiendo. Los dueños se conocen, se visitan y se cobran. La loma más antigua es la de El Volcán, donde la abuela Saturnina exige paz.
 
-La segunda nació con el miedo de los vivos: *a nadie se le saca de su casa*. La casa es lo último que le queda a la gente, y un Maldito que se lleva a alguien de su casa trae a la policía, a la prensa y a los cazadores a la loma de todos. Se caza en la calle, en el bar, en la autopista; en la casa, nunca. El que rompe la regla pierde su loma, y a veces algo más.
-
-La tercera la saben los viejos de las haciendas: *lo enterrado allí se deja*. Los cerros están llenos de cosas enterradas: los tesoros de las haciendas, los huesos de los pueblos de indios, los presidentes del Cementerio del Este. Algunas, dicen, están enterradas por una buena razón, y la tercera regla prohíbe sacarlas. Es la que más se rompe: en los cerros siempre hay alguien cavando.
+Y hay una creencia que saben los viejos de las haciendas: *lo enterrado allí se deja*. Los cerros están llenos de cosas enterradas: los entierros de las haciendas, las botijas de morocotas que de noche se delatan con una luz, los huesos de los pueblos de indios, los presidentes del Cementerio del Este. Dicen que cada entierro tiene un ánima que lo cuida y que solo se lo da a quien ella escoge, y que el que lo saca sin que se lo den se enferma, se vuelve loco o no llega al año. Es la que más se desobedece: en los cerros siempre hay alguien cavando.
 
 #sidebar(title: [Los caciques])[
   Algunos nombres de los cerros vienen de los caciques que pelearon contra los españoles en el siglo XVI. Tamanaco, jefe de los mariches y los quiriquires, siguió la resistencia en el valle de Caracas después de Guaicaipuro y persiguió a los españoles hasta las orillas del Guaire. Lo capturaron en 1573 y lo condenaron a la horca. La leyenda cuenta que le ofrecieron pelear, en lugar de morir ahorcado, contra el perro de un capitán, un mastín al que llamaban Amigo, y que el perro lo mató; algunos historiadores dudan de los detalles. Hoy llevan su nombre un hotel, un centro comercial, una avenida y una urbanización.
@@ -576,4 +574,6 @@ La tercera la saben los viejos de las haciendas: *lo enterrado allí se deja*. L
 // A photo at the foot of Los Cerros' last page, p. 121 (Jose, 2026-12-07: «a half page»): 220 pt, not the kit's
 // 332, the most that keeps the page's text on it (at 225 pt the photo floats to a page of its own and every later
 // page moves). Called at the end, so it lands on that page.
-#art-bottom("cerro-el-volcan-antenas", height: 220pt, focus: (0.5, 0.5))
+// 2026-12-11: Los Cerros' last page is now three quarters full, and the photo fell alone onto a page of its own: left
+// out of the book (it stays on the site).
+// #art-bottom("cerro-el-volcan-antenas", height: 220pt, focus: (0.5, 0.5))

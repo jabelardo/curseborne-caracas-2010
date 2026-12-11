@@ -1,7 +1,7 @@
 # Page map of the book (tools/layout.py, written by tools/build.py from the PDF; the proof gives the same map).
 # Page, side (L = left, even; R = right, odd) and the outline: chapters, zones, places, sections, «Ejemplo» sites.
 
-pages 202
+pages 204
    8 L Introducción
    8 L   Qué hay en este libro
    8 L   Una caja de herramientas
@@ -22,26 +22,26 @@ pages 202
   15 R     El año 2010
   15 R       La luz y el agua
   15 R       El dólar
-  15 R       El Bicentenario
-  15 R       El miedo
+  16 L       El Bicentenario
+  16 L       El miedo
   16 L       Los que se van
   16 L     Moverse por Caracas
-  16 L     Cómo hablan los caraqueños
-  17 R     Supersticiones
+  16 L     Supersticiones
   17 R     Santos y fiestas
-  18 L   La Caracas de los Malditos
+  17 R     Cómo hablan los caraqueños
+  17 R   La Caracas de los Malditos
   18 L     ¿Cuántos son?
   18 L     Las reglas de la ciudad
   19 R     Terreno neutral
-  20 L     Personalidades neutrales
-  20 L     Las Familias en Caracas
-  20 L       Los Muertos
-  20 L       Los Hambrientos
-  21 R       Los Proscritos
-  21 R       Los Primordiales
-  21 R       Los Hechiceros
-  21 R     Los mayores
-  22 L     Los que cazan a los Malditos
+  19 R     Personalidades neutrales
+  19 R     Las Familias en Caracas
+  19 R       Los Muertos
+  19 R       Los Hambrientos
+  20 L       Los Proscritos
+  20 L       Los Primordiales
+  20 L       Los Hechiceros
+  20 L     Los mayores
+  21 R     Los que cazan a los Malditos
   22 L     La maldición de la ciudad
   26 L El Recorrido
   26 L   Cómo leer un lugar
@@ -67,288 +67,288 @@ pages 202
   37 R   La Pastora
   38 L     Ejemplo: El Cuartel San Carlos
   38 L     Ejemplo: La Puerta de Caracas
-  39 R   La Torre de David
-  39 R     Ejemplo: La esquina de Carmelitas
-  40 L   La Candelaria
-  41 R     Ejemplo: La iglesia de La Candelaria
-  41 R     Ejemplo: El Parque Carabobo
-  41 R   Bellas Artes
-  42 L     Ejemplo: El Teatro Teresa Carreño
-  42 L     Ejemplo: El parque Los Caobos
-  42 L   Parque Central
-  43 R     Ejemplo: El piso cuarenta
-  44 L   El Nuevo Circo y San Agustín
-  44 L     Ejemplo: El Metrocable
-  45 R     Ejemplo: El Teatro Alameda
-  45 R   El Helicoide
-  45 R     Ejemplo: La cúpula
-  48 L El Oeste
-  48 L   Los Malditos del Oeste
-  49 R   El Calvario
-  50 L     Ejemplo: La estación de Caño Amarillo
-  50 L     Ejemplo: El arco de Santa Inés
-  50 L   El 23 de Enero
-  52 L     Ejemplo: El Cuartel de la Montaña
-  52 L     Ejemplo: El observatorio Cagigal
-  52 L   Catia
-  53 R     Ejemplo: El mercado de Catia
-  53 R     Ejemplo: El parque del Oeste
-  53 R   El Manicomio
-  54 L     Ejemplo: El barrio El Manicomio
-  55 R   El Junquito
-  56 L     Ejemplo: El kilómetro doce
-  56 L   La Yaguara
-  57 R   El Pérez Carreño
-  58 L     Ejemplo: El Hospital General del Oeste
-  58 L   El Paraíso
-  59 R     Ejemplo: La Planta
-  59 R     Ejemplo: El viejo hipódromo
-  59 R   La UCAB y La Vega
-  60 L     Ejemplo: Las chimeneas de La Vega
-  60 L   Antímano
-  61 R     Ejemplo: El sanatorio de El Algodonal
-  61 R     Ejemplo: La casa de Guzmán Blanco
-  62 L   Caricuao
-  63 R     Ejemplo: El zoológico de Caricuao
-  63 R     Ejemplo: Las Adjuntas
-  63 R   Macarao
-  64 L     Ejemplo: La iglesia de Curucay
-  64 L     Ejemplo: El Parque Nacional Macarao
-  67 R El Sur
-  68 L   Los Malditos del Sur
-  68 L   La Ciudad Universitaria
-  70 L     Ejemplo: El Aula Magna
-  70 L     Ejemplo: El cuarto oscuro de Comunicación Social
-  70 L   Los Chaguaramos y Santa Mónica
-  71 R     Ejemplo: La plaza Las Tres Gracias
-  71 R     Ejemplo: El Castillo Monte Líbano
-  71 R   La morgue de Bello Monte
-  72 L     Ejemplo: La gaveta sesenta y uno
-  73 R   El Cementerio General del Sur
-  74 L     Ejemplo: La Peste
-  74 L     Ejemplo: El altar de Ismael
-  74 L   La Bandera
-  76 L   El Valle
-  77 R     Ejemplo: La iglesia de El Valle
-  77 R   Los Próceres y Fuerte Tiuna
-  78 L     Ejemplo: Los monolitos
-  78 L   Coche y La Rinconada
-  79 R     Ejemplo: El Mercado Mayor de Coche
-  80 L     Ejemplo: La estación del tren
-  80 L   La Mariposa
-  81 R     Ejemplo: La planta de Las Mayas
-  83 R El Este
-  84 L   Los Malditos del Este
-  84 L   Plaza Venezuela y Sabana Grande
-  86 L     Ejemplo: El Gran Café
-  86 L     Ejemplo: La fuente de Plaza Venezuela
-  86 L     Ejemplo: La mezquita Sheikh Ibrahim
-  86 L   Chacaíto y La Florida
-  87 R     Ejemplo: La plaza Brión
-  87 R   El Rosal
-  88 L     Ejemplo: El piso de los lunes
-  89 R   Chacao
-  90 L     Ejemplo: La iglesia de San José de Chacao
-  90 L     Ejemplo: El Sambil
-  90 L   Altamira y La Castellana
-  91 R     Ejemplo: El obelisco
-  91 R   Los Palos Grandes
-  93 R     Ejemplo: La Cota Mil
-  93 R   El Country Club
-  94 L     Ejemplo: La casa club
-  94 L   El Parque del Este y La Carlota
-  96 L     Ejemplo: La Carlota
-  96 L   Los Ruices y Boleíta
-  97 R     Ejemplo: La estación Los Dos Caminos
-  97 R   La Urbina, El Marqués y Macaracuay
-  98 L     Ejemplo: Las ruinas del trapiche de La Urbina
-  98 L     Ejemplo: El Hospital Domingo Luciani
-  98 L   El casco de Petare
- 100 L     Ejemplo: La iglesia del Dulce Nombre de Jesús
- 100 L     Ejemplo: El Museo de Arte Popular Bárbaro Rivas
- 101 R   Los barrios de Petare
- 102 L     Ejemplo: José Félix Ribas
- 102 L     Ejemplo: La cruz de El Morro
- 104 L Los Cerros
- 105 R   Los Malditos de los Cerros
- 105 R   Las Mercedes
- 106 L     Ejemplo: La plaza Alfredo Sadel
- 107 R     Ejemplo: El Paseo Las Mercedes y el Trasnocho
- 107 R   El Tamanaco y Valle Arriba
- 108 L     Ejemplo: El campo de golf de Valle Arriba
- 109 R     Ejemplo: La Villa Planchart
- 109 R   El Cafetal y Chuao
- 110 L     Ejemplo: El CCCT
- 110 L     Ejemplo: El Centro Comercial Plaza Las Américas
- 110 L   El casco de Baruta
- 111 R     Ejemplo: La iglesia de Nuestra Señora del Rosario
- 111 R   Las Minas de Baruta
- 113 R     Ejemplo: La Laguna Negra de La Bonita
- 113 R     Ejemplo: El ambulatorio José María Vargas
- 113 R   Prados del Este y La Trinidad
- 114 L     Ejemplo: La hacienda La Trinidad
- 114 L     Ejemplo: El Jardín Lumínico
- 114 L   La Universidad Simón Bolívar
- 115 R     Ejemplo: La Casa del Rectorado
- 116 L     Ejemplo: La lucha del hombre por la cima
- 116 L   El casco de El Hatillo
- 117 R     Ejemplo: La iglesia de Santa Rosalía de Palermo
- 117 R     Ejemplo: La plaza Sucre
- 118 L   La Lagunita y Alto Hatillo
- 119 R     Ejemplo: El Lagunita Country Club
- 119 R     Ejemplo: La iglesia rumana de San Constantino y Santa Elena
- 119 R   El Cementerio del Este
- 120 L     Ejemplo: La capilla
- 120 L     Ejemplo: Las Cuevas del Indio
- 120 L   El Volcán y los caseríos
- 121 R     Ejemplo: La cima de El Volcán
- 121 R     Ejemplo: Las ruinas de El Encantado
- 123 R El Ávila
- 124 L   Los Malditos del Ávila
- 124 L   San Bernardino
- 126 L     Ejemplo: El Hotel Ávila
- 126 L     Ejemplo: La Quinta de Anauco
- 126 L   El Camino de los Españoles
- 127 R     Ejemplo: El fortín de La Cumbre
- 127 R     Ejemplo: El Castillo Negro
- 127 R   Los Venados
- 128 L     Ejemplo: La casona
- 128 L     Ejemplo: La Cruz del Ávila
- 128 L   El Teleférico
- 130 L     Ejemplo: La estación de Maripérez
- 130 L     Ejemplo: La estación Ávila
- 130 L   El Hotel Humboldt
- 131 R     Ejemplo: Las bóvedas
- 131 R     Ejemplo: La cresta
- 131 R   Galipán
- 133 R     Ejemplo: La gruta de la Virgen Milagrosa
- 133 R     Ejemplo: El Picacho de Galipán
- 133 R   Sabas Nieves
- 134 L     Ejemplo: La quebrada Quintero y la cueva de los Palmeros
- 134 L     Ejemplo: El cortafuegos
- 134 L   La Silla de Caracas
- 135 R     Ejemplo: El pico Oriental
- 135 R     Ejemplo: La hondonada
- 135 R   El pico Naiguatá
- 136 L     Ejemplo: Las ruinas de Mesteatti
- 136 L     Ejemplo: El topo Goering y el Anfiteatro
- 137 R     Ejemplo: El Remanso de Naiguatá
- 139 R El Litoral
- 139 R   Los Malditos del Litoral
- 140 L   La autopista y la carretera vieja
- 141 R     Ejemplo: El viaducto
- 141 R     Ejemplo: La carretera vieja
- 141 R   Planta Tacoa
- 142 L     Ejemplo: La curva de los bomberos
- 142 L   El aeropuerto de Maiquetía
- 143 R     Ejemplo: La terminal de 1945
- 143 R   El puerto de La Guaira
- 144 L     Ejemplo: El patio de los contenedores olvidados
- 144 L   La Guaira vieja
- 145 R     Ejemplo: La Casa Guipuzcoana
- 145 R     Ejemplo: El último bar de la calle
- 145 R   La Hacienda Buena Vista
- 146 L     Ejemplo: El mausoleo
- 146 L     Ejemplo: La casa y el laboratorio
- 146 L   Macuto y Caraballeda
- 148 L     Ejemplo: El Castillete
- 148 L     Ejemplo: El viejo Sheraton
- 148 L   Carmen de Uria
- 149 R     Ejemplo: La playa de Uria
- 149 R   Naiguatá
- 150 L     Ejemplo: La iglesia de San Francisco de Asís
- 150 L     Ejemplo: Los Caracas
- 150 L   Los extremos de la costa
- 151 R     Ejemplo: Chuspa
- 151 R     Ejemplo: El Pozo del Cura
- 153 R La periferia
- 153 R   Los Teques y San Antonio de los Altos
- 154 L     Ejemplo: El Parque Knoop
- 154 L     Ejemplo: El Hospital Victorino Santaella
- 154 L   Guarenas y Guatire
- 155 R     Ejemplo: El terminal de Guarenas
- 155 R     Ejemplo: La iglesia de Santa Cruz de Pacairigua
- 155 R   Los Valles del Tuy
- 156 L     Ejemplo: El relleno de La Bonanza
- 156 L     Ejemplo: La Casa de los Diablos de Yare
- 157 R   La Colonia Tovar
- 157 R     Ejemplo: La iglesia de San Martín de Tours
- 157 R     Ejemplo: El cementerio
- 160 L Territorios de los Malditos
- 160 L   Los territorios
- 161 R   El Sello
- 161 R     El despacho de la plaza
- 162 L     Los pisos quemados
- 162 L   Los de Abajo
- 163 R     Las mesas de acero
- 163 R     Los sectores de doña Chela
- 163 R   La Aduana
- 164 L     El muelle de los Brito
- 164 L     Las taquillas de Maiquetía
- 164 L     El pasillo de los contenedores
- 164 L   El Monte
- 165 R     La sala de válvulas
- 165 R     El claro de las palmas
- 165 R   Las roscas débiles
- 165 R     La Corte
- 166 L       La quinta de Madre Ilona
- 166 L     Los hijos de la Madame
- 166 L       Las terrazas del Este
- 166 L     El Oído
- 166 L       El local trescientos uno
- 167 R     Los de la Central
- 167 R       El laboratorio de Buena Vista
- 167 R     El Ajuste
- 167 R       La cabaña de la neblina
- 168 L   Lugares de poder
- 172 L Personas y amenazas
- 172 L   La gente de la ciudad
- 172 L     Policías
- 172 L     Malandros
- 172 L     Los vivos
- 173 R     Brujos
- 173 R     Secuestradores
- 173 R     Escoltas
- 173 R     Profanadores
- 174 L   Los mayores de la ciudad
- 174 L     Don Severo Iturriza
- 174 L     Madre Ilona Varga
- 174 L     Doña Clementina Mijares
- 175 R     Misia Eloína
- 175 R     Doña Leonor Brandt
- 175 R     Doña Chela
- 176 L     Doña Nieves Brito
- 176 L     Don Ceferino Ortega
- 176 L   Leyendas y espantos
- 176 L     El Carretón de la Trinidad
- 178 L     El Enano de la Catedral
- 178 L     La Mula Maniá
- 180 L     La Sayona
- 180 L     El Silbón
- 181 R   Las leyendas de ahora
- 181 R     La Mancha Negra
- 182 L     Los fantasmas del Metro
- 182 L   Los Venadores
- 182 L     Belkis Ochoa
- 183 R     La hermana Escolástica
- 183 R     Darío Lira
- 186 L Historias
- 186 L   Semillas de historia
- 187 R   Historias largas
- 187 R     Las velas negras
- 187 R     El año sin palmas
- 188 L     El cuaderno del alemán
- 189 R     El contenedor
- 189 R     El velorio
- 190 L   Un año de historias
- 192 L Apéndice: Mapas
- 192 L   Caracas y sus alrededores
- 193 R   El Metro en 2010
- 194 L   El valle de Caracas
- 196 L   El Centro de Caracas
- 197 R Apéndice: Créditos de las imágenes
- 199 R Índice alfabético
+  40 L   La Torre de David
+  40 L     Ejemplo: La esquina de Carmelitas
+  41 R   La Candelaria
+  42 L     Ejemplo: La iglesia de La Candelaria
+  42 L     Ejemplo: El Parque Carabobo
+  42 L   Bellas Artes
+  43 R     Ejemplo: El Teatro Teresa Carreño
+  43 R     Ejemplo: El parque Los Caobos
+  43 R   Parque Central
+  45 R     Ejemplo: El piso cuarenta
+  45 R   El Nuevo Circo y San Agustín
+  45 R     Ejemplo: El Metrocable
+  46 L     Ejemplo: El Teatro Alameda
+  46 L   El Helicoide
+  46 L     Ejemplo: La cúpula
+  50 L El Oeste
+  50 L   Los Malditos del Oeste
+  51 R   El Calvario
+  52 L     Ejemplo: La estación de Caño Amarillo
+  52 L     Ejemplo: El arco de Santa Inés
+  52 L   El 23 de Enero
+  54 L     Ejemplo: El Cuartel de la Montaña
+  54 L     Ejemplo: El observatorio Cagigal
+  54 L   Catia
+  55 R     Ejemplo: El mercado de Catia
+  55 R     Ejemplo: El parque del Oeste
+  56 L   El Manicomio
+  57 R     Ejemplo: El barrio El Manicomio
+  57 R   El Junquito
+  58 L     Ejemplo: El kilómetro doce
+  58 L   La Yaguara
+  59 R   El Pérez Carreño
+  60 L     Ejemplo: El Hospital General del Oeste
+  60 L   El Paraíso
+  61 R     Ejemplo: La Planta
+  61 R     Ejemplo: El viejo hipódromo
+  61 R   La UCAB y La Vega
+  62 L     Ejemplo: Las chimeneas de La Vega
+  63 R   Antímano
+  64 L     Ejemplo: El sanatorio de El Algodonal
+  64 L     Ejemplo: La casa de Guzmán Blanco
+  64 L   Caricuao
+  65 R     Ejemplo: El zoológico de Caricuao
+  65 R     Ejemplo: Las Adjuntas
+  65 R   Macarao
+  66 L     Ejemplo: La iglesia de Curucay
+  66 L     Ejemplo: El Parque Nacional Macarao
+  69 R El Sur
+  70 L   Los Malditos del Sur
+  70 L   La Ciudad Universitaria
+  72 L     Ejemplo: El Aula Magna
+  72 L     Ejemplo: El cuarto oscuro de Comunicación Social
+  72 L   Los Chaguaramos y Santa Mónica
+  73 R     Ejemplo: La plaza Las Tres Gracias
+  73 R     Ejemplo: El Castillo Monte Líbano
+  73 R   La morgue de Bello Monte
+  75 R     Ejemplo: La gaveta sesenta y uno
+  75 R   El Cementerio General del Sur
+  76 L     Ejemplo: La Peste
+  76 L     Ejemplo: El altar de Ismael
+  77 R   La Bandera
+  78 L   El Valle
+  79 R     Ejemplo: La iglesia de El Valle
+  79 R   Los Próceres y Fuerte Tiuna
+  80 L     Ejemplo: Los monolitos
+  80 L   Coche y La Rinconada
+  82 L     Ejemplo: El Mercado Mayor de Coche
+  82 L     Ejemplo: La estación del tren
+  82 L   La Mariposa
+  83 R     Ejemplo: La planta de Las Mayas
+  85 R El Este
+  86 L   Los Malditos del Este
+  86 L   Plaza Venezuela y Sabana Grande
+  87 R     Ejemplo: El Gran Café
+  88 L     Ejemplo: La fuente de Plaza Venezuela
+  88 L     Ejemplo: La mezquita Sheikh Ibrahim
+  88 L   Chacaíto y La Florida
+  89 R     Ejemplo: La plaza Brión
+  89 R   El Rosal
+  90 L     Ejemplo: El piso de los lunes
+  90 L   Chacao
+  92 L     Ejemplo: La iglesia de San José de Chacao
+  92 L     Ejemplo: El Sambil
+  92 L   Altamira y La Castellana
+  93 R     Ejemplo: El obelisco
+  93 R   Los Palos Grandes
+  95 R     Ejemplo: La Cota Mil
+  95 R   El Country Club
+  96 L     Ejemplo: La casa club
+  96 L   El Parque del Este y La Carlota
+  98 L     Ejemplo: La Carlota
+  98 L   Los Ruices y Boleíta
+  99 R     Ejemplo: La estación Los Dos Caminos
+  99 R   La Urbina, El Marqués y Macaracuay
+ 100 L     Ejemplo: Las ruinas del trapiche de La Urbina
+ 100 L     Ejemplo: El Hospital Domingo Luciani
+ 100 L   El casco de Petare
+ 102 L     Ejemplo: La iglesia del Dulce Nombre de Jesús
+ 102 L     Ejemplo: El Museo de Arte Popular Bárbaro Rivas
+ 102 L   Los barrios de Petare
+ 104 L     Ejemplo: José Félix Ribas
+ 104 L     Ejemplo: La cruz de El Morro
+ 106 L Los Cerros
+ 107 R   Los Malditos de los Cerros
+ 107 R   Las Mercedes
+ 108 L     Ejemplo: La plaza Alfredo Sadel
+ 109 R     Ejemplo: El Paseo Las Mercedes y el Trasnocho
+ 109 R   El Tamanaco y Valle Arriba
+ 110 L     Ejemplo: El campo de golf de Valle Arriba
+ 111 R     Ejemplo: La Villa Planchart
+ 111 R   El Cafetal y Chuao
+ 112 L     Ejemplo: El CCCT
+ 112 L     Ejemplo: El Centro Comercial Plaza Las Américas
+ 112 L   El casco de Baruta
+ 113 R     Ejemplo: La iglesia de Nuestra Señora del Rosario
+ 113 R   Las Minas de Baruta
+ 115 R     Ejemplo: La Laguna Negra de La Bonita
+ 115 R     Ejemplo: El ambulatorio José María Vargas
+ 115 R   Prados del Este y La Trinidad
+ 116 L     Ejemplo: La hacienda La Trinidad
+ 116 L     Ejemplo: El Jardín Lumínico
+ 116 L   La Universidad Simón Bolívar
+ 117 R     Ejemplo: La Casa del Rectorado
+ 118 L     Ejemplo: La lucha del hombre por la cima
+ 118 L   El casco de El Hatillo
+ 119 R     Ejemplo: La iglesia de Santa Rosalía de Palermo
+ 119 R     Ejemplo: La plaza Sucre
+ 120 L   La Lagunita y Alto Hatillo
+ 121 R     Ejemplo: El Lagunita Country Club
+ 121 R     Ejemplo: La iglesia rumana de San Constantino y Santa Elena
+ 121 R   El Cementerio del Este
+ 122 L     Ejemplo: La capilla
+ 122 L     Ejemplo: Las Cuevas del Indio
+ 122 L   El Volcán y los caseríos
+ 123 R     Ejemplo: La cima de El Volcán
+ 123 R     Ejemplo: Las ruinas de El Encantado
+ 125 R El Ávila
+ 126 L   Los Malditos del Ávila
+ 126 L   San Bernardino
+ 128 L     Ejemplo: El Hotel Ávila
+ 128 L     Ejemplo: La Quinta de Anauco
+ 128 L   El Camino de los Españoles
+ 129 R     Ejemplo: El fortín de La Cumbre
+ 129 R     Ejemplo: El Castillo Negro
+ 129 R   Los Venados
+ 130 L     Ejemplo: La casona
+ 130 L     Ejemplo: La Cruz del Ávila
+ 130 L   El Teleférico
+ 132 L     Ejemplo: La estación de Maripérez
+ 132 L     Ejemplo: La estación Ávila
+ 132 L   El Hotel Humboldt
+ 133 R     Ejemplo: Las bóvedas
+ 133 R     Ejemplo: La cresta
+ 133 R   Galipán
+ 134 L     Ejemplo: La gruta de la Virgen Milagrosa
+ 135 R     Ejemplo: El Picacho de Galipán
+ 135 R   Sabas Nieves
+ 136 L     Ejemplo: La quebrada Quintero y la cueva de los Palmeros
+ 136 L     Ejemplo: El cortafuegos
+ 136 L   La Silla de Caracas
+ 137 R     Ejemplo: El pico Oriental
+ 137 R     Ejemplo: La hondonada
+ 137 R   El pico Naiguatá
+ 138 L     Ejemplo: Las ruinas de Mesteatti
+ 138 L     Ejemplo: El topo Goering y el Anfiteatro
+ 138 L     Ejemplo: El Remanso de Naiguatá
+ 140 L El Litoral
+ 140 L   Los Malditos del Litoral
+ 141 R   La autopista y la carretera vieja
+ 142 L     Ejemplo: El viaducto
+ 142 L     Ejemplo: La carretera vieja
+ 142 L   Planta Tacoa
+ 143 R     Ejemplo: La curva de los bomberos
+ 143 R   El aeropuerto de Maiquetía
+ 144 L     Ejemplo: La terminal de 1945
+ 144 L   El puerto de La Guaira
+ 145 R     Ejemplo: El patio de los contenedores olvidados
+ 145 R   La Guaira vieja
+ 146 L     Ejemplo: La Casa Guipuzcoana
+ 146 L     Ejemplo: El último bar de la calle
+ 146 L   La Hacienda Buena Vista
+ 147 R     Ejemplo: El mausoleo
+ 147 R     Ejemplo: La casa y el laboratorio
+ 147 R   Macuto y Caraballeda
+ 149 R     Ejemplo: El Castillete
+ 149 R     Ejemplo: El viejo Sheraton
+ 149 R   Carmen de Uria
+ 150 L     Ejemplo: La playa de Uria
+ 150 L   Naiguatá
+ 151 R     Ejemplo: La iglesia de San Francisco de Asís
+ 151 R     Ejemplo: Los Caracas
+ 151 R   Los extremos de la costa
+ 152 L     Ejemplo: Chuspa
+ 152 L     Ejemplo: El Pozo del Cura
+ 154 L La periferia
+ 154 L   Los Teques y San Antonio de los Altos
+ 155 R     Ejemplo: El Parque Knoop
+ 155 R     Ejemplo: El Hospital Victorino Santaella
+ 155 R   Guarenas y Guatire
+ 156 L     Ejemplo: El terminal de Guarenas
+ 156 L     Ejemplo: La iglesia de Santa Cruz de Pacairigua
+ 156 L   Los Valles del Tuy
+ 157 R     Ejemplo: El relleno de La Bonanza
+ 157 R     Ejemplo: La Casa de los Diablos de Yare
+ 158 L   La Colonia Tovar
+ 158 L     Ejemplo: La iglesia de San Martín de Tours
+ 158 L     Ejemplo: El cementerio
+ 162 L Territorios de los Malditos
+ 162 L   Los territorios
+ 163 R   El Sello
+ 163 R     El despacho de la plaza
+ 164 L     Los pisos quemados
+ 164 L   Los de Abajo
+ 165 R     Las mesas de acero
+ 165 R     Los sectores de doña Chela
+ 165 R   La Aduana
+ 166 L     El muelle de los Brito
+ 166 L     Las taquillas de Maiquetía
+ 166 L     El pasillo de los contenedores
+ 166 L   El Monte
+ 167 R     La sala de válvulas
+ 167 R     El claro de las palmas
+ 167 R   Las roscas débiles
+ 167 R     La Corte
+ 168 L       La quinta de Madre Ilona
+ 168 L     Los hijos de la Madame
+ 168 L       Las terrazas del Este
+ 168 L     El Oído
+ 168 L       El local trescientos uno
+ 169 R     Los de la Central
+ 169 R       El laboratorio de Buena Vista
+ 169 R     El Ajuste
+ 169 R       La cabaña de la neblina
+ 170 L   Lugares de poder
+ 174 L Personas y amenazas
+ 174 L   La gente de la ciudad
+ 174 L     Policías
+ 174 L     Malandros
+ 174 L     Los vivos
+ 175 R     Brujos
+ 175 R     Secuestradores
+ 175 R     Escoltas
+ 175 R     Profanadores
+ 176 L   Los mayores de la ciudad
+ 176 L     Don Severo Iturriza
+ 176 L     Madre Ilona Varga
+ 176 L     Doña Clementina Mijares
+ 177 R     Misia Eloína
+ 177 R     Doña Leonor Brandt
+ 177 R     Doña Chela
+ 178 L     Doña Nieves Brito
+ 178 L     Don Ceferino Ortega
+ 178 L   Leyendas y espantos
+ 178 L     El Carretón de la Trinidad
+ 180 L     El Enano de la Catedral
+ 180 L     La Mula Maniá
+ 182 L     La Sayona
+ 182 L     El Silbón
+ 183 R   Las leyendas de ahora
+ 183 R     La Mancha Negra
+ 184 L     Los fantasmas del Metro
+ 184 L   Los Venadores
+ 184 L     Belkis Ochoa
+ 185 R     La hermana Escolástica
+ 185 R     Darío Lira
+ 188 L Historias
+ 188 L   Semillas de historia
+ 189 R   Historias largas
+ 189 R     Las velas negras
+ 189 R     El año sin palmas
+ 190 L     El cuaderno del alemán
+ 190 L     El contenedor
+ 191 R     El velorio
+ 192 L   Un año de historias
+ 194 L Apéndice: Mapas
+ 194 L   Caracas y sus alrededores
+ 195 R   El Metro en 2010
+ 196 L   El valle de Caracas
+ 198 L   El Centro de Caracas
+ 199 R Apéndice: Créditos de las imágenes
+ 201 R Índice alfabético
 
-without text: 23, 46, 65, 169
+without text: 23, 39, 48, 159, 171
 art-side en columna interior: -
 LR pág. ??: -

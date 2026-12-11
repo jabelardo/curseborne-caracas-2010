@@ -122,8 +122,6 @@ terms:
     main: La Caracas de los Malditos
   - entry: Reglas de la ciudad
     main: Las reglas de la ciudad
-  - entry: Reglas de cada zona
-    sidebar: Las reglas de cada zona
   - entry: Terreno neutral
     find: '[Tt]erreno neutral'
     main: Terreno neutral

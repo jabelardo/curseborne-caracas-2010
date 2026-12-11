@@ -31,7 +31,7 @@
 
 _Caracas 2010_ es un escenario para _Curseborne_: la ciudad de Caracas y sus alrededores en el año 2010, listo para que un Guía Narrativo pueda soltar aquí a un Círculo de Malditos y ver qué pasa. Es la ciudad real, con sus calles, su montaña, su historia y sus problemas. Y es también la ciudad de las maldiciones: la de las Familias de Malditos que se reparten las torres y los cerros, la de los espantos que se suben a la camioneta, la de los muertos que no terminan de irse y la de los vecinos que, a pesar de todo, se siguen cuidando entre ellos.
 
-Este libro no es una guía de turismo ni un libro de historia, aunque tiene un poco de los dos. Es una caja de herramientas: lugares listos para usar, la gente que vive en ellos, sus amenazas, sus problemas y comienzos de historias. No hace falta leerlo de corrido ni usarlo entero. Basta con abrirlo en el lugar donde va a pasar la próxima escena.
+Este libro no es una guía de turismo ni un libro de historia, aunque tiene un poco de ambos y mucho de fantasía. Es una caja de herramientas: lugares listos para usar, la gente que vive en ellos, sus amenazas, sus problemas y comienzos de historias. No hace falta leerlo de corrido ni usarlo entero. Basta con abrirlo en el lugar donde va a pasar la próxima escena.
 
 == Qué hay en este libro
 
@@ -47,7 +47,7 @@ Este libro no es una guía de turismo ni un libro de historia, aunque tiene un p
 
 == Una caja de herramientas
 
-Cada lugar del Recorrido es autocontenido. Se lee en minutos, antes de la sesión o en medio de ella, y tiene lo necesario para una escena: lo que se ve al llegar, quién manda, qué puede salir mal y qué se puede ganar. Los lugares se citan unos a otros, lo que le da al Guía Narrativo opciones para seguir con agilidad en otro lugar: cuando el texto dice «ver» y un nombre entre comillas, ese nombre es un lugar del Recorrido o una sección de otro capítulo.
+Cada lugar del Recorrido es autocontenido. Se lee en minutos, antes de la sesión o en medio de ella, y tiene lo necesario para una escena: lo que se ve al llegar, quién manda, qué puede salir mal y qué se puede ganar. Los lugares se citan unos a otros, lo que le da al Guía Narrativo opciones para seguir con agilidad en otro lugar: #context if target() == "html" [cuando el texto dice «ver» y un nombre entre comillas, ese nombre es un lugar del Recorrido o una sección de otro capítulo.] else [la página entre paréntesis, como «(pág. 31)», es la del lugar o la sección que se cita, y en el PDF lleva a ella con un clic.]
 
 Nada de lo que dice este libro es obligatorio. Si una Familia no le sirve a tu historia, sácala de la ciudad; si un mayor te estorba, que se muera; si algo de lo escrito no te sirve, cámbialo. Cambia nombres, cambia lugares de dueño, adelanta o atrasa lo que pasa durante el año. Cada mesa es distinta, y debe serlo: este libro solo es una ayuda como punto de partida.
 
@@ -94,6 +94,8 @@ Con los mitos y leyendas nos tomamos muchas libertades. Algunos vienen de la col
 Los lugares, las calles, los edificios, las instituciones y la historia de este libro parten de la Caracas real, y la siguen de cerca. Pero el libro no pretende ser un retrato exacto: es ficción, y se toma muchas libertades. Muchos detalles son inventados, pero quisimos hacerlos verosímiles. Aun así, la base del libro es contar las cosas lo más parecidas posible a como eran en 2010.
 
 La gente es otra cosa. Muchas figuras históricas aparecen por su nombre, pero otras, en especial los cargos políticos, aparecen solo por ese cargo: el presidente, el alcalde, el gobernador. Todos los demás —los Malditos y otros seres mágicos, los vecinos, los policías, los brujos y los muertos— son inventados. Si alguno se parece a alguien, es coincidencia. Caracas es una ciudad grande llena de gente.
+
+Los mitos y leyendas de este libro mezclan tres cosas: lo que el material publicado por Onyx Path Publishing establece sobre el mundo de Curseborne; mitos y leyendas que existen en Venezuela y en otras partes, sobre todo en América Latina; y creaciones propias, que tratan de encajar en esa mezcla de caraqueñidad y el mundo de Curseborne.
 
 En 2010 Caracas está partida en dos por la política, y en cualquier mesa de juego, en especial con gente relacionada con la ciudad, esto puede ser delicado. Este libro no escoge bando. La política aparece como aparece en la vida de la gente, en las colas, en las marchas y en las discusiones de sobremesa, y los Malditos, que tienen sus propios problemas, la aprovechan o la sufren como todo el mundo.
 

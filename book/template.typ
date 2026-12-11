@@ -164,6 +164,53 @@
   else { "" }
 }
 
+// «ver «Nombre»» in the PDF (Jose, 2026-12-11): the book prints the page instead, linked to it, which saves room
+// and makes the printed book easier to follow: «(ver «La plaza Bolívar»)» → «(pág. 31)», «(ver «A» y «B»)» →
+// «(págs. 31 y 92)». Three names or more keep them, each with its page (the Introducción's list of chronicles,
+// where the names are the examples). The site keeps the names, as links (tools/website.py). A name is looked up as
+// the site does: a place, else an «Ejemplo:» site, else a heading or a sidebar's title. An unknown name stays as
+// written, in red, with «??». Applied in book.typ (#show: page-refs), after _plain.
+#let _ref-key(s) = lower(s.split().join(" "))
+#let _ref-targets() = {
+  let t = (:)
+  for s in query(<site>) { t.insert(_ref-key(_plain(s.value.name)), s.location()) }
+  for e in query(<site-example>) {
+    let k = _ref-key(_plain(e.value.name))
+    if k not in t { t.insert(k, e.location()) }
+  }
+  for h in query(heading) {
+    if h.level < 2 or h.level > 4 { continue }
+    let k = _ref-key(_plain(h.body))
+    if k not in t { t.insert(k, h.location()) }
+  }
+  for b in query(<sidebar-title>) {
+    let k = _ref-key(b.value)
+    if k not in t { t.insert(k, b.location()) }
+  }
+  t
+}
+#let page-refs(body) = {
+  show regex("\bver «[^«»]+»(?:(?:,? y |,? o |, )«[^«»]+»)*"): it => context {
+    if target() == "html" { return it }
+    let targets = _ref-targets()
+    let names = it.text.matches(regex("«([^«»]+)»")).map(m => m.captures.at(0))
+    let seps = it.text.split(regex("«[^«»]+»")).slice(1, -1)   // what stands between two names
+    let locs = names.map(n => targets.at(_ref-key(n), default: none))
+    if locs.any(l => l == none) { return text(fill: red)[#it.text ??] }
+    let pg(l) = link(l, str(counter(page).at(l).first()))
+    if names.len() == 1 [pág. #pg(locs.at(0))]
+    else if names.len() == 2 [págs. #pg(locs.at(0))#seps.at(0)#pg(locs.at(1))]
+    else {
+      [ver ]
+      for (i, n) in names.enumerate() {
+        [«#n», pág. #pg(locs.at(i))]
+        if i < seps.len() { if seps.at(i) == ", " [; ] else [,#seps.at(i).trim(",", at: start)] }
+      }
+    }
+  }
+  body
+}
+
 #let table-of-contents(size: 10pt, gap: 3pt) = book-only(page(
   columns: 3,
   background: box(width: page-width, height: page-height, clip: true, context {
@@ -555,6 +602,7 @@
     set text(fill: white)
     set par(first-line-indent: 0pt)
     if title != none {
+      [#metadata(_plain(title)) <sidebar-title>]   // a «ver» target (page-refs)
       // a title that wraps stays centred, not justified
       align(center, par(justify: false, text(font: body-font, weight: "bold", size: 14pt, hyphenate: false,
         upper(title))))

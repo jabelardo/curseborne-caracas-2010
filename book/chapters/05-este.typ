@@ -57,13 +57,11 @@ En 2010, el este es donde la ciudad guarda su dinero y su miedo. En El Rosal, el
 
 == Los Malditos del Este
 
-En el este hay una corte que se cree la única: la de Madre Ilona Varga, la matriarca de la Casa Báthory, en su quinta del Country Club. No es la única. Están los Herederos, que perdieron en 2009 a uno de sus grandes, Teodoro Volsce, y todavía cuentan lo que les quedó; los Gilabert, la rama caraqueña de La Premiere, con sus hoteles y sus salones; y en Petare, otros que no le piden permiso a nadie. Pero todos los Malditos del este respetan tres reglas.
+En el este hay una corte que se cree la única: la de Madre Ilona Varga, la matriarca de la Casa Báthory, en su quinta del Country Club. No es la única. Están los Herederos, que perdieron en 2009 a uno de sus grandes, Teodoro Volsce, y todavía cuentan lo que les quedó; los Gilabert, la rama caraqueña de La Premiere, con sus hoteles y sus salones; y en Petare, otros que no le piden permiso a nadie. Pero todos viven igual: a puerta cerrada.
 
-La primera es tan vieja como las rejas: *se entra por invitación*. Nadie entra en la casa de otro sin que lo inviten: ni en una quinta, ni en un club, ni en una corte, ni en el refugio de un Maldito. La corte de Madre Ilona la cumple con ceremonia, con tarjeta y lista de invitados, y quien llega sin la suya no sale. En 2010, con las expropiaciones y las invasiones en boca de todos, la regla pesa más que nunca: el que entra sin invitación ha declarado la guerra.
+En el este nadie entra sin invitación. La vida de sus Malditos pasa detrás de las rejas, en quintas, clubes y salones donde todo es con tarjeta y lista de invitados; la corte de Madre Ilona lo cumple con ceremonia, y quien llega sin la suya no sale. Colarse es ofender al anfitrión, y en 2010, con las expropiaciones y las invasiones en boca de todos, la ofensa pesa más que nunca. Lo que pasa adentro no sale a la calle: los Gilabert han pagado más de una vez para que un apellido no salga en la prensa.
 
-La segunda la saben las grandes familias de Caracas: *el escándalo no sale de la casa*. Lo que pasa entre Malditos del este no llega a los periódicos, ni a la policía, ni a los vecinos. Las Familias del este viven de su nombre, y los Gilabert han pagado más de una vez para que un apellido no salga en la prensa. El Maldito que expone a otro delante de la gente queda fuera de todos los salones del este, y nadie le abre la puerta otra vez.
-
-La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan de los cerros miles de personas a trabajar en el este: señoras de servicio, vigilantes, choferes, mesoneros. De noche suben. En los barrios mandan los Malditos del barrio, y el que sube a cazar sin pedirles permiso no baja, o baja de otra manera. Ellos, a su vez, no cazan en las urbanizaciones sin que los inviten, y por la primera regla nadie los invita. Entre esas dos reglas se sostiene el este.
+Petare es otra cosa. Cada mañana bajan de los cerros miles de personas a trabajar en el este: señoras de servicio, vigilantes, choferes, mesoneros. De noche suben. En los barrios mandan los Malditos del barrio, y el que sube a cazar sin preguntarles no baja, o baja de otra manera. Ellos, a su vez, no cazan en las urbanizaciones sin que los inviten, y nadie los invita. Entre los cerros y esas puertas cerradas se sostiene el este.
 
 #site(
   name: [Plaza Venezuela y Sabana Grande],
@@ -605,4 +603,6 @@ La tercera viene de Petare: *al cerro se sube con permiso*. Cada mañana bajan d
 
 // A half-page photo at the foot of El Este's last page, p. 102 (Jose, 2026-12-07; the kit's 332 pt): its three last
 // lines, alone in the right column, spread over both columns above it. Called at the end, so it lands on that page.
-#art-bottom("barrio-petare-bn-2010", height: 332pt, focus: (0.5, 0.5))
+// 2026-12-11: El Este's last page is now three quarters full, and the photo, which needs both columns, fell alone onto
+// a page of its own and moved every later zone to the other side: left out of the book (it stays on the site).
+// #art-bottom("barrio-petare-bn-2010", height: 332pt, focus: (0.5, 0.5))

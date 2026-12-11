@@ -870,8 +870,76 @@
   imagen» (Garrido). Still four pages; the page map moved only «El tono» (p. 8). Claude's review fixes, approved by
   Jose: typos (este libro, ciudad, coincidencia, más, qué herramientas), agreement, commas, «las treguas se rompen».
 
+- Page references in the PDF (Jose, 2026-12-11): every «(ver «Nombre»)» prints as «(pág. N)», linked to the page
+  (`page-refs` in the template, applied in `book.typ`; sidebars leave a `<sidebar-title>` marker); two names give
+  «(págs. N y M)»; three or more keep their names, each with its page (the Introducción's «Un solo lugar»). Names are
+  looked up as the site does; an unknown one stays in red with «??». The website keeps the names as links. The
+  references in «ver» no longer count as index mentions. The book went from 206 to 204 pages:
+  - chapter two now ends on p. 22, a left page: the Ávila photo page fills p. 23 before the Recorrido's opener, and
+    the Hotel Humboldt side photo is left out (`hotel-humboldt-niebla`, `site: true`);
+  - La periferia ends on a left page: a full-page photo of the Colonia Tovar in fog (`colonia-tovar-neblina`,
+    `opener: true`) fills the right page before Territorios' opener.
+- Layout after the 2026-12-10 review (2026-12-11): the Hotel Humboldt side photo on chapter two's last page; a
+  full-page photo of the Cuartel San Carlos (`opener: true`) between La Pastora and La Torre de David, so the zones
+  after El Centro keep their sides; the half-page photos at the end of El Este (`barrio-petare-bn-2010`) and of Los
+  Cerros (`cerro-el-volcan-antenas`) left out, as each had fallen alone onto a page of its own (both `site: true`).
+- Chapter two's last page (p. 22, Jose, 2026-12-11): a photo of a 2010 storm over the Ávila at its foot
+  (`avila-tormenta-rayos-2010`, 255 pt high, the most that keeps the page's text on it).
+- El Remanso de Naiguatá's pin moved about 500 m north (10.5379, -66.8037): it sat on the Anfiteatro's.
+- «Bienvenidos a Caracas» (Jose, 2026-12-11): the sidebar «Lo que hay en 2010» moved to just before «Santos y fiestas».
+- The sidebar «Las reglas de cada zona» is now «Costumbres malditas de cada zona» (Jose, 2026-12-11), with its
+  references and its index entry.
+
 ### Written by Claude (drafts, not approved)
 
+- Introducción, «Una caja de herramientas» (2026-12-11): Jose's new paragraph on the book's myths, with Claude's fixes
+  (approved): «Los mitos y leyendas de este libro mezclan tres cosas: lo que el material publicado por Onyx Path
+  Publishing establece…; mitos y leyendas que existen en Venezuela y en otras partes, sobre todo en América Latina; y
+  creaciones propias…».
+- The zones' rules, last step (Jose, 2026-12-11; Claude's wording, approved): what was left are beliefs, mundane
+  superstitions the Accursed suspect hold some truth, with rumoured, unclear consequences and no mechanics. El Sur:
+  «La creencia más vieja del sur es esta: *al muerto se le deja pasar*… Dicen que el que detiene a un muerto… se queda
+  con él, y nadie se pone de acuerdo en qué quiere decir eso…»; «*al santo que se le promete se le paga*» (was «lo que
+  se apuesta se paga», which repeated the city's «lo que se debe se paga»). Los Cerros: the entierros, «las botijas de
+  morocotas que de noche se delatan con una luz», «cada entierro tiene un ánima que lo cuida…». El Ávila: «dos
+  creencias viejas»; «el primero que lo oye despertar es el que prendió la candela». New beliefs: El Centro, «no se
+  barre de noche hacia la puerta…» (invented: the link with the dead); El Oeste, the fog («el que se asoma ve a alguien
+  que conoce, y que ese alguien ya está muerto»); El Litoral, «Cuando la quebrada suena de noche… nadie duerme». The
+  sidebar «Costumbres malditas de cada zona» is gone (Jose); the Recorrido's introduction («las creencias de su gente:
+  supersticiones de los mundanos que los Malditos sospechan que tienen algo de cierto»), «Las reglas de la ciudad» and
+  «Supersticiones» («Cada zona de la ciudad tiene además sus propias creencias, y el Recorrido las cuenta») follow.
+  El Sur grew a page: its last side photo is left out (`ucv-reloj-contrapicado`, `site: true`).
+- The zones' rules, third step (Jose, 2026-12-11; Claude's wording, approved): no zone owns a rule any more.
+  Chapter two's first city rule, «todo tiene dueño», is now «*antes de meterte, pregunta*» (Jose chose the name): not
+  everything has an owner, or a visible one («edificios abandonados, terrenos baldíos, quebradas, plazas y terrenos
+  públicos que, por ser de todos, no son de nadie»), «sin cartel en la puerta», «sin averiguar antes de quién es»; the
+  sentence with each zone's version is gone. The Primordiales: «la costumbre de preguntar antes de meterse en un
+  lugar». The seal (El Centro), the permission (El Oeste, «En el oeste, saber de quién es cada cosa es fácil para el
+  que vive en el barrio…»), Petare («Petare es otra cosa»), the lomas (Los Cerros, «Aquí el reparto es el de los
+  Primordiales…»), Maiquetía and the Progenie de Vodník's shore (El Litoral) are now description. The sidebar keeps
+  only El Sur, Los Cerros (lo enterrado) and El Ávila.
+- The zones' rules, second step (Jose, 2026-12-11; Claude's wording, approved): the truces are the zones' terreno
+  neutral, not rules: «El terreno neutral del centro es la plaza Bolívar», «El terreno neutral del sur nació con la
+  Ciudad Universitaria», «Su terreno neutral es la cumbre, y es más viejo que Caracas: antes de que llegaran los
+  españoles, los Malditos de los pueblos del valle y los de la costa ya subían a la cresta…». Chapter two: «La cumbre
+  del Ávila» (was «El Hotel Humboldt») with «La tregua es más vieja que la ciudad: ya la respetaban los Malditos de
+  los pueblos indígenas del valle y de la costa»; the plaza is «la tregua más vieja dentro de la ciudad»; «no se
+  calienta la zona» takes «nunca en la casa de nadie…» from Los Cerros, whose rule is gone. El Este: «se entra por
+  invitación» and «el escándalo no sale de la casa» become a description («a puerta cerrada», «En el este nadie entra
+  sin invitación…»); El Oeste gets its open parties in contrast. The rule counts and the sidebar follow. El Oeste
+  grew a few lines: Macarao's full-page photo is left out (`macarao-pinar`, `site: true`).
+- The zones' rules, first step of their rethink (Jose, 2026-12-11): what only describes a zone is no longer a rule
+  (approved by Jose): «Y debajo de todo están los muertos» (El Centro); «La regla del oeste es la del cerro», «Lo que
+  el centro bota, el oeste lo recoge», «Y arriba está el monte» (El Oeste); «Hay algo que nadie dice en voz alta: los
+  del 99 no se han ido todos» (El Litoral). The sidebar «Costumbres malditas de cada zona» follows: «el Recorrido
+  recoge las que más se oyen», the four left out, and the Litoral's two as its zone says them.
+- El Recorrido's introduction (2026-12-11, Jose's rewrite; Claude's fixes, approved): «las costumbres más conocidas
+  que tratan de seguir allí», «cada uno con lo que hace falta para dirigir una escena allí», «Todos los lugares del
+  Recorrido siguen el mismo orden», a comma; «Complicaciones y Mejoras»: «…de quien actúa en él; se usan como…».
+- El Recorrido's opener fiction rewritten (2026-12-11, approved by Jose): a night taxi driver's terms, zone by zone
+  («—¿Pa' dónde va, mi pana?… Al Ávila no subo de noche. Súbase. Y no le hable al que va atrás: ese ya pagó.»).
+- Introducción, «Una caja de herramientas» (2026-12-11), PDF only (the site keeps the «ver» sentence): «la página entre
+  paréntesis, como «(pág. 31)», es la del lugar o la sección que se cita, y en el PDF lleva a ella con un clic.»
 - «Las reglas de la ciudad», «todo tiene dueño» (2026-12-09): Jose asked for the city's mundane power and rewrote
   Claude's draft; Claude's review fixes, applied at his request: «y casi nunca es un Maldito, sino el gobierno…»,
   «Lo que sí reclaman los Malditos, aunque no siempre con éxito, son los espacios liminales: cuando se descubre uno

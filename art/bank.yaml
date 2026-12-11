@@ -350,6 +350,7 @@
 
 - id: la-pastora-cuartel-san-carlos
   for: la-pastora
+  opener: true
   role: alternate
   source: commons
   file: File:Cuartel San Carlos 02.jpg
@@ -768,6 +769,7 @@
   note: 2015; the national park, not the urban parish (no usable photo of Curucay church or barrio Kennedy on Commons)
 
 - id: macarao-pinar
+  site: true
   for: macarao
   role: alternate
   source: commons
@@ -1181,6 +1183,7 @@
   note: 2009 photo; flat light, takes a dark filter well
 
 - id: ucv-reloj-contrapicado
+  site: true
   for: ciudad-universitaria
   role: landmark
   source: commons
@@ -1998,6 +2001,7 @@
   note: '2009; portrait 1536x2048 People: small figures.'
 
 - id: barrio-petare-bn-2010
+  site: true
   for: barrios-petare
   role: landmark
   source: commons
@@ -2466,6 +2470,7 @@
   note: '2013; a guard figure small under the canopy People: small figures.'
 
 - id: cerro-el-volcan-antenas
+  site: true
   for: el-volcan
   role: landmark
   source: commons
@@ -3472,6 +3477,7 @@
 
 - id: colonia-tovar-neblina
   for: colonia-tovar
+  opener: true
   role: alternate
   source: commons
   file: File:Neblina en Colonia Tovar.JPG

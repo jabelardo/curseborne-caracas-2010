@@ -52,13 +52,15 @@ En 2010 el centro es, además, el escenario del poder. Aquí se celebra el Bicen
 
 == Los Malditos del Centro
 
-El centro es el único lugar de Caracas donde todas las Familias tienen algo que perder. Aquí están los papeles que dicen de quién es la ciudad, los muertos más viejos del valle y los mayores que llevan siglos en las mismas cuadras. Nadie lo gobierna entero, y por eso mismo hay reglas.
+El centro es el único lugar de Caracas donde todas las Familias tienen algo que perder. Aquí están los papeles que dicen de quién es la ciudad, los muertos más viejos del valle y los mayores que llevan siglos en las mismas cuadras. Nadie lo gobierna entero.
 
-La primera es la tregua: *en la plaza no se caza*. Dentro de la plaza Bolívar, de La Torre a Las Monjas y de Gradillas a Principal, ningún Maldito se alimenta, pelea ni lanza una maldición contra otro. Cualquiera puede citar a otro en la plaza, y el citado puede ir sin miedo. Los Nefilim, que llevan las genealogías de todas las Familias, guardan el registro de la tregua y dicen que se acordó entre los escombros del terremoto de 1812, cuando los Malditos de Caracas tuvieron que decidir si se comían la ciudad o la ayudaban a levantarse. Quien rompe la tregua tiene en contra a todas las Familias a la vez.
+El terreno neutral del centro es la plaza Bolívar (ver «Terreno neutral»). De La Torre a Las Monjas y de Gradillas a Principal, ningún Maldito se alimenta, pelea ni lanza una maldición contra otro. Cualquiera puede citar a otro en la plaza, y el citado puede ir sin miedo. Los Nefilim, que llevan las genealogías de todas las Familias, guardan el registro de la tregua y dicen que se acordó entre los escombros del terremoto de 1812, cuando los Malditos de Caracas tuvieron que decidir si se comían la ciudad o la ayudaban a levantarse.
 
-La segunda es más vieja que la tregua: *el que tiene el sello manda*. En el centro el poder siempre fue de papel: títulos de propiedad, actas, nombramientos, sellos. Los Herederos lo entendieron antes que nadie, y desde los tiempos del cabildo colonial tienen gente en cada oficina que importa. Pero en 2010 los papeles cambian de dueño de un mes al otro: un decreto expropia un edificio, una ley crea un cargo nuevo, un ministerio se muda y otro aparece. Los Herederos ya no saben con certeza a quién comprar, y Malditos que nunca tuvieron despacho en el centro han olido la oportunidad.
+En el centro el poder siempre fue de papel: títulos de propiedad, actas, nombramientos, sellos, y el que tiene el sello manda. Los Herederos lo entendieron antes que nadie, y desde los tiempos del cabildo colonial tienen gente en cada oficina que importa. Pero en 2010 los papeles cambian de dueño de un mes al otro: un decreto expropia un edificio, una ley crea un cargo nuevo, un ministerio se muda y otro aparece. Los Herederos ya no saben con certeza a quién comprar, y Malditos que nunca tuvieron despacho en el centro han olido la oportunidad.
 
-La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Caracas enterró a sus muertos en las iglesias y los conventos del centro. Bajo las plazas y los teatros quedan los apestados de la colonia, los que ardieron en las piras entre los escombros de 1812, los ejecutados de 1814 y los presos de La Rotunda. Los Muertos son más numerosos aquí que en cualquier otro sitio, salvo el Cementerio General del Sur, y la noche de julio en que abrieron el ataúd del Libertador ante las cámaras, en las casas viejas del centro se cayeron los cuadros de las paredes, uno por uno, como si alguien los fuera descolgando.
+Y debajo de todo están los muertos. Durante tres siglos Caracas enterró a sus muertos en las iglesias y los conventos del centro. Bajo las plazas y los teatros quedan los apestados de la colonia, los que ardieron en las piras entre los escombros de 1812, los ejecutados de 1814 y los presos de La Rotunda. Los Muertos son más numerosos aquí que en cualquier otro sitio, salvo el Cementerio General del Sur, y la noche de julio en que abrieron el ataúd del Libertador ante las cámaras, en las casas viejas del centro se cayeron los cuadros de las paredes, uno por uno, como si alguien los fuera descolgando.
+
+Por eso en las casas viejas del centro no se barre de noche hacia la puerta: dicen que así se echa a los muertos de la casa, y que los muertos echados no se van, sino que se quedan en la acera esperando que alguien les abra.
 
 #site(
   name: [La plaza Bolívar],
@@ -423,6 +425,10 @@ La tercera la saben todos: *debajo están los muertos*. Durante tres siglos Cara
 
   Más abajo, en el límite con Altagracia, están las ruinas del Cuartel San Carlos. Más arriba, hacia Lídice, el viejo manicomio de Caracas, que abrió como asilo de enajenados en 1892.
 ]
+
+// El Centro grew a page in the 2026-12-10 review, which moved every later zone to the other side: a full-page photo
+// between La Pastora and La Torre de David adds the page back (the float takes the next whole page).
+#art-page("la-pastora-cuartel-san-carlos", focus: (0.5, 0.5))[]
 
 #site(
   name: [La Torre de David],

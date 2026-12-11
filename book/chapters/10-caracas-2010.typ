@@ -74,6 +74,16 @@ El año empieza a oscuras. Una sequía que los meteorólogos atribuyen a El Niñ
 
 Los edificios llenan tanques y pipotes, los vecinos suben el agua en tobos por las escaleras, y la ducha de tres minutos que el presidente pidió en televisión se vuelve tema de chiste y de pelea. En las casas que tienen planta eléctrica, los motores zumban toda la noche. Las lluvias de mayo llenan los embalses, y a mediados de año se acaban los turnos del agua y los cortes del interior. Los apagones siguen. A finales de octubre el agua vuelve a faltar, justo antes de que llueva demasiado.
 
+#sidebar(title: [Lo que hay en 2010])[
+  *Teléfonos celulares.* Casi todo el mundo tiene celular, y casi todos los celulares tienen cámara, mala. Los que pueden tienen un BlackBerry y se escriben por el pin; los demás, por mensajes de texto. El celular es lo primero que se llevan en un atraco.
+
+  *Internet.* En la casa, el ABA de CANTV, cuando funciona; en la calle, los cibercafés. Facebook, YouTube y el Messenger; Twitter empieza a crecer. No hay mapas con el tráfico al día: la cola se sabe por la radio.
+
+  *Dinero.* El bolívar fuerte, desde 2008, con billetes de dos a cien. Muchos todavía cuentan en bolívares viejos: «eso cuesta cinco mil» quiere decir cinco bolívares fuertes. El dólar no se usa en el día a día.
+
+  *Identificación.* La cédula de identidad se pide para todo, y en cada alcabala. Sin cédula no hay trámite, ni cita en el hospital, ni pasaje de autobús al interior.
+]
+
 ==== El dólar
 
 En Venezuela los dólares no se compran, «se piden». Desde 2003 el gobierno controla el cambio, y quien necesita divisas para importar, estudiar en el extranjero o viajar debe solicitar a CADIVI, la comisión que las asigna a precio oficial, una autorización para comprarlas, con planillas, requisitos y meses de espera. El 8 de enero de 2010 se devalúa el bolívar. El otro dólar, el paralelo, el de la calle, cuesta el doble o el triple, y esto explica muchas cosas. Explica a los que viajan para «raspar el cupo», es decir, sacar con la tarjeta los dólares del viaje y venderlos al volver. Explica las empresas de maletín, los importadores que no importan nada, los contenedores de comida que se pudren en los puertos y las fortunas que se hacen de un día para otro con una firma. Y explica que en Caracas todo el mundo sepa a cuánto está el dólar ese día. La gasolina, en cambio, es casi gratis: llenar el tanque cuesta menos que una botella de agua.
@@ -102,15 +112,31 @@ El que tiene carro hace cola. La Francisco Fajardo, la Cota Mil, El Pulpo, la Pr
 
 Al mar se baja por la autopista, y cuando la autopista se cierra, por la carretera vieja, que nadie en su sano juicio toma de noche (ver «La autopista y la carretera vieja»). Al Ávila se sube a pie desde Sabas Nieves y otros puntos de la Cota Mil, en el teleférico desde Maripérez, o en rústico desde Cotiza hasta Galipán. Y del país se sale por Maiquetía, que en 2010 es también el mejor termómetro del control de cambio (ver «El aeropuerto de Maiquetía»).
 
-#sidebar(title: [Lo que hay en 2010])[
-  *Teléfonos celulares.* Casi todo el mundo tiene celular, y casi todos los celulares tienen cámara, mala. Los que pueden tienen un BlackBerry y se escriben por el pin; los demás, por mensajes de texto. El celular es lo primero que se llevan en un atraco.
+=== Supersticiones
 
-  *Internet.* En la casa, el ABA de CANTV, cuando funciona; en la calle, los cibercafés. Facebook, YouTube y el Messenger; Twitter empieza a crecer. No hay mapas con el tráfico al día: la cola se sabe por la radio.
+Los caraqueños hablan de la mala suerte con cuidado, y con razón. En la ciudad, la mala suerte nunca anda sola: el agua que no llega, el carro que se accidenta en la autopista, el atraco a la vuelta de la esquina. Nadie se sienta a llorar su suerte; se dice que fue la pava y se sigue adelante. El que no tiene suerte está salado, o tiene la pava; el que la trae es un pavoso. Los Malditos de la ciudad usan las mismas palabras, pero las entienden mejor: la pava que a los demás les cae encima, ellos la ven venir, la aguantan y, con práctica, la tuercen o se la echan a otro. En Caracas, un Maldito no es el más pavoso de todos, sino el que controla la pava.
 
-  *Dinero.* El bolívar fuerte, desde 2008, con billetes de dos a cien. Muchos todavía cuentan en bolívares viejos: «eso cuesta cinco mil» quiere decir cinco bolívares fuertes. El dólar no se usa en el día a día.
+Contra la pava, cada casa tiene sus defensas. Casi nadie dice que cree en ellas, y casi todos las cumplen, por si acaso:
 
-  *Papeles.* La cédula de identidad se pide para todo, y en cada alcabala. Sin cédula no hay trámite, ni cita en el hospital, ni pasaje de autobús al interior.
-]
+#bullets(
+  [*Detrás de la puerta.* Una mata de sábila colgada con una cinta roja, para que no entren la envidia ni el mal de ojo. Y cuando la visita no se va, una escoba boca arriba detrás de la puerta.],
+  [*Los niños.* Una pulsera de azabache contra el mal de ojo, y un hilito rojo mojado en la frente para el hipo. Al niño ojeado, que llora sin razón y no come, lo llevan donde una señora que lo rece.],
+  [*La cartera.* Nunca en el piso, porque se va la plata. Y el martes, ni te cases ni te embarques.],
+  [*Los avisos.* La mariposa negra que entra en la casa anuncia un muerto, y no se mata: se saca con cuidado. Cuando la lechuza canta, alguien muere.],
+  [*El 31 de diciembre.* Doce uvas con las doce campanadas, ropa interior amarilla, lentejas en la cartera y una vuelta a la manzana con la maleta para viajar el año que viene. La casa se barre hacia la calle, para que el año viejo se lleve lo malo.],
+)
+
+En el mundo de los Malditos, algunas de estas cosas sirven. No todas, y nunca del todo: la sábila no detiene a un espanto, pero hay cosas que no cruzan una puerta bien cuidada, y más de un Maldito lleva su cinta roja amarrada en la muñeca. El Libro de Reglas lo dice a su manera: un poco de folclore urbano basta para quitarse la _Mala Suerte_ (#lr(<c4-ES-03587>)). Cada zona de la ciudad tiene además sus propias creencias, y el Recorrido las cuenta.
+
+=== Santos y fiestas
+
+Caracas es católica a su manera: se bautiza, se casa y se entierra por la Iglesia, y le reza a quien haga falta. En los hospitales hay estampas de José Gregorio Hernández, el médico de los pobres al que en 1919 atropelló en La Pastora uno de los pocos carros de la ciudad, y a él se le piden las curas que los médicos ya no pueden prometer (ver «La Pastora»). En los mercados se venden velas, esencias y estatuillas de María Lionza, la reina de la montaña de Sorte, y en muchas casas hay un altar donde los santos de la Iglesia comparten repisa con la Corte India y la Corte Negra. Toda promesa se paga: el que pidió sube de rodillas, se viste de morado o carga al santo, y el que no paga sabe que le van a cobrar.
+
+El año tiene sus fechas. En Carnaval la ciudad se vacía hacia la playa. En Semana Santa los palmeros de Chacao bajan del Ávila con las palmas del Domingo de Ramos, aunque este año no bajaron (ver «Chacao»), y el Miércoles Santo media ciudad se viste de morado para acompañar al Nazareno de San Pablo (ver «La basílica de Santa Teresa»). En diciembre suenan las gaitas, se hacen hallacas en familia aunque este año falte alguien en la mesa, y la pólvora no deja dormir a nadie hasta el amanecer del primero de enero.
+
+En octubre empieza el béisbol, y la ciudad se divide en dos bandos: Leones del Caracas o Navegantes del Magallanes. En una familia puede haber de las dos cosas, como puede haber gente de los dos lados de la política, pero nadie se aleja de una prima por ser del Magallanes.
+
+A pesar de todo, o por todo eso, Caracas es una ciudad que se quiere. Los domingos el Ávila se llena de gente que sube a pie; en los bloques los vecinos se turnan para el agua, en los barrios se hacen fiestas de cuadra, y en cualquier cola alguien termina contándole su vida a un desconocido. Los caraqueños no esperan que la ciudad los salve. Se salvan entre ellos, un favor a la vez.
 
 === Cómo hablan los caraqueños
 
@@ -162,32 +188,14 @@ Los caraqueños hablan rápido, se comen las «eses» y tutean a todo el mundo, 
 
   *Zaperoco*: alboroto, pelea.
 ]
+== La Caracas de los Malditos
 
-=== Supersticiones
+Nadie manda en la Caracas de los Malditos. No hay un príncipe en una torre, ni un consejo que se reúna a puerta cerrada, ni un tratado firmado con sangre que diga de quién es cada parroquia. El que llega a la ciudad preguntando ante quién tiene que presentarse pronto descubre que la respuesta es «ante todo el mundo», y que eso es mucho peor. La sociedad de los Malditos de Caracas no es una gran conspiración, sino un patrón de hilos entrecruzados y nudos obstinados: conspiraciones pequeñas y no tan pequeñas que se enredan con las vidas de millones de personas en un valle estrecho, con una montaña encima y el mar detrás.
 
-Los caraqueños hablan de la mala suerte con cuidado, y con razón. En la ciudad, la mala suerte nunca anda sola: el agua que no llega, el carro que se accidenta en la autopista, el atraco a la vuelta de la esquina. Nadie se sienta a llorar su suerte; se dice que fue la pava y se sigue adelante. El que no tiene suerte está salado, o tiene la pava; el que la trae es un pavoso. Los Malditos de la ciudad usan las mismas palabras, pero las entienden mejor: la pava que a los demás les cae encima, ellos la ven venir, la aguantan y, con práctica, la tuercen o se la echan a otro. En Caracas, un Maldito no es el más pavoso de todos, sino el que controla la pava.
+Cada Familia tiene su gente, sus intereses, sus negocios y sus deudas; cada barrio, sus Malditos. Las cortes del este se creen las únicas, los barrios del oeste no les piden permiso, los Muertos del sur cobran sus favores a quien sea y los del Litoral vigilan la puerta por donde entra todo. Lo que los mantiene más o menos en paz no es una autoridad, sino unas reglas que nadie escribió, unos pactos que nadie firmó y unos favores que nadie olvida. En Caracas eso tiene nombre, y los Malditos lo usan igual que los mundanos: palanca. El que tiene palanca entra, consigue, cobra y sale. El que no la tiene, espera y hace cola.
 
-Contra la pava, cada casa tiene sus defensas. Casi nadie dice que cree en ellas, y casi todos las cumplen, por si acaso:
+Es una manera de vivir que los Malditos aprendieron de la ciudad, o que la ciudad aprendió de ellos. En 2010, en Caracas mandan muchos y no manda nadie, incluso en el plano mundano, y los Malditos de la ciudad tienen que aprender a moverse por esta telaraña compleja y llena de trampas. Esta parte cuenta lo que hace falta para orientarse en ella: cuántos son, qué reglas respetan o pretenden respetar, dónde se puede hablar sin mucho peligro, qué Familias viven en la ciudad, quiénes son sus líderes, quién los caza y cómo se siente, en 2010, la maldición de Caracas.
 
-#bullets(
-  [*Detrás de la puerta.* Una mata de sábila colgada con una cinta roja, para que no entren la envidia ni el mal de ojo. Y cuando la visita no se va, una escoba boca arriba detrás de la puerta.],
-  [*Los niños.* Una pulsera de azabache contra el mal de ojo, y un hilito rojo mojado en la frente para el hipo. Al niño ojeado, que llora sin razón y no come, lo llevan donde una señora que lo rece.],
-  [*La cartera.* Nunca en el piso, porque se va la plata. Y el martes, ni te cases ni te embarques.],
-  [*Los avisos.* La mariposa negra que entra en la casa anuncia un muerto, y no se mata: se saca con cuidado. Cuando la lechuza canta, alguien muere.],
-  [*El 31 de diciembre.* Doce uvas con las doce campanadas, ropa interior amarilla, lentejas en la cartera y una vuelta a la manzana con la maleta para viajar el año que viene. La casa se barre hacia la calle, para que el año viejo se lleve lo malo.],
-)
-
-En el mundo de los Malditos, algunas de estas cosas sirven. No todas, y nunca del todo: la sábila no detiene a un espanto, pero hay cosas que no cruzan una puerta bien cuidada, y más de un Maldito lleva su cinta roja amarrada en la muñeca. El Libro de Reglas lo dice a su manera: un poco de folclore urbano basta para quitarse la _Mala Suerte_ (#lr(<c4-ES-03587>)).
-
-=== Santos y fiestas
-
-Caracas es católica a su manera: se bautiza, se casa y se entierra por la Iglesia, y le reza a quien haga falta. En los hospitales hay estampas de José Gregorio Hernández, el médico de los pobres al que en 1919 atropelló en La Pastora uno de los pocos carros de la ciudad, y a él se le piden las curas que los médicos ya no pueden prometer (ver «La Pastora»). En los mercados se venden velas, esencias y estatuillas de María Lionza, la reina de la montaña de Sorte, y en muchas casas hay un altar donde los santos de la Iglesia comparten repisa con la Corte India y la Corte Negra. Toda promesa se paga: el que pidió sube de rodillas, se viste de morado o carga al santo, y el que no paga sabe que le van a cobrar.
-
-El año tiene sus fechas. En Carnaval la ciudad se vacía hacia la playa. En Semana Santa los palmeros de Chacao bajan del Ávila con las palmas del Domingo de Ramos, aunque este año no bajaron (ver «Chacao»), y el Miércoles Santo media ciudad se viste de morado para acompañar al Nazareno de San Pablo (ver «La basílica de Santa Teresa»). En diciembre suenan las gaitas, se hacen hallacas en familia aunque este año falte alguien en la mesa, y la pólvora no deja dormir a nadie hasta el amanecer del primero de enero.
-
-En octubre empieza el béisbol, y la ciudad se divide en dos bandos: Leones del Caracas o Navegantes del Magallanes. En una familia puede haber de las dos cosas, como puede haber gente de los dos lados de la política, pero nadie se aleja de una prima por ser del Magallanes.
-
-A pesar de todo, o por todo eso, Caracas es una ciudad que se quiere. Los domingos el Ávila se llena de gente que sube a pie; en los bloques los vecinos se turnan para el agua, en los barrios se hacen fiestas de cuadra, y en cualquier cola alguien termina contándole su vida a un desconocido. Los caraqueños no esperan que la ciudad los salve. Se salvan entre ellos, un favor a la vez.
 
 #sidebar(title: [2010, mes a mes])[
   #set par(first-line-indent: 0pt, hanging-indent: 9pt)
@@ -212,14 +220,6 @@ A pesar de todo, o por todo eso, Caracas es una ciudad que se quiere. Los doming
   *Todo el año.* El agua por turnos, desde noviembre de 2009; los apagones sin aviso; los muertos del fin de semana; las colas; los que se van.
 ]
 
-== La Caracas de los Malditos
-
-Nadie manda en la Caracas de los Malditos. No hay un príncipe en una torre, ni un consejo que se reúna a puerta cerrada, ni un tratado firmado con sangre que diga de quién es cada parroquia. El que llega a la ciudad preguntando ante quién tiene que presentarse pronto descubre que la respuesta es «ante todo el mundo», y que eso es mucho peor. La sociedad de los Malditos de Caracas no es una gran conspiración, sino un patrón de hilos entrecruzados y nudos obstinados: conspiraciones pequeñas y no tan pequeñas que se enredan con las vidas de millones de personas en un valle estrecho, con una montaña encima y el mar detrás.
-
-Cada Familia tiene su gente, sus intereses, sus negocios y sus deudas; cada barrio, sus Malditos. Las cortes del este se creen las únicas, los barrios del oeste no les piden permiso, los Muertos del sur cobran sus favores a quien sea y los del Litoral vigilan la puerta por donde entra todo. Lo que los mantiene más o menos en paz no es una autoridad, sino unas reglas que nadie escribió, unos pactos que nadie firmó y unos favores que nadie olvida. En Caracas eso tiene nombre, y los Malditos lo usan igual que los mundanos: palanca. El que tiene palanca entra, consigue, cobra y sale. El que no la tiene, espera y hace cola.
-
-Es una manera de vivir que los Malditos aprendieron de la ciudad, o que la ciudad aprendió de ellos. En 2010, en Caracas mandan muchos y no manda nadie, incluso en el plano mundano, y los Malditos de la ciudad tienen que aprender a moverse por esta telaraña compleja y llena de trampas. Esta parte cuenta lo que hace falta para orientarse en ella: cuántos son, qué reglas respetan o pretenden respetar, dónde se puede hablar sin mucho peligro, qué Familias viven en la ciudad, quiénes son sus líderes, quién los caza y cómo se siente, en 2010, la maldición de Caracas.
-
 === ¿Cuántos son?
 
 Nadie sabe cuántos Malditos hay en Caracas, y el que dice saberlo miente o está vendiendo algo. Son pocos, como en todas partes: la mayoría de los caraqueños pasa la vida sin cruzarse con uno, o sin darse cuenta cuando lo hace. Pero en Caracas se concentran más que en el resto del país, por la misma razón por la que en Caracas hay más de todo. Desde que el petróleo vació los campos, el país entero se vino a la capital: los guaros, los andinos, los orientales, los llaneros, los maracuchos, la gente de los pueblos que se quedaron sin nadie. Los Malditos vinieron con ellos, o detrás de ellos. En la capital hay más gente entre la que esconderse, más dinero, más ruido, más miedo y más soledad, y una maldición que en un pueblo se nota en una semana, en Caracas pueden pasar años antes de que alguien la note.
@@ -230,43 +230,23 @@ Este libro nombra a los Malditos más resaltantes: los que tienen zonas, negocio
 
 === Las reglas de la ciudad
 
-Cada zona de Caracas tiene sus reglas, y el Recorrido cuenta las más conocidas (ver «Las reglas de cada zona»). Pero también hay unas pocas que conocen todos los Malditos de la ciudad, vengan de donde vengan, y que casi todos tratan de seguir.
+Hay unas pocas reglas que conocen todos los Malditos de la ciudad, vengan de donde vengan, y que casi todos tratan de seguir.
 
-La primera: *todo tiene dueño*, y casi nunca es un Maldito, sino el gobierno, los colectivos, una banda de malandros, un sindicato, una línea de por puestos, un consejo comunal, un comerciante, un magnate empresarial. Un Maldito con dos dedos de frente no se mete con ellos sin un motivo. Lo que sí reclaman los Malditos, aunque no siempre con éxito, son los espacios liminales: cuando se descubre uno dentro de la propiedad de un mundano, tarde o temprano alguien busca hacerse con él. Y, al final, cada Familia y cada Maldito reclama su cuadra, su quinta, su negocio o su pasillo del Metro. La costumbre probablemente viene de los Primordiales, pero en Caracas la respetan de distintas maneras: en el oeste se pide permiso, en el este se espera la invitación, en los cerros se sabe de quién es cada loma y al Ávila se le pide permiso como a una persona. El que entra a cazar, a buscar a alguien o a esconderse en el terreno de otro sin avisar no comete un delito, porque en Caracas no hay jueces para eso: se gana un enemigo, y en esta ciudad los enemigos cobran. Lo peor que se puede decir de un Maldito en Caracas es que caza sin respetar territorios ni acuerdos.
+La primera: *antes de meterte, pregunta*. En Caracas no todo tiene dueño, o no uno que se vea: hay edificios abandonados, terrenos baldíos, quebradas, plazas y terrenos públicos que, por ser de todos, no son de nadie. Pero casi todo lo que vale algo tiene a alguien detrás, y casi nunca es un Maldito, sino el gobierno, los colectivos, una banda de malandros, un sindicato, una línea de por puestos, un consejo comunal, un comerciante, un magnate empresarial. Un Maldito con dos dedos de frente no se mete con ellos sin un motivo. Lo que sí reclaman los Malditos, aunque no siempre con éxito, son los espacios liminales: cuando se descubre uno dentro de la propiedad de un mundano, tarde o temprano alguien busca hacerse con él. Y cada Familia y cada Maldito reclama su cuadra, su quinta, su negocio o su pasillo del Metro, sin cartel en la puerta. La costumbre probablemente viene de los Primordiales. El que entra a cazar, a buscar a alguien o a esconderse en un lugar sin averiguar antes de quién es no comete un delito, porque en Caracas no hay jueces para eso: se gana un enemigo, y en esta ciudad los enemigos cobran. Lo peor que se puede decir de un Maldito en Caracas es que caza sin respetar territorios ni acuerdos.
 
-La segunda: *no se calienta la zona*. Así lo dicen los malandros cuando un tiroteo de más trae a la policía al barrio, y así lo dicen los Malditos. Nadie le pide cuentas a otro por lo que hace mientras lo que haga no atraiga sobre todos la atención de las autoridades, la prensa, los venadores o algo peor. En 2010 cumplir con esta regla cuesta cada vez más: cualquiera tiene un teléfono con cámara, los programas de misterio buscan fantasmas y otros fenómenos extraños, y videos borrosos de cuelgue hecho extraño puede dar la vuelta al país en una semana. El corolario de esta regla es limpiar el reguero que se deja antes de que se vuelva un polvorín.
+La segunda: *no se calienta la zona*. Así lo dicen los malandros cuando un tiroteo de más trae a la policía al barrio, y así lo dicen los Malditos. Nadie le pide cuentas a otro por lo que hace mientras lo que haga no atraiga sobre todos la atención de las autoridades, la prensa, los venadores o algo peor. Por eso se caza en la calle, en el bar o en la autopista, y nunca en la casa de nadie: el que se lleva a alguien de su casa trae a la policía, a la prensa y a los cazadores a la cuadra de todos. En 2010 cumplir con esta regla cuesta cada vez más: cualquiera tiene un teléfono con cámara, los programas de misterio buscan fantasmas y otros fenómenos extraños, y videos borrosos de cuelgue hecho extraño puede dar la vuelta al país en una semana. El corolario de esta regla es limpiar el reguero que se deja antes de que se vuelva un polvorín.
 
 La tercera: *lo que se debe se paga*. La palanca funciona porque las deudas se cobran. Un favor de un Maldito es una deuda, una promesa a un santo es una deuda, una apuesta perdida es una deuda, y en Caracas todas se pagan, tarde o temprano, en la moneda que sea acordada.
-
-#sidebar(title: [Las reglas de cada zona])[
-  Los Malditos de cada zona tienen además costumbres propias. No son un código ni son las únicas: el Recorrido recoge tres por zona, las que más se oyen y las que mejor dicen qué les importa a sus Malditos. Aquí van resumidas.
-
-  *El Centro* (ver «Los Malditos del Centro»): en la plaza no se caza; el que tiene el sello manda; debajo están los muertos.
-
-  *El Oeste* (ver «Los Malditos del Oeste»): primero se pide permiso; lo que el centro bota, el oeste lo recoge; el monte está arriba.
-
-  *El Sur* (ver «Los Malditos del Sur»): al muerto se le deja pasar; la autonomía se respeta; lo que se apuesta se paga.
-
-  *El Este* (ver «Los Malditos del Este»): se entra con invitación; el escándalo no sale de la casa; al cerro se sube con permiso.
-
-  *Los Cerros* (ver «Los Malditos de los Cerros»): cada loma tiene dueño; a nadie se le saca de su casa; lo enterrado allí se deja.
-
-  *El Ávila* (ver «Los Malditos del Ávila»): al Ávila se le pide permiso; en la cumbre no se agrede; en la montaña no se prende candela.
-
-  *El Litoral* (ver «Los Malditos del Litoral»): nada debe entrar por aire o mar sin que alguien lo sepa; el mar no perdona a los que lo olvidan; la montaña todavía tiene hambre.
-
-  La periferia no tiene reglas comunes: cada pueblo tiene las suyas, y sus Malditos respetan las de Caracas cuando vienen a la ciudad.
-]
 
 === Terreno neutral
 
 No todo lugar de los Malditos tiene dueño; hay lugares que son de todos, y por eso de nadie. En ellos ningún Maldito se alza contra otro, y dos enemigos pueden sentarse a hablar sin cuidarse la espalda. Nada los protege más que el miedo a lo que pasaría si estos lugares dejaran de ser seguros. El que rompe una tregua no se gana un enemigo, sino a todos. Solo uno de ellos no depende del miedo, porque es una fisura: el Remanso, cerca del pico Naiguatá.
 
-*La plaza Bolívar.* Es la tregua más vieja de la ciudad, y según los Nefilim se acordó entre los escombros del terremoto de 1812. Cualquiera puede citar a otro en la plaza, y el citado puede ir sin miedo. La guarda doña Clementina Mijares, una Nefilim que atiende un puesto de fotocopias y timbres fiscales a media cuadra de Gradillas y anota en un libro de actas cada encuentro y cada trato (ver «La plaza Bolívar»).
+*La plaza Bolívar.* Es la tregua más vieja dentro de la ciudad, y según los Nefilim se acordó entre los escombros del terremoto de 1812. Cualquiera puede citar a otro en la plaza, y el citado puede ir sin miedo. La guarda doña Clementina Mijares, una Nefilim que atiende un puesto de fotocopias y timbres fiscales a media cuadra de Gradillas y anota en un libro de actas cada encuentro y cada trato (ver «La plaza Bolívar»).
 
 *La Ciudad Universitaria.* Entre las puertas de la Central rige la autonomía: nadie caza, ninguna Familia reclama una facultad y nadie se lleva a nadie a la fuerza. Los Malditos del sur extienden la regla a la mesa redonda del Castillo Monte Líbano y al paseo de Los Próceres los domingos (ver «La Ciudad Universitaria»).
 
-*El Hotel Humboldt.* En la cumbre del Ávila nadie agrede a nadie, por ninguna deuda de abajo, ni de Caracas ni del Litoral, y desde hace medio siglo los Malditos de la ciudad y los de la costa suben al hotel vacío cuando tienen que hablar. Cuida la tregua Víctor Moreno, un Muerto de los Guardianes que vigila el hotel desde 1979 (ver «El Hotel Humboldt»).
+*La cumbre del Ávila.* En la cumbre del Ávila nadie agrede a nadie, por ninguna deuda de abajo, ni de Caracas ni del Litoral. La tregua es más vieja que la ciudad: ya la respetaban los Malditos de los pueblos indígenas del valle y de la costa. Desde hace medio siglo, los Malditos de la ciudad y los de la costa suben al Hotel Humboldt vacío cuando tienen que hablar. Cuida la tregua Víctor Moreno, un Muerto de los Guardianes que vigila el hotel desde 1979 (ver «El Hotel Humboldt»).
 
 *El Remanso de Naiguatá.* A unos quinientos metros del Anfiteatro del Naiguatá, fuera de todo sendero, hay un claro que no sale en ningún mapa y cuyo camino solo conocen los Malditos. Es una fisura (#lr(<c1-ES-00978>)), el único terreno neutral de la ciudad que nadie puede romper (ver «El pico Naiguatá»).
 
@@ -275,26 +255,6 @@ No todo lugar de los Malditos tiene dueño; hay lugares que son de todos, y por 
 *La quinta de la señora Amparo Núñez.* En La Castellana, detrás de un muro cubierto de buganvilla, la quinta de esta Nefilim es un asilo: allí esconde a los Proscritos que huyen de los arcontes, y dice que no es territorio de nadie, como una embajada. Nadie se ha atrevido a probar lo contrario (ver «Altamira y La Castellana»).
 
 *Los velorios de Misia Eloína.* Nadie recuerda que dos Malditos hayan peleado en uno de los grandes velorios que las Sombras celebran en una funeraria de La Florida. Para entrar hay que llegar con una historia que valga la pena (ver «Chacaíto y La Florida»).
-
-#sidebar(title: [Al recién llegado])[
-  «Lo primero, mijo, es que en Caracas nadie te va a decir las reglas: te las tienes que aprender. Yo te digo algunas gratis, porque hoy amanecí de buenas.
-
-  Saluda. Al vigilante, a la señora de la bodega, al muchacho que cuida la escalera. Nunca sabes si alguno de ellos es de nosotros.
-
-  Pide permiso, aunque te digan que no hace falta. Sobre todo cuando te digan que no hace falta.
-
-  No le prometas nada a un santo que no puedas pagar, ni a un muerto, ni a mí.
-
-  Si te citan en la plaza Bolívar, ve. Si no vas, la próxima cita no será en la plaza.
-
-  Cuando se vaya la luz, quédate donde estás. Lo que camina en los apagones no es de nadie, y no respeta ninguna regla.
-
-  No le creas a nadie que te diga que manda en Caracas. Y si te lo dice muy seguro, huye.
-
-  Y paga tus fotocopias.»
-
-  _— Doña Clementina Mijares, a un Proscrito recién llegado de Maracaibo, en su puesto cerca de la esquina de Gradillas_
-]
 
 === Las Familias en Caracas
 
@@ -314,7 +274,7 @@ Los Proscritos llevan el Afuera en la sangre, y en Caracas pocos les preguntan p
 
 ==== Los Primordiales
 
-Para los Primordiales el territorio es la vida, y de ellos viene la regla de que todo tiene dueño. En El Silencio, Yusleidy Pinto, una buhonera joven de la _Camada de Lyka_, protege con su pandilla de «vigilantes» unas cuadras de la avenida Baralt sin cobrarles nada a los vecinos, y los malandros saben que allí no conviene atracar a nadie después de las diez (ver «El Silencio y la avenida Baralt»); en El Valle, la Negra Yolimar convirtió en manada a una docena de muchachos furiosos en un gimnasio de boxeo (ver «El Valle»). Otra Lyka, la abuela Saturnina, que dice tener ochenta años, exige paz en su montaña de El Volcán, y todos la temen y la respetan (ver «El Volcán y los caseríos»). Desde los tejados de La Pastora, donde sus gatos son los dueños, las hermanas Landaeta, tres _Esfinges_ solteronas que no salen de su casa de la esquina de Dos Pilitas, deciden quién sube por la cuesta y quién se queda perdido en ella (ver «La Pastora»), y en el zoológico de Caricuao, Yamileth González, la cuidadora de los felinos, trata al jaguar y a los pumas como a su corte (ver «Caricuao»). La doctora Mireya Salcedo, de los _Hydes_, estudia la maldición como una enfermedad tropical en el Instituto de Medicina Tropical (ver «La Ciudad Universitaria»), y con los suyos sube como quien va a misa a las ruinas de la Hacienda Buena Vista, a buscar la fórmula que Knoche se llevó a la tumba (ver «La Hacienda Buena Vista»). _Las Ocho Manos_ no tienen jefe, sino oídos: la señora Aracelis Mora vende café en el Mercado de Coche desde 1971, Teófilo Antequera es conserje en Los Palos Grandes, y en los sótanos del Helicoide hay alguien que oye toda la ciudad y cuyo nombre ni ellos mismos dicen (ver «El Helicoide»). En La Guaira, doña Nieves Brito, de la _Progenie de Vodník_, dirige a los Brito de Punta de Mulatos desde su casa frente al muelle, y nada sale del puerto sin que ella lo sepa: contrabandean de todo, de lo mundano a lo mágico (ver «El puerto de La Guaira»). En Santa Mónica, los Ros, una familia de _Rapaces_, guardan en sus cuatro quintas una biblioteca que pocos de afuera han visto, y desde que recientemente apareció muerta la tía Ondina, su matriarca, nadie manda y se vigilan entre ellos (ver «Los Chaguaramos y Santa Mónica»).
+Para los Primordiales el territorio es la vida, y de ellos viene la costumbre de preguntar antes de meterse en un lugar. En El Silencio, Yusleidy Pinto, una buhonera joven de la _Camada de Lyka_, protege con su pandilla de «vigilantes» unas cuadras de la avenida Baralt sin cobrarles nada a los vecinos, y los malandros saben que allí no conviene atracar a nadie después de las diez (ver «El Silencio y la avenida Baralt»); en El Valle, la Negra Yolimar convirtió en manada a una docena de muchachos furiosos en un gimnasio de boxeo (ver «El Valle»). Otra Lyka, la abuela Saturnina, que dice tener ochenta años, exige paz en su montaña de El Volcán, y todos la temen y la respetan (ver «El Volcán y los caseríos»). Desde los tejados de La Pastora, donde sus gatos son los dueños, las hermanas Landaeta, tres _Esfinges_ solteronas que no salen de su casa de la esquina de Dos Pilitas, deciden quién sube por la cuesta y quién se queda perdido en ella (ver «La Pastora»), y en el zoológico de Caricuao, Yamileth González, la cuidadora de los felinos, trata al jaguar y a los pumas como a su corte (ver «Caricuao»). La doctora Mireya Salcedo, de los _Hydes_, estudia la maldición como una enfermedad tropical en el Instituto de Medicina Tropical (ver «La Ciudad Universitaria»), y con los suyos sube como quien va a misa a las ruinas de la Hacienda Buena Vista, a buscar la fórmula que Knoche se llevó a la tumba (ver «La Hacienda Buena Vista»). _Las Ocho Manos_ no tienen jefe, sino oídos: la señora Aracelis Mora vende café en el Mercado de Coche desde 1971, Teófilo Antequera es conserje en Los Palos Grandes, y en los sótanos del Helicoide hay alguien que oye toda la ciudad y cuyo nombre ni ellos mismos dicen (ver «El Helicoide»). En La Guaira, doña Nieves Brito, de la _Progenie de Vodník_, dirige a los Brito de Punta de Mulatos desde su casa frente al muelle, y nada sale del puerto sin que ella lo sepa: contrabandean de todo, de lo mundano a lo mágico (ver «El puerto de La Guaira»). En Santa Mónica, los Ros, una familia de _Rapaces_, guardan en sus cuatro quintas una biblioteca que pocos de afuera han visto, y desde que recientemente apareció muerta la tía Ondina, su matriarca, nadie manda y se vigilan entre ellos (ver «Los Chaguaramos y Santa Mónica»).
 
 ==== Los Hechiceros
 
@@ -337,6 +297,26 @@ En Caracas se le dice mayor al Maldito que lleva tanto tiempo en la ciudad que l
   [*La profesora Nancy Albornoz*, Custodia, a la que los suyos llaman Palma y tratan de «venerado saúco». Lleva cuarenta años cuidando el palmetum del Jardín Botánico, y no piensa salvarlo de la sequía (ver «La Ciudad Universitaria»).],
   [*Don Jaume Gilabert*, de La Premiere. Llegó de Barcelona en 1946 con una maleta y un apellido, levantó los hoteles de la familia y, desde la suite que nunca se alquila de su hotel de Altamira, decide qué gala se hace, a quién se le dan becas y a qué pariente se le cierra el grifo. Sus nietos le dicen _l'avi_ (ver «Altamira y La Castellana»).],
 )
+
+#sidebar(title: [Al recién llegado])[
+  «Lo primero, mijo, es que en Caracas nadie te va a decir las reglas: te las tienes que aprender. Yo te digo algunas gratis, porque hoy amanecí de buenas.
+
+  Saluda. Al vigilante, a la señora de la bodega, al muchacho que cuida la escalera. Nunca sabes si alguno de ellos es de nosotros.
+
+  Pide permiso, aunque te digan que no hace falta. Sobre todo cuando te digan que no hace falta.
+
+  No le prometas nada a un santo que no puedas pagar, ni a un muerto, ni a mí.
+
+  Si te citan en la plaza Bolívar, ve. Si no vas, la próxima cita no será en la plaza.
+
+  Cuando se vaya la luz, quédate donde estás. Lo que camina en los apagones no es de nadie, y no respeta ninguna regla.
+
+  No le creas a nadie que te diga que manda en Caracas. Y si te lo dice muy seguro, huye.
+
+  Y paga tus fotocopias.»
+
+  _— Doña Clementina Mijares, a un Proscrito recién llegado de Maracaibo, en su puesto cerca de la esquina de Gradillas_
+]
 
 Hay otros mayores, menos conocidos fuera de su Familia, como doña Chela, una Sombra que lleva en el Cementerio General del Sur más años de los que confiesa (ver «El Cementerio General del Sur»), o la señora Romania Ponte, una Maven que convierte en fiesta los velorios del Cementerio del Este (ver «El Cementerio del Este»).
 
@@ -370,8 +350,13 @@ Para los mundanos, 2010 es el año de los apagones, del agua por turnos y, al fi
 
 Y sin embargo, la ciudad aguanta. En los bloques, los vecinos se turnan para subir el agua por las escaleras; en El Valle, una docena de muchachos que iban a matar o a morir boxean de noche en un gimnasio; en Macuto, un comedor da almuerzo a cien personas; en Petare, un muerto carga al Nazareno cada Miércoles Santo. Los Malditos de Caracas no salvan la ciudad, y casi ninguno lo intenta. Pero muchos han descubierto lo mismo que sus vecinos: que nadie se salva solo, y que una maldición, como un apagón, se aguanta mejor acompañado.
 
-// The chapter ends on a left page, and the Recorrido's opener needs one: a full-page photo fills the right page
-// between them, which would otherwise be blank. The page break first: without it the float went onto the chapter's
-// last page and pushed its text over.
+// A photo at the foot of the chapter's last page, p. 22 (Jose, 2026-12-11): a 2010 storm over the Ávila, for «La
+// maldición de la ciudad». Called at the end, so it lands on that page; the most that keeps the page's text on it.
+#art-bottom("avila-tormenta-rayos-2010", height: 255pt, focus: (0.5, 0.5))
+
+// The chapter ends on a left page (2026-12-11), and the Recorrido's opener needs one: a full-page photo fills the
+// right page between them, which would otherwise be blank. The page break first, or the float lands on the
+// chapter's last page and pushes its text over. (The Hotel Humboldt side photo that filled p. 24 before the page
+// references is left out; it stays on the site.)
 #book-only(pagebreak(weak: true))
 #art-page("avila-anochecer-este", focus: (0.5, 0.5))[]

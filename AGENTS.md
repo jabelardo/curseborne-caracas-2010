@@ -82,6 +82,9 @@ keys, these docs, commit messages) is **English**.
 - **Page references:** few (Jose, 2026-12-06). Cite the Core with `#lr(<label>)` only where a reader has to look
   something specific up, such as an adversary's stat block; never for the game's widespread concepts (Lineages,
   Families, liminalities, curses, the Afuera). The subtitles of places carry none.
+  Cross-references within the book are written «(ver «Nombre»)»; the PDF prints them as «(pág. N)», linked
+  (`page-refs`, Jose, 2026-12-11), and the site as named links. Use a name the site knows (a place, an «Ejemplo:»
+  site, a heading or a sidebar title): an unknown one prints in red with «??».
 - **Page-only adjustments go inside `book-only()`**, such as breaks, sizes and placed art, so the HTML export (site,
   Foundry) skips them.
 - **HTML branches:** what the website needs from the template goes in `context if target() == "html" {…} else

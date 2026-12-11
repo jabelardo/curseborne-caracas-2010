@@ -41,11 +41,13 @@ En 2010, en las conversaciones de la ciudad, «el oeste» y «el este» son tamb
 
 En el oeste no hay cortes ni mayores con despacho, como en el centro. Hay barrios, y cada barrio tiene sus Malditos: los que nacieron aquí, los que llegaron huyendo de otra parte y los que vinieron a parar aquí porque en otra parte sobraban.
 
-La primera regla es la del cerro: *primero se pide permiso*. El Maldito que viene a cazar, a buscar a alguien o a esconderse en un barrio que no es el suyo tiene que pedirle permiso a quien manda en él, que a veces es otro Maldito y a veces no: una vieja con una bodega, un pastor, el muchacho que vigila la entrada de la escalera. El que no pide permiso puede entrar, pero no sabe si va a salir.
+En el oeste, saber de quién es cada cosa es fácil para el que vive en el barrio y casi imposible para el que llega. Quien manda en una escalera a veces es otro Maldito y a veces no: una vieja con una bodega, un pastor, el muchacho que vigila la entrada. Al forastero se le recibe, pero el que viene a cazar, a buscar a alguien o a esconderse sin preguntar antes puede entrar, y no sabe si va a salir.
 
-La segunda la aprendieron de la ciudad: *lo que el centro bota, el oeste lo recoge*. Caracas siempre echó hacia el oeste a los locos, los presos, los tísicos, las fábricas, los pobres que desalojaba. Los Malditos hicieron lo mismo. Al oeste llegan los exiliados de las cortes del este, los que rompieron un trato, los que perdieron a su Familia, los que no tienen dónde caerse muertos. Aquí nadie pregunta de dónde viene uno, pero todos se acuerdan de lo que hace.
+Lo que el centro bota, el oeste lo recoge. Caracas siempre echó hacia el oeste a los locos, los presos, los tísicos, las fábricas, los pobres que desalojaba. Los Malditos hicieron lo mismo. Al oeste llegan los exiliados de las cortes del este, los que rompieron un trato, los que perdieron a su Familia, los que no tienen dónde caerse muertos. Aquí nadie pregunta de dónde viene uno, pero todos se acuerdan de lo que hace. En el este todo es a puerta cerrada y con lista de invitados; en el oeste hasta las fiestas son de todo el que llegue, a menos que el que la da diga lo contrario.
 
-La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los últimos ranchos de Catia, de La Vega o de Caricuao empieza el monte, y del monte baja de todo: el frío, la neblina, los animales y lo que viene del Afuera. Los barrios del oeste son la primera línea. Cuando algo baja del cerro, primero se lo encuentran ellos, y en el este nadie se entera hasta que ya no tiene remedio.
+Y arriba está el monte. Detrás de los últimos ranchos de Catia, de La Vega o de Caricuao empieza el monte, y del monte baja de todo: el frío, la neblina, los animales y lo que viene del Afuera. Los barrios del oeste son la primera línea. Cuando algo baja del cerro, primero se lo encuentran ellos, y en el este nadie se entera hasta que ya no tiene remedio.
+
+Cuando la neblina baja del monte, en los barrios del oeste se cierran las ventanas y se mete a los niños, y nadie sale a ver qué trae: dicen que el que se asoma ve a alguien que conoce, y que ese alguien ya está muerto.
 
 #sidebar(title: [Subir al cerro])[
   En el oeste, buena parte de la gente vive en el cerro: en barrios que empezaron como ranchos de tablas y zinc y que hoy son casas de bloque rojo que crecen piso a piso, pegadas unas a otras, sin frisar, con platabandas donde se tiende la ropa y se vuela papagayo. No hay calles sino escaleras, callejones y veredas; a los sectores altos se sube en los jeeps por puesto, que arrancan cuando se llenan, o a pie, contando escalones. Las direcciones no tienen número: «subiendo por la escalera de la bodega, la casa azul después del poste».
@@ -613,7 +615,7 @@ La tercera la saben hasta los niños: *el monte está arriba*. Detrás de los ú
   En 2010, Macarao es Caracas y no lo parece: la gente baja cada mañana en metro o en autobús al centro y vuelve de noche, y arriba, a pocos minutos, empieza un bosque donde no hay nadie. La iglesia sigue esperando, y el parque sigue dándole agua a una ciudad que no sabe de dónde le llega.
 ]
 
-// El Oeste's text ends on p. 64 (Jose, 2026-12-07): Macarao's photo, a side panel before, takes the whole page after
-// it, before El Sur's opener. The break first, or the float lands on p. 64.
-#book-only(pagebreak(weak: true))
-#art-page("macarao-pinar")[]
+// 2026-12-11: El Oeste's text now spills a few lines onto the page that held Macarao's full-page photo, before El
+// Sur's opener; the photo is left out (it stays on the site), so the zones after keep their sides.
+// #book-only(pagebreak(weak: true))
+// #art-page("macarao-pinar")[]
