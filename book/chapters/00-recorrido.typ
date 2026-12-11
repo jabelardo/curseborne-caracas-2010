@@ -1,10 +1,3 @@
-// Capítulo tres: El Recorrido. Written by Claude for Jose's review (2026-12-06); not approved yet.
-// The gazetteer became chapter three (Jose, 2026-12-06). This file holds its opener, a short introduction and
-// «Cómo leer un lugar», moved here from the Introducción (Jose, 2026-12-06); the eight zones follow in their own
-// files, each with its one-page opener. The opener's photo and fiction were «La Caracas de los Malditos»'s, freed
-// when that chapter became the second part of chapter two: the city's rules suit the Recorrido, whose zones each
-// open with theirs. No photo over the title: the introduction and «Cómo leer un lugar» must fit on one page, or every
-// zone page after it swaps sides and the zones' side art lands in an inner column.
 #import "../template.typ": *
 
 #chapter-opener(
