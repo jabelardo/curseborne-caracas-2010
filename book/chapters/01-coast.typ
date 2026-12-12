@@ -31,7 +31,7 @@ En diciembre de 1999 llovió durante días sobre la montaña. Las quebradas baja
 Y sin embargo la gente se quedó. Volvió a pintar las fachadas, a montar el kiosco de empanadas frente a la playa, a bajar los domingos con la cava y la familia completa, aunque cada aguacero los ponga a mirar el cerro.
 
 #sidebar(title: [El estado Vargas en 2010])[
-  En 2010 la costa central se llama estado Vargas, en honor al médico y presidente José María Vargas; el nombre de estado La Guaira llegará años después. Vargas se separó del antiguo Distrito Federal en 1998, primero como territorio federal y, desde el último día de ese año, como estado, y tiene un solo municipio, también llamado Vargas, con once parroquias que van de Carayaca, al oeste, hasta Caruao, al este. Su capital es La Guaira. Casi toda su gente vive en la franja estrecha entre el mar y la montaña, y casi toda trabaja para el puerto, el aeropuerto o Caracas.
+  En 2010 la costa central se llama estado Vargas, en honor al médico y presidente José María Vargas; el nombre de estado La Guaira llegará años después. Vargas se separó del antiguo Distrito Capital en 1998, primero como territorio federal y, desde el último día de ese año, como estado, y tiene un solo municipio, también llamado Vargas, con once parroquias que van de Carayaca, al oeste, hasta Caruao, al este. Su capital es La Guaira. Casi toda su gente vive en la franja estrecha entre el mar y la montaña, y casi toda trabaja para el puerto, el aeropuerto o Caracas.
 ]
 
 == Los Malditos del Litoral
