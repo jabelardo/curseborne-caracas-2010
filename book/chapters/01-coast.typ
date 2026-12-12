@@ -1,7 +1,3 @@
-// Capítulo: El Litoral (pilot zone). Written by Claude for Jose's review (2026-12-06); not approved yet.
-// Real facts are checked in notes/research/ (litoral-facts.md, knoche.md; Naiguatá and the two ends of the coast:
-// gaps-sucre-coast-facts.md); what is invented is listed in CHANGELOG.md.
-// Order of the places: the walk from Caracas, west to east.
 #import "../template.typ": *
 
 #zone-opener(
@@ -28,7 +24,7 @@
 
 = El Litoral
 
-Del otro lado del Ávila, donde la montaña cae casi a pico sobre el Caribe, una franja de tierra de pocos cientos de metros de ancho, a veces un par de kilómetros, sostiene todo lo que entra y sale de Caracas: el puerto de La Guaira, el aeropuerto de Maiquetía, la planta eléctrica de Tacoa, la autopista que se mete en la montaña por los túneles de Boquerón. Para el caraqueño, el Litoral es la playa del domingo y el lugar por donde uno se va del país. Para quienes viven allí, es una casa construida sobre el lecho de una quebrada.
+Del otro lado del Ávila, donde la montaña cae casi de picada sobre el Caribe, se encuentra  una franja de tierra de pocos cientos de metros de ancho, a veces un par de kilómetros, sostiene todo lo que entra y sale de Caracas: el puerto de La Guaira, el aeropuerto de Maiquetía, la planta eléctrica de Tacoa, la autopista que se mete en la montaña por los túneles de Boquerón. Para el caraqueño, el Litoral es la playa del domingo y el lugar por donde uno se va del país. Para quienes viven allí, es una casa construida sobre el lecho de una quebrada.
 
 En diciembre de 1999 llovió durante días sobre la montaña. Las quebradas bajaron convertidas en ríos de lodo y piedras del tamaño de un carro, y se llevaron barrios enteros hasta el mar. Pueblos como Carmen de Uria dejaron de existir. Diez años después, el Litoral sigue reconstruyéndose a medias: hoteles cerrados, edificios con la marca del barro a media altura, playas donde todavía aparece de vez en cuando algo que se llevó la montaña.
 
