@@ -40,7 +40,7 @@ Ningún Maldito manda en todo el Litoral, y todos lo necesitan. Por aquí llegan
 
 Muy poco entra por Maiquetia sin que alguien de los Malditos lo sepa. Taxistas, maleteros, aduaneros, vendedores de café y muchachos de las colas forman una maraña de ojos que nadie dirige del todo pero que vende que ve a la Red, la Familia de los contactos. La Red vende a su vez esa información a quien pueda pagarlo: don Severo Iturriza y sus Ascetas, la corte de la Casa Báthory, los Herederos que todavía quedan en la ciudad. Un Maldito que llega, si no es cuidadoso, antes de salir del estacionamiento, ya alguien en Caracas sabe su nombre.
 
-La Progenie de Vodník vive en la orilla desde antes del puerto, y la orilla le pertenece aunque ningún papel lo diga. Quien hace negocios en el agua le paga, de una forma o de otra: el mar no perdona a los que se olvidan de él.
+La Progenie de Vodník vive en la orilla desde que llegaron por el puerto en  tal época, y la orilla le pertenece aunque ningún papel lo diga. Quien hace negocios en el puerto les paga, de una forma o de otra: el mar no perdona a los que se olvidan de él.???
 
 Hay algo que nadie dice en voz alta: los del 99 no se han ido todos. Algunos de los muertos que se llevó el deslave siguen cerca, unos en las casas que fueron suyas y otros en el cauce de las quebradas, y en las ruinas de Carmen de Uria el pueblo vuelve de noche. Cuando la quebrada suena de noche, en el Litoral nadie duerme: dicen que así sonaba antes del deslave, y que el que se duerme con la quebrada sonando amanece del otro lado.
 
