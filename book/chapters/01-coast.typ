@@ -38,7 +38,7 @@ Y sin embargo la gente se quedó. Volvió a pintar las fachadas, a montar el kio
 
 Ningún Maldito manda en todo el Litoral, y todos lo necesitan. Por aquí llegan los parientes de lejos, los encargos que no deben pasar por la aduana y los que huyen sin mirar atrás. Los mayores del valle lo tratan como una puerta: no les importa quién vive en ella, sino quién la cruza.
 
-Por Maiquetía no nada entra sin que alguien lo sepa. Taxistas, maleteros, aduaneros, vendedores de café y muchachos de las colas forman una red de ojos que nadie dirige del todo y todos pagan. La Red, la Familia de los contactos, vende lo que esos ojos ven a quien pueda pagarlo: don Severo Iturriza y sus Ascetas, la corte de la Casa Báthory, los Herederos que todavía quedan en la ciudad. Un Maldito que llega sin avisar descubre, antes de salir del estacionamiento, que alguien en Caracas ya sabe su nombre.
+Muy poco entra por Maiquetia sin que alguien de los Malditos lo sepa. Taxistas, maleteros, aduaneros, vendedores de café y muchachos de las colas forman una maraña de ojos que nadie dirige del todo pero que vende que ve a la Red, la Familia de los contactos. La Red vende a su vez esa información a quien pueda pagarlo: don Severo Iturriza y sus Ascetas, la corte de la Casa Báthory, los Herederos que todavía quedan en la ciudad. Un Maldito que llega, si no es cuidadoso, antes de salir del estacionamiento, alguien en Caracas ya sabe su nombre.
 
 La Progenie de Vodník vive en la orilla desde antes del puerto, y la orilla le pertenece aunque ningún papel lo diga. Quien hace negocios en el agua le paga, de una forma o de otra: el mar no perdona a los que se olvidan de él.
 
